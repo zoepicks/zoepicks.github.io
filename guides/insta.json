@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-29T21:03:59Z",
+ "updated": "2026-11-29T23:04:09Z",
  "cats": [
   {
    "key": "fashion",
@@ -47,18 +47,6 @@
     "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=zoepicks00-20",
     "now": "13.27",
     "was": "35.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0F4936ZLG",
-    "name": "Under Armour Women's Charged+ Rogue 6 Running Shoes",
-    "pct": 61,
-    "rating": 4.3,
-    "t": 1795951870,
-    "img": "https://m.media-amazon.com/images/I/51I1rWUNSwL.jpg",
-    "link": "https://www.amazon.com/dp/B0F4936ZLG?tag=zoepicks00-20",
-    "now": "33.09",
-    "was": "85.00",
     "cat": "fashion"
    },
    {
@@ -138,7 +126,7 @@
     "name": "BOGG BAG Original Large Tote",
     "pct": 30,
     "rating": 4.8,
-    "t": 1795977129,
+    "t": 1795983929,
     "img": "https://m.media-amazon.com/images/I/51xQRMX1WbL.jpg",
     "link": "https://www.amazon.com/dp/B0DWRTWKPF?tag=zoepicks00-20",
     "now": "63.00",
@@ -191,18 +179,6 @@
     "link": "https://www.amazon.com/dp/B0FYR14JVY?tag=zoepicks00-20",
     "now": "32.23",
     "was": "42.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0CVSGYQXY",
-    "name": "Carhartt Utility 40L Pocketed Duffel Carhartt Brown",
-    "pct": 25,
-    "rating": 4.4,
-    "t": 1795977129,
-    "img": "https://m.media-amazon.com/images/I/81pWDld9JRL.jpg",
-    "link": "https://www.amazon.com/dp/B0CVSGYQXY?tag=zoepicks00-20",
-    "now": "71.24",
-    "was": "94.99",
     "cat": "fashion"
    },
    {
@@ -473,6 +449,18 @@
    }
   ],
   "home": [
+   {
+    "asin": "B0DXN467TJ",
+    "name": "Stainless Steel Cutting Board",
+    "pct": 60,
+    "rating": 4.4,
+    "t": 1795985853,
+    "img": "https://m.media-amazon.com/images/I/81p9DRRIfzL.jpg",
+    "link": "https://www.amazon.com/dp/B0DXN467TJ?tag=zoepicks00-20",
+    "now": "11.99",
+    "was": "29.99",
+    "cat": "home"
+   },
    {
     "asin": "B0BRDJ28B7",
     "name": "nutribullet® Full-Size Blender Combo",
@@ -820,18 +808,6 @@
     "now": "89.00",
     "was": "129.00",
     "cat": "home"
-   },
-   {
-    "asin": "B00CH9QWOU",
-    "name": "Breville BES870XL Barista Express Espresso Machine",
-    "pct": 29,
-    "rating": 4.4,
-    "t": 1795977690,
-    "img": "https://m.media-amazon.com/images/I/71BvCt6eAFL.jpg",
-    "link": "https://www.amazon.com/dp/B00CH9QWOU?tag=zoepicks00-20",
-    "now": "494.95",
-    "was": "699.95",
-    "cat": "home"
    }
   ],
   "kids": [
@@ -857,30 +833,6 @@
     "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
     "now": "56.98",
     "was": "99.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0FMYY67LH",
-    "name": "LEGO Icons Project Hail Mary 11389",
-    "pct": 30,
-    "rating": 4.9,
-    "t": 1795976612,
-    "img": "https://m.media-amazon.com/images/I/71ObMcJEiZL.jpg",
-    "link": "https://www.amazon.com/dp/B0FMYY67LH?tag=zoepicks00-20",
-    "now": "69.99",
-    "was": "99.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0CV2KBSKP",
-    "name": "LEGO Icons Transformers Bumblebee 10338",
-    "pct": 30,
-    "rating": 4.8,
-    "t": 1795976612,
-    "img": "https://m.media-amazon.com/images/I/81hbkeDwhnL.jpg",
-    "link": "https://www.amazon.com/dp/B0CV2KBSKP?tag=zoepicks00-20",
-    "now": "62.99",
-    "was": "89.99",
     "cat": "kids"
    }
   ]
