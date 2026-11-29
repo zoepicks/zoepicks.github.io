@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-11-28T15:19:12.246477+00:00",
+ "generated_at": "2026-11-29T03:43:19.142204+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 48
+   "low": 39
   },
   "avg_guide_words": 937,
   "todo": [
@@ -51,12 +51,12 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 13,
+    "count": 4,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-cat-litter-2026/",
-     "/g/best-monitors-for-mac-2026/",
-     "/g/best-lawn-mowers-2026/"
+     "/g/best-ultrawide-monitors-2026/",
+     "/g/best-4k-monitors-2026/",
+     "/g/best-makeup-primers-2026/"
     ],
     "detail": "load 3.2s"
    }
@@ -74,24 +74,24 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-11-28T09:15:43.343770+00:00",
+    "t": "2026-11-28T21:22:36.848761+00:00",
     "indexnow": {
-     "submitted": 10,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-11-28T12:17:22.854204+00:00",
+    "t": "2026-11-29T00:24:08.149449+00:00",
     "indexnow": {
-     "submitted": 7,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-11-28T15:19:06.153334+00:00",
+    "t": "2026-11-29T03:25:38.642048+00:00",
     "indexnow": {
-     "submitted": 4,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    }
   ]
@@ -149,13 +149,13 @@
  },
  "bots": {
   "today": {
-   "info": 157,
-   "warn": 4,
+   "info": 178,
+   "warn": 8,
    "error": 0
   },
   "last7d": {
-   "info": 1096,
-   "warn": 57,
+   "info": 1117,
+   "warn": 61,
    "error": 2
   },
   "modules_with_errors_7d": [
@@ -172,17 +172,23 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 51
+    "warnings": 55
    }
   ],
   "collector": {
    "today": {
-    "total": 6,
-    "ok": 3,
-    "failed": 3,
+    "total": 9,
+    "ok": 5,
+    "failed": 4,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 553,
+      "at": "2026-11-28T23:44:36Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46203049878"
+     },
      {
       "run": 549,
       "at": "2026-11-28T14:43:31Z",
@@ -204,9 +210,9 @@
     ]
    },
    "last7d": {
-    "total": 65,
-    "ok": 30,
-    "failed": 35,
+    "total": 68,
+    "ok": 32,
+    "failed": 36,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -375,26 +381,16 @@
  "content": {
   "live_guides": 285,
   "missing_topics_by_status": {
-   "open": 1,
-   "queued": 140,
+   "queued": 141,
    "covered": 38,
    "built": 21
   },
   "missing_new": {
-   "today": 6,
-   "d7": 63,
+   "today": 8,
+   "d7": 59,
    "d30": 162
   },
-  "open_topics": [
-   {
-    "topic": "weight bench",
-    "leads": "1",
-    "budget": null,
-    "status": "open",
-    "first_at": "1795878880",
-    "last_at": "1795878880"
-   }
-  ]
+  "open_topics": []
  },
  "search_console": {
   "ok": true,
@@ -552,7 +548,7 @@
    "https://zoepicks.github.io/g/best-plush-toy-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-11-28T02:54",
+   "last_submitted": "2026-11-29T03:25",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -565,16 +561,6 @@
    "clicks_28d": 0,
    "impressions_28d": 4,
    "last_days": [
-    {
-     "d": "2026-11-19",
-     "clicks": 0,
-     "impr": 0
-    },
-    {
-     "d": "2026-11-20",
-     "clicks": 0,
-     "impr": 1
-    },
     {
      "d": "2026-11-21",
      "clicks": 0,
@@ -599,6 +585,16 @@
      "d": "2026-11-25",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-11-26",
+     "clicks": 0,
+     "impr": 0
+    },
+    {
+     "d": "2026-11-27",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
@@ -616,13 +612,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-11-14",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-11-15",
     "indexed": 1,
@@ -713,6 +702,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 4
+   },
+   {
+    "d": "2026-11-29",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 4
    }
   ],
   "sitemap_check": {
@@ -720,7 +716,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-11-28T02:54",
+    "last_submitted": "2026-11-29T03:25",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -736,8 +732,8 @@
     "live_pages_crawled": 291
    },
    "permission": "siteOwner",
-   "resubmitted": null,
-   "put": null,
+   "resubmitted": true,
+   "put": "ok",
    "listed_paths": [
     "https://zoepicks.github.io/sitemap.xml"
    ]
