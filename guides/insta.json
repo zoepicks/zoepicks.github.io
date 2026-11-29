@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-29T13:02:57Z",
+ "updated": "2026-11-29T15:03:16Z",
  "cats": [
   {
    "key": "fashion",
@@ -265,18 +265,6 @@
     "link": "https://www.amazon.com/dp/B0DWFLY18Y?tag=zoepicks00-20",
     "now": "16.80",
     "was": "27.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0FV3RZYQW",
-    "name": "Facial Hair Remover",
-    "pct": 38,
-    "rating": 4.6,
-    "t": 1795834918,
-    "img": "https://m.media-amazon.com/images/I/61cjV9iFhhL.jpg",
-    "link": "https://www.amazon.com/dp/B0FV3RZYQW?tag=zoepicks00-20",
-    "now": "24.79",
-    "was": "39.99",
     "cat": "beauty"
    },
    {
@@ -738,15 +726,15 @@
     "cat": "home"
    },
    {
-    "asin": "B01LX8I3R3",
-    "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
-    "pct": 37,
-    "rating": 4.5,
+    "asin": "B0CLHLDB84",
+    "name": "HexClad 5.5 Qt Hybrid Nonstick Deep Sauté Frying Pan & Lid",
+    "pct": 35,
+    "rating": 4.4,
     "t": 1795923185,
-    "img": "https://m.media-amazon.com/images/I/71b821iOFfL.jpg",
-    "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
-    "now": "43.95",
-    "was": "69.99",
+    "img": "https://m.media-amazon.com/images/I/813BqB8iEzL.jpg",
+    "link": "https://www.amazon.com/dp/B0CLHLDB84?tag=zoepicks00-20",
+    "now": "135.84",
+    "was": "209.00",
     "cat": "home"
    },
    {
@@ -906,43 +894,6 @@
     "cat": "home"
    }
   ],
-  "kids": [
-   {
-    "asin": "B0CYCDTZ6G",
-    "name": "HelloBaby 6'' No WiFi Video Baby Monitor",
-    "pct": 51,
-    "rating": 4.4,
-    "t": 1795833450,
-    "img": "https://m.media-amazon.com/images/I/71+Z6E4Z6UL.jpg",
-    "link": "https://www.amazon.com/dp/B0CYCDTZ6G?tag=zoepicks00-20",
-    "now": "54.13",
-    "was": "109.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B09GM8JZM9",
-    "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
-    "pct": 43,
-    "rating": 4.5,
-    "t": 1795833450,
-    "img": "https://m.media-amazon.com/images/I/613RCWv-M1L.jpg",
-    "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
-    "now": "56.98",
-    "was": "99.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0DRW8G3WK",
-    "name": "LEGO Botanicals Mini Bonsai Trees 10373",
-    "pct": 31,
-    "rating": 4.9,
-    "t": 1795833450,
-    "img": "https://m.media-amazon.com/images/I/81niL4idn8L.jpg",
-    "link": "https://www.amazon.com/dp/B0DRW8G3WK?tag=zoepicks00-20",
-    "now": "44.99",
-    "was": "64.99",
-    "cat": "kids"
-   }
-  ]
+  "kids": []
  }
 }
