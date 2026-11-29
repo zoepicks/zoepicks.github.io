@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-11-29T09:37:44Z",
+ "updated": "2026-11-29T11:38:00Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -135,13 +135,15 @@
     "tier": "budget"
    },
    {
-    "asin": "B091JYX54W",
-    "name": "SWISSWELL Hoodies for Women Winter Fleece Sweatshirt Sherpa…",
-    "pct": 60,
-    "rating": 4.4,
-    "t": 1795933850,
-    "img": "https://m.media-amazon.com/images/I/6158NLrE41L.jpg",
-    "link": "https://www.amazon.com/dp/B091JYX54W?tag=zoepicks00-20",
+    "asin": "B0F4936ZLG",
+    "name": "Under Armour Women's Charged+ Rogue 6 Running Shoes",
+    "pct": 61,
+    "rating": 4.3,
+    "t": 1795951870,
+    "img": "https://m.media-amazon.com/images/I/51I1rWUNSwL.jpg",
+    "link": "https://www.amazon.com/dp/B0F4936ZLG?tag=zoepicks00-20",
+    "now": "33.09",
+    "was": "85.00",
     "reviews": 0,
     "tier": "mid"
    },
@@ -170,13 +172,15 @@
     "tier": "budget"
    },
    {
-    "asin": "B08ZCM11J6",
-    "name": "Jetson Jupiter Kids 2-Wheel Light-Up Kick Scooter",
-    "pct": 42,
-    "rating": 4.5,
-    "t": 1795934330,
-    "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
-    "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
+    "asin": "B09WF2LLWP",
+    "name": "Gaiam Premium Yoga Mat",
+    "pct": 47,
+    "rating": 4.7,
+    "t": 1795951865,
+    "img": "https://m.media-amazon.com/images/I/81jK71wc7mL.jpg",
+    "link": "https://www.amazon.com/dp/B09WF2LLWP?tag=zoepicks00-20",
+    "now": "21.19",
+    "was": "39.99",
     "reviews": 0,
     "tier": "mid"
    },
@@ -305,15 +309,13 @@
   ],
   "home_kitchen": [
    {
-    "asin": "B0DXN467TJ",
-    "name": "Stainless Steel Cutting Board",
+    "asin": "B077Z2QCS5",
+    "name": "Everlasting Comfort 6L Large Top Fill Humidifier",
     "pct": 60,
-    "rating": 4.4,
-    "t": 1795933193,
-    "img": "https://m.media-amazon.com/images/I/81p9DRRIfzL.jpg",
-    "link": "https://www.amazon.com/dp/B0DXN467TJ?tag=zoepicks00-20",
-    "now": "11.99",
-    "was": "29.99",
+    "rating": 4.3,
+    "t": 1795933906,
+    "img": "https://m.media-amazon.com/images/I/61z8PXLhPFL.jpg",
+    "link": "https://www.amazon.com/dp/B077Z2QCS5?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "budget"
    },
@@ -734,11 +736,12 @@
       "name": "Wireless Keyboard and Mouse Combo",
       "pct": 15,
       "rating": 4.3,
-      "t": 1795820853,
+      "t": 1795922310,
       "img": "https://m.media-amazon.com/images/I/71wFhku3IZL.jpg",
       "link": "https://www.amazon.com/dp/B0CZDV63SW?tag=zoepicks00-20",
       "now": "16.99",
       "was": "19.99",
+      "deal": "Cyber Monday Deal",
       "reviews": 862,
       "tier": "budget"
      },
@@ -2129,12 +2132,12 @@
       "name": "Apple AirPods Pro 3 Wireless Earbuds",
       "pct": 40,
       "rating": 4.4,
-      "t": 1795820820,
+      "t": 1795922551,
       "img": "https://m.media-amazon.com/images/I/61solmQSSlL.jpg",
       "link": "https://www.amazon.com/dp/B0FQFB8FMG?tag=zoepicks00-20",
       "now": "149.00",
       "was": "249.00",
-      "reviews": 18427,
+      "reviews": 18462,
       "tier": "premium"
      }
     ]
@@ -2262,12 +2265,13 @@
       "name": "Canon MegaTank G3270 All-in-One Wireless Color Printer",
       "pct": 42,
       "rating": 4.0,
-      "t": 1795817234,
+      "t": 1795922551,
       "img": "https://m.media-amazon.com/images/I/71bB0ZWpE2L.jpg",
       "link": "https://www.amazon.com/dp/B0BSMSYM9N?tag=zoepicks00-20",
       "now": "144.00",
       "was": "248.99",
-      "reviews": 5406,
+      "deal": "Cyber Monday Deal",
+      "reviews": 5411,
       "tier": "premium"
      }
     ]
@@ -2550,22 +2554,28 @@
     ]
    },
    {
+    "key": "running-shoes",
+    "label": "Running Shoes",
+    "items": [
+     {
+      "asin": "B0F4936ZLG",
+      "name": "Under Armour Women's Charged+ Rogue 6 Running Shoes",
+      "pct": 61,
+      "rating": 4.3,
+      "t": 1795951870,
+      "img": "https://m.media-amazon.com/images/I/51I1rWUNSwL.jpg",
+      "link": "https://www.amazon.com/dp/B0F4936ZLG?tag=zoepicks00-20",
+      "now": "33.09",
+      "was": "85.00",
+      "reviews": 0,
+      "tier": "mid"
+     }
+    ]
+   },
+   {
     "key": "hoodies",
     "label": "Hoodies",
     "items": [
-     {
-      "asin": "B00JUM3BTQ",
-      "name": "Hanes Men's Hoodie",
-      "pct": 62,
-      "rating": 4.5,
-      "t": 1795933193,
-      "img": "https://m.media-amazon.com/images/I/91V+Dy5+d1L.jpg",
-      "link": "https://www.amazon.com/dp/B00JUM3BTQ?tag=zoepicks00-20",
-      "now": "10.14",
-      "was": "27.00",
-      "reviews": 0,
-      "tier": "budget"
-     },
      {
       "asin": "B00JUM4DKC",
       "name": "Hanes Men's Zip-up Hoodie",
@@ -2575,6 +2585,20 @@
       "img": "https://images-na.ssl-images-amazon.com/images/I/71fm7+WAt4L.jpg",
       "link": "https://www.amazon.com/dp/B00JUM4DKC?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B00JUM2VAQ",
+      "name": "Hanes Men's Hoodie",
+      "pct": 54,
+      "rating": 4.5,
+      "t": 1795922631,
+      "img": "https://m.media-amazon.com/images/I/71ZMHOmk2WL.jpg",
+      "link": "https://www.amazon.com/dp/B00JUM2VAQ?tag=zoepicks00-20",
+      "now": "12.41",
+      "was": "27.00",
+      "deal": "Cyber Monday Deal",
+      "reviews": 173317,
       "tier": "mid"
      },
      {
@@ -2591,20 +2615,50 @@
     ]
    },
    {
-    "key": "running-shoes",
-    "label": "Running Shoes",
+    "key": "suitcase",
+    "label": "Suitcase",
     "items": [
      {
-      "asin": "B0GRF31R6H",
-      "name": "K-Swiss Men's Mellow Running Shoe",
-      "pct": 60,
-      "rating": 4.2,
-      "t": 1795933193,
-      "img": "https://m.media-amazon.com/images/I/71YogEhe68L.jpg",
-      "link": "https://www.amazon.com/dp/B0GRF31R6H?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "59.59",
-      "reviews": 0
+      "asin": "B014TMV5YE",
+      "name": "SwissGear Sion Softside Expandable Spinner Luggage Durable…",
+      "pct": 38,
+      "rating": 4.3,
+      "t": 1795922631,
+      "img": "https://m.media-amazon.com/images/I/71+fbnFgmPL.jpg",
+      "link": "https://www.amazon.com/dp/B014TMV5YE?tag=zoepicks00-20",
+      "now": "99.99",
+      "was": "160.00",
+      "deal": "Cyber Monday Deal",
+      "reviews": 26845,
+      "tier": "budget"
+     },
+     {
+      "asin": "B01M0A3BKH",
+      "name": "Samsonite Freeform Hardside Carry-On Luggage",
+      "pct": 51,
+      "rating": 4.3,
+      "t": 1795922631,
+      "img": "https://m.media-amazon.com/images/I/81UKNDaQDkL.jpg",
+      "link": "https://www.amazon.com/dp/B01M0A3BKH?tag=zoepicks00-20",
+      "now": "108.00",
+      "was": "219.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 19628,
+      "tier": "mid"
+     },
+     {
+      "asin": "B09H7LPV13",
+      "name": "Samsonite Omni 2 Hardside 2 Piece Set",
+      "pct": 59,
+      "rating": 4.3,
+      "t": 1795922631,
+      "img": "https://m.media-amazon.com/images/I/91Pm3n0vV9L.jpg",
+      "link": "https://www.amazon.com/dp/B09H7LPV13?tag=zoepicks00-20",
+      "now": "149.00",
+      "was": "360.00",
+      "deal": "Cyber Monday Deal",
+      "reviews": 1396,
+      "tier": "premium"
      }
     ]
    },
@@ -2649,54 +2703,6 @@
       "was": "19.98",
       "deal": "Cyber Monday Deal",
       "reviews": 42188,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "suitcase",
-    "label": "Suitcase",
-    "items": [
-     {
-      "asin": "B014TMV5YE",
-      "name": "SwissGear Sion Softside Expandable Spinner Luggage Durable…",
-      "pct": 38,
-      "rating": 4.3,
-      "t": 1795922631,
-      "img": "https://m.media-amazon.com/images/I/71+fbnFgmPL.jpg",
-      "link": "https://www.amazon.com/dp/B014TMV5YE?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "160.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 26845,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0D3LDFKRP",
-      "name": "Cosbarn Luggage Sets",
-      "pct": 39,
-      "rating": 4.5,
-      "t": 1795922631,
-      "img": "https://m.media-amazon.com/images/I/71-Iivq-NoL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3LDFKRP?tag=zoepicks00-20",
-      "now": "104.49",
-      "was": "169.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 2059,
-      "tier": "mid"
-     },
-     {
-      "asin": "B01M0A3BKH",
-      "name": "Samsonite Freeform Hardside Carry-On Luggage",
-      "pct": 51,
-      "rating": 4.3,
-      "t": 1795922631,
-      "img": "https://m.media-amazon.com/images/I/81UKNDaQDkL.jpg",
-      "link": "https://www.amazon.com/dp/B01M0A3BKH?tag=zoepicks00-20",
-      "now": "108.00",
-      "was": "219.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 19628,
       "tier": "premium"
      }
     ]
@@ -2906,6 +2912,35 @@
   ],
   "fitness_outdoor": [
    {
+    "key": "yoga-mats",
+    "label": "Yoga Mats",
+    "items": [
+     {
+      "asin": "B09WF2LLWP",
+      "name": "Gaiam Premium Yoga Mat",
+      "pct": 47,
+      "rating": 4.7,
+      "t": 1795951865,
+      "img": "https://m.media-amazon.com/images/I/81jK71wc7mL.jpg",
+      "link": "https://www.amazon.com/dp/B09WF2LLWP?tag=zoepicks00-20",
+      "now": "21.19",
+      "was": "39.99",
+      "reviews": 0,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0F2Q4L7MJ",
+      "name": "Manduka Begin Yoga Mat 68\"",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1795934392,
+      "img": "https://m.media-amazon.com/images/I/91NtCik4+uL.jpg",
+      "link": "https://www.amazon.com/dp/B0F2Q4L7MJ?tag=zoepicks00-20",
+      "reviews": 0
+     }
+    ]
+   },
+   {
     "key": "scooter",
     "label": "Scooter",
     "items": [
@@ -2917,8 +2952,7 @@
       "t": 1795934330,
       "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
       "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      },
      {
       "asin": "B0GLPFSK4D",
@@ -2947,22 +2981,6 @@
       "link": "https://www.amazon.com/dp/B09LLZNJYV?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     }
-    ]
-   },
-   {
-    "key": "yoga-mats",
-    "label": "Yoga Mats",
-    "items": [
-     {
-      "asin": "B0F2Q4L7MJ",
-      "name": "Manduka Begin Yoga Mat 68\"",
-      "pct": 20,
-      "rating": 4.3,
-      "t": 1795934392,
-      "img": "https://m.media-amazon.com/images/I/91NtCik4+uL.jpg",
-      "link": "https://www.amazon.com/dp/B0F2Q4L7MJ?tag=zoepicks00-20",
-      "reviews": 0
      }
     ]
    },
@@ -3431,52 +3449,6 @@
   ],
   "home_kitchen": [
    {
-    "key": "cutting-board",
-    "label": "Cutting Board",
-    "items": [
-     {
-      "asin": "B0DXN467TJ",
-      "name": "Stainless Steel Cutting Board",
-      "pct": 60,
-      "rating": 4.4,
-      "t": 1795933193,
-      "img": "https://m.media-amazon.com/images/I/81p9DRRIfzL.jpg",
-      "link": "https://www.amazon.com/dp/B0DXN467TJ?tag=zoepicks00-20",
-      "now": "11.99",
-      "was": "29.99",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GYNY8Y7F",
-      "name": "Astercook Titanium Cutting Board",
-      "pct": 41,
-      "rating": 4.2,
-      "t": 1795925126,
-      "img": "https://m.media-amazon.com/images/I/71DeiyTvJiL.jpg",
-      "link": "https://www.amazon.com/dp/B0GYNY8Y7F?tag=zoepicks00-20",
-      "now": "23.74",
-      "was": "39.99",
-      "reviews": 188,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DQG2VHKJ",
-      "name": "Titanium Cutting Board",
-      "pct": 32,
-      "rating": 4.4,
-      "t": 1795923185,
-      "img": "https://m.media-amazon.com/images/I/71C1ePIroyL.jpg",
-      "link": "https://www.amazon.com/dp/B0DQG2VHKJ?tag=zoepicks00-20",
-      "now": "26.59",
-      "was": "38.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 8276,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "knife-set",
     "label": "Knife Set",
     "items": [
@@ -3577,7 +3549,8 @@
       "t": 1795933906,
       "img": "https://m.media-amazon.com/images/I/61z8PXLhPFL.jpg",
       "link": "https://www.amazon.com/dp/B077Z2QCS5?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
      }
     ]
    },
@@ -3778,6 +3751,53 @@
       "now": "69.95",
       "was": "99.99",
       "reviews": 3789,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "cutting-board",
+    "label": "Cutting Board",
+    "items": [
+     {
+      "asin": "B0GYNY8Y7F",
+      "name": "Astercook Titanium Cutting Board",
+      "pct": 41,
+      "rating": 4.2,
+      "t": 1795925126,
+      "img": "https://m.media-amazon.com/images/I/71DeiyTvJiL.jpg",
+      "link": "https://www.amazon.com/dp/B0GYNY8Y7F?tag=zoepicks00-20",
+      "now": "23.74",
+      "was": "39.99",
+      "reviews": 188,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0DQG2VHKJ",
+      "name": "Titanium Cutting Board",
+      "pct": 32,
+      "rating": 4.4,
+      "t": 1795923185,
+      "img": "https://m.media-amazon.com/images/I/71C1ePIroyL.jpg",
+      "link": "https://www.amazon.com/dp/B0DQG2VHKJ?tag=zoepicks00-20",
+      "now": "26.59",
+      "was": "38.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 8276,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0D2P1HSCV",
+      "name": "ROYAL CRAFT WOOD Wooden Cutting Boards",
+      "pct": 23,
+      "rating": 4.5,
+      "t": 1795923185,
+      "img": "https://m.media-amazon.com/images/I/71z8Dl7JP5L.jpg",
+      "link": "https://www.amazon.com/dp/B0D2P1HSCV?tag=zoepicks00-20",
+      "now": "28.49",
+      "was": "36.97",
+      "deal": "Cyber Monday Deal",
+      "reviews": 54124,
       "tier": "premium"
      }
     ]
@@ -4103,6 +4123,19 @@
     "key": "macbooks",
     "label": "MacBooks",
     "items": [
+     {
+      "asin": "B0B6PCXZ79",
+      "name": "INNOCN 27\" 4K USB-C Monitor",
+      "pct": 29,
+      "rating": 4.3,
+      "t": 1795923552,
+      "img": "https://m.media-amazon.com/images/I/61g9gaOWDBL.jpg",
+      "link": "https://www.amazon.com/dp/B0B6PCXZ79?tag=zoepicks00-20",
+      "now": "199.99",
+      "was": "279.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 345
+     },
      {
       "asin": "B095GG31KX",
       "name": "InnoView Portable Monitor",
@@ -4473,20 +4506,6 @@
       "tier": "budget"
      },
      {
-      "asin": "B0FNQDNGXY",
-      "name": "Samsung 27” Odyssey OLED G5",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1795923552,
-      "img": "https://m.media-amazon.com/images/I/818+AiwCClL.jpg",
-      "link": "https://www.amazon.com/dp/B0FNQDNGXY?tag=zoepicks00-20",
-      "now": "319.99",
-      "was": "499.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 539,
-      "tier": "mid"
-     },
-     {
       "asin": "B0GDSC8K2H",
       "name": "Samsung 27\" Odyssey OLED G6",
       "pct": 37,
@@ -4498,6 +4517,20 @@
       "was": "599.99",
       "deal": "Cyber Monday Deal",
       "reviews": 496,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0F7313X8L",
+      "name": "ASUS ROG XG32UCWG 32 Inch 4K 165Hz Glossy OLED G-SYNC…",
+      "pct": 25,
+      "rating": 4.4,
+      "t": 1795923552,
+      "img": "https://m.media-amazon.com/images/I/917v3YwSj0L.jpg",
+      "link": "https://www.amazon.com/dp/B0F7313X8L?tag=zoepicks00-20",
+      "now": "598.99",
+      "was": "799.00",
+      "deal": "Cyber Monday Deal",
+      "reviews": 201,
       "tier": "premium"
      }
     ]
@@ -4599,6 +4632,19 @@
     "label": "Monitors Mac",
     "items": [
      {
+      "asin": "B0B6PCXZ79",
+      "name": "INNOCN 27\" 4K USB-C Monitor",
+      "pct": 29,
+      "rating": 4.3,
+      "t": 1795923552,
+      "img": "https://m.media-amazon.com/images/I/61g9gaOWDBL.jpg",
+      "link": "https://www.amazon.com/dp/B0B6PCXZ79?tag=zoepicks00-20",
+      "now": "199.99",
+      "was": "279.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 345
+     },
+     {
       "asin": "B0H5FWBBXG",
       "name": "New! Sceptre Curved 24-inch Prime Gaming Monitor 1080p…",
       "pct": 28,
@@ -4697,7 +4743,7 @@
       "was": "169.99",
       "deal": "Cyber Monday Deal",
       "reviews": 2059,
-      "tier": "mid"
+      "tier": "premium"
      },
      {
       "asin": "B0DWWSBR26",
