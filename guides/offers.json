@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-11-29T15:38:17Z",
+ "updated": "2026-11-29T17:38:38Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -769,24 +769,6 @@
     ]
    },
    {
-    "key": "graphics-card",
-    "label": "Graphics Card",
-    "items": [
-     {
-      "asin": "B0FLHBFFX4",
-      "name": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Gaming Graphics Card",
-      "pct": 34,
-      "rating": 4.7,
-      "t": 1795840377,
-      "img": "https://m.media-amazon.com/images/I/71WTt-GxSpL.jpg",
-      "link": "https://www.amazon.com/dp/B0FLHBFFX4?tag=zoepicks00-20",
-      "now": "524.69",
-      "was": "789.99",
-      "reviews": 452
-     }
-    ]
-   },
-   {
     "key": "keyboard-function-keys",
     "label": "Keyboard Function Keys",
     "items": []
@@ -809,6 +791,11 @@
    {
     "key": "flash-drive",
     "label": "Flash Drive",
+    "items": []
+   },
+   {
+    "key": "graphics-card",
+    "label": "Graphics Card",
     "items": []
    },
    {
@@ -3207,34 +3194,7 @@
       "now": "19.99",
       "was": "26.99",
       "deal": "Cyber Monday Deal",
-      "reviews": 59442,
-      "tier": "budget"
-     },
-     {
-      "asin": "B006LXOJC0",
-      "name": "BLACK+DECKER dustbuster AdvancedClean Handheld Vacuum…",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1795839434,
-      "img": "https://m.media-amazon.com/images/I/611QYSatPfL.jpg",
-      "link": "https://www.amazon.com/dp/B006LXOJC0?tag=zoepicks00-20",
-      "now": "41.99",
-      "was": "59.99",
-      "reviews": 112341,
-      "tier": "mid"
-     },
-     {
-      "asin": "B083JBZXYS",
-      "name": "Eureka Vacuum Cleaners",
-      "pct": 29,
-      "rating": 4.3,
-      "t": 1795837572,
-      "img": "https://m.media-amazon.com/images/I/61KX1Gfru8L.jpg",
-      "link": "https://www.amazon.com/dp/B083JBZXYS?tag=zoepicks00-20",
-      "now": "49.87",
-      "was": "69.99",
-      "reviews": 30197,
-      "tier": "premium"
+      "reviews": 59442
      }
     ]
    },
@@ -4374,7 +4334,7 @@
       "name": "Bose Smart Dolby Atmos Soundbar",
       "pct": 33,
       "rating": 4.1,
-      "t": 1795837579,
+      "t": 1795923957,
       "img": "https://m.media-amazon.com/images/I/71vjvsZCiNL.jpg",
       "link": "https://www.amazon.com/dp/B0D6W8XQ6J?tag=zoepicks00-20",
       "now": "369.00",
