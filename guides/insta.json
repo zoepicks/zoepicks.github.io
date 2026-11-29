@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-29T05:00:13Z",
+ "updated": "2026-11-29T07:02:29Z",
  "cats": [
   {
    "key": "fashion",
@@ -30,7 +30,7 @@
     "name": "Smart Watches for Women,Answer/Make Call,1.32\" AMOLED…",
     "pct": 63,
     "rating": 5.0,
-    "t": 1795809647,
+    "t": 1795923395,
     "img": "https://m.media-amazon.com/images/I/71drgVZAcFL.jpg",
     "link": "https://www.amazon.com/dp/B0HPSZ8T7H?tag=zoepicks00-20",
     "now": "14.99",
@@ -126,7 +126,7 @@
     "name": "RUIMEN Smart Watches",
     "pct": 32,
     "rating": 4.1,
-    "t": 1795809647,
+    "t": 1795923395,
     "img": "https://m.media-amazon.com/images/I/61m0NE71RCL.jpg",
     "link": "https://www.amazon.com/dp/B0CWLGLWVL?tag=zoepicks00-20",
     "now": "25.69",
@@ -666,6 +666,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0BRMM85HG",
+    "name": "Ganiza Food Processors",
+    "pct": 41,
+    "rating": 4.4,
+    "t": 1795923185,
+    "img": "https://m.media-amazon.com/images/I/71Au1I+wI6L.jpg",
+    "link": "https://www.amazon.com/dp/B0BRMM85HG?tag=zoepicks00-20",
+    "now": "33.23",
+    "was": "55.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0D9B96TBX",
     "name": "Astercook Knife Set",
     "pct": 37,
@@ -880,33 +892,8 @@
     "now": "41.99",
     "was": "59.99",
     "cat": "home"
-   },
-   {
-    "asin": "B008J8MJIQ",
-    "name": "Hamilton Beach Food Processor & Vegetable Chopper",
-    "pct": 29,
-    "rating": 4.5,
-    "t": 1795923185,
-    "img": "https://m.media-amazon.com/images/I/71UDoGX9EDL.jpg",
-    "link": "https://www.amazon.com/dp/B008J8MJIQ?tag=zoepicks00-20",
-    "now": "49.95",
-    "was": "69.95",
-    "cat": "home"
    }
   ],
-  "kids": [
-   {
-    "asin": "B0H6M46TLF",
-    "name": "Loowoko LED Drawing Board",
-    "pct": 44,
-    "rating": 4.6,
-    "t": 1795923021,
-    "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-    "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-    "now": "19.99",
-    "was": "35.99",
-    "cat": "kids"
-   }
-  ]
+  "kids": []
  }
 }
