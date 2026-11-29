@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-11-29T18:51:58.770724+00:00",
+ "updated": "2026-11-29T21:53:28.196258+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,7 +14,7 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1795978318.0218396,
+ "last_run_ts": 1795989206.5550153,
  "last_report_ts": 1795967426.3407133,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
@@ -25,12 +25,6 @@
   "low": 39
  },
  "recent_runs": [
-  {
-   "t": "2026-11-28T15:19:06",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 4
-  },
   {
    "t": "2026-11-28T18:21:04",
    "score": 94,
@@ -84,19 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-11-29T21:53:24",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-11-29T12:48:14",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-11-29T12:48:14",
-   "what": "SEO check: score 94 (+0), 291 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-11-29T12:48:14",
    "what": "IndexNow: 4 URL Bing ko bheje",
@@ -124,6 +114,16 @@
   },
   {
    "t": "2026-11-29T18:51:58",
+   "what": "SEO check: score 94 (+0), 291 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-11-29T21:53:26",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-11-29T21:53:26",
    "what": "SEO check: score 94 (+0), 291 pages, 1 high issue",
    "ok": true
   }
