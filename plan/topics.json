@@ -9513,5 +9513,35 @@
   "status": "todo",
   "priority": 0,
   "source": "buyer-leads"
+ },
+ {
+  "title": "Best Casual Shoes (2026)",
+  "slug": "best-casual-shoes-2026",
+  "category": "fashion",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
+ },
+ {
+  "title": "Best Natural Deodorant (2026)",
+  "slug": "best-natural-deodorant-2026",
+  "category": "beauty_health",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads",
+  "parent": "best-deodorants-2026",
+  "tab": "natural",
+  "tab_label": "Natural"
+ },
+ {
+  "title": "Best Cult Of The Lamb Stuffed Animal (2026)",
+  "slug": "best-cult-of-the-lamb-stuffed-animal-2026",
+  "category": "other",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
  }
 ]
