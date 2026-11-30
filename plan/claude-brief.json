@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-11-30T04:13:50.385778+00:00",
+ "generated_at": "2026-11-30T16:21:15.440809+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,9 +10,9 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 37
+   "low": 54
   },
-  "avg_guide_words": 935,
+  "avg_guide_words": 936,
   "todo": [
    {
     "sev": "high",
@@ -38,6 +38,18 @@
    },
    {
     "sev": "low",
+    "code": "slow_page",
+    "count": 19,
+    "fix": "Slow pages ki images/HTML size kam karo.",
+    "example": [
+     "/g/best-hiking-boots-2026/",
+     "/g/best-4k-monitors-2026/",
+     "/g/best-makeup-primers-2026/"
+    ],
+    "detail": "load 3.5s"
+   },
+   {
+    "sev": "low",
     "code": "title_length",
     "count": 16,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
@@ -47,17 +59,6 @@
      "/g/best-self-cleaning-litter-boxes-2026/"
     ],
     "detail": "title 66 chars (best 25-65)"
-   },
-   {
-    "sev": "low",
-    "code": "slow_page",
-    "count": 2,
-    "fix": "Slow pages ki images/HTML size kam karo.",
-    "example": [
-     "/g/best-fish-tanks-2026/",
-     "/g/best-comforter-sets-2026/"
-    ],
-    "detail": "load 3.21s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -73,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-11-29T21:53:24.874968+00:00",
+    "t": "2026-11-30T10:17:20.754175+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 7,
+     "http": 200
     }
    },
    {
-    "t": "2026-11-30T00:54:55.184608+00:00",
+    "t": "2026-11-30T13:19:12.538392+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 4,
+     "http": 200
     }
    },
    {
-    "t": "2026-11-30T03:56:26.351703+00:00",
+    "t": "2026-11-30T16:21:09.303465+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -102,12 +103,6 @@
   "total_views": 867,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-11-23",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
-   },
    {
     "day": "2026-11-24",
     "visitors": 0,
@@ -143,78 +138,108 @@
     "visitors": 0,
     "views": 0,
     "clicks": 0
+   },
+   {
+    "day": "2026-11-30",
+    "visitors": 0,
+    "views": 0,
+    "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 160,
-   "warn": 8,
-   "error": 0
+   "info": 81,
+   "warn": 5,
+   "error": 1
   },
   "last7d": {
-   "info": 1107,
-   "warn": 55,
+   "info": 1019,
+   "warn": 52,
    "error": 2
   },
   "modules_with_errors_7d": [
    {
-    "module": "Images / Link fill",
+    "module": "Hot feed (home top discount)",
     "errors": 1,
     "warnings": 0
    },
    {
     "module": "Missing topics queue",
     "errors": 1,
-    "warnings": 0
+    "warnings": 1
    },
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 55
+    "warnings": 51
    }
   ],
   "collector": {
    "today": {
-    "total": 9,
-    "ok": 5,
+    "total": 6,
+    "ok": 2,
     "failed": 4,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
      {
-      "run": 563,
-      "at": "2026-11-29T22:47:44Z",
+      "run": 570,
+      "at": "2026-11-30T15:50:18Z",
       "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46319752072"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46454904106"
      },
      {
-      "run": 561,
-      "at": "2026-11-29T15:46:51Z",
+      "run": 569,
+      "at": "2026-11-30T14:50:06Z",
       "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46280319402"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46443368622"
      },
      {
-      "run": 556,
-      "at": "2026-11-29T11:45:59Z",
+      "run": 566,
+      "at": "2026-11-30T10:49:12Z",
       "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46258849326"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46403533440"
      },
      {
-      "run": 555,
-      "at": "2026-11-29T05:45:13Z",
+      "run": 565,
+      "at": "2026-11-30T05:33:16Z",
       "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46230489163"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46360359697"
      }
     ]
    },
    "last7d": {
-    "total": 70,
-    "ok": 35,
-    "failed": 35,
+    "total": 68,
+    "ok": 32,
+    "failed": 36,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 517,
+      "at": "2026-11-25T17:37:43Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45666767673"
+     },
+     {
+      "run": 514,
+      "at": "2026-11-25T10:36:24Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45596589498"
+     },
+     {
+      "run": 513,
+      "at": "2026-11-25T05:43:51Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45555587627"
+     },
+     {
+      "run": 512,
+      "at": "2026-11-25T04:35:35Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45547836924"
+     },
      {
       "run": 511,
       "at": "2026-11-24T22:34:46Z",
@@ -250,53 +275,23 @@
       "at": "2026-11-24T05:01:18Z",
       "event": "repository_dispatch",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45330361339"
-     },
-     {
-      "run": 502,
-      "at": "2026-11-24T02:31:05Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45312962672"
-     },
-     {
-      "run": 501,
-      "at": "2026-11-23T20:30:21Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45260048278"
-     },
-     {
-      "run": 497,
-      "at": "2026-11-23T12:28:47Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45174685224"
-     },
-     {
-      "run": 496,
-      "at": "2026-11-23T11:58:30Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45169946233"
      }
     ]
    }
   },
   "site_deploys": {
    "today": {
-    "total": 111,
-    "ok": 109,
-    "failed": 2,
+    "total": 145,
+    "ok": 144,
+    "failed": 1,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
      {
-      "run": 5148,
-      "at": "2026-11-29T11:35:14Z",
+      "run": 5161,
+      "at": "2026-11-30T05:37:00Z",
       "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46257981845"
-     },
-     {
-      "run": 5120,
-      "at": "2026-11-29T09:46:26Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46249042523"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46360774765"
      }
     ]
    },
@@ -307,6 +302,12 @@
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 5161,
+      "at": "2026-11-30T05:37:00Z",
+      "event": "push",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46360774765"
+     },
      {
       "run": 5148,
       "at": "2026-11-29T11:35:14Z",
@@ -330,12 +331,6 @@
       "at": "2026-11-28T13:05:24Z",
       "event": "push",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46147858983"
-     },
-     {
-      "run": 4942,
-      "at": "2026-11-28T07:00:02Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46119140689"
      }
     ]
    }
@@ -347,9 +342,9 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
-    "module": "ZOESEO",
+    "module": "ZOEMISSING",
     "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "msg": "zoe missing check_built: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/zoepicks/zoepicks.github.io/contents/src (C"
    },
    {
     "module": "ZOESEO",
@@ -362,9 +357,9 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "module": "ZOEHOT",
+    "level": "e",
+    "msg": "zoe hot tick error: GitHub PUT contents/guides/hot.json -> 409: {\"message\":\"is at 3c34b87723eecb36167c272679264b91050612ed but expected 42d0fa6fdd62b7e3aa8e5d98"
    },
    {
     "module": "ZOESEO",
@@ -386,24 +381,24 @@
  "content": {
   "live_guides": 285,
   "missing_topics_by_status": {
-   "built": 21,
+   "queued": 145,
+   "covered": 34,
    "open": 1,
-   "covered": 37,
-   "queued": 141
+   "built": 20
   },
   "missing_new": {
    "today": 8,
-   "d7": 67,
+   "d7": 65,
    "d30": 159
   },
   "open_topics": [
    {
-    "topic": "handbag",
-    "leads": "2",
+    "topic": "teen acne cream",
+    "leads": "1",
     "budget": null,
     "status": "open",
-    "first_at": "1795971860",
-    "last_at": "1795972042"
+    "first_at": "1796040692",
+    "last_at": "1796040692"
    }
   ]
  },
@@ -747,8 +742,8 @@
     "live_pages_crawled": 291
    },
    "permission": "siteOwner",
-   "resubmitted": true,
-   "put": "ok",
+   "resubmitted": null,
+   "put": null,
    "listed_paths": [
     "https://zoepicks.github.io/sitemap.xml"
    ]
