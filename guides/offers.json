@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-11-30T09:40:22Z",
+ "updated": "2026-11-30T11:40:45Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -520,7 +520,7 @@
     "name": "A Strong Heart Chicken & Beef Dog Food Variety Pack",
     "pct": 41,
     "rating": 4.3,
-    "t": 1796019825,
+    "t": 1796038253,
     "img": "https://m.media-amazon.com/images/I/71y51tTNtDL.jpg",
     "link": "https://www.amazon.com/dp/B0CWJ67C4F?tag=zoepicks00-20",
     "now": "12.40",
@@ -1812,16 +1812,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0DZWF3SPS",
-      "name": "Nike Men's Run Defy Road Running Shoes",
-      "pct": 38,
-      "rating": 4.6,
-      "t": 1796018007,
-      "img": "https://m.media-amazon.com/images/I/61uGzRfKZAL.jpg",
-      "link": "https://www.amazon.com/dp/B0DZWF3SPS?tag=zoepicks00-20",
-      "now": "39.99",
+      "asin": "B0FXN4LH32",
+      "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
+      "pct": 44,
+      "rating": 4.4,
+      "t": 1796009543,
+      "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
+      "now": "36.55",
       "was": "65.00",
-      "reviews": 3128,
+      "deal": "Cyber Monday Deal",
+      "reviews": 84,
       "tier": "mid"
      },
      {
@@ -1903,17 +1904,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B00JUM2VAQ",
+      "asin": "B00JUM2V8I",
       "name": "Hanes Men's Hoodie",
-      "pct": 54,
+      "pct": 58,
       "rating": 4.5,
-      "t": 1795977129,
+      "t": 1796038251,
       "img": "https://m.media-amazon.com/images/I/71ZMHOmk2WL.jpg",
-      "link": "https://www.amazon.com/dp/B00JUM2VAQ?tag=zoepicks00-20",
-      "now": "12.41",
+      "link": "https://www.amazon.com/dp/B00JUM2V8I?tag=zoepicks00-20",
+      "now": "11.37",
       "was": "27.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 173328,
+      "reviews": 0,
       "tier": "mid"
      },
      {
@@ -1983,7 +1983,7 @@
       "name": "adidas Mens Adilette Aqua Slides Casual Sandals Casual",
       "pct": 47,
       "rating": 4.4,
-      "t": 1796019830,
+      "t": 1796038257,
       "img": "https://m.media-amazon.com/images/I/41tIMdMIloL.jpg",
       "link": "https://www.amazon.com/dp/B07SMR5XHH?tag=zoepicks00-20",
       "now": "15.95",
@@ -2151,7 +2151,7 @@
       "name": "Columbia Men's Watertight II Rain Jacket",
       "pct": 43,
       "rating": 4.7,
-      "t": 1796019830,
+      "t": 1796038257,
       "img": "https://m.media-amazon.com/images/I/61iCUtRo44L.jpg",
       "link": "https://www.amazon.com/dp/B0CLR45CC5?tag=zoepicks00-20",
       "now": "57.00",
@@ -2198,7 +2198,7 @@
       "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
       "pct": 45,
       "rating": 4.4,
-      "t": 1796019830,
+      "t": 1796038257,
       "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
       "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
       "now": "60.11",
@@ -3609,37 +3609,6 @@
     ]
    },
    {
-    "key": "cookware-set",
-    "label": "Cookware Set",
-    "items": [
-     {
-      "asin": "B0F9WBM8H3",
-      "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
-      "pct": 41,
-      "rating": 4.5,
-      "t": 1796019824,
-      "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
-      "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
-      "now": "129.96",
-      "was": "219.99",
-      "reviews": 2136
-     },
-     {
-      "asin": "B005H05SXM",
-      "name": "Cuisinart Chef's Classic Stainless Steel Pots and Pans Set",
-      "pct": 35,
-      "rating": 4.3,
-      "t": 1795977690,
-      "img": "https://m.media-amazon.com/images/I/71a6NCQ4u3L.jpg",
-      "link": "https://www.amazon.com/dp/B005H05SXM?tag=zoepicks00-20",
-      "now": "116.79",
-      "was": "179.95",
-      "deal": "Cyber Monday Deal",
-      "reviews": 9979
-     }
-    ]
-   },
-   {
     "key": "food-processors",
     "label": "Food Processors",
     "items": [
@@ -3714,6 +3683,25 @@
       "was": "209.99",
       "deal": "Cyber Monday Deal",
       "reviews": 18460
+     }
+    ]
+   },
+   {
+    "key": "cookware-set",
+    "label": "Cookware Set",
+    "items": [
+     {
+      "asin": "B005H05SXM",
+      "name": "Cuisinart Chef's Classic Stainless Steel Pots and Pans Set",
+      "pct": 35,
+      "rating": 4.3,
+      "t": 1795977690,
+      "img": "https://m.media-amazon.com/images/I/71a6NCQ4u3L.jpg",
+      "link": "https://www.amazon.com/dp/B005H05SXM?tag=zoepicks00-20",
+      "now": "116.79",
+      "was": "179.95",
+      "deal": "Cyber Monday Deal",
+      "reviews": 9979
      }
     ]
    },
@@ -4662,7 +4650,7 @@
       "name": "A Strong Heart Chicken & Beef Dog Food Variety Pack",
       "pct": 41,
       "rating": 4.3,
-      "t": 1796019825,
+      "t": 1796038253,
       "img": "https://m.media-amazon.com/images/I/71y51tTNtDL.jpg",
       "link": "https://www.amazon.com/dp/B0CWJ67C4F?tag=zoepicks00-20",
       "now": "12.40",
