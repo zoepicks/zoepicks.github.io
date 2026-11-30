@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-11-30T09:05:06Z",
+ "updated": "2026-11-30T13:05:38Z",
  "cats": [
   {
    "key": "fashion",
@@ -95,6 +95,18 @@
     "link": "https://www.amazon.com/dp/B0CLGNYKFR?tag=zoepicks00-20",
     "now": "18.02",
     "was": "34.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0FXN4LH32",
+    "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
+    "pct": 44,
+    "rating": 4.4,
+    "t": 1796009543,
+    "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
+    "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
+    "now": "36.55",
+    "was": "65.00",
     "cat": "fashion"
    },
    {
@@ -606,18 +618,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0F9WBM8H3",
-    "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
-    "pct": 41,
-    "rating": 4.5,
-    "t": 1796019824,
-    "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
-    "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
-    "now": "129.96",
-    "was": "219.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0B15Q3HCQ",
     "name": "Ninja Foodi Air Fryer",
     "pct": 40,
@@ -879,6 +879,18 @@
     "link": "https://www.amazon.com/dp/B0C2JK9Y8V?tag=zoepicks00-20",
     "now": "53.54",
     "was": "77.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0DVD67F76",
+    "name": "Nespresso Vertuo Pop+ Coffee and Espresso Machine by…",
+    "pct": 31,
+    "rating": 4.2,
+    "t": 1795977690,
+    "img": "https://m.media-amazon.com/images/I/51VFGnvK+dL.jpg",
+    "link": "https://www.amazon.com/dp/B0DVD67F76?tag=zoepicks00-20",
+    "now": "89.00",
+    "was": "129.00",
     "cat": "home"
    }
   ],
