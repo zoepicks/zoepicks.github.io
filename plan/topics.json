@@ -9483,5 +9483,35 @@
   "status": "todo",
   "priority": 0,
   "source": "buyer-leads"
+ },
+ {
+  "title": "Best Pov Camera (2026)",
+  "slug": "best-pov-camera-2026",
+  "category": "electronics",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads",
+  "parent": "best-street-photography-camera-2026",
+  "tab": "pov",
+  "tab_label": "Pov"
+ },
+ {
+  "title": "Best Pack'N Play (2026)",
+  "slug": "best-pack-n-play-2026",
+  "category": "other",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
+ },
+ {
+  "title": "Best Apple Magic Mouse (2026)",
+  "slug": "best-apple-magic-mouse-2026",
+  "category": "accessories",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
  }
 ]
