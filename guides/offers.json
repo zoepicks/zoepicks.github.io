@@ -1,9 +1,23 @@
 {
  "v": 3,
- "updated": "2026-11-30T15:41:11Z",
+ "updated": "2026-11-30T17:41:30Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
+   {
+    "asin": "B0BL2DKRC6",
+    "name": "GEWOKLIY 7-in-1 USB C Hub",
+    "pct": 20,
+    "rating": 4.4,
+    "t": 1795976768,
+    "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
+    "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
+    "now": "23.99",
+    "was": "29.99",
+    "deal": "Cyber Monday Deal",
+    "reviews": 210,
+    "tier": "budget"
+   },
    {
     "asin": "B08SYJ32T3",
     "name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
@@ -12,17 +26,6 @@
     "t": 1796020889,
     "img": "https://m.media-amazon.com/images/I/51nZTcH5HVL.jpg",
     "link": "https://www.amazon.com/dp/B08SYJ32T3?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B0DQTW5TKF",
-    "name": "RK ROYAL KLUDGE M3 Wireless Gaming Mouse",
-    "pct": 50,
-    "rating": 4.2,
-    "t": 1796020890,
-    "img": "https://m.media-amazon.com/images/I/510Ol3zhxBL.jpg",
-    "link": "https://www.amazon.com/dp/B0DQTW5TKF?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -478,17 +481,6 @@
   ],
   "other": [
    {
-    "asin": "B0C3QT5T53",
-    "name": "Microwavable Weighted Highland Cow Stuffed Animal",
-    "pct": 47,
-    "rating": 4.5,
-    "t": 1796021322,
-    "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
-    "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
     "asin": "B09BKMNYQG",
     "name": "BSIDE Digital Multimeter Color LCD 3 Results Display 9999…",
     "pct": 50,
@@ -497,6 +489,20 @@
     "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
     "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
     "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B0BL2DKRC6",
+    "name": "GEWOKLIY 7-in-1 USB C Hub",
+    "pct": 20,
+    "rating": 4.4,
+    "t": 1795976768,
+    "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
+    "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
+    "now": "23.99",
+    "was": "29.99",
+    "deal": "Cyber Monday Deal",
+    "reviews": 210,
     "tier": "mid"
    },
    {
@@ -744,6 +750,26 @@
     ]
    },
    {
+    "key": "sd-card",
+    "label": "Sd Card",
+    "items": [
+     {
+      "asin": "B0BL2DKRC6",
+      "name": "GEWOKLIY 7-in-1 USB C Hub",
+      "pct": 20,
+      "rating": 4.4,
+      "t": 1795976768,
+      "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
+      "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
+      "now": "23.99",
+      "was": "29.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 210,
+      "tier": "budget"
+     }
+    ]
+   },
+   {
     "key": "keyboard-function-keys",
     "label": "Keyboard Function Keys",
     "items": []
@@ -806,11 +832,6 @@
    {
     "key": "phone-gimbal",
     "label": "Phone Gimbal",
-    "items": []
-   },
-   {
-    "key": "sd-card",
-    "label": "Sd Card",
     "items": []
    },
    {
@@ -1030,6 +1051,53 @@
     ]
    },
    {
+    "key": "hair-dryers",
+    "label": "Hair Dryers",
+    "items": [
+     {
+      "asin": "B0C5R836QJ",
+      "name": "Wavytalk Blown Away Ionic Hair Dryer",
+      "pct": 37,
+      "rating": 4.3,
+      "t": 1795976860,
+      "img": "https://m.media-amazon.com/images/I/61SQTwMX9UL.jpg",
+      "link": "https://www.amazon.com/dp/B0C5R836QJ?tag=zoepicks00-20",
+      "now": "31.55",
+      "was": "49.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 28293,
+      "tier": "budget"
+     },
+     {
+      "asin": "B01LSUQSB0",
+      "name": "REVLON One-Step Volumizer Hair Dryer and Styler",
+      "pct": 30,
+      "rating": 4.6,
+      "t": 1795976860,
+      "img": "https://m.media-amazon.com/images/I/61SrWfdHa1L.jpg",
+      "link": "https://www.amazon.com/dp/B01LSUQSB0?tag=zoepicks00-20",
+      "now": "34.97",
+      "was": "49.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 353221,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0B89P16MC",
+      "name": "Shark FlexStyle, Air Multi-Styler & Hair Drying System",
+      "pct": 43,
+      "rating": 4.2,
+      "t": 1795976860,
+      "img": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
+      "link": "https://www.amazon.com/dp/B0B89P16MC?tag=zoepicks00-20",
+      "now": "199.00",
+      "was": "349.99",
+      "reviews": 6889,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "perfumes",
     "label": "Perfumes",
     "items": [
@@ -1122,38 +1190,6 @@
       "deal": "Cyber Monday Deal",
       "reviews": 54159,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "hair-dryers",
-    "label": "Hair Dryers",
-    "items": [
-     {
-      "asin": "B0C5R836QJ",
-      "name": "Wavytalk Blown Away Ionic Hair Dryer",
-      "pct": 37,
-      "rating": 4.3,
-      "t": 1795976860,
-      "img": "https://m.media-amazon.com/images/I/61SQTwMX9UL.jpg",
-      "link": "https://www.amazon.com/dp/B0C5R836QJ?tag=zoepicks00-20",
-      "now": "31.55",
-      "was": "49.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 28293
-     },
-     {
-      "asin": "B01LSUQSB0",
-      "name": "REVLON One-Step Volumizer Hair Dryer and Styler",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1795976860,
-      "img": "https://m.media-amazon.com/images/I/61SrWfdHa1L.jpg",
-      "link": "https://www.amazon.com/dp/B01LSUQSB0?tag=zoepicks00-20",
-      "now": "34.97",
-      "was": "49.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 353221
      }
     ]
    },
@@ -1540,12 +1576,12 @@
       "name": "Marshall Acton III Bluetooth Home Speaker",
       "pct": 43,
       "rating": 4.7,
-      "t": 1795926054,
+      "t": 1795977037,
       "img": "https://m.media-amazon.com/images/I/815nga8GBqL.jpg",
       "link": "https://www.amazon.com/dp/B0BC27MM5Z?tag=zoepicks00-20",
       "now": "169.99",
       "was": "299.99",
-      "reviews": 2845,
+      "reviews": 2846,
       "tier": "premium"
      }
     ]
@@ -2623,6 +2659,24 @@
     ]
    },
    {
+    "key": "insulated-water-bottles",
+    "label": "Insulated Water Bottles",
+    "items": [
+     {
+      "asin": "B0CQVWW5QK",
+      "name": "HydroJug Traveler 40oz",
+      "pct": 40,
+      "rating": 4.6,
+      "t": 1795977214,
+      "img": "https://m.media-amazon.com/images/I/51rnEI9emNL.jpg",
+      "link": "https://www.amazon.com/dp/B0CQVWW5QK?tag=zoepicks00-20",
+      "now": "23.99",
+      "was": "39.99",
+      "reviews": 21638
+     }
+    ]
+   },
+   {
     "key": "exercise-bikes",
     "label": "Exercise Bikes",
     "items": [
@@ -2829,11 +2883,6 @@
       "reviews": 2700
      }
     ]
-   },
-   {
-    "key": "insulated-water-bottles",
-    "label": "Insulated Water Bottles",
-    "items": []
    },
    {
     "key": "walking-pads",
@@ -3279,12 +3328,13 @@
       "name": "Astercook Titanium Cutting Board",
       "pct": 41,
       "rating": 4.2,
-      "t": 1795925126,
+      "t": 1795977690,
       "img": "https://m.media-amazon.com/images/I/71DeiyTvJiL.jpg",
       "link": "https://www.amazon.com/dp/B0GYNY8Y7F?tag=zoepicks00-20",
       "now": "23.74",
       "was": "39.99",
-      "reviews": 188,
+      "deal": "Cyber Monday Deal",
+      "reviews": 191,
       "tier": "mid"
      },
      {
@@ -3340,11 +3390,12 @@
       "name": "Cuisinart 15-Piece Triple Rivet Block Knife Set",
       "pct": 40,
       "rating": 4.6,
-      "t": 1795925118,
+      "t": 1795977690,
       "img": "https://m.media-amazon.com/images/I/71UVvYxe90L.jpg",
       "link": "https://www.amazon.com/dp/B01ALYD1WI?tag=zoepicks00-20",
       "now": "77.97",
       "was": "129.95",
+      "deal": "Cyber Monday Deal",
       "reviews": 13301,
       "tier": "premium"
      }
@@ -3583,12 +3634,13 @@
       "name": "Ninja Belgian Waffle Maker Pro",
       "pct": 30,
       "rating": 4.6,
-      "t": 1795925111,
+      "t": 1795977690,
       "img": "https://m.media-amazon.com/images/I/71DfP9MxqNL.jpg",
       "link": "https://www.amazon.com/dp/B0B358VDZJ?tag=zoepicks00-20",
       "now": "69.95",
       "was": "99.99",
-      "reviews": 3789,
+      "deal": "Cyber Monday Deal",
+      "reviews": 3790,
       "tier": "premium"
      }
     ]
@@ -4343,7 +4395,7 @@
       "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
       "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
+      "tier": "budget"
      }
     ]
    },
@@ -4359,8 +4411,7 @@
       "t": 1796021322,
       "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
       "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "budget"
+      "reviews": 0
      }
     ]
    },
@@ -4409,6 +4460,26 @@
       "deal": "Cyber Monday Deal",
       "reviews": 2060,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "imac",
+    "label": "Imac",
+    "items": [
+     {
+      "asin": "B0BL2DKRC6",
+      "name": "GEWOKLIY 7-in-1 USB C Hub",
+      "pct": 20,
+      "rating": 4.4,
+      "t": 1795976768,
+      "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
+      "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
+      "now": "23.99",
+      "was": "29.99",
+      "deal": "Cyber Monday Deal",
+      "reviews": 210,
+      "tier": "budget"
      }
     ]
    },
@@ -4470,11 +4541,6 @@
    {
     "key": "washing-machine",
     "label": "Washing Machine",
-    "items": []
-   },
-   {
-    "key": "imac",
-    "label": "Imac",
     "items": []
    }
   ],
