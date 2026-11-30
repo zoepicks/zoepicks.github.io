@@ -1,22 +1,9 @@
 {
  "v": 3,
- "updated": "2026-11-30T21:41:55Z",
+ "updated": "2026-11-30T23:42:15Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
-   {
-    "asin": "B0BL2DKRC6",
-    "name": "GEWOKLIY 7-in-1 USB C Hub",
-    "pct": 20,
-    "rating": 4.4,
-    "t": 1796073594,
-    "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
-    "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
-    "now": "23.99",
-    "was": "29.99",
-    "reviews": 210,
-    "tier": "budget"
-   },
    {
     "asin": "B08SYJ32T3",
     "name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
@@ -25,6 +12,17 @@
     "t": 1796020889,
     "img": "https://m.media-amazon.com/images/I/51nZTcH5HVL.jpg",
     "link": "https://www.amazon.com/dp/B08SYJ32T3?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B0DQTW5TKF",
+    "name": "RK ROYAL KLUDGE M3 Wireless Gaming Mouse",
+    "pct": 50,
+    "rating": 4.2,
+    "t": 1796020890,
+    "img": "https://m.media-amazon.com/images/I/510Ol3zhxBL.jpg",
+    "link": "https://www.amazon.com/dp/B0DQTW5TKF?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -53,16 +51,14 @@
     "tier": "budget"
    },
    {
-    "asin": "B08TPCHYLW",
-    "name": "Lancôme Lash Idôle Mascara",
+    "asin": "B004BD107O",
+    "name": "L’Oreal Paris Original Telescopic Mascara",
     "pct": 73,
-    "rating": 4.4,
-    "t": 1796073665,
-    "img": "https://m.media-amazon.com/images/I/51Nj0hcoopL.jpg",
-    "link": "https://www.amazon.com/dp/B08TPCHYLW?tag=zoepicks00-20",
-    "now": "14.00",
-    "was": "51.85",
-    "reviews": 11345,
+    "rating": 4.5,
+    "t": 1796019251,
+    "img": "https://m.media-amazon.com/images/I/61t7oEEaJfL.jpg",
+    "link": "https://www.amazon.com/dp/B004BD107O?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "mid"
    },
    {
@@ -79,17 +75,26 @@
   ],
   "electronics": [
    {
-    "asin": "B0B75P39GK",
-    "name": "MAC Studio Fix Tech Cream To Powder Foundation",
-    "pct": 65,
+    "asin": "B07N3WYLKZ",
+    "name": "Vinyl Record Player Turntable",
+    "pct": 50,
     "rating": 4.3,
-    "t": 1796003907,
-    "img": "https://m.media-amazon.com/images/I/51gSoPTHA9L.jpg",
-    "link": "https://www.amazon.com/dp/B0B75P39GK?tag=zoepicks00-20",
-    "now": "31.10",
-    "was": "88.86",
-    "reviews": 21,
+    "t": 1796019438,
+    "img": "https://m.media-amazon.com/images/I/71ntqXVSmKL.jpg",
+    "link": "https://www.amazon.com/dp/B07N3WYLKZ?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "budget"
+   },
+   {
+    "asin": "B0FMBTJLX6",
+    "name": "Canon PIXMA TS6520 Wireless Color Inkjet Printer",
+    "pct": 51,
+    "rating": 4.1,
+    "t": 1796019435,
+    "img": "https://m.media-amazon.com/images/I/51C2sIAqn2L.jpg",
+    "link": "https://www.amazon.com/dp/B0FMBTJLX6?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "mid"
    },
    {
     "asin": "B0HMQNMD26",
@@ -100,49 +105,30 @@
     "img": "https://m.media-amazon.com/images/I/71KLbAa5atL.jpg",
     "link": "https://www.amazon.com/dp/B0HMQNMD26?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "mid"
-   },
-   {
-    "asin": "B0H1GNCT7Q",
-    "name": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround…",
-    "pct": 55,
-    "rating": 4.7,
-    "t": 1796004049,
-    "img": "https://m.media-amazon.com/images/I/7189t8qrtiL.jpg",
-    "link": "https://www.amazon.com/dp/B0H1GNCT7Q?tag=zoepicks00-20",
-    "now": "999.00",
-    "was": "2,199.00",
-    "deal": "Cyber Monday Deal",
-    "reviews": 34,
     "tier": "premium"
    }
   ],
   "fashion": [
    {
-    "asin": "B0HPSZ8T7H",
-    "name": "Smart Watches for Women,Answer/Make Call,1.32\" AMOLED…",
-    "pct": 65,
-    "rating": 5.0,
-    "t": 1796074720,
-    "img": "https://m.media-amazon.com/images/I/71drgVZAcFL.jpg",
-    "link": "https://www.amazon.com/dp/B0HPSZ8T7H?tag=zoepicks00-20",
-    "now": "13.99",
-    "was": "39.99",
-    "reviews": 22,
+    "asin": "B0BYNYWKC7",
+    "name": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam…",
+    "pct": 63,
+    "rating": 4.6,
+    "t": 1796019858,
+    "img": "https://images-na.ssl-images-amazon.com/images/I/71yhTG8TNrL.jpg",
+    "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "budget"
    },
    {
-    "asin": "B0HNSSHCV9",
-    "name": "Smart Watch for Women",
-    "pct": 84,
-    "rating": 4.6,
-    "t": 1796009641,
-    "img": "https://m.media-amazon.com/images/I/81rXUR4zK9L.jpg",
-    "link": "https://www.amazon.com/dp/B0HNSSHCV9?tag=zoepicks00-20",
-    "now": "36.99",
-    "was": "229.99",
-    "deal": "Cyber Monday Deal",
-    "reviews": 38,
+    "asin": "B091JYX54W",
+    "name": "SWISSWELL Hoodies for Women Winter Fleece Sweatshirt Sherpa…",
+    "pct": 60,
+    "rating": 4.4,
+    "t": 1796020647,
+    "img": "https://m.media-amazon.com/images/I/6158NLrE41L.jpg",
+    "link": "https://www.amazon.com/dp/B091JYX54W?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "mid"
    },
    {
@@ -196,6 +182,17 @@
   ],
   "furniture_decor": [
    {
+    "asin": "B0C64N8HQJ",
+    "name": "MOSFiATA Hammocks Portable Camping Hammock Upgraded 550lb…",
+    "pct": 50,
+    "rating": 4.4,
+    "t": 1796021075,
+    "img": "https://m.media-amazon.com/images/I/81rwZ-MfUiL.jpg",
+    "link": "https://www.amazon.com/dp/B0C64N8HQJ?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
     "asin": "B0F93XX5J1",
     "name": "Vintage Floor Lamp",
     "pct": 50,
@@ -204,7 +201,7 @@
     "img": "https://m.media-amazon.com/images/I/81nLFvtf8bL.jpg",
     "link": "https://www.amazon.com/dp/B0F93XX5J1?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "budget"
+    "tier": "mid"
    },
    {
     "asin": "B0DZCS3RZF",
@@ -215,20 +212,6 @@
     "img": "https://m.media-amazon.com/images/I/712BCLJd5IL.jpg",
     "link": "https://www.amazon.com/dp/B0DZCS3RZF?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "mid"
-   },
-   {
-    "asin": "B07R6NQTQ9",
-    "name": "Signature Design by Ashley Realyn Lift Top Standing Desk",
-    "pct": 40,
-    "rating": 4.4,
-    "t": 1795977294,
-    "img": "https://m.media-amazon.com/images/I/610jka9rJHL.jpg",
-    "link": "https://www.amazon.com/dp/B07R6NQTQ9?tag=zoepicks00-20",
-    "now": "372.59",
-    "was": "624.16",
-    "deal": "Cyber Monday Deal",
-    "reviews": 856,
     "tier": "premium"
    }
   ],
@@ -245,14 +228,16 @@
     "tier": "budget"
    },
    {
-    "asin": "B0CTVK7GBM",
-    "name": "Stellar Blade - PlayStation 5",
-    "pct": 57,
-    "rating": 4.8,
-    "t": 1796020159,
-    "img": "https://m.media-amazon.com/images/I/81nygCl+G3L.jpg",
-    "link": "https://www.amazon.com/dp/B0CTVK7GBM?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0DYWSQ1BV",
+    "name": "Turtle Beach Atlas 200 Wired Multiplatform Gaming Headset",
+    "pct": 52,
+    "rating": 4.3,
+    "t": 1796076232,
+    "img": "https://m.media-amazon.com/images/I/71ahY8CiE7L.jpg",
+    "link": "https://www.amazon.com/dp/B0DYWSQ1BV?tag=zoepicks00-20",
+    "now": "29.00",
+    "was": "59.99",
+    "reviews": 494,
     "tier": "mid"
    },
    {
@@ -260,7 +245,7 @@
     "name": "Ordtop 2.4GHz Wireless Gaming Headset",
     "pct": 60,
     "rating": 4.8,
-    "t": 1796074235,
+    "t": 1796076254,
     "img": "https://m.media-amazon.com/images/I/71w+DKC5wrL.jpg",
     "link": "https://www.amazon.com/dp/B0HLL8FK69?tag=zoepicks00-20",
     "now": "39.99",
@@ -317,16 +302,14 @@
     "tier": "budget"
    },
    {
-    "asin": "B09G6QX21B",
-    "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
-    "pct": 60,
-    "rating": 4.6,
-    "t": 1796074473,
-    "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
-    "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
-    "now": "49.99",
-    "was": "125.99",
-    "reviews": 36499,
+    "asin": "B00MVWGQX0",
+    "name": "Cuisinart Coffee Maker",
+    "pct": 53,
+    "rating": 4.4,
+    "t": 1796018747,
+    "img": "https://m.media-amazon.com/images/I/71VjOhqSY7L.jpg",
+    "link": "https://www.amazon.com/dp/B00MVWGQX0?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "mid"
    },
    {
@@ -343,19 +326,6 @@
   ],
   "laptops": [
    {
-    "asin": "B0D3L6XCLG",
-    "name": "BAGSMART Puffy Tote Bag",
-    "pct": 31,
-    "rating": 4.7,
-    "t": 1796073915,
-    "img": "https://m.media-amazon.com/images/I/61t4jBybtfL.jpg",
-    "link": "https://www.amazon.com/dp/B0D3L6XCLG?tag=zoepicks00-20",
-    "now": "20.68",
-    "was": "29.99",
-    "reviews": 8128,
-    "tier": "budget"
-   },
-   {
     "asin": "B006HFJA12",
     "name": "SWISSGEAR 1900 ScanSmart Laptop Backpack",
     "pct": 40,
@@ -363,66 +333,47 @@
     "t": 1796021194,
     "img": "https://m.media-amazon.com/images/I/716WdTwO7fL.jpg",
     "link": "https://www.amazon.com/dp/B006HFJA12?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "mid"
-   },
-   {
-    "asin": "B0GRBC8NK8",
-    "name": "Acer Chromebook Spin 314 CP314-2HN-30V1 Convertible Laptop",
-    "pct": 32,
-    "rating": 4.4,
-    "t": 1796074643,
-    "img": "https://m.media-amazon.com/images/I/71CbuisWxWL.jpg",
-    "link": "https://www.amazon.com/dp/B0GRBC8NK8?tag=zoepicks00-20",
-    "now": "339.99",
-    "was": "499.99",
-    "reviews": 28,
-    "tier": "premium"
+    "reviews": 0
    }
   ],
   "mobiles": [
    {
-    "asin": "B0HMCY8SLW",
-    "name": "Smart Watch for Men Women",
-    "pct": 80,
-    "rating": 4.9,
-    "t": 1796074720,
-    "img": "https://m.media-amazon.com/images/I/710zHcB3AyL.jpg",
-    "link": "https://www.amazon.com/dp/B0HMCY8SLW?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "149.95",
-    "reviews": 75,
-    "tier": "budget"
+    "asin": "B0HPP45LQQ",
+    "name": "Fitness Tracker, Smart Watches",
+    "pct": 62,
+    "rating": 4.8,
+    "t": 1796019616,
+    "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
+    "link": "https://www.amazon.com/dp/B0HPP45LQQ?tag=zoepicks00-20",
+    "reviews": 0
    },
    {
-    "asin": "B0HNSSHCV9",
-    "name": "Smart Watch for Women",
-    "pct": 84,
-    "rating": 4.6,
-    "t": 1796009641,
-    "img": "https://m.media-amazon.com/images/I/81rXUR4zK9L.jpg",
-    "link": "https://www.amazon.com/dp/B0HNSSHCV9?tag=zoepicks00-20",
-    "now": "36.99",
-    "was": "229.99",
-    "deal": "Cyber Monday Deal",
-    "reviews": 38,
-    "tier": "mid"
-   },
-   {
-    "asin": "B0HBX562Z1",
-    "name": "LIGE Military Smart Watch",
-    "pct": 57,
-    "rating": 4.3,
-    "t": 1796074720,
-    "img": "https://m.media-amazon.com/images/I/81mMG97zkcL.jpg",
-    "link": "https://www.amazon.com/dp/B0HBX562Z1?tag=zoepicks00-20",
-    "now": "46.99",
-    "was": "109.99",
-    "reviews": 289,
-    "tier": "premium"
+    "asin": "B09N8VTCSY",
+    "name": "Fitness Tracker Watch",
+    "pct": 27,
+    "rating": 4.0,
+    "t": 1796026309,
+    "img": "https://m.media-amazon.com/images/I/718Od7YGlxL.jpg",
+    "link": "https://www.amazon.com/dp/B09N8VTCSY?tag=zoepicks00-20",
+    "now": "16.14",
+    "was": "21.99",
+    "reviews": 5743
    }
   ],
   "monitors": [
+   {
+    "asin": "B0CHHSFMRL",
+    "name": "Sceptre 27-inch Prime Gaming Monitor 100Hz 1ms DisplayPort…",
+    "pct": 35,
+    "rating": 4.5,
+    "t": 1796026302,
+    "img": "https://m.media-amazon.com/images/I/71vUeVxyWmL.jpg",
+    "link": "https://www.amazon.com/dp/B0CHHSFMRL?tag=zoepicks00-20",
+    "now": "79.97",
+    "was": "122.97",
+    "reviews": 3174,
+    "tier": "budget"
+   },
    {
     "asin": "B0FF7L83XD",
     "name": "New! Sceptre Curved 27-inch Gaming Monitor 1500R 100Hz HDMI…",
@@ -432,7 +383,7 @@
     "img": "https://m.media-amazon.com/images/I/71Uv43gpCYL.jpg",
     "link": "https://www.amazon.com/dp/B0FF7L83XD?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "budget"
+    "tier": "mid"
    },
    {
     "asin": "B0D7Q7R4PP",
@@ -443,20 +394,6 @@
     "img": "https://m.media-amazon.com/images/I/71LHitAMRPL.jpg",
     "link": "https://www.amazon.com/dp/B0D7Q7R4PP?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "mid"
-   },
-   {
-    "asin": "B0GDSC8K2H",
-    "name": "Samsung 27\" Odyssey OLED G6",
-    "pct": 37,
-    "rating": 4.7,
-    "t": 1795978073,
-    "img": "https://m.media-amazon.com/images/I/81reQfGuQjL.jpg",
-    "link": "https://www.amazon.com/dp/B0GDSC8K2H?tag=zoepicks00-20",
-    "now": "375.23",
-    "was": "599.99",
-    "deal": "Cyber Monday Deal",
-    "reviews": 497,
     "tier": "premium"
    }
   ],
@@ -474,17 +411,6 @@
   ],
   "other": [
    {
-    "asin": "B0C3QT5T53",
-    "name": "Microwavable Weighted Highland Cow Stuffed Animal",
-    "pct": 47,
-    "rating": 4.5,
-    "t": 1796021322,
-    "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
-    "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
     "asin": "B09BKMNYQG",
     "name": "BSIDE Digital Multimeter Color LCD 3 Results Display 9999…",
     "pct": 50,
@@ -492,34 +418,28 @@
     "t": 1796021321,
     "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
     "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "mid"
+    "reviews": 0
    },
    {
-    "asin": "B0D3LDFKRP",
-    "name": "Cosbarn Luggage Sets",
-    "pct": 39,
+    "asin": "B0C3QT5T53",
+    "name": "Microwavable Weighted Highland Cow Stuffed Animal",
+    "pct": 47,
     "rating": 4.5,
-    "t": 1796073915,
-    "img": "https://m.media-amazon.com/images/I/71-Iivq-NoL.jpg",
-    "link": "https://www.amazon.com/dp/B0D3LDFKRP?tag=zoepicks00-20",
-    "now": "104.49",
-    "was": "169.99",
-    "reviews": 2061,
-    "tier": "premium"
+    "t": 1796021322,
+    "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
+    "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
+    "reviews": 0
    }
   ],
   "pets": [
    {
-    "asin": "B0CWJ67C4F",
-    "name": "A Strong Heart Chicken & Beef Dog Food Variety Pack",
-    "pct": 41,
-    "rating": 4.3,
-    "t": 1796038253,
-    "img": "https://m.media-amazon.com/images/I/71y51tTNtDL.jpg",
-    "link": "https://www.amazon.com/dp/B0CWJ67C4F?tag=zoepicks00-20",
-    "now": "12.40",
-    "was": "20.99",
+    "asin": "B07GYZPM94",
+    "name": "GORILLA GRIP Cat Litter Mat",
+    "pct": 39,
+    "rating": 4.5,
+    "t": 1796019068,
+    "img": "https://m.media-amazon.com/images/I/81peja4FzvL.jpg",
+    "link": "https://www.amazon.com/dp/B07GYZPM94?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "budget"
    },
@@ -559,35 +479,40 @@
     "tier": "budget"
    },
    {
-    "asin": "B0DV4VQL6Y",
-    "name": "Blink Outdoor 4 XR",
-    "pct": 65,
-    "rating": 4.0,
-    "t": 1796003662,
-    "img": "https://m.media-amazon.com/images/I/41LhThVWkBL.jpg",
-    "link": "https://www.amazon.com/dp/B0DV4VQL6Y?tag=zoepicks00-20",
-    "now": "104.99",
-    "was": "299.99",
-    "deal": "Cyber Monday Deal",
-    "reviews": 6242,
+    "asin": "B089655HQV",
+    "name": "TiVo Stream 4K – Every Streaming App and Live TV on One…",
+    "pct": 50,
+    "rating": 4.2,
+    "t": 1796019797,
+    "img": "https://m.media-amazon.com/images/I/61CI2BW3JLL.jpg",
+    "link": "https://www.amazon.com/dp/B089655HQV?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "mid"
    },
    {
-    "asin": "B0HJ4LMFQM",
-    "name": "VISSPL 6000 Daylight Bright Smart 4K Projector",
-    "pct": 50,
-    "rating": 5.0,
-    "t": 1796003662,
-    "img": "https://m.media-amazon.com/images/I/71GrmwchmQL.jpg",
-    "link": "https://www.amazon.com/dp/B0HJ4LMFQM?tag=zoepicks00-20",
-    "now": "219.99",
-    "was": "439.99",
-    "deal": "Cyber Monday Deal",
-    "reviews": 81,
+    "asin": "B0HF3SZPSF",
+    "name": "Wielio 1080P Smart Projector",
+    "pct": 62,
+    "rating": 4.9,
+    "t": 1796019432,
+    "img": "https://m.media-amazon.com/images/I/71roJWFRPjL.jpg",
+    "link": "https://www.amazon.com/dp/B0HF3SZPSF?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "premium"
    }
   ],
   "tools_auto": [
+   {
+    "asin": "B07VMM69N9",
+    "name": "AstroAI AIRUN H Tire Inflator Portable Air Compressor",
+    "pct": 46,
+    "rating": 4.5,
+    "t": 1796020224,
+    "img": "https://m.media-amazon.com/images/I/71tkH22So9L.jpg",
+    "link": "https://www.amazon.com/dp/B07VMM69N9?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
    {
     "asin": "B0CKZ53T2W",
     "name": "Litheli 20V Cordless Drill Driver",
@@ -597,19 +522,6 @@
     "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
     "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B0HN8MVP5T",
-    "name": "XYGCACO 4 Channel 360° Dash Cam Front and Rear",
-    "pct": 70,
-    "rating": 4.4,
-    "t": 1796073292,
-    "img": "https://m.media-amazon.com/images/I/81at+0N7aQL.jpg",
-    "link": "https://www.amazon.com/dp/B0HN8MVP5T?tag=zoepicks00-20",
-    "now": "69.99",
-    "was": "233.99",
-    "reviews": 25,
     "tier": "mid"
    },
    {
@@ -626,16 +538,14 @@
   ],
   "toys_kids": [
    {
-    "asin": "B0H6M46TLF",
-    "name": "Loowoko LED Drawing Board",
+    "asin": "B0GZ2MFZNH",
+    "name": "InnoTruth 29.6-39.1 in Wide Baby Gate",
     "pct": 44,
-    "rating": 4.6,
-    "t": 1796074317,
-    "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-    "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-    "now": "19.99",
-    "was": "35.99",
-    "reviews": 1321,
+    "rating": 4.5,
+    "t": 1796021375,
+    "img": "https://m.media-amazon.com/images/I/81viV8Uy22L.jpg",
+    "link": "https://www.amazon.com/dp/B0GZ2MFZNH?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "budget"
    },
    {
@@ -650,13 +560,13 @@
     "tier": "mid"
    },
    {
-    "asin": "B0CQL1J2T7",
-    "name": "EVER ADVANCED Side-Unzip Wagon Stroller",
-    "pct": 40,
-    "rating": 4.7,
-    "t": 1796021376,
-    "img": "https://m.media-amazon.com/images/I/91xWKByofSL.jpg",
-    "link": "https://www.amazon.com/dp/B0CQL1J2T7?tag=zoepicks00-20",
+    "asin": "B09GM8JZM9",
+    "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
+    "pct": 43,
+    "rating": 4.5,
+    "t": 1796021253,
+    "img": "https://m.media-amazon.com/images/I/613RCWv-M1L.jpg",
+    "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "premium"
    }
@@ -686,19 +596,6 @@
     "label": "Wireless Mouse",
     "items": [
      {
-      "asin": "B0CZDV63SW",
-      "name": "Wireless Keyboard and Mouse Combo",
-      "pct": 15,
-      "rating": 4.3,
-      "t": 1796073594,
-      "img": "https://m.media-amazon.com/images/I/71wFhku3IZL.jpg",
-      "link": "https://www.amazon.com/dp/B0CZDV63SW?tag=zoepicks00-20",
-      "now": "16.99",
-      "was": "19.99",
-      "reviews": 863,
-      "tier": "budget"
-     },
-     {
       "asin": "B08SYJ32T3",
       "name": "Logitech G305 LIGHTSPEED Wireless Gaming Mouse",
       "pct": 53,
@@ -707,7 +604,7 @@
       "img": "https://m.media-amazon.com/images/I/51nZTcH5HVL.jpg",
       "link": "https://www.amazon.com/dp/B08SYJ32T3?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
+      "tier": "budget"
      },
      {
       "asin": "B0DQTW5TKF",
@@ -718,7 +615,7 @@
       "img": "https://m.media-amazon.com/images/I/510Ol3zhxBL.jpg",
       "link": "https://www.amazon.com/dp/B0DQTW5TKF?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "premium"
+      "tier": "mid"
      }
     ]
    },
@@ -735,25 +632,6 @@
       "img": "https://m.media-amazon.com/images/I/61c+if67yLL.jpg",
       "link": "https://www.amazon.com/dp/B0FNRJNHW8?tag=zoepicks00-20",
       "reviews": 0
-     }
-    ]
-   },
-   {
-    "key": "sd-card",
-    "label": "Sd Card",
-    "items": [
-     {
-      "asin": "B0BL2DKRC6",
-      "name": "GEWOKLIY 7-in-1 USB C Hub",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796073594,
-      "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
-      "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "29.99",
-      "reviews": 210,
-      "tier": "budget"
      }
     ]
    },
@@ -823,6 +701,11 @@
     "items": []
    },
    {
+    "key": "sd-card",
+    "label": "Sd Card",
+    "items": []
+   },
+   {
     "key": "travel-adapters",
     "label": "Travel Adapters",
     "items": []
@@ -881,388 +764,6 @@
       "img": "https://images-na.ssl-images-amazon.com/images/I/61T4ildEA3L.jpg",
       "link": "https://www.amazon.com/dp/B0BB6B581W?tag=zoepicks00-20",
       "reviews": 0
-     },
-     {
-      "asin": "B09SZ5JX2Y",
-      "name": "d'alba Piedmont White Truffle Double Serum All-in-one Multi…",
-      "pct": 65,
-      "rating": 4.5,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/51PiPB7KKcL.jpg",
-      "link": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=zoepicks00-20",
-      "now": "13.45",
-      "was": "38.43",
-      "reviews": 11514
-     }
-    ]
-   },
-   {
-    "key": "moisturizer",
-    "label": "Moisturizer",
-    "items": [
-     {
-      "asin": "B0BPXT3GBN",
-      "name": "medicube Triple Collagen Cream",
-      "pct": 30,
-      "rating": 4.7,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61qcv-tUtDL.jpg",
-      "link": "https://www.amazon.com/dp/B0BPXT3GBN?tag=zoepicks00-20",
-      "now": "13.93",
-      "was": "19.90",
-      "reviews": 12982,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DFY92NDB",
-      "name": "CENTELLIAN 24 Madeca Cream Time Reverse",
-      "pct": 56,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/51hxp0A8ZsL.jpg",
-      "link": "https://www.amazon.com/dp/B0DFY92NDB?tag=zoepicks00-20",
-      "now": "14.13",
-      "was": "32.00",
-      "reviews": 10378,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DWFLY18Y",
-      "name": "Anua PDRN Hyaluronic Acid 100 Moisturizing Cream",
-      "pct": 38,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61HPLwL7omL.jpg",
-      "link": "https://www.amazon.com/dp/B0DWFLY18Y?tag=zoepicks00-20",
-      "now": "16.80",
-      "was": "27.00",
-      "reviews": 8141,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "water-flossers",
-    "label": "Water Flossers",
-    "items": [
-     {
-      "asin": "B0BG52SJ5N",
-      "name": "COSLUS ADA Accepted C20 Water Dental Flosser Pick",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71lAL+OP6TL.jpg",
-      "link": "https://www.amazon.com/dp/B0BG52SJ5N?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "42.99",
-      "reviews": 55763,
-      "tier": "budget"
-     },
-     {
-      "asin": "B00HFQQ0VU",
-      "name": "Waterpik Aquarius Countertop Water Flosser",
-      "pct": 50,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71wBPSRpgeL.jpg",
-      "link": "https://www.amazon.com/dp/B00HFQQ0VU?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "99.99",
-      "reviews": 159148,
-      "tier": "mid"
-     },
-     {
-      "asin": "B01GNVF8S8",
-      "name": "Waterpik Cordless Advanced Portable Water Flosser",
-      "pct": 40,
-      "rating": 4.2,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71M6anWDc1L.jpg",
-      "link": "https://www.amazon.com/dp/B01GNVF8S8?tag=zoepicks00-20",
-      "now": "59.99",
-      "was": "99.99",
-      "reviews": 79057,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "face-wash",
-    "label": "Face Wash",
-    "items": [
-     {
-      "asin": "B09MFMCTRK",
-      "name": "VALITIC Kojic Acid Dark Spot Remover Soap Bars",
-      "pct": 35,
-      "rating": 4.2,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71FF60ZljPL.jpg",
-      "link": "https://www.amazon.com/dp/B09MFMCTRK?tag=zoepicks00-20",
-      "now": "10.02",
-      "was": "15.49",
-      "reviews": 76928,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08CQDF382",
-      "name": "CeraVe Hydrating Cream To Foam Cleanser",
-      "pct": 44,
-      "rating": 4.8,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71fy2+mMZuL.jpg",
-      "link": "https://www.amazon.com/dp/B08CQDF382?tag=zoepicks00-20",
-      "now": "10.56",
-      "was": "18.96",
-      "reviews": 27020,
-      "tier": "mid"
-     },
-     {
-      "asin": "B018A0BO92",
-      "name": "Youth To The People Superfood Cleanser",
-      "pct": 35,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61XDEMjJlML.jpg",
-      "link": "https://www.amazon.com/dp/B018A0BO92?tag=zoepicks00-20",
-      "now": "25.35",
-      "was": "39.00",
-      "reviews": 8966,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "hair-dryers",
-    "label": "Hair Dryers",
-    "items": [
-     {
-      "asin": "B0B89P16MC",
-      "name": "Shark FlexStyle, Air Multi-Styler & Hair Drying System",
-      "pct": 43,
-      "rating": 4.2,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71XnLIh6Q1L.jpg",
-      "link": "https://www.amazon.com/dp/B0B89P16MC?tag=zoepicks00-20",
-      "now": "199.00",
-      "was": "349.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 6890
-     },
-     {
-      "asin": "B01LSUQSB0",
-      "name": "REVLON One-Step Volumizer Hair Dryer and Styler",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61SrWfdHa1L.jpg",
-      "link": "https://www.amazon.com/dp/B01LSUQSB0?tag=zoepicks00-20",
-      "now": "34.97",
-      "was": "49.99",
-      "reviews": 353230
-     }
-    ]
-   },
-   {
-    "key": "perfumes",
-    "label": "Perfumes",
-    "items": [
-     {
-      "asin": "B0DXWP12C8",
-      "name": "Kitsch Hair Perfume",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/714UhZVsYBL.jpg",
-      "link": "https://www.amazon.com/dp/B0DXWP12C8?tag=zoepicks00-20",
-      "now": "13.99",
-      "was": "19.99",
-      "reviews": 3234,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0H3MJ6VXB",
-      "name": "Sol de Janeiro Limited Edition Leite Perfume Mists",
-      "pct": 40,
-      "rating": 4.3,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/51i7OkPtyuL.jpg",
-      "link": "https://www.amazon.com/dp/B0H3MJ6VXB?tag=zoepicks00-20",
-      "now": "15.60",
-      "was": "26.00",
-      "reviews": 120,
-      "tier": "mid"
-     },
-     {
-      "asin": "B09MZXJ9GW",
-      "name": "Billie Eilish Eau de Parfum Perfume",
-      "pct": 43,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71guPEWxROL.jpg",
-      "link": "https://www.amazon.com/dp/B09MZXJ9GW?tag=zoepicks00-20",
-      "now": "46.80",
-      "was": "82.00",
-      "reviews": 13398,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "shampoo",
-    "label": "Shampoo",
-    "items": [
-     {
-      "asin": "B0BBBSMV94",
-      "name": "Native Coconut & Vanilla Shampoo and Conditioner Contain…",
-      "pct": 31,
-      "rating": 4.4,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71r9Zwpw9lL.jpg",
-      "link": "https://www.amazon.com/dp/B0BBBSMV94?tag=zoepicks00-20",
-      "now": "13.85",
-      "was": "20.18",
-      "reviews": 16302,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0BJNX6R5X",
-      "name": "L'Oreal Paris Elvive Hyaluron Plump Shampoo and Conditioner…",
-      "pct": 30,
-      "rating": 4.7,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/718s-mOM6YL.jpg",
-      "link": "https://www.amazon.com/dp/B0BJNX6R5X?tag=zoepicks00-20",
-      "now": "14.70",
-      "was": "20.98",
-      "reviews": 7523,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07BHCB9Y2",
-      "name": "PURA D'OR Gold Label Anti-Thinning Biotin Shampoo Regrowth…",
-      "pct": 40,
-      "rating": 4.3,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/81pG3JnW-0L.jpg",
-      "link": "https://www.amazon.com/dp/B07BHCB9Y2?tag=zoepicks00-20",
-      "now": "23.98",
-      "was": "39.99",
-      "reviews": 54162,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "massage-guns",
-    "label": "Massage Guns",
-    "items": [
-     {
-      "asin": "B083L8RNJR",
-      "name": "TOLOCO Massage Gun",
-      "pct": 37,
-      "rating": 4.4,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/71Jot9nj6qL.jpg",
-      "link": "https://www.amazon.com/dp/B083L8RNJR?tag=zoepicks00-20",
-      "now": "37.98",
-      "was": "59.99",
-      "reviews": 62547
-     }
-    ]
-   },
-   {
-    "key": "deodorants",
-    "label": "Deodorants",
-    "items": [
-     {
-      "asin": "B072J2ZBPY",
-      "name": "Degree Men UltraClear Antiperspirant Deodorant",
-      "pct": 34,
-      "rating": 4.7,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/81O8YOszq3L.jpg",
-      "link": "https://www.amazon.com/dp/B072J2ZBPY?tag=zoepicks00-20",
-      "now": "13.07",
-      "was": "19.73",
-      "reviews": 44219
-     },
-     {
-      "asin": "B085CLZDWC",
-      "name": "Dove Men Antiperspirant Dry Spray Deodorant Clean Comfort",
-      "pct": 34,
-      "rating": 4.6,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/816O-rSdAtL.jpg",
-      "link": "https://www.amazon.com/dp/B085CLZDWC?tag=zoepicks00-20",
-      "now": "11.46",
-      "was": "17.46",
-      "reviews": 4823
-     }
-    ]
-   },
-   {
-    "key": "hair-straighteners",
-    "label": "Hair Straighteners",
-    "items": [
-     {
-      "asin": "B0FVXPLCKX",
-      "name": "Wavytalk Steam Hair Straightener Steam Sesh",
-      "pct": 32,
-      "rating": 4.3,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61FqQ4ZzTcL.jpg",
-      "link": "https://www.amazon.com/dp/B0FVXPLCKX?tag=zoepicks00-20",
-      "now": "54.06",
-      "was": "79.00",
-      "reviews": 2731
-     }
-    ]
-   },
-   {
-    "key": "men-s-colognes",
-    "label": "Men's Colognes",
-    "items": [
-     {
-      "asin": "B09231NL5H",
-      "name": "Bellavita Luxury Mini Cologne Set",
-      "pct": 32,
-      "rating": 4.2,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/61NdXB09WSL.jpg",
-      "link": "https://www.amazon.com/dp/B09231NL5H?tag=zoepicks00-20",
-      "now": "18.42",
-      "was": "26.99",
-      "reviews": 43901
-     }
-    ]
-   },
-   {
-    "key": "sunscreen",
-    "label": "Sunscreen",
-    "items": [
-     {
-      "asin": "B0FXH5LHN8",
-      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
-      "pct": 27,
-      "rating": 4.5,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
-      "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
-      "now": "12.99",
-      "was": "17.89",
-      "reviews": 11205
-     },
-     {
-      "asin": "B093W7CDWD",
-      "name": "Colorescience Sunforgettable Total Protection Face Shield…",
-      "pct": 25,
-      "rating": 4.5,
-      "t": 1796073665,
-      "img": "https://m.media-amazon.com/images/I/714w1k2Q1xL.jpg",
-      "link": "https://www.amazon.com/dp/B093W7CDWD?tag=zoepicks00-20",
-      "now": "43.50",
-      "was": "58.00",
-      "reviews": 11374
      }
     ]
    },
@@ -1307,8 +808,23 @@
     "items": []
    },
    {
+    "key": "face-wash",
+    "label": "Face Wash",
+    "items": []
+   },
+   {
     "key": "facial-skincare",
     "label": "Facial Skincare",
+    "items": []
+   },
+   {
+    "key": "hair-dryers",
+    "label": "Hair Dryers",
+    "items": []
+   },
+   {
+    "key": "hair-straighteners",
+    "label": "Hair Straighteners",
     "items": []
    },
    {
@@ -1327,6 +843,16 @@
     "items": []
    },
    {
+    "key": "massage-guns",
+    "label": "Massage Guns",
+    "items": []
+   },
+   {
+    "key": "men-s-colognes",
+    "label": "Men's Colognes",
+    "items": []
+   },
+   {
     "key": "protein-powder",
     "label": "Protein Powder",
     "items": []
@@ -1342,93 +868,46 @@
     "items": []
    },
    {
+    "key": "water-flossers",
+    "label": "Water Flossers",
+    "items": []
+   },
+   {
+    "key": "deodorants",
+    "label": "Deodorants",
+    "items": []
+   },
+   {
     "key": "epilators",
     "label": "Epilators",
+    "items": []
+   },
+   {
+    "key": "moisturizer",
+    "label": "Moisturizer",
+    "items": []
+   },
+   {
+    "key": "perfumes",
+    "label": "Perfumes",
+    "items": []
+   },
+   {
+    "key": "shampoo",
+    "label": "Shampoo",
+    "items": []
+   },
+   {
+    "key": "sunscreen",
+    "label": "Sunscreen",
     "items": []
    }
   ],
   "electronics": [
    {
-    "key": "mac-studio",
-    "label": "Mac Studio",
-    "items": [
-     {
-      "asin": "B0B75P39GK",
-      "name": "MAC Studio Fix Tech Cream To Powder Foundation",
-      "pct": 65,
-      "rating": 4.3,
-      "t": 1796003907,
-      "img": "https://m.media-amazon.com/images/I/51gSoPTHA9L.jpg",
-      "link": "https://www.amazon.com/dp/B0B75P39GK?tag=zoepicks00-20",
-      "now": "31.10",
-      "was": "88.86",
-      "reviews": 21,
-      "tier": "budget"
-     }
-    ]
-   },
-   {
-    "key": "wireless-earbuds",
-    "label": "Wireless Earbuds",
-    "items": [
-     {
-      "asin": "B0HLL8FK69",
-      "name": "Ordtop 2.4GHz Wireless Gaming Headset",
-      "pct": 60,
-      "rating": 4.8,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/71w+DKC5wrL.jpg",
-      "link": "https://www.amazon.com/dp/B0HLL8FK69?tag=zoepicks00-20",
-      "now": "39.99",
-      "was": "99.99",
-      "reviews": 54,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0C9L8ZR6Q",
-      "name": "Skullcandy Crusher ANC 2 Noise Cancelling Wireless…",
-      "pct": 50,
-      "rating": 4.6,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/71ew5pFViAL.jpg",
-      "link": "https://www.amazon.com/dp/B0C9L8ZR6Q?tag=zoepicks00-20",
-      "now": "119.99",
-      "was": "239.99",
-      "reviews": 4966,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0G1PJLWLZ",
-      "name": "Samsung Galaxy Buds 4 Pro",
-      "pct": 32,
-      "rating": 4.4,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/51QEHqsjzPL.jpg",
-      "link": "https://www.amazon.com/dp/B0G1PJLWLZ?tag=zoepicks00-20",
-      "now": "169.99",
-      "was": "249.99",
-      "reviews": 2870,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "noise-cancelling-headphones",
     "label": "Noise Cancelling Headphones",
     "items": [
-     {
-      "asin": "B0CRTYZG5C",
-      "name": "soundcore P30i by Anker Noise Cancelling Earbuds",
-      "pct": 53,
-      "rating": 4.3,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/51HbL1WS+KL.jpg",
-      "link": "https://www.amazon.com/dp/B0CRTYZG5C?tag=zoepicks00-20",
-      "now": "23.74",
-      "was": "49.99",
-      "reviews": 48633,
-      "tier": "budget"
-     },
      {
       "asin": "B0HMQNMD26",
       "name": "TAGRY Hybrid Active Noise Cancelling Headphones 100H…",
@@ -1438,68 +917,6 @@
       "img": "https://m.media-amazon.com/images/I/71KLbAa5atL.jpg",
       "link": "https://www.amazon.com/dp/B0HMQNMD26?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HBZPBVQJ",
-      "name": "Beats 360 Wireless Over-Ear Headphones",
-      "pct": 29,
-      "rating": 3.6,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/613fcAR6N4L.jpg",
-      "link": "https://www.amazon.com/dp/B0HBZPBVQJ?tag=zoepicks00-20",
-      "now": "249.00",
-      "was": "349.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 170,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "surround-sound-system",
-    "label": "Surround Sound System",
-    "items": [
-     {
-      "asin": "B0FPF6CX34",
-      "name": "ULTIMEA 7.1ch Sound Bar",
-      "pct": 54,
-      "rating": 4.6,
-      "t": 1796004049,
-      "img": "https://m.media-amazon.com/images/I/617auFmHEfL.jpg",
-      "link": "https://www.amazon.com/dp/B0FPF6CX34?tag=zoepicks00-20",
-      "now": "118.99",
-      "was": "259.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 31,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FLK5VJD2",
-      "name": "ULTIMEA Skywave X40 5.1.2ch Sound Bar",
-      "pct": 35,
-      "rating": 4.6,
-      "t": 1796004049,
-      "img": "https://m.media-amazon.com/images/I/812GLPJn2aL.jpg",
-      "link": "https://www.amazon.com/dp/B0FLK5VJD2?tag=zoepicks00-20",
-      "now": "299.00",
-      "was": "459.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 270,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0H1GNCT7Q",
-      "name": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround…",
-      "pct": 55,
-      "rating": 4.7,
-      "t": 1796004049,
-      "img": "https://m.media-amazon.com/images/I/7189t8qrtiL.jpg",
-      "link": "https://www.amazon.com/dp/B0H1GNCT7Q?tag=zoepicks00-20",
-      "now": "999.00",
-      "was": "2,199.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 34,
       "tier": "premium"
      }
     ]
@@ -1517,81 +934,7 @@
       "img": "https://m.media-amazon.com/images/I/51C2sIAqn2L.jpg",
       "link": "https://www.amazon.com/dp/B0FMBTJLX6?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GPFHCYK7",
-      "name": "HP OfficeJet Pro 8125 Wireless All-in-One Color Inkjet…",
-      "pct": 45,
-      "rating": 3.9,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/61SC2d4bgTL.jpg",
-      "link": "https://www.amazon.com/dp/B0GPFHCYK7?tag=zoepicks00-20",
-      "now": "99.89",
-      "was": "179.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 907,
       "tier": "mid"
-     },
-     {
-      "asin": "B0BSMSYM9N",
-      "name": "Canon MegaTank G3270 All-in-One Wireless Color Printer",
-      "pct": 42,
-      "rating": 4.1,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/71bB0ZWpE2L.jpg",
-      "link": "https://www.amazon.com/dp/B0BSMSYM9N?tag=zoepicks00-20",
-      "now": "144.00",
-      "was": "248.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 5423,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "bluetooth-speakers",
-    "label": "Bluetooth Speakers",
-    "items": [
-     {
-      "asin": "B0CTP56C5R",
-      "name": "JBL Clip 5 - Ultra-Portable",
-      "pct": 38,
-      "rating": 4.6,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/81BdIR8hyUL.jpg",
-      "link": "https://www.amazon.com/dp/B0CTP56C5R?tag=zoepicks00-20",
-      "now": "49.95",
-      "was": "79.95",
-      "reviews": 9552,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GXH3N61Z",
-      "name": "Marshall Emberton III Portable Bluetooth Waterproof Speaker",
-      "pct": 50,
-      "rating": 4.7,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/81qhD0HhUHL.jpg",
-      "link": "https://www.amazon.com/dp/B0GXH3N61Z?tag=zoepicks00-20",
-      "now": "89.99",
-      "was": "179.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 1968,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BC27MM5Z",
-      "name": "Marshall Acton III Bluetooth Home Speaker",
-      "pct": 43,
-      "rating": 4.7,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/815nga8GBqL.jpg",
-      "link": "https://www.amazon.com/dp/B0BC27MM5Z?tag=zoepicks00-20",
-      "now": "169.99",
-      "was": "299.99",
-      "reviews": 2855,
-      "tier": "premium"
      }
     ]
    },
@@ -1607,100 +950,8 @@
       "t": 1796019438,
       "img": "https://m.media-amazon.com/images/I/71ntqXVSmKL.jpg",
       "link": "https://www.amazon.com/dp/B07N3WYLKZ?tag=zoepicks00-20",
-      "reviews": 0
-     }
-    ]
-   },
-   {
-    "key": "tablets",
-    "label": "Tablets",
-    "items": [
-     {
-      "asin": "B0H6M46TLF",
-      "name": "Loowoko LED Drawing Board",
-      "pct": 44,
-      "rating": 4.6,
-      "t": 1796074317,
-      "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-      "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "35.99",
-      "reviews": 1321,
+      "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0F1NHSFMF",
-      "name": "Lenovo Tab One - Lightweight Tablet",
-      "pct": 29,
-      "rating": 4.2,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/713r2sAaC+L.jpg",
-      "link": "https://www.amazon.com/dp/B0F1NHSFMF?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "139.99",
-      "reviews": 971,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0F5FH77TT",
-      "name": "Amazon Kids Tablet 11",
-      "pct": 39,
-      "rating": 3.6,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/61ptSfUZ2TL.jpg",
-      "link": "https://www.amazon.com/dp/B0F5FH77TT?tag=zoepicks00-20",
-      "now": "199.99",
-      "was": "329.99",
-      "reviews": 89,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "stereo-system",
-    "label": "Stereo System",
-    "items": [
-     {
-      "asin": "B0DKHVTSQM",
-      "name": "Compact Stereo System",
-      "pct": 15,
-      "rating": 4.2,
-      "t": 1796003991,
-      "img": "https://m.media-amazon.com/images/I/71JAtVewN2L.jpg",
-      "link": "https://www.amazon.com/dp/B0DKHVTSQM?tag=zoepicks00-20",
-      "now": "73.02",
-      "was": "85.90",
-      "deal": "Cyber Monday Deal",
-      "reviews": 2208,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0H4MQSHDN",
-      "name": "Philips Bluetooth Stereo System",
-      "pct": 21,
-      "rating": 4.2,
-      "t": 1796003991,
-      "img": "https://m.media-amazon.com/images/I/61jxAZWkiUL.jpg",
-      "link": "https://www.amazon.com/dp/B0H4MQSHDN?tag=zoepicks00-20",
-      "now": "134.99",
-      "was": "169.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 5599,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HN2LYY71",
-      "name": "Philips CD Player with Speakers",
-      "pct": 20,
-      "rating": 4.2,
-      "t": 1796003991,
-      "img": "https://m.media-amazon.com/images/I/71777xSZ4OL.jpg",
-      "link": "https://www.amazon.com/dp/B0HN2LYY71?tag=zoepicks00-20",
-      "now": "199.99",
-      "was": "249.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 621,
-      "tier": "premium"
      }
     ]
    },
@@ -1712,6 +963,16 @@
    {
     "key": "street-photography-camera",
     "label": "Street Photography Camera",
+    "items": []
+   },
+   {
+    "key": "surround-sound-system",
+    "label": "Surround Sound System",
+    "items": []
+   },
+   {
+    "key": "bluetooth-speakers",
+    "label": "Bluetooth Speakers",
     "items": []
    },
    {
@@ -1740,104 +1001,32 @@
     "items": []
    },
    {
+    "key": "mac-studio",
+    "label": "Mac Studio",
+    "items": []
+   },
+   {
+    "key": "stereo-system",
+    "label": "Stereo System",
+    "items": []
+   },
+   {
+    "key": "wireless-earbuds",
+    "label": "Wireless Earbuds",
+    "items": []
+   },
+   {
     "key": "drone",
     "label": "Drone",
+    "items": []
+   },
+   {
+    "key": "tablets",
+    "label": "Tablets",
     "items": []
    }
   ],
   "fashion": [
-   {
-    "key": "watches",
-    "label": "Watches",
-    "items": [
-     {
-      "asin": "B0HPSZ8T7H",
-      "name": "Smart Watches for Women,Answer/Make Call,1.32\" AMOLED…",
-      "pct": 65,
-      "rating": 5.0,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/71drgVZAcFL.jpg",
-      "link": "https://www.amazon.com/dp/B0HPSZ8T7H?tag=zoepicks00-20",
-      "now": "13.99",
-      "was": "39.99",
-      "reviews": 22,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HNSSHCV9",
-      "name": "Smart Watch for Women",
-      "pct": 84,
-      "rating": 4.6,
-      "t": 1796009641,
-      "img": "https://m.media-amazon.com/images/I/81rXUR4zK9L.jpg",
-      "link": "https://www.amazon.com/dp/B0HNSSHCV9?tag=zoepicks00-20",
-      "now": "36.99",
-      "was": "229.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 38,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HFLTDRTH",
-      "name": "Smart Watches for Men/Women",
-      "pct": 44,
-      "rating": 4.3,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/7161ynqWCiL.jpg",
-      "link": "https://www.amazon.com/dp/B0HFLTDRTH?tag=zoepicks00-20",
-      "now": "45.01",
-      "was": "79.98",
-      "reviews": 1237,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "running-shoes",
-    "label": "Running Shoes",
-    "items": [
-     {
-      "asin": "B0DJV7FG7Y",
-      "name": "Adidas Mens Supernova Ease Running",
-      "pct": 64,
-      "rating": 4.3,
-      "t": 1796009543,
-      "img": "https://m.media-amazon.com/images/I/512fEe08FBL.jpg",
-      "link": "https://www.amazon.com/dp/B0DJV7FG7Y?tag=zoepicks00-20",
-      "now": "35.96",
-      "was": "100.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 466,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FXN4LH32",
-      "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
-      "pct": 44,
-      "rating": 4.4,
-      "t": 1796039930,
-      "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
-      "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
-      "now": "36.55",
-      "was": "65.00",
-      "reviews": 84,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0G2RN89YM",
-      "name": "Nike Men's Winflo 12 Road Running Shoes",
-      "pct": 33,
-      "rating": 4.6,
-      "t": 1796012605,
-      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
-      "link": "https://www.amazon.com/dp/B0G2RN89YM?tag=zoepicks00-20",
-      "now": "79.97",
-      "was": "120.00",
-      "reviews": 415,
-      "tier": "premium"
-     }
-    ]
-   },
    {
     "key": "slippers",
     "label": "Slippers",
@@ -1852,32 +1041,33 @@
       "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
+     }
+    ]
+   },
+   {
+    "key": "watches",
+    "label": "Watches",
+    "items": [
      {
-      "asin": "B07CLXD2V4",
-      "name": "VeraCosy Men's Two-Tone House Slippers Memory Foam Indoor…",
+      "asin": "B0HPP45LQQ",
+      "name": "Fitness Tracker, Smart Watches",
       "pct": 62,
-      "rating": 4.5,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/81awKn+wuaL.jpg",
-      "link": "https://www.amazon.com/dp/B07CLXD2V4?tag=zoepicks00-20",
-      "now": "13.29",
-      "was": "35.00",
-      "reviews": 42310,
-      "tier": "mid"
+      "rating": 4.8,
+      "t": 1796019616,
+      "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
+      "link": "https://www.amazon.com/dp/B0HPP45LQQ?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "premium"
      },
      {
-      "asin": "B09JP2TRK4",
-      "name": "EverFoams Women’s Soft Curly Slippers Memory Foam…",
-      "pct": 53,
-      "rating": 4.4,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/71FYfNYs0SL.jpg",
-      "link": "https://www.amazon.com/dp/B09JP2TRK4?tag=zoepicks00-20",
-      "now": "14.99",
-      "was": "31.99",
-      "reviews": 27466,
-      "tier": "premium"
+      "asin": "B0C8CHJLH1",
+      "name": "RUIMEN Smart Watches",
+      "pct": 32,
+      "rating": 4.1,
+      "t": 1796019675,
+      "img": "https://m.media-amazon.com/images/I/61PajHLMflL.jpg",
+      "link": "https://www.amazon.com/dp/B0C8CHJLH1?tag=zoepicks00-20",
+      "reviews": 0
      }
     ]
    },
@@ -1886,16 +1076,16 @@
     "label": "Hoodies",
     "items": [
      {
-      "asin": "B00JUM4D2K",
+      "asin": "B00JUM4IKW",
       "name": "Hanes Men's Zip-up Hoodie",
       "pct": 61,
-      "rating": 4.6,
-      "t": 1796073915,
+      "rating": 4.5,
+      "t": 1796076901,
       "img": "https://m.media-amazon.com/images/I/71fm7+WAt4L.jpg",
-      "link": "https://www.amazon.com/dp/B00JUM4D2K?tag=zoepicks00-20",
+      "link": "https://www.amazon.com/dp/B00JUM4IKW?tag=zoepicks00-20",
       "now": "10.96",
       "was": "28.00",
-      "reviews": 10618,
+      "reviews": 0,
       "tier": "budget"
      },
      {
@@ -1925,37 +1115,52 @@
     ]
    },
    {
-    "key": "crossbody-bag",
-    "label": "Crossbody Bag",
+    "key": "running-shoes",
+    "label": "Running Shoes",
     "items": [
      {
-      "asin": "B0F4XNBY4Y",
-      "name": "BAGSMART Cross Body Purse",
-      "pct": 39,
-      "rating": 4.5,
-      "t": 1796004075,
-      "img": "https://m.media-amazon.com/images/I/71jFGLYFp7L.jpg",
-      "link": "https://www.amazon.com/dp/B0F4XNBY4Y?tag=zoepicks00-20",
-      "now": "12.10",
-      "was": "19.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 2835,
+      "asin": "B0GRF31R6H",
+      "name": "K-Swiss Men's Mellow Running Shoe",
+      "pct": 60,
+      "rating": 4.2,
+      "t": 1796019859,
+      "img": "https://m.media-amazon.com/images/I/71YogEhe68L.jpg",
+      "link": "https://www.amazon.com/dp/B0GRF31R6H?tag=zoepicks00-20",
+      "reviews": 0,
       "tier": "budget"
      },
      {
-      "asin": "B01LWCSMG2",
-      "name": "FashionPuzzle Triple Zip Small Crossbody Bag",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1796004075,
-      "img": "https://m.media-amazon.com/images/I/610RkUswzqL.jpg",
-      "link": "https://www.amazon.com/dp/B01LWCSMG2?tag=zoepicks00-20",
-      "now": "19.90",
-      "was": "24.95",
-      "deal": "Cyber Monday Deal",
-      "reviews": 34235,
+      "asin": "B0FXN4LH32",
+      "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
+      "pct": 44,
+      "rating": 4.4,
+      "t": 1796039930,
+      "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
+      "now": "36.55",
+      "was": "65.00",
+      "reviews": 84,
       "tier": "mid"
      },
+     {
+      "asin": "B0DZWF3SPS",
+      "name": "Nike Men's Run Defy Road Running Shoes",
+      "pct": 38,
+      "rating": 4.6,
+      "t": 1796018007,
+      "img": "https://m.media-amazon.com/images/I/61uGzRfKZAL.jpg",
+      "link": "https://www.amazon.com/dp/B0DZWF3SPS?tag=zoepicks00-20",
+      "now": "39.99",
+      "was": "65.00",
+      "reviews": 3128,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "crossbody-bag",
+    "label": "Crossbody Bag",
+    "items": [
      {
       "asin": "B01CG1J7XG",
       "name": "Travelon Anti-Theft Heritage Small Crossbody Bag",
@@ -1964,8 +1169,7 @@
       "t": 1796019917,
       "img": "https://images-na.ssl-images-amazon.com/images/I/91qvYSDXf-L.jpg",
       "link": "https://www.amazon.com/dp/B01CG1J7XG?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
+      "reviews": 0
      }
     ]
    },
@@ -2015,37 +1219,45 @@
     ]
    },
    {
+    "key": "polo-shirt",
+    "label": "Polo Shirt",
+    "items": [
+     {
+      "asin": "B0H726Q6JT",
+      "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
+      "pct": 45,
+      "rating": 4.4,
+      "t": 1796076907,
+      "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
+      "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
+      "now": "60.11",
+      "was": "110.00",
+      "reviews": 79
+     }
+    ]
+   },
+   {
+    "key": "rain-jackets",
+    "label": "Rain Jackets",
+    "items": [
+     {
+      "asin": "B0CLR45CC5",
+      "name": "Columbia Men's Watertight II Rain Jacket",
+      "pct": 43,
+      "rating": 4.7,
+      "t": 1796076907,
+      "img": "https://m.media-amazon.com/images/I/61iCUtRo44L.jpg",
+      "link": "https://www.amazon.com/dp/B0CLR45CC5?tag=zoepicks00-20",
+      "now": "57.00",
+      "was": "100.00",
+      "reviews": 3368
+     }
+    ]
+   },
+   {
     "key": "medium-luggage",
     "label": "Medium Luggage",
     "items": [
-     {
-      "asin": "B0FW5NJJPZ",
-      "name": "Samsonite Ascella 4 Medium Checked Luggage",
-      "pct": 52,
-      "rating": 4.7,
-      "t": 1796004091,
-      "img": "https://m.media-amazon.com/images/I/71zPZPnVwUL.jpg",
-      "link": "https://www.amazon.com/dp/B0FW5NJJPZ?tag=zoepicks00-20",
-      "now": "95.94",
-      "was": "199.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 29,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08BX9BFLY",
-      "name": "Samsonite Omni 2 24-Inch Medium Checked Hardside Luggage",
-      "pct": 45,
-      "rating": 4.5,
-      "t": 1796004091,
-      "img": "https://m.media-amazon.com/images/I/81XMT+upb0L.jpg",
-      "link": "https://www.amazon.com/dp/B08BX9BFLY?tag=zoepicks00-20",
-      "now": "109.00",
-      "was": "199.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 1258,
-      "tier": "mid"
-     },
      {
       "asin": "B01LX0W74H",
       "name": "Samsonite Freeform 24-Inch Medium Luggage",
@@ -2056,239 +1268,7 @@
       "link": "https://www.amazon.com/dp/B01LX0W74H?tag=zoepicks00-20",
       "now": "119.00",
       "was": "179.97",
-      "reviews": 19635,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "suitcase",
-    "label": "Suitcase",
-    "items": [
-     {
-      "asin": "B014TMV5YE",
-      "name": "SwissGear Sion Softside Expandable Spinner Luggage Durable…",
-      "pct": 38,
-      "rating": 4.3,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/71+fbnFgmPL.jpg",
-      "link": "https://www.amazon.com/dp/B014TMV5YE?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "160.00",
-      "reviews": 26850,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0D3LDFKRP",
-      "name": "Cosbarn Luggage Sets",
-      "pct": 39,
-      "rating": 4.5,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/71-Iivq-NoL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3LDFKRP?tag=zoepicks00-20",
-      "now": "104.49",
-      "was": "169.99",
-      "reviews": 2061,
-      "tier": "mid"
-     },
-     {
-      "asin": "B01M0A3BKH",
-      "name": "Samsonite Freeform Hardside Carry-On Luggage",
-      "pct": 51,
-      "rating": 4.3,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/81UKNDaQDkL.jpg",
-      "link": "https://www.amazon.com/dp/B01M0A3BKH?tag=zoepicks00-20",
-      "now": "108.00",
-      "was": "219.99",
-      "reviews": 19642,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "rain-jackets",
-    "label": "Rain Jackets",
-    "items": [
-     {
-      "asin": "B0G665ZJLW",
-      "name": "Uposiut Mens Windbreaker Rain Jacket Waterproof Raincoat",
-      "pct": 29,
-      "rating": 4.1,
-      "t": 1796004142,
-      "img": "https://m.media-amazon.com/images/I/71cuBGWYjHL.jpg",
-      "link": "https://www.amazon.com/dp/B0G665ZJLW?tag=zoepicks00-20",
-      "now": "14.22",
-      "was": "19.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 399,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FYHWZCS2",
-      "name": "Columbia Men’s Glennaker Lake II Rain Jacket",
-      "pct": 47,
-      "rating": 4.5,
-      "t": 1796004142,
-      "img": "https://m.media-amazon.com/images/I/61131OFfp9L.jpg",
-      "link": "https://www.amazon.com/dp/B0FYHWZCS2?tag=zoepicks00-20",
-      "now": "37.24",
-      "was": "70.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 4962,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CLR45CC5",
-      "name": "Columbia Men's Watertight II Rain Jacket",
-      "pct": 43,
-      "rating": 4.7,
-      "t": 1796038257,
-      "img": "https://m.media-amazon.com/images/I/61iCUtRo44L.jpg",
-      "link": "https://www.amazon.com/dp/B0CLR45CC5?tag=zoepicks00-20",
-      "now": "57.00",
-      "was": "100.00",
-      "reviews": 3368,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "polo-shirt",
-    "label": "Polo Shirt",
-    "items": [
-     {
-      "asin": "B07HRK78BV",
-      "name": "Nautica Men's Performance Pique Polo Shirt",
-      "pct": 43,
-      "rating": 4.6,
-      "t": 1796004107,
-      "img": "https://m.media-amazon.com/images/I/81cpwPVgP4L.jpg",
-      "link": "https://www.amazon.com/dp/B07HRK78BV?tag=zoepicks00-20",
-      "now": "11.56",
-      "was": "20.30",
-      "deal": "Cyber Monday Deal",
-      "reviews": 10067,
-      "tier": "budget"
-     },
-     {
-      "asin": "B07FMVGRND",
-      "name": "POLO RALPH LAUREN Men's T-Shirt",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796004107,
-      "img": "https://m.media-amazon.com/images/I/51OffOwp58L.jpg",
-      "link": "https://www.amazon.com/dp/B07FMVGRND?tag=zoepicks00-20",
-      "now": "38.50",
-      "was": "55.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 14666,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0H726Q6JT",
-      "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
-      "pct": 45,
-      "rating": 4.4,
-      "t": 1796038257,
-      "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
-      "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
-      "now": "60.11",
-      "was": "110.00",
-      "reviews": 79,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "leggings",
-    "label": "Leggings",
-    "items": [
-     {
-      "asin": "B07HQM6NH8",
-      "name": "THE GYM PEOPLE Women's Thick High Waist Yoga Pants Workout…",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/61IqZD8hYDL.jpg",
-      "link": "https://www.amazon.com/dp/B07HQM6NH8?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "24.99",
-      "reviews": 70891,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FG27QSLG",
-      "name": "YEOREO Ease Workout Leggings Womens Straight Leggings Eddiy…",
-      "pct": 37,
-      "rating": 4.2,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/51ALuls6oZL.jpg",
-      "link": "https://www.amazon.com/dp/B0FG27QSLG?tag=zoepicks00-20",
-      "now": "22.76",
-      "was": "35.99",
-      "reviews": 4633,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07WYCL3D8",
-      "name": "baleaf Women's Fleece Lined Leggings Thermal Warm Tights…",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/51F8j5gqoAL.jpg",
-      "link": "https://www.amazon.com/dp/B07WYCL3D8?tag=zoepicks00-20",
-      "now": "23.79",
-      "was": "33.99",
-      "reviews": 14630,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "carry-on-bags",
-    "label": "Carry On Bags",
-    "items": [
-     {
-      "asin": "B0CGR1XGVX",
-      "name": "TOPBAG Travel Duffle Bag",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1796004061,
-      "img": "https://m.media-amazon.com/images/I/71UwwijAOAL.jpg",
-      "link": "https://www.amazon.com/dp/B0CGR1XGVX?tag=zoepicks00-20",
-      "now": "14.44",
-      "was": "16.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 4628,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0CSYNW3X3",
-      "name": "BAGSMART Gym Bag for Women",
-      "pct": 33,
-      "rating": 4.6,
-      "t": 1796004061,
-      "img": "https://m.media-amazon.com/images/I/61WKa4fHYkL.jpg",
-      "link": "https://www.amazon.com/dp/B0CSYNW3X3?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "29.99",
-      "reviews": 4110,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0C58Q4FM1",
-      "name": "LOVEVOOK Travel Duffle Bag,Weekender Bags",
-      "pct": 33,
-      "rating": 4.7,
-      "t": 1796004061,
-      "img": "https://m.media-amazon.com/images/I/71j4SdZhnnL.jpg",
-      "link": "https://www.amazon.com/dp/B0C58Q4FM1?tag=zoepicks00-20",
-      "now": "24.93",
-      "was": "36.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 4240,
-      "tier": "premium"
+      "reviews": 19635
      }
     ]
    },
@@ -2306,36 +1286,7 @@
       "link": "https://www.amazon.com/dp/B0G5CDLSBN?tag=zoepicks00-20",
       "now": "36.95",
       "was": "54.95",
-      "reviews": 508,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0CTQHH5JR",
-      "name": "NORTIV 8 Women's Walking Shoes Running Tennis Sneakers",
-      "pct": 29,
-      "rating": 4.3,
-      "t": 1796009581,
-      "img": "https://m.media-amazon.com/images/I/71OiPI55UWL.jpg",
-      "link": "https://www.amazon.com/dp/B0CTQHH5JR?tag=zoepicks00-20",
-      "now": "42.74",
-      "was": "59.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 6255,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0F16N4GDH",
-      "name": "Nike Men's Promina Walking Shoes",
-      "pct": 25,
-      "rating": 4.4,
-      "t": 1796009581,
-      "img": "https://m.media-amazon.com/images/I/61QxYuq3qVL.jpg",
-      "link": "https://www.amazon.com/dp/B0F16N4GDH?tag=zoepicks00-20",
-      "now": "52.50",
-      "was": "70.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 1693,
-      "tier": "premium"
+      "reviews": 508
      }
     ]
    },
@@ -2343,19 +1294,6 @@
     "key": "tote-bags",
     "label": "Tote Bags",
     "items": [
-     {
-      "asin": "B0D3L6XCLG",
-      "name": "BAGSMART Puffy Tote Bag",
-      "pct": 31,
-      "rating": 4.7,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/61t4jBybtfL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3L6XCLG?tag=zoepicks00-20",
-      "now": "20.68",
-      "was": "29.99",
-      "reviews": 8128,
-      "tier": "budget"
-     },
      {
       "asin": "B0DWRTWKPF",
       "name": "BOGG BAG Original Large Tote",
@@ -2371,157 +1309,24 @@
     ]
    },
    {
-    "key": "travel-backpacks",
-    "label": "Travel Backpacks",
-    "items": [
-     {
-      "asin": "B0FVKL68FF",
-      "name": "UtiaMiaoGonGo 15L Small Hiking Backpack Travel Daypack…",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1796009818,
-      "img": "https://m.media-amazon.com/images/I/71U6-8NLoYL.jpg",
-      "link": "https://www.amazon.com/dp/B0FVKL68FF?tag=zoepicks00-20",
-      "now": "19.71",
-      "was": "24.64",
-      "deal": "Cyber Monday Deal",
-      "reviews": 269,
-      "tier": "budget"
-     },
-     {
-      "asin": "B07T5D98RW",
-      "name": "WATERFLY Crossbody Sling Backpack Sling Bag Travel Hiking…",
-      "pct": 19,
-      "rating": 4.5,
-      "t": 1796009818,
-      "img": "https://m.media-amazon.com/images/I/610QzKj7tLL.jpg",
-      "link": "https://www.amazon.com/dp/B07T5D98RW?tag=zoepicks00-20",
-      "now": "20.18",
-      "was": "24.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 48483,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CJY9LHK4",
-      "name": "LOVEVOOK 40L Travel Backpack",
-      "pct": 26,
-      "rating": 4.8,
-      "t": 1796004061,
-      "img": "https://m.media-amazon.com/images/I/71fYV55XVXL.jpg",
-      "link": "https://www.amazon.com/dp/B0CJY9LHK4?tag=zoepicks00-20",
-      "now": "33.23",
-      "was": "44.98",
-      "deal": "Cyber Monday Deal",
-      "reviews": 4142,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "gym-bags",
-    "label": "Gym Bags",
-    "items": [
-     {
-      "asin": "B0CVSH5HGN",
-      "name": "Carhartt Utility 55L Duffel Carhartt Brown",
-      "pct": 25,
-      "rating": 4.8,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/91nxvlsonxL.jpg",
-      "link": "https://www.amazon.com/dp/B0CVSH5HGN?tag=zoepicks00-20",
-      "now": "63.74",
-      "was": "84.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 551
-     },
-     {
-      "asin": "B0G7J7BSJJ",
-      "name": "Carry On Luggage 22x14x9 Airline Approved",
-      "pct": 15,
-      "rating": 4.5,
-      "t": 1796004061,
-      "img": "https://m.media-amazon.com/images/I/61B+qKzMLQL.jpg",
-      "link": "https://www.amazon.com/dp/B0G7J7BSJJ?tag=zoepicks00-20",
-      "now": "17.84",
-      "was": "20.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 232
-     }
-    ]
-   },
-   {
-    "key": "wallets",
-    "label": "Wallets",
-    "items": [
-     {
-      "asin": "B0FYR14JVY",
-      "name": "Carhartt Oil Tan Leather Passcase Wallet Brown",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/817xaonDF5L.jpg",
-      "link": "https://www.amazon.com/dp/B0FYR14JVY?tag=zoepicks00-20",
-      "now": "32.23",
-      "was": "42.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 312
-     }
-    ]
+    "key": "carry-on-bags",
+    "label": "Carry On Bags",
+    "items": []
    },
    {
     "key": "compression-socks",
     "label": "Compression Socks",
-    "items": [
-     {
-      "asin": "B074MW1MTW",
-      "name": "FuelMeFoot 3 Pack Copper Compression Socks",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/61AK78IB57L.jpg",
-      "link": "https://www.amazon.com/dp/B074MW1MTW?tag=zoepicks00-20",
-      "now": "10.44",
-      "was": "12.99",
-      "reviews": 69167
-     }
-    ]
+    "items": []
    },
    {
-    "key": "sweatpants",
-    "label": "Sweatpants",
-    "items": [
-     {
-      "asin": "B09ZCDYPR6",
-      "name": "PURE CHAMP Sweatpants",
-      "pct": 19,
-      "rating": 4.3,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/91XUMIlN-fL.jpg",
-      "link": "https://www.amazon.com/dp/B09ZCDYPR6?tag=zoepicks00-20",
-      "now": "32.29",
-      "was": "39.99",
-      "reviews": 24140
-     }
-    ]
+    "key": "gym-bags",
+    "label": "Gym Bags",
+    "items": []
    },
    {
-    "key": "winter-coats",
-    "label": "Winter Coats",
-    "items": [
-     {
-      "asin": "B09GFM15Y9",
-      "name": "Gihuo Women’s Winter Cropped Puffer Jacket Coat Short Warm…",
-      "pct": 18,
-      "rating": 4.4,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/61NGMuX75ZL.jpg",
-      "link": "https://www.amazon.com/dp/B09GFM15Y9?tag=zoepicks00-20",
-      "now": "32.79",
-      "was": "39.99",
-      "reviews": 1835
-     }
-    ]
+    "key": "travel-backpacks",
+    "label": "Travel Backpacks",
+    "items": []
    },
    {
     "key": "watch-band",
@@ -2529,8 +1334,33 @@
     "items": []
    },
    {
+    "key": "winter-coats",
+    "label": "Winter Coats",
+    "items": []
+   },
+   {
     "key": "workout-clothes",
     "label": "Workout Clothes",
+    "items": []
+   },
+   {
+    "key": "leggings",
+    "label": "Leggings",
+    "items": []
+   },
+   {
+    "key": "suitcase",
+    "label": "Suitcase",
+    "items": []
+   },
+   {
+    "key": "sweatpants",
+    "label": "Sweatpants",
+    "items": []
+   },
+   {
+    "key": "wallets",
+    "label": "Wallets",
     "items": []
    }
   ],
@@ -2551,20 +1381,6 @@
       "tier": "budget"
      },
      {
-      "asin": "B0D6XW5KW1",
-      "name": "NORTIV 8 Men's Hiking Winter Insulated Snow Boots",
-      "pct": 38,
-      "rating": 4.4,
-      "t": 1796009834,
-      "img": "https://m.media-amazon.com/images/I/81cXt7fYuYL.jpg",
-      "link": "https://www.amazon.com/dp/B0D6XW5KW1?tag=zoepicks00-20",
-      "now": "39.89",
-      "was": "63.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 783,
-      "tier": "mid"
-     },
-     {
       "asin": "B0CLWQRPJZ",
       "name": "Columbia Men's Crestwood Mid Waterproof Hiking Boots",
       "pct": 41,
@@ -2575,6 +1391,17 @@
       "now": "58.82",
       "was": "100.00",
       "reviews": 1366,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0CLW4NMBR",
+      "name": "Columbia Women's Newton Ridge Plus Waterproof Hiking Boots",
+      "pct": 41,
+      "rating": 4.6,
+      "t": 1796020954,
+      "img": "https://m.media-amazon.com/images/I/71os16M0yYL.jpg",
+      "link": "https://www.amazon.com/dp/B0CLW4NMBR?tag=zoepicks00-20",
+      "reviews": 0,
       "tier": "premium"
      }
     ]
@@ -2639,41 +1466,9 @@
     ]
    },
    {
-    "key": "insulated-water-bottles",
-    "label": "Insulated Water Bottles",
-    "items": [
-     {
-      "asin": "B0CQVWW5QK",
-      "name": "HydroJug Traveler 40oz",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1795977214,
-      "img": "https://m.media-amazon.com/images/I/51rnEI9emNL.jpg",
-      "link": "https://www.amazon.com/dp/B0CQVWW5QK?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "39.99",
-      "reviews": 21638
-     }
-    ]
-   },
-   {
     "key": "exercise-bikes",
     "label": "Exercise Bikes",
     "items": [
-     {
-      "asin": "B0H8YN96HF",
-      "name": "CURSOR Exercise Bike",
-      "pct": 37,
-      "rating": 4.3,
-      "t": 1796009801,
-      "img": "https://m.media-amazon.com/images/I/71vZ-5WxLeL.jpg",
-      "link": "https://www.amazon.com/dp/B0H8YN96HF?tag=zoepicks00-20",
-      "now": "94.98",
-      "was": "149.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 1227,
-      "tier": "budget"
-     },
      {
       "asin": "B0HJZ1JG8Y",
       "name": "Recumbent Exercise Bike",
@@ -2685,20 +1480,6 @@
       "now": "169.99",
       "was": "269.99",
       "reviews": 1958,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BVHN3D72",
-      "name": "YOSUDA Exercise Bike",
-      "pct": 24,
-      "rating": 4.4,
-      "t": 1796009801,
-      "img": "https://m.media-amazon.com/images/I/71VufNdqM7L.jpg",
-      "link": "https://www.amazon.com/dp/B0BVHN3D72?tag=zoepicks00-20",
-      "now": "189.98",
-      "was": "249.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 25900,
       "tier": "premium"
      }
     ]
@@ -2717,84 +1498,7 @@
       "link": "https://www.amazon.com/dp/B0D7QN9S9Q?tag=zoepicks00-20",
       "now": "81.68",
       "was": "117.99",
-      "reviews": 23212,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0D7QL1LHC",
-      "name": "Coleman Skydome 2/4/6/8 Person Camping Tent",
-      "pct": 34,
-      "rating": 4.3,
-      "t": 1796009766,
-      "img": "https://m.media-amazon.com/images/I/61jcR12+JtL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7QL1LHC?tag=zoepicks00-20",
-      "now": "124.99",
-      "was": "189.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 492,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0D2W12RYZ",
-      "name": "FanttikOutdoor Alpha C4 Ultra Camping Tent 4 Person Pop Up…",
-      "pct": 34,
-      "rating": 4.6,
-      "t": 1796009766,
-      "img": "https://m.media-amazon.com/images/I/61AUqDgCBmL.jpg",
-      "link": "https://www.amazon.com/dp/B0D2W12RYZ?tag=zoepicks00-20",
-      "now": "186.18",
-      "was": "279.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 558,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "adjustable-dumbbells",
-    "label": "Adjustable Dumbbells",
-    "items": [
-     {
-      "asin": "B0FCDY59GG",
-      "name": "BDSHE Adjustable Dumbbell Set",
-      "pct": 28,
-      "rating": 4.4,
-      "t": 1796009748,
-      "img": "https://m.media-amazon.com/images/I/81Ub7Swav5L.jpg",
-      "link": "https://www.amazon.com/dp/B0FCDY59GG?tag=zoepicks00-20",
-      "now": "47.49",
-      "was": "65.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 701,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08QTGV9BW",
-      "name": "Lifepro Adjustable Dumbbells & Weights",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1796009748,
-      "img": "https://m.media-amazon.com/images/I/81284IT5INL.jpg",
-      "link": "https://www.amazon.com/dp/B08QTGV9BW?tag=zoepicks00-20",
-      "now": "137.26",
-      "was": "161.49",
-      "deal": "Cyber Monday Deal",
-      "reviews": 3411,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DJCHR36F",
-      "name": "CAP ADJUSTABELL Adjustable Dumbbell Set",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796009748,
-      "img": "https://m.media-amazon.com/images/I/91MLjRL0zFL.jpg",
-      "link": "https://www.amazon.com/dp/B0DJCHR36F?tag=zoepicks00-20",
-      "now": "225.14",
-      "was": "299.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 675,
-      "tier": "premium"
+      "reviews": 23212
      }
     ]
    },
@@ -2803,31 +1507,29 @@
     "label": "Hiking Backpacks",
     "items": [
      {
-      "asin": "B0FVKL68FF",
-      "name": "UtiaMiaoGonGo 15L Small Hiking Backpack Travel Daypack…",
+      "asin": "B0GKLHR7XR",
+      "name": "G4Free 20L Packable Hiking Backpack",
       "pct": 20,
-      "rating": 4.6,
-      "t": 1796009818,
-      "img": "https://m.media-amazon.com/images/I/71U6-8NLoYL.jpg",
-      "link": "https://www.amazon.com/dp/B0FVKL68FF?tag=zoepicks00-20",
-      "now": "19.71",
-      "was": "24.64",
-      "deal": "Cyber Monday Deal",
-      "reviews": 269,
+      "rating": 4.5,
+      "t": 1796010509,
+      "img": "https://m.media-amazon.com/images/I/71AnHEiPSPL.jpg",
+      "link": "https://www.amazon.com/dp/B0GKLHR7XR?tag=zoepicks00-20",
+      "now": "19.99",
+      "was": "24.99",
+      "reviews": 161,
       "tier": "budget"
      },
      {
-      "asin": "B07T5D98RW",
-      "name": "WATERFLY Crossbody Sling Backpack Sling Bag Travel Hiking…",
-      "pct": 19,
-      "rating": 4.5,
-      "t": 1796009818,
-      "img": "https://m.media-amazon.com/images/I/610QzKj7tLL.jpg",
-      "link": "https://www.amazon.com/dp/B07T5D98RW?tag=zoepicks00-20",
-      "now": "20.18",
-      "was": "24.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 48483,
+      "asin": "B0G5MV3PKH",
+      "name": "BECOJADDE Hiking Backpack 15L Small Backpack Packable Day…",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1796010743,
+      "img": "https://m.media-amazon.com/images/I/815Yq1mVl7L.jpg",
+      "link": "https://www.amazon.com/dp/B0G5MV3PKH?tag=zoepicks00-20",
+      "now": "22.39",
+      "was": "27.99",
+      "reviews": 124,
       "tier": "mid"
      },
      {
@@ -2848,21 +1550,17 @@
    {
     "key": "home-gym-equipment",
     "label": "Home Gym Equipment",
-    "items": [
-     {
-      "asin": "B00A21NRNO",
-      "name": "PowerBlock Elite EXP 90 Adjustable Dumbbells",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1796009748,
-      "img": "https://m.media-amazon.com/images/I/71hFnjGFvVL.jpg",
-      "link": "https://www.amazon.com/dp/B00A21NRNO?tag=zoepicks00-20",
-      "now": "339.09",
-      "was": "399.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 2700
-     }
-    ]
+    "items": []
+   },
+   {
+    "key": "insulated-water-bottles",
+    "label": "Insulated Water Bottles",
+    "items": []
+   },
+   {
+    "key": "adjustable-dumbbells",
+    "label": "Adjustable Dumbbells",
+    "items": []
    },
    {
     "key": "walking-pads",
@@ -2889,19 +1587,7 @@
       "img": "https://m.media-amazon.com/images/I/81nLFvtf8bL.jpg",
       "link": "https://www.amazon.com/dp/B0F93XX5J1?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08Z36X6B4",
-      "name": "SUNMORY Floor Lamp",
-      "pct": 34,
-      "rating": 4.7,
-      "t": 1796074070,
-      "img": "https://m.media-amazon.com/images/I/71YNhyHG-IL.jpg",
-      "link": "https://www.amazon.com/dp/B08Z36X6B4?tag=zoepicks00-20",
-      "now": "30.39",
-      "was": "45.99",
-      "reviews": 7694
+      "tier": "mid"
      }
     ]
    },
@@ -2917,7 +1603,8 @@
       "t": 1796021075,
       "img": "https://m.media-amazon.com/images/I/81rwZ-MfUiL.jpg",
       "link": "https://www.amazon.com/dp/B0C64N8HQJ?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
      },
      {
       "asin": "B0DZCS3RZF",
@@ -2928,71 +1615,6 @@
       "img": "https://m.media-amazon.com/images/I/712BCLJd5IL.jpg",
       "link": "https://www.amazon.com/dp/B0DZCS3RZF?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     }
-    ]
-   },
-   {
-    "key": "standing-desks",
-    "label": "Standing Desks",
-    "items": [
-     {
-      "asin": "B07R6NQTQ9",
-      "name": "Signature Design by Ashley Realyn Lift Top Standing Desk",
-      "pct": 40,
-      "rating": 4.4,
-      "t": 1795977294,
-      "img": "https://m.media-amazon.com/images/I/610jka9rJHL.jpg",
-      "link": "https://www.amazon.com/dp/B07R6NQTQ9?tag=zoepicks00-20",
-      "now": "372.59",
-      "was": "624.16",
-      "deal": "Cyber Monday Deal",
-      "reviews": 856,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "mattresses",
-    "label": "Mattresses",
-    "items": [
-     {
-      "asin": "B0HPTDS5M6",
-      "name": "JEEKEA Queen Mattress 12 Inch",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796074070,
-      "img": "https://m.media-amazon.com/images/I/81K7o+FeEmL.jpg",
-      "link": "https://www.amazon.com/dp/B0HPTDS5M6?tag=zoepicks00-20",
-      "now": "239.79",
-      "was": "399.79",
-      "reviews": 790,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HQ66R9PL",
-      "name": "VILASOAR 14 Inch Full Mattress",
-      "pct": 31,
-      "rating": 4.6,
-      "t": 1796074070,
-      "img": "https://m.media-amazon.com/images/I/81khI4bCOoL.jpg",
-      "link": "https://www.amazon.com/dp/B0HQ66R9PL?tag=zoepicks00-20",
-      "now": "246.99",
-      "was": "359.99",
-      "reviews": 63,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HP1W9ZQB",
-      "name": "Extra Firm King Mattress 12 inch Hybrid Mattresses in a Box…",
-      "pct": 29,
-      "rating": 4.9,
-      "t": 1796074070,
-      "img": "https://m.media-amazon.com/images/I/916DZy5DxrL.jpg",
-      "link": "https://www.amazon.com/dp/B0HP1W9ZQB?tag=zoepicks00-20",
-      "now": "284.98",
-      "was": "399.99",
-      "reviews": 108,
       "tier": "premium"
      }
     ]
@@ -3008,8 +1630,18 @@
     "items": []
    },
    {
+    "key": "standing-desks",
+    "label": "Standing Desks",
+    "items": []
+   },
+   {
     "key": "curtains",
     "label": "Curtains",
+    "items": []
+   },
+   {
+    "key": "mattresses",
+    "label": "Mattresses",
     "items": []
    }
   ],
@@ -3019,44 +1651,30 @@
     "label": "Gaming Headsets",
     "items": [
      {
-      "asin": "B0DYWSQ1BV",
-      "name": "Turtle Beach Atlas 200 Wired Multiplatform Gaming Headset",
-      "pct": 52,
-      "rating": 4.3,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/71ahY8CiE7L.jpg",
-      "link": "https://www.amazon.com/dp/B0DYWSQ1BV?tag=zoepicks00-20",
-      "now": "29.00",
-      "was": "59.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 494,
-      "tier": "budget"
-     },
-     {
       "asin": "B0HLL8FK69",
       "name": "Ordtop 2.4GHz Wireless Gaming Headset",
       "pct": 60,
       "rating": 4.8,
-      "t": 1796074235,
+      "t": 1796076254,
       "img": "https://m.media-amazon.com/images/I/71w+DKC5wrL.jpg",
       "link": "https://www.amazon.com/dp/B0HLL8FK69?tag=zoepicks00-20",
       "now": "39.99",
       "was": "99.99",
       "reviews": 54,
-      "tier": "mid"
+      "tier": "premium"
      },
      {
-      "asin": "B074NBSF9N",
-      "name": "HyperX Cloud Alpha",
-      "pct": 55,
-      "rating": 4.2,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/71++S+DNJ+L.jpg",
-      "link": "https://www.amazon.com/dp/B074NBSF9N?tag=zoepicks00-20",
-      "now": "44.99",
-      "was": "99.99",
-      "reviews": 17175,
-      "tier": "premium"
+      "asin": "B0DYWSQ1BV",
+      "name": "Turtle Beach Atlas 200 Wired Multiplatform Gaming Headset",
+      "pct": 52,
+      "rating": 4.3,
+      "t": 1796076232,
+      "img": "https://m.media-amazon.com/images/I/71ahY8CiE7L.jpg",
+      "link": "https://www.amazon.com/dp/B0DYWSQ1BV?tag=zoepicks00-20",
+      "now": "29.00",
+      "was": "59.99",
+      "reviews": 494,
+      "tier": "mid"
      }
     ]
    },
@@ -3076,19 +1694,6 @@
       "tier": "budget"
      },
      {
-      "asin": "B0DKW9TJ23",
-      "name": "Resident Evil 7 biohazard Gold Edition",
-      "pct": 57,
-      "rating": 4.8,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/71v1iegFUaL.jpg",
-      "link": "https://www.amazon.com/dp/B0DKW9TJ23?tag=zoepicks00-20",
-      "now": "12.99",
-      "was": "29.99",
-      "reviews": 1030,
-      "tier": "mid"
-     },
-     {
       "asin": "B0CTVK7GBM",
       "name": "Stellar Blade - PlayStation 5",
       "pct": 57,
@@ -3096,38 +1701,7 @@
       "t": 1796020159,
       "img": "https://m.media-amazon.com/images/I/81nygCl+G3L.jpg",
       "link": "https://www.amazon.com/dp/B0CTVK7GBM?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "pc-controllers",
-    "label": "PC Controllers",
-    "items": [
-     {
-      "asin": "B0D739FJLG",
-      "name": "8Bitdo Ultimate 2C Wireless Controller",
-      "pct": 34,
-      "rating": 4.4,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/51DTcaDKELL.jpg",
-      "link": "https://www.amazon.com/dp/B0D739FJLG?tag=zoepicks00-20",
-      "now": "19.89",
-      "was": "29.99",
-      "reviews": 8374
-     },
-     {
-      "asin": "B0FY6Y9WZT",
-      "name": "PlayStation DualSense™ Wireless Controller",
-      "pct": 28,
-      "rating": 4.7,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/61GNEp3auhL.jpg",
-      "link": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=zoepicks00-20",
-      "now": "54.00",
-      "was": "74.99",
-      "reviews": 52475
+      "reviews": 0
      }
     ]
    },
@@ -3205,6 +1779,11 @@
     "key": "gaming-gpu",
     "label": "Gaming Gpu",
     "items": []
+   },
+   {
+    "key": "pc-controllers",
+    "label": "PC Controllers",
+    "items": []
    }
   ],
   "hobby_music": [
@@ -3224,6 +1803,17 @@
       "tier": "budget"
      },
      {
+      "asin": "B06XCKGLTP",
+      "name": "FIFINE K669B USB Microphone",
+      "pct": 38,
+      "rating": 4.5,
+      "t": 1796021194,
+      "img": "https://m.media-amazon.com/images/I/51fN+QBSWML.jpg",
+      "link": "https://www.amazon.com/dp/B06XCKGLTP?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "mid"
+     },
+     {
       "asin": "B00N1YPXW2",
       "name": "Logitech Creators Blue Yeti USB Microphone",
       "pct": 50,
@@ -3232,37 +1822,7 @@
       "img": "https://m.media-amazon.com/images/I/61IPJI9ezKL.jpg",
       "link": "https://www.amazon.com/dp/B00N1YPXW2?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BZBZK4DS",
-      "name": "Logitech G Yeti GX Dynamic RGB Gaming/Podcast USB Microphone",
-      "pct": 47,
-      "rating": 4.4,
-      "t": 1796021136,
-      "img": "https://m.media-amazon.com/images/I/61YTNgk4vUL.jpg",
-      "link": "https://www.amazon.com/dp/B0BZBZK4DS?tag=zoepicks00-20",
-      "reviews": 0,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "drawing-tablets",
-    "label": "Drawing Tablets",
-    "items": [
-     {
-      "asin": "B0H6M46TLF",
-      "name": "Loowoko LED Drawing Board",
-      "pct": 44,
-      "rating": 4.6,
-      "t": 1796074317,
-      "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-      "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "35.99",
-      "reviews": 1321,
-      "tier": "budget"
      }
     ]
    },
@@ -3279,20 +1839,13 @@
       "img": "https://m.media-amazon.com/images/I/71TOFfRNi7L.jpg",
       "link": "https://www.amazon.com/dp/B0GL2VF1JR?tag=zoepicks00-20",
       "reviews": 0
-     },
-     {
-      "asin": "B08BGB5GPZ",
-      "name": "Brother CS5055 Computerized Sewing Machine",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796074317,
-      "img": "https://m.media-amazon.com/images/I/51BELIRHpIL.jpg",
-      "link": "https://www.amazon.com/dp/B08BGB5GPZ?tag=zoepicks00-20",
-      "now": "126.99",
-      "was": "169.99",
-      "reviews": 3623
      }
     ]
+   },
+   {
+    "key": "drawing-tablets",
+    "label": "Drawing Tablets",
+    "items": []
    }
   ],
   "home_kitchen": [
@@ -3310,63 +1863,6 @@
       "link": "https://www.amazon.com/dp/B0DXN467TJ?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0GYNY8Y7F",
-      "name": "Astercook Titanium Cutting Board",
-      "pct": 41,
-      "rating": 4.2,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71DeiyTvJiL.jpg",
-      "link": "https://www.amazon.com/dp/B0GYNY8Y7F?tag=zoepicks00-20",
-      "now": "23.74",
-      "was": "39.99",
-      "reviews": 196,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0D2P1HSCV",
-      "name": "ROYAL CRAFT WOOD Wooden Cutting Boards",
-      "pct": 23,
-      "rating": 4.5,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71z8Dl7JP5L.jpg",
-      "link": "https://www.amazon.com/dp/B0D2P1HSCV?tag=zoepicks00-20",
-      "now": "28.49",
-      "was": "36.97",
-      "reviews": 54124,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "knife-set",
-    "label": "Knife Set",
-    "items": [
-     {
-      "asin": "B09G6QX21B",
-      "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
-      "pct": 60,
-      "rating": 4.6,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
-      "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "125.99",
-      "reviews": 36499,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0D9B96TBX",
-      "name": "Astercook Knife Set",
-      "pct": 37,
-      "rating": 4.8,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/714bnp4jQrL.jpg",
-      "link": "https://www.amazon.com/dp/B0D9B96TBX?tag=zoepicks00-20",
-      "now": "18.98",
-      "was": "29.98",
-      "reviews": 7070
      }
     ]
    },
@@ -3374,32 +1870,6 @@
     "key": "dishwasher",
     "label": "Dishwasher",
     "items": [
-     {
-      "asin": "B07YKYLZ4Y",
-      "name": "Hamilton Beach 6 Quart Slow Cooker With 3 Cooking Settings",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/710VPeEQWhL.jpg",
-      "link": "https://www.amazon.com/dp/B07YKYLZ4Y?tag=zoepicks00-20",
-      "now": "29.95",
-      "was": "39.95",
-      "reviews": 21696,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DC11YH4J",
-      "name": "CHEFMAN 2 Qt Mini Air Fryer",
-      "pct": 33,
-      "rating": 4.5,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71rj5PBTfZL.jpg",
-      "link": "https://www.amazon.com/dp/B0DC11YH4J?tag=zoepicks00-20",
-      "now": "39.99",
-      "was": "59.99",
-      "reviews": 30292,
-      "tier": "mid"
-     },
      {
       "asin": "B00J9FFP98",
       "name": "Rachael Ray Cucina Dishwasher-Safe Hard-Anodized Pots and…",
@@ -3434,19 +1904,6 @@
     "label": "Coffee Makers",
     "items": [
      {
-      "asin": "B0C2JK9Y8V",
-      "name": "BLACK+DECKER 12 Cup Thermal Programmable Coffee Maker",
-      "pct": 31,
-      "rating": 4.2,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71W0vqx7jXS.jpg",
-      "link": "https://www.amazon.com/dp/B0C2JK9Y8V?tag=zoepicks00-20",
-      "now": "53.54",
-      "was": "77.99",
-      "reviews": 5514,
-      "tier": "budget"
-     },
-     {
       "asin": "B00MVWGQX0",
       "name": "Cuisinart Coffee Maker",
       "pct": 53,
@@ -3456,64 +1913,6 @@
       "link": "https://www.amazon.com/dp/B00MVWGQX0?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "mid"
-     },
-     {
-      "asin": "B0788F3R8X",
-      "name": "Keurig K-Elite Single Serve K-Cup Pod Coffee Maker",
-      "pct": 43,
-      "rating": 4.6,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71zUY9qXunL.jpg",
-      "link": "https://www.amazon.com/dp/B0788F3R8X?tag=zoepicks00-20",
-      "now": "118.99",
-      "was": "209.99",
-      "reviews": 73993,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "air-fryers",
-    "label": "Air Fryers",
-    "items": [
-     {
-      "asin": "B0CNY1F31S",
-      "name": "Chefman Air Fryer – 4 QT Compact Airfryer",
-      "pct": 50,
-      "rating": 4.6,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71Ld+1SBc5L.jpg",
-      "link": "https://www.amazon.com/dp/B0CNY1F31S?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "99.99",
-      "reviews": 7678,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FZF445YL",
-      "name": "Chefman Air Fryer 9 Qt",
-      "pct": 42,
-      "rating": 4.5,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/81TNVH2j5FL.jpg",
-      "link": "https://www.amazon.com/dp/B0FZF445YL?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "119.99",
-      "reviews": 1172,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HD2TH6Q4",
-      "name": "Cuisinart Air Fryer Toaster Oven",
-      "pct": 47,
-      "rating": 4.4,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71mEvYp14mL.jpg",
-      "link": "https://www.amazon.com/dp/B0HD2TH6Q4?tag=zoepicks00-20",
-      "now": "105.39",
-      "was": "199.95",
-      "reviews": 127,
-      "tier": "premium"
      }
     ]
    },
@@ -3522,19 +1921,6 @@
     "label": "Blenders",
     "items": [
      {
-      "asin": "B0BVD58786",
-      "name": "Ganiza Immersion Blender 5 in 1 Hand Blender Max 1000W…",
-      "pct": 43,
-      "rating": 4.5,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71lu4jmuo5L.jpg",
-      "link": "https://www.amazon.com/dp/B0BVD58786?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "52.99",
-      "reviews": 4311,
-      "tier": "budget"
-     },
-     {
       "asin": "B0BRDJ28B7",
       "name": "nutribullet® Full-Size Blender Combo",
       "pct": 50,
@@ -3542,161 +1928,7 @@
       "t": 1796018748,
       "img": "https://m.media-amazon.com/images/I/71vfWkEVLaL.jpg",
       "link": "https://www.amazon.com/dp/B0BRDJ28B7?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BS76NRG3",
-      "name": "nutribullet Pro+ Personal Blender",
-      "pct": 41,
-      "rating": 4.1,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/719l2zu4Z7L.jpg",
-      "link": "https://www.amazon.com/dp/B0BS76NRG3?tag=zoepicks00-20",
-      "now": "79.97",
-      "was": "134.99",
-      "reviews": 2179,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "pillows",
-    "label": "Pillows",
-    "items": [
-     {
-      "asin": "B08DXN4RR4",
-      "name": "Snug Leaves Women's Fuzzy Scuff Slippers Memory Foam…",
-      "pct": 49,
-      "rating": 4.6,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/81Z1oWsl4hL.jpg",
-      "link": "https://www.amazon.com/dp/B08DXN4RR4?tag=zoepicks00-20",
-      "now": "12.63",
-      "was": "24.99",
-      "reviews": 14645
-     }
-    ]
-   },
-   {
-    "key": "espresso-machines",
-    "label": "Espresso Machines",
-    "items": [
-     {
-      "asin": "B0DVD67F76",
-      "name": "Nespresso Vertuo Pop+ Coffee and Espresso Machine by…",
-      "pct": 41,
-      "rating": 4.2,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/51VFGnvK+dL.jpg",
-      "link": "https://www.amazon.com/dp/B0DVD67F76?tag=zoepicks00-20",
-      "now": "76.49",
-      "was": "129.00",
-      "reviews": 1606,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DQWC47JN",
-      "name": "De'Longhi Classic Signature Espresso Machine",
-      "pct": 45,
-      "rating": 4.2,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71yCSb0v5fL.jpg",
-      "link": "https://www.amazon.com/dp/B0DQWC47JN?tag=zoepicks00-20",
-      "now": "127.49",
-      "was": "229.95",
-      "reviews": 1145,
-      "tier": "mid"
-     },
-     {
-      "asin": "B00CH9QWOU",
-      "name": "Breville BES870XL Barista Express Espresso Machine",
-      "pct": 29,
-      "rating": 4.4,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71BvCt6eAFL.jpg",
-      "link": "https://www.amazon.com/dp/B00CH9QWOU?tag=zoepicks00-20",
-      "now": "494.95",
-      "was": "699.95",
-      "deal": "Cyber Monday Deal",
-      "reviews": 28094,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "waffle-maker",
-    "label": "Waffle Maker",
-    "items": [
-     {
-      "asin": "B0DYQ1QYR9",
-      "name": "Gourmia Belgian Waffle Maker",
-      "pct": 43,
-      "rating": 4.4,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/81eVG+HTYnL.jpg",
-      "link": "https://www.amazon.com/dp/B0DYQ1QYR9?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "34.99",
-      "reviews": 1067
-     },
-     {
-      "asin": "B0B358VDZJ",
-      "name": "Ninja Belgian Waffle Maker Pro",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71DfP9MxqNL.jpg",
-      "link": "https://www.amazon.com/dp/B0B358VDZJ?tag=zoepicks00-20",
-      "now": "69.95",
-      "was": "99.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 3796
-     }
-    ]
-   },
-   {
-    "key": "food-processors",
-    "label": "Food Processors",
-    "items": [
-     {
-      "asin": "B0BRMM85HG",
-      "name": "Ganiza Food Processors",
-      "pct": 41,
-      "rating": 4.4,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71Au1I+wI6L.jpg",
-      "link": "https://www.amazon.com/dp/B0BRMM85HG?tag=zoepicks00-20",
-      "now": "33.23",
-      "was": "55.99",
-      "reviews": 7874,
-      "tier": "budget"
-     },
-     {
-      "asin": "B008J8MJIQ",
-      "name": "Hamilton Beach Food Processor & Vegetable Chopper",
-      "pct": 29,
-      "rating": 4.5,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71UDoGX9EDL.jpg",
-      "link": "https://www.amazon.com/dp/B008J8MJIQ?tag=zoepicks00-20",
-      "now": "49.95",
-      "was": "69.95",
-      "reviews": 41508,
-      "tier": "mid"
-     },
-     {
-      "asin": "B01AXM4VPY",
-      "name": "Cuisinart Food Processor",
-      "pct": 34,
-      "rating": 4.4,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71AgV+TwyoL.jpg",
-      "link": "https://www.amazon.com/dp/B01AXM4VPY?tag=zoepicks00-20",
-      "now": "145.99",
-      "was": "219.95",
-      "reviews": 3505,
-      "tier": "premium"
+      "reviews": 0
      }
     ]
    },
@@ -3705,80 +1937,16 @@
     "label": "Cookware Set",
     "items": [
      {
-      "asin": "B005H05SXM",
-      "name": "Cuisinart Chef's Classic Stainless Steel Pots and Pans Set",
-      "pct": 35,
-      "rating": 4.3,
-      "t": 1795977690,
-      "img": "https://m.media-amazon.com/images/I/71a6NCQ4u3L.jpg",
-      "link": "https://www.amazon.com/dp/B005H05SXM?tag=zoepicks00-20",
-      "now": "116.79",
-      "was": "179.95",
-      "deal": "Cyber Monday Deal",
-      "reviews": 9979
-     }
-    ]
-   },
-   {
-    "key": "vacuums",
-    "label": "Vacuums",
-    "items": [
-     {
-      "asin": "B01D5TM5QE",
-      "name": "FoodSaver Vacuum Sealer Bags",
-      "pct": 26,
-      "rating": 4.8,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/71HsFQ2tBlL.jpg",
-      "link": "https://www.amazon.com/dp/B01D5TM5QE?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "26.99",
-      "reviews": 59447,
-      "tier": "budget"
-     },
-     {
-      "asin": "B006LXOJC0",
-      "name": "BLACK+DECKER dustbuster AdvancedClean Handheld Vacuum…",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/611QYSatPfL.jpg",
-      "link": "https://www.amazon.com/dp/B006LXOJC0?tag=zoepicks00-20",
-      "now": "41.99",
-      "was": "59.99",
-      "reviews": 112365,
-      "tier": "mid"
-     },
-     {
-      "asin": "B083JBZXYS",
-      "name": "Eureka Vacuum Cleaners",
-      "pct": 29,
-      "rating": 4.3,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/61KX1Gfru8L.jpg",
-      "link": "https://www.amazon.com/dp/B083JBZXYS?tag=zoepicks00-20",
-      "now": "49.87",
-      "was": "69.99",
-      "reviews": 30211,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "toaster-ovens",
-    "label": "Toaster Ovens",
-    "items": [
-     {
-      "asin": "B09B7SB46R",
-      "name": "Emeril Lagasse 26QT French Door Multi-Function Air Fryer…",
-      "pct": 29,
-      "rating": 4.2,
-      "t": 1796074473,
-      "img": "https://m.media-amazon.com/images/I/81AUxm--7pL.jpg",
-      "link": "https://www.amazon.com/dp/B09B7SB46R?tag=zoepicks00-20",
-      "now": "149.99",
-      "was": "209.99",
-      "reviews": 18465
+      "asin": "B0F9WBM8H3",
+      "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
+      "pct": 41,
+      "rating": 4.5,
+      "t": 1796076902,
+      "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
+      "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
+      "now": "129.96",
+      "was": "219.99",
+      "reviews": 2136
      }
     ]
    },
@@ -3798,6 +1966,11 @@
     "items": []
    },
    {
+    "key": "air-fryers",
+    "label": "Air Fryers",
+    "items": []
+   },
+   {
     "key": "comforter-sets",
     "label": "Comforter Sets",
     "items": []
@@ -3808,8 +1981,23 @@
     "items": []
    },
    {
+    "key": "espresso-machines",
+    "label": "Espresso Machines",
+    "items": []
+   },
+   {
+    "key": "food-processors",
+    "label": "Food Processors",
+    "items": []
+   },
+   {
     "key": "french-press",
     "label": "French Press",
+    "items": []
+   },
+   {
+    "key": "knife-set",
+    "label": "Knife Set",
     "items": []
    },
    {
@@ -3838,6 +2026,16 @@
     "items": []
    },
    {
+    "key": "toaster-ovens",
+    "label": "Toaster Ovens",
+    "items": []
+   },
+   {
+    "key": "waffle-maker",
+    "label": "Waffle Maker",
+    "items": []
+   },
+   {
     "key": "weighted-blanket",
     "label": "Weighted Blanket",
     "items": []
@@ -3856,6 +2054,16 @@
     "key": "juicers",
     "label": "Juicers",
     "items": []
+   },
+   {
+    "key": "pillows",
+    "label": "Pillows",
+    "items": []
+   },
+   {
+    "key": "vacuums",
+    "label": "Vacuums",
+    "items": []
    }
   ],
   "laptops": [
@@ -3864,19 +2072,6 @@
     "label": "Laptops",
     "items": [
      {
-      "asin": "B0D3L6XCLG",
-      "name": "BAGSMART Puffy Tote Bag",
-      "pct": 31,
-      "rating": 4.7,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/61t4jBybtfL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3L6XCLG?tag=zoepicks00-20",
-      "now": "20.68",
-      "was": "29.99",
-      "reviews": 8128,
-      "tier": "budget"
-     },
-     {
       "asin": "B006HFJA12",
       "name": "SWISSGEAR 1900 ScanSmart Laptop Backpack",
       "pct": 40,
@@ -3884,21 +2079,7 @@
       "t": 1796021194,
       "img": "https://m.media-amazon.com/images/I/716WdTwO7fL.jpg",
       "link": "https://www.amazon.com/dp/B006HFJA12?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0GRBC8NK8",
-      "name": "Acer Chromebook Spin 314 CP314-2HN-30V1 Convertible Laptop",
-      "pct": 32,
-      "rating": 4.4,
-      "t": 1796074643,
-      "img": "https://m.media-amazon.com/images/I/71CbuisWxWL.jpg",
-      "link": "https://www.amazon.com/dp/B0GRBC8NK8?tag=zoepicks00-20",
-      "now": "339.99",
-      "was": "499.99",
-      "reviews": 28,
-      "tier": "premium"
+      "reviews": 0
      }
     ]
    },
@@ -3914,199 +2095,49 @@
     "label": "Fitness Trackers",
     "items": [
      {
-      "asin": "B0HK3VSDJB",
-      "name": "Smart Watch for Men Women",
-      "pct": 77,
+      "asin": "B0HPP45LQQ",
+      "name": "Fitness Tracker, Smart Watches",
+      "pct": 62,
       "rating": 4.8,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/619uPy-vo4L.jpg",
-      "link": "https://www.amazon.com/dp/B0HK3VSDJB?tag=zoepicks00-20",
-      "now": "15.99",
-      "was": "69.99",
-      "reviews": 42,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HQ35L2DB",
-      "name": "Smart Watch for Women Men",
-      "pct": 77,
-      "rating": 4.7,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/71PVwGTVgeL.jpg",
-      "link": "https://www.amazon.com/dp/B0HQ35L2DB?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "129.99",
-      "reviews": 317,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HNSSHCV9",
-      "name": "Smart Watch for Women",
-      "pct": 84,
-      "rating": 4.6,
-      "t": 1796009641,
-      "img": "https://m.media-amazon.com/images/I/81rXUR4zK9L.jpg",
-      "link": "https://www.amazon.com/dp/B0HNSSHCV9?tag=zoepicks00-20",
-      "now": "36.99",
-      "was": "229.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 38,
+      "t": 1796019616,
+      "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
+      "link": "https://www.amazon.com/dp/B0HPP45LQQ?tag=zoepicks00-20",
+      "reviews": 0,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "smartwatch",
-    "label": "Smartwatch",
-    "items": [
-     {
-      "asin": "B0HMCY8SLW",
-      "name": "Smart Watch for Men Women",
-      "pct": 80,
-      "rating": 4.9,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/710zHcB3AyL.jpg",
-      "link": "https://www.amazon.com/dp/B0HMCY8SLW?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "149.95",
-      "reviews": 75,
-      "tier": "budget"
      },
      {
-      "asin": "B0HNZYN23V",
-      "name": "Smart Watch for Men GPS",
-      "pct": 76,
-      "rating": 4.8,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/71dQYj+SboL.jpg",
-      "link": "https://www.amazon.com/dp/B0HNZYN23V?tag=zoepicks00-20",
-      "now": "32.99",
-      "was": "139.99",
-      "reviews": 43,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HBX562Z1",
-      "name": "LIGE Military Smart Watch",
-      "pct": 57,
-      "rating": 4.3,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/81mMG97zkcL.jpg",
-      "link": "https://www.amazon.com/dp/B0HBX562Z1?tag=zoepicks00-20",
-      "now": "46.99",
-      "was": "109.99",
-      "reviews": 289,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "smartphones",
-    "label": "Smartphones",
-    "items": [
-     {
-      "asin": "B09VBVG4JX",
-      "name": "Choiknbo Smart Watch",
-      "pct": 20,
-      "rating": 4.1,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/61NFp3Y3C+L.jpg",
-      "link": "https://www.amazon.com/dp/B09VBVG4JX?tag=zoepicks00-20",
-      "now": "16.79",
-      "was": "20.99",
-      "reviews": 4092,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FY6Y9WZT",
-      "name": "PlayStation DualSense™ Wireless Controller",
-      "pct": 28,
-      "rating": 4.7,
-      "t": 1796074235,
-      "img": "https://m.media-amazon.com/images/I/61GNEp3auhL.jpg",
-      "link": "https://www.amazon.com/dp/B0FY6Y9WZT?tag=zoepicks00-20",
-      "now": "54.00",
-      "was": "74.99",
-      "reviews": 52475,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HFYGM4WS",
-      "name": "JrTrack Pro Kids Smart Watch by Cosmo",
-      "pct": 50,
-      "rating": 4.3,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/7174B3E3v1L.jpg",
-      "link": "https://www.amazon.com/dp/B0HFYGM4WS?tag=zoepicks00-20",
-      "now": "89.99",
-      "was": "179.99",
-      "reviews": 43,
-      "tier": "premium"
+      "asin": "B09N8VTCSY",
+      "name": "Fitness Tracker Watch",
+      "pct": 27,
+      "rating": 4.0,
+      "t": 1796026309,
+      "img": "https://m.media-amazon.com/images/I/718Od7YGlxL.jpg",
+      "link": "https://www.amazon.com/dp/B09N8VTCSY?tag=zoepicks00-20",
+      "now": "16.14",
+      "was": "21.99",
+      "reviews": 5743
      }
     ]
    },
    {
     "key": "iphones",
     "label": "iPhones",
-    "items": [
-     {
-      "asin": "B09J8SKX9G",
-      "name": "GRV Smart Watch for Men Women",
-      "pct": 29,
-      "rating": 4.0,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/61uC5wH8-QL.jpg",
-      "link": "https://www.amazon.com/dp/B09J8SKX9G?tag=zoepicks00-20",
-      "now": "24.22",
-      "was": "33.99",
-      "reviews": 14553,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0D7PVLVSB",
-      "name": "Smart Watch for Women Android & iPhone",
-      "pct": 29,
-      "rating": 4.2,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/717BsgsyWDL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7PVLVSB?tag=zoepicks00-20",
-      "now": "42.70",
-      "was": "59.98",
-      "reviews": 9629,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HFLTDRTH",
-      "name": "Smart Watches for Men/Women",
-      "pct": 44,
-      "rating": 4.3,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/7161ynqWCiL.jpg",
-      "link": "https://www.amazon.com/dp/B0HFLTDRTH?tag=zoepicks00-20",
-      "now": "45.01",
-      "was": "79.98",
-      "reviews": 1237,
-      "tier": "premium"
-     }
-    ]
+    "items": []
+   },
+   {
+    "key": "smartphones",
+    "label": "Smartphones",
+    "items": []
+   },
+   {
+    "key": "smartwatch",
+    "label": "Smartwatch",
+    "items": []
    },
    {
     "key": "smartwatches",
     "label": "Smartwatches",
-    "items": [
-     {
-      "asin": "B0HG1CHYT5",
-      "name": "4G Kids Smart Watch",
-      "pct": 29,
-      "rating": 4.2,
-      "t": 1796074720,
-      "img": "https://m.media-amazon.com/images/I/71WOf++yc3L.jpg",
-      "link": "https://www.amazon.com/dp/B0HG1CHYT5?tag=zoepicks00-20",
-      "now": "56.98",
-      "was": "79.99",
-      "reviews": 1413
-     }
-    ]
+    "items": []
    }
   ],
   "monitors": [
@@ -4128,6 +2159,19 @@
       "tier": "budget"
      },
      {
+      "asin": "B0D2JM3NQG",
+      "name": "Sceptre Curved 27-inch Prime Gaming Monitor 1500R 100Hz…",
+      "pct": 32,
+      "rating": 4.6,
+      "t": 1795982993,
+      "img": "https://m.media-amazon.com/images/I/71vuq27GlGL.jpg",
+      "link": "https://www.amazon.com/dp/B0D2JM3NQG?tag=zoepicks00-20",
+      "now": "84.97",
+      "was": "124.97",
+      "reviews": 957,
+      "tier": "mid"
+     },
+     {
       "asin": "B0FF7L83XD",
       "name": "New! Sceptre Curved 27-inch Gaming Monitor 1500R 100Hz HDMI…",
       "pct": 43,
@@ -4136,72 +2180,7 @@
       "img": "https://m.media-amazon.com/images/I/71Uv43gpCYL.jpg",
       "link": "https://www.amazon.com/dp/B0FF7L83XD?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0GDSC8K2H",
-      "name": "Samsung 27\" Odyssey OLED G6",
-      "pct": 37,
-      "rating": 4.7,
-      "t": 1795978073,
-      "img": "https://m.media-amazon.com/images/I/81reQfGuQjL.jpg",
-      "link": "https://www.amazon.com/dp/B0GDSC8K2H?tag=zoepicks00-20",
-      "now": "375.23",
-      "was": "599.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 497,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "4k-monitors",
-    "label": "4K Monitors",
-    "items": [
-     {
-      "asin": "B0CDQM55C9",
-      "name": "Samsung 57\" Odyssey Neo G9",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1795978073,
-      "img": "https://m.media-amazon.com/images/I/71uFd8TSejL.jpg",
-      "link": "https://www.amazon.com/dp/B0CDQM55C9?tag=zoepicks00-20",
-      "now": "1,349.99",
-      "was": "2,099.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 577
-     },
-     {
-      "asin": "B0H85TLJML",
-      "name": "Samsung 32\" ViewFinity S7",
-      "pct": 31,
-      "rating": 4.4,
-      "t": 1795978073,
-      "img": "https://m.media-amazon.com/images/I/71pdw79S1XL.jpg",
-      "link": "https://www.amazon.com/dp/B0H85TLJML?tag=zoepicks00-20",
-      "now": "199.99",
-      "was": "289.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 159
-     }
-    ]
-   },
-   {
-    "key": "oled-monitors",
-    "label": "OLED Monitors",
-    "items": [
-     {
-      "asin": "B0FNQDNGXY",
-      "name": "Samsung 27” Odyssey OLED G5",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1795978073,
-      "img": "https://m.media-amazon.com/images/I/818+AiwCClL.jpg",
-      "link": "https://www.amazon.com/dp/B0FNQDNGXY?tag=zoepicks00-20",
-      "now": "319.99",
-      "was": "499.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 539
      }
     ]
    },
@@ -4218,19 +2197,7 @@
       "img": "https://m.media-amazon.com/images/I/71LHitAMRPL.jpg",
       "link": "https://www.amazon.com/dp/B0D7Q7R4PP?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0874M3KW4",
-      "name": "Anker Laptop Docking Station Dual Monitor",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796074643,
-      "img": "https://m.media-amazon.com/images/I/71S-NPBF-qL.jpg",
-      "link": "https://www.amazon.com/dp/B0874M3KW4?tag=zoepicks00-20",
-      "now": "37.98",
-      "was": "53.99",
-      "reviews": 35369
+      "tier": "premium"
      }
     ]
    },
@@ -4258,8 +2225,18 @@
     "items": []
    },
    {
+    "key": "4k-monitors",
+    "label": "4K Monitors",
+    "items": []
+   },
+   {
     "key": "monitors-mac",
     "label": "Monitors Mac",
+    "items": []
+   },
+   {
+    "key": "oled-monitors",
+    "label": "OLED Monitors",
     "items": []
    },
    {
@@ -4309,8 +2286,7 @@
       "t": 1796021321,
       "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
       "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      }
     ]
    },
@@ -4326,58 +2302,7 @@
       "t": 1796021322,
       "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
       "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "budget"
-     }
-    ]
-   },
-   {
-    "key": "luggage-sets",
-    "label": "Luggage Sets",
-    "items": [
-     {
-      "asin": "B0D3LDFKRP",
-      "name": "Cosbarn Luggage Sets",
-      "pct": 39,
-      "rating": 4.5,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/71-Iivq-NoL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3LDFKRP?tag=zoepicks00-20",
-      "now": "104.49",
-      "was": "169.99",
-      "reviews": 2061,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DWWSBR26",
-      "name": "LIGHT FLIGHT Luggage Sets 3 Pcs Suitcase",
-      "pct": 25,
-      "rating": 4.3,
-      "t": 1796073915,
-      "img": "https://m.media-amazon.com/images/I/71HywLfRlWL.jpg",
-      "link": "https://www.amazon.com/dp/B0DWWSBR26?tag=zoepicks00-20",
-      "now": "104.48",
-      "was": "139.99",
-      "reviews": 1232
-     }
-    ]
-   },
-   {
-    "key": "imac",
-    "label": "Imac",
-    "items": [
-     {
-      "asin": "B0BL2DKRC6",
-      "name": "GEWOKLIY 7-in-1 USB C Hub",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796073594,
-      "img": "https://m.media-amazon.com/images/I/61jeG0BI3mL.jpg",
-      "link": "https://www.amazon.com/dp/B0BL2DKRC6?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "29.99",
-      "reviews": 210,
-      "tier": "budget"
+      "reviews": 0
      }
     ]
    },
@@ -4427,6 +2352,11 @@
     "items": []
    },
    {
+    "key": "luggage-sets",
+    "label": "Luggage Sets",
+    "items": []
+   },
+   {
     "key": "micellar-water",
     "label": "Micellar Water",
     "items": []
@@ -4439,6 +2369,11 @@
    {
     "key": "washing-machine",
     "label": "Washing Machine",
+    "items": []
+   },
+   {
+    "key": "imac",
+    "label": "Imac",
     "items": []
    }
   ],
@@ -4461,67 +2396,9 @@
     ]
    },
    {
-    "key": "dog-food",
-    "label": "Dog Food",
-    "items": [
-     {
-      "asin": "B0CWJ67C4F",
-      "name": "A Strong Heart Chicken & Beef Dog Food Variety Pack",
-      "pct": 41,
-      "rating": 4.3,
-      "t": 1796038253,
-      "img": "https://m.media-amazon.com/images/I/71y51tTNtDL.jpg",
-      "link": "https://www.amazon.com/dp/B0CWJ67C4F?tag=zoepicks00-20",
-      "now": "12.40",
-      "was": "20.99",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B071J1BFTX",
-      "name": "Cesar Classic Loaf in Sauce Wet Dog Food",
-      "pct": 33,
-      "rating": 4.7,
-      "t": 1796003588,
-      "img": "https://m.media-amazon.com/images/I/815umyp16mL.jpg",
-      "link": "https://www.amazon.com/dp/B071J1BFTX?tag=zoepicks00-20",
-      "now": "26.95",
-      "was": "39.97",
-      "deal": "Cyber Monday Deal",
-      "reviews": 5378,
-      "tier": "mid"
-     },
-     {
-      "asin": "B072J7R8R1",
-      "name": "Cesar Wet Dog Food",
-      "pct": 33,
-      "rating": 4.7,
-      "t": 1796019070,
-      "img": "https://m.media-amazon.com/images/I/81Kj6NZ9sfL.jpg",
-      "link": "https://www.amazon.com/dp/B072J7R8R1?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "cat-litter",
     "label": "Cat Litter",
     "items": [
-     {
-      "asin": "B07ZK3V87N",
-      "name": "Fresh Step Advanced Simply Unscented Multi Cat Clumping Cat…",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796003588,
-      "img": "https://m.media-amazon.com/images/I/81OP4aIKZqL.jpg",
-      "link": "https://www.amazon.com/dp/B07ZK3V87N?tag=zoepicks00-20",
-      "now": "10.49",
-      "was": "14.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 20551,
-      "tier": "budget"
-     },
      {
       "asin": "B07GYZPM94",
       "name": "GORILLA GRIP Cat Litter Mat",
@@ -4531,20 +2408,7 @@
       "img": "https://m.media-amazon.com/images/I/81peja4FzvL.jpg",
       "link": "https://www.amazon.com/dp/B07GYZPM94?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07J393YLG",
-      "name": "Purina Tidy Cats Lightweight Clumping Multi-Cat Litter",
-      "pct": 34,
-      "rating": 4.6,
-      "t": 1796003588,
-      "img": "https://m.media-amazon.com/images/I/71X9r9V+X9L.jpg",
-      "link": "https://www.amazon.com/dp/B07J393YLG?tag=zoepicks00-20",
-      "now": "17.93",
-      "was": "26.98",
-      "reviews": 7870,
-      "tier": "premium"
+      "tier": "budget"
      }
     ]
    },
@@ -4562,6 +2426,22 @@
       "link": "https://www.amazon.com/dp/B07NSB92RY?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "dog-food",
+    "label": "Dog Food",
+    "items": [
+     {
+      "asin": "B072J7R8R1",
+      "name": "Cesar Wet Dog Food",
+      "pct": 33,
+      "rating": 4.7,
+      "t": 1796019070,
+      "img": "https://m.media-amazon.com/images/I/81Kj6NZ9sfL.jpg",
+      "link": "https://www.amazon.com/dp/B072J7R8R1?tag=zoepicks00-20",
+      "reviews": 0
      }
     ]
    },
@@ -4606,34 +2486,6 @@
       "link": "https://www.amazon.com/dp/B0HMFLDWTT?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0B1N7LJD3",
-      "name": "Blink Outdoor 4 – Wireless smart security camera",
-      "pct": 66,
-      "rating": 4.2,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/41HqQuiOi2L.jpg",
-      "link": "https://www.amazon.com/dp/B0B1N7LJD3?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "69.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 38432,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DV4VQL6Y",
-      "name": "Blink Outdoor 4 XR",
-      "pct": 65,
-      "rating": 4.0,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/41LhThVWkBL.jpg",
-      "link": "https://www.amazon.com/dp/B0DV4VQL6Y?tag=zoepicks00-20",
-      "now": "104.99",
-      "was": "299.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 6242,
-      "tier": "premium"
      }
     ]
    },
@@ -4641,19 +2493,6 @@
     "key": "projectors",
     "label": "Projectors",
     "items": [
-     {
-      "asin": "B0H93MFZ34",
-      "name": "Philoent Mini Projector",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/81UtHNvB1gL.jpg",
-      "link": "https://www.amazon.com/dp/B0H93MFZ34?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "109.99",
-      "reviews": 8173,
-      "tier": "budget"
-     },
      {
       "asin": "B0HF3SZPSF",
       "name": "Wielio 1080P Smart Projector",
@@ -4663,40 +2502,7 @@
       "img": "https://m.media-amazon.com/images/I/71roJWFRPjL.jpg",
       "link": "https://www.amazon.com/dp/B0HF3SZPSF?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HJ4LMFQM",
-      "name": "VISSPL 6000 Daylight Bright Smart 4K Projector",
-      "pct": 50,
-      "rating": 5.0,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/71GrmwchmQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJ4LMFQM?tag=zoepicks00-20",
-      "now": "219.99",
-      "was": "439.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 81,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "video-doorbells",
-    "label": "Video Doorbells",
-    "items": [
-     {
-      "asin": "B0G62LKVGT",
-      "name": "Blink Wired Doorbell 2K+",
-      "pct": 56,
-      "rating": 4.2,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/51JJTKsf+uL.jpg",
-      "link": "https://www.amazon.com/dp/B0G62LKVGT?tag=zoepicks00-20",
-      "now": "21.99",
-      "was": "49.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 1994
      }
     ]
    },
@@ -4712,92 +2518,8 @@
       "t": 1796019797,
       "img": "https://m.media-amazon.com/images/I/61CI2BW3JLL.jpg",
       "link": "https://www.amazon.com/dp/B089655HQV?tag=zoepicks00-20",
-      "reviews": 0
-     }
-    ]
-   },
-   {
-    "key": "smart-displays",
-    "label": "Smart Displays",
-    "items": [
-     {
-      "asin": "B09B2SBHQK",
-      "name": "Amazon Echo Show 5",
-      "pct": 45,
-      "rating": 4.2,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/61gwIm-iSnL.jpg",
-      "link": "https://www.amazon.com/dp/B09B2SBHQK?tag=zoepicks00-20",
-      "now": "54.99",
-      "was": "99.99",
-      "reviews": 74569
-     }
-    ]
-   },
-   {
-    "key": "soundbars",
-    "label": "Soundbars",
-    "items": [
-     {
-      "asin": "B0CXZTT4MT",
-      "name": "Amazon Fire TV Soundbar Plus",
-      "pct": 44,
-      "rating": 4.3,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/71PmvIthA6L.jpg",
-      "link": "https://www.amazon.com/dp/B0CXZTT4MT?tag=zoepicks00-20",
-      "now": "139.99",
-      "was": "249.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 2228,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GWKCF7YT",
-      "name": "LG S6FTR 5.1 ch. Home Theater Soundbar",
-      "pct": 38,
-      "rating": 4.0,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/611mnS6-qeL.jpg",
-      "link": "https://www.amazon.com/dp/B0GWKCF7YT?tag=zoepicks00-20",
-      "now": "249.99",
-      "was": "399.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 23,
+      "reviews": 0,
       "tier": "mid"
-     },
-     {
-      "asin": "B0FP5G4CYG",
-      "name": "ULTIMEA Skywave X50 5.1.4ch Wireless Surround Sound System",
-      "pct": 33,
-      "rating": 4.6,
-      "t": 1796004049,
-      "img": "https://m.media-amazon.com/images/I/61fPGvOOl1L.jpg",
-      "link": "https://www.amazon.com/dp/B0FP5G4CYG?tag=zoepicks00-20",
-      "now": "399.00",
-      "was": "599.00",
-      "deal": "Cyber Monday Deal",
-      "reviews": 319,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "smart-thermostats",
-    "label": "Smart Thermostats",
-    "items": [
-     {
-      "asin": "B08J4C8871",
-      "name": "Amazon Smart Thermostat",
-      "pct": 29,
-      "rating": 4.0,
-      "t": 1796003662,
-      "img": "https://m.media-amazon.com/images/I/41Cyh8v+OjL.jpg",
-      "link": "https://www.amazon.com/dp/B08J4C8871?tag=zoepicks00-20",
-      "now": "56.99",
-      "was": "79.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 25729
      }
     ]
    },
@@ -4807,55 +2529,32 @@
     "items": []
    },
    {
+    "key": "smart-displays",
+    "label": "Smart Displays",
+    "items": []
+   },
+   {
+    "key": "smart-thermostats",
+    "label": "Smart Thermostats",
+    "items": []
+   },
+   {
     "key": "streaming-devices",
     "label": "Streaming Devices",
+    "items": []
+   },
+   {
+    "key": "video-doorbells",
+    "label": "Video Doorbells",
+    "items": []
+   },
+   {
+    "key": "soundbars",
+    "label": "Soundbars",
     "items": []
    }
   ],
   "tools_auto": [
-   {
-    "key": "dash-cams",
-    "label": "Dash Cams",
-    "items": [
-     {
-      "asin": "B0HN8MVP5T",
-      "name": "XYGCACO 4 Channel 360° Dash Cam Front and Rear",
-      "pct": 70,
-      "rating": 4.4,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/81at+0N7aQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HN8MVP5T?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "233.99",
-      "reviews": 25,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0H3PD5W3B",
-      "name": "JOCRELA 4K+4K Dash Cam Front and Rear",
-      "pct": 47,
-      "rating": 4.4,
-      "t": 1796020223,
-      "img": "https://m.media-amazon.com/images/I/71VW6Hc4KLL.jpg",
-      "link": "https://www.amazon.com/dp/B0H3PD5W3B?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0D6J5B98H",
-      "name": "ROVE R2 DUAL Dash Cam Front and Rear",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/81wobhGYP5L.jpg",
-      "link": "https://www.amazon.com/dp/B0D6J5B98H?tag=zoepicks00-20",
-      "now": "139.99",
-      "was": "199.99",
-      "reviews": 15314,
-      "tier": "premium"
-     }
-    ]
-   },
    {
     "key": "cordless-drills",
     "label": "Cordless Drills",
@@ -4869,7 +2568,7 @@
       "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
       "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
+      "tier": "mid"
      },
      {
       "asin": "B0F917RFMN",
@@ -4880,6 +2579,23 @@
       "img": "https://m.media-amazon.com/images/I/81w8WxnLSSL.jpg",
       "link": "https://www.amazon.com/dp/B0F917RFMN?tag=zoepicks00-20",
       "reviews": 0
+     }
+    ]
+   },
+   {
+    "key": "dash-cams",
+    "label": "Dash Cams",
+    "items": [
+     {
+      "asin": "B0H3PD5W3B",
+      "name": "JOCRELA 4K+4K Dash Cam Front and Rear",
+      "pct": 47,
+      "rating": 4.4,
+      "t": 1796020223,
+      "img": "https://m.media-amazon.com/images/I/71VW6Hc4KLL.jpg",
+      "link": "https://www.amazon.com/dp/B0H3PD5W3B?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "premium"
      }
     ]
    },
@@ -4897,88 +2613,17 @@
       "link": "https://www.amazon.com/dp/B07VMM69N9?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0FRRQGFKR",
-      "name": "ETENWOLF S1 Tire Inflator Portable Air Compressor",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/718IPH0Vi0L.jpg",
-      "link": "https://www.amazon.com/dp/B0FRRQGFKR?tag=zoepicks00-20",
-      "now": "36.09",
-      "was": "59.99",
-      "reviews": 621,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DSZSZC76",
-      "name": "Fanttik X9 APEX Portable Air Compressor",
-      "pct": 37,
-      "rating": 4.6,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/61epw1NGeLL.jpg",
-      "link": "https://www.amazon.com/dp/B0DSZSZC76?tag=zoepicks00-20",
-      "now": "56.84",
-      "was": "89.99",
-      "reviews": 660,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "car-vacuums",
-    "label": "Car Vacuums",
-    "items": [
-     {
-      "asin": "B006LXOJC0",
-      "name": "BLACK+DECKER dustbuster AdvancedClean Handheld Vacuum…",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/611QYSatPfL.jpg",
-      "link": "https://www.amazon.com/dp/B006LXOJC0?tag=zoepicks00-20",
-      "now": "41.99",
-      "was": "59.99",
-      "reviews": 112365,
-      "tier": "mid"
-     },
-     {
-      "asin": "B083JBZXYS",
-      "name": "Eureka Vacuum Cleaners",
-      "pct": 29,
-      "rating": 4.3,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/61KX1Gfru8L.jpg",
-      "link": "https://www.amazon.com/dp/B083JBZXYS?tag=zoepicks00-20",
-      "now": "49.87",
-      "was": "69.99",
-      "reviews": 30211,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "obd2-scanners",
-    "label": "Obd2 Scanners",
-    "items": [
-     {
-      "asin": "B0GL9RL3XS",
-      "name": "BlueDriver OBD2 Scanner Bluetooth",
-      "pct": 28,
-      "rating": 4.5,
-      "t": 1796073292,
-      "img": "https://m.media-amazon.com/images/I/81MtYALMWyL.jpg",
-      "link": "https://www.amazon.com/dp/B0GL9RL3XS?tag=zoepicks00-20",
-      "now": "67.99",
-      "was": "94.95",
-      "reviews": 63460
      }
     ]
    },
    {
     "key": "steering-wheel-cover",
     "label": "Steering Wheel Cover",
+    "items": []
+   },
+   {
+    "key": "car-vacuums",
+    "label": "Car Vacuums",
     "items": []
    },
    {
@@ -4992,6 +2637,11 @@
     "items": []
    },
    {
+    "key": "obd2-scanners",
+    "label": "Obd2 Scanners",
+    "items": []
+   },
+   {
     "key": "pressure-washers",
     "label": "Pressure Washers",
     "items": []
@@ -5002,20 +2652,6 @@
     "key": "baby-monitors",
     "label": "Baby Monitors",
     "items": [
-     {
-      "asin": "B0866S3D82",
-      "name": "Tapo 1080P Indoor Security Camera",
-      "pct": 32,
-      "rating": 4.4,
-      "t": 1796073453,
-      "img": "https://m.media-amazon.com/images/I/719LWqwDgVL.jpg",
-      "link": "https://www.amazon.com/dp/B0866S3D82?tag=zoepicks00-20",
-      "now": "16.99",
-      "was": "24.99",
-      "deal": "Cyber Monday Deal",
-      "reviews": 29642,
-      "tier": "budget"
-     },
      {
       "asin": "B0CYCDTZ6G",
       "name": "HelloBaby 6'' No WiFi Video Baby Monitor",
@@ -5052,39 +2688,8 @@
       "t": 1796021375,
       "img": "https://m.media-amazon.com/images/I/81viV8Uy22L.jpg",
       "link": "https://www.amazon.com/dp/B0GZ2MFZNH?tag=zoepicks00-20",
-      "reviews": 0
-     }
-    ]
-   },
-   {
-    "key": "kids-tablets",
-    "label": "Kids Tablets",
-    "items": [
-     {
-      "asin": "B0H6M46TLF",
-      "name": "Loowoko LED Drawing Board",
-      "pct": 44,
-      "rating": 4.6,
-      "t": 1796074317,
-      "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-      "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "35.99",
-      "reviews": 1321,
+      "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0F5FH77TT",
-      "name": "Amazon Kids Tablet 11",
-      "pct": 39,
-      "rating": 3.6,
-      "t": 1796073823,
-      "img": "https://m.media-amazon.com/images/I/61ptSfUZ2TL.jpg",
-      "link": "https://www.amazon.com/dp/B0F5FH77TT?tag=zoepicks00-20",
-      "now": "199.99",
-      "was": "329.99",
-      "reviews": 89,
-      "tier": "premium"
      }
     ]
    },
@@ -5100,8 +2705,7 @@
       "t": 1796021376,
       "img": "https://m.media-amazon.com/images/I/91xWKByofSL.jpg",
       "link": "https://www.amazon.com/dp/B0CQL1J2T7?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
+      "reviews": 0
      }
     ]
    },
@@ -5133,6 +2737,11 @@
    {
     "key": "beanie-baby",
     "label": "Beanie Baby",
+    "items": []
+   },
+   {
+    "key": "kids-tablets",
+    "label": "Kids Tablets",
     "items": []
    },
    {
