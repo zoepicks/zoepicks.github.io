@@ -2,7 +2,7 @@
  "slug": "best-tablets-2026",
  "title": "Top Tablets Worth Buying This Holiday Season (2026)",
  "category": "electronics",
- "date": "Nov 2, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The iPad and Samsung Galaxy Tab lines lead the tablet picks from the main review sites this year.",
  "method": "Picks come from Tom's Guide (via AOL), TechRadar, Tech Advisor and Consumer Reports' tablet testing. Only models covered by at least two of these sources are listed.",
  "assumptions": "We show no prices because tablet prices change often. Check the current price and storage size before you buy.",
@@ -512,6 +512,76 @@
    "amazon_rating": "4.4",
    "amazon_reviews": 557,
    "amazon_rating_asof": "Nov 27, 2026"
+  },
+  {
+   "name": "TCL Nxtpaper 11 Plus",
+   "short": "TCL Nxtpaper 11+",
+   "badge": "Best Overall",
+   "why": [
+    "The tablet uses a matte, anti‑glare display with three modes (regular, color paper, ink paper) that tones down overstimulation for reading. It ships with a stylus and a protective stand case.",
+    "PCMag notes the battery life is subpar, performance is sluggish, and the selfie camera is poor, while the stand case feels flimsy."
+   ],
+   "desc": "An Android tablet with an 11‑inch matte anti‑glare screen, three display modes, bundled stylus, protective case and built‑in FM radio app. It lacks strong battery endurance and has a weak selfie camera.",
+   "benefit": "Picture a commuter reading PDFs on a sunny train. The matte screen cuts reflections, and the included stylus lets you annotate on the go. It outperforms the other picks with a dedicated e‑ink‑like mode and bundled accessories, the only one that includes a stylus out of the guide. The catch: its battery drains quickly and the selfie camera is low quality.",
+   "specs": [
+    "11‑inch matte anti‑glare display",
+    "Three screen modes: regular, color paper, ink paper",
+    "Bundled stylus and protective stand case",
+    "Built‑in FM radio app",
+    "$369.99 price"
+   ],
+   "pros": [
+    "Matte display reduces glare",
+    "Stylus included",
+    "Three reading modes"
+   ],
+   "cons": [
+    "Subpar battery life",
+    "Sluggish performance",
+    "Poor selfie camera",
+    "Flimsy stand case"
+   ],
+   "best_for": "Outdoor readers and sketchers",
+   "skip_if": "You need long battery life or high‑quality camera",
+   "price": "$369.99 at TCL Store",
+   "link": "https://www.amazon.com/s?k=TCL+Nxtpaper+11+Plus&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "matte-display"
+   ]
+  },
+  {
+   "name": "Amazon Alexa Tablet 12 Pro",
+   "short": "Alexa Tablet 12 Pro",
+   "badge": "Best Android",
+   "why": [
+    "The Alexa Tablet 12 Pro offers a full Android experience with access to Google Play, unlike Amazon’s Fire line.",
+    "The Verge notes it comes with 8 GB or 12 GB of RAM, positioning it as a higher‑performance option."
+   ],
+   "desc": "A 12‑inch tablet running full Android, priced at $499, with 8 GB or 12 GB RAM and access to the Google Play Store. It is marketed as a premium alternative to cheaper Fire tablets.",
+   "benefit": "Picture a family using the tablet for both entertainment and school apps. Full Android access lets them install any app, and the higher RAM keeps multitasking smooth. It beats the other picks in raw performance and app ecosystem, being the only one with unrestricted Google Play. The catch: it is pricier than the other matte tablets.",
+   "specs": [
+    "12‑inch display",
+    "$499 price",
+    "8 GB or 12 GB RAM",
+    "Full Android with Google Play"
+   ],
+   "pros": [
+    "Full Android OS",
+    "Access to Google Play",
+    "Higher RAM options"
+   ],
+   "cons": [
+    "Higher price point"
+   ],
+   "best_for": "Users who need a full Android tablet for apps and multitasking",
+   "skip_if": "You are looking for the cheapest matte tablet",
+   "price": "$499 at Amazon",
+   "link": "https://www.amazon.com/s?k=Amazon+Alexa+Tablet+12+Pro&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "matte-display"
+   ]
   }
  ],
  "tabs": [
@@ -526,6 +596,10 @@
   {
    "key": "e-reader",
    "label": "E Reader"
+  },
+  {
+   "key": "matte-display",
+   "label": "Matte Display"
   }
  ]
 }

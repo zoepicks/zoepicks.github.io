@@ -5,7 +5,7 @@
  "summary": "5 tested laptops you can find for under $1,000: a Mac, a Windows all-rounder, a gaming laptop, a Chromebook and a cheap Copilot+ PC.",
  "method": "Picks come from PCWorld's hands-on laptop testing (updated Oct 2026), plus the Lenovo IdeaPad Slim 3x from the 2026 reviews we summarize in our Black Friday guide. Specs and battery figures are for the configuration PCWorld tested; Amazon listings can differ, so check the exact configuration before buying. We don't show prices because they change daily, and some of these only dip under $1,000 at certain stores or during sales.",
  "assumptions": "\"under $1,000\" is based on the lowest prices reported in Oct 2026; list prices and some retailers (including Amazon at times) can be higher.",
- "date": "Oct 21, 2026",
+ "date": "Dec 1, 2026",
  "products": [
   {
    "name": "Apple MacBook Neo",
@@ -539,6 +539,139 @@
    "amazon_rating": "4.7",
    "amazon_reviews": 1445,
    "amazon_rating_asof": "Nov 30, 2026"
+  },
+  {
+   "name": "Apple MacBook Pro 16‑inch (M1 Pro, 2021)",
+   "short": "MacBook Pro 16‑inch M1 Pro",
+   "badge": "Best Overall",
+   "why": [
+    "Notebookcheck reviewed the base 16‑inch model with M1 Pro, 16 GB RAM and 1 TB SSD and highlighted its flawless aluminum chassis and high‑quality display.",
+    "Rtings notes the 16‑inch’s larger chassis gives better speakers, a bigger touchpad and more effective cooling, resulting in stronger sustained performance."
+   ],
+   "desc": "A 16.2\" Liquid Retina XDR laptop with a Mini‑LED panel, 3456×2234 resolution and 1 600 nits peak brightness. It runs the M1 Pro SoC (10‑core CPU, 16‑core GPU), 16 GB RAM and a 1 TB SSD. The chassis is bulkier than older models and weighs about 4.7 lb.",
+   "benefit": "Picture a video editor editing 4K footage on a coffee‑shop table. The large screen lets them see more timeline detail, and the advanced cooling keeps the CPU fast during long renders. It beats the 14‑inch model with the only 16‑inch display and the best speaker system in this guide. The catch: its bulk makes it harder to carry around.",
+   "specs": [
+    "16.2\" Liquid Retina XDR display, 3456×2234",
+    "M1 Pro 10‑core CPU, 16‑core GPU",
+    "16 GB RAM",
+    "1 TB SSD",
+    "4.7 lb weight",
+    "0.66\" x 14.01\" x 9.77\" dimensions"
+   ],
+   "pros": [
+    "Largest screen in the lineup",
+    "Best sustained performance",
+    "Excellent speakers",
+    "High‑quality build"
+   ],
+   "cons": [
+    "Heavier and bulkier",
+    "Higher price than 14‑inch model"
+   ],
+   "best_for": "Creative professionals who need screen real‑estate and power",
+   "skip_if": "You prioritize portability above all",
+   "price": "$3,409 (≈2,979 €) at Apple’s online store",
+   "link": "https://www.amazon.com/s?k=Apple+MacBook+Pro+16%E2%80%91inch+%28M1%E2%80%AFPro%2C+2021%29&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "m1-pro"
+   ]
+  },
+  {
+   "name": "Apple MacBook Pro 14‑inch (M1 Pro, 2021)",
+   "short": "MacBook Pro 14‑inch M1 Pro",
+   "badge": "Best Portable",
+   "why": [
+    "Rtings compares the 14‑inch to the 16‑inch, noting the smaller chassis is easier to carry while still offering the M1 Pro performance.",
+    "TopTenReviews calls the 14‑inch a “compromise‑free mobile workstation” with the same redesign and port setup as the 16‑inch."
+   ],
+   "benefit": "Picture a freelance designer working from a co‑working space, needing a laptop that fits in a small bag yet can run Photoshop and render 3D previews. The 14‑inch gives most of the power of the 16‑inch in a lighter package, making it the most portable high‑performance Mac here. The catch: its screen is smaller, so multitasking space is reduced.",
+   "specs": [
+    "14.2\" Liquid Retina XDR display",
+    "M1 Pro 10‑core CPU, 16‑core GPU",
+    "16 GB RAM",
+    "Configurable SSD",
+    "Lighter than 16‑inch model"
+   ],
+   "pros": [
+    "More portable than 16‑inch",
+    "Same high‑end performance",
+    "Excellent display",
+    "Rich port selection"
+   ],
+   "cons": [
+    "Smaller screen limits multitasking",
+    "Still bulkier than older 13‑inch models"
+   ],
+   "best_for": "Creators who travel frequently but need pro‑level power",
+   "skip_if": "You need the biggest possible screen",
+   "link": "https://www.amazon.com/s?k=Apple+MacBook+Pro+14%E2%80%91inch+%28M1%E2%80%AFPro%2C+2021%29&tag=zoepicks00-20",
+   "tabs": [
+    "m1-pro"
+   ]
+  },
+  {
+   "name": "Apple MacBook Pro 16‑inch (M1 Max, 2021)",
+   "short": "MacBook Pro 16‑inch M1 Max",
+   "badge": "Most Powerful",
+   "why": [
+    "Rtings lists a 16‑inch configuration with M1 Max (10‑core CPU, 32‑core GPU, 32 GB RAM, 1 TB SSD) as the top‑end variant.",
+    "The larger chassis allows the extra GPU cores and memory without thermal throttling."
+   ],
+   "desc": "A 16.2\" Liquid Retina XDR laptop equipped with the M1 Max chip (10‑core CPU, 32‑core GPU), up to 32 GB RAM and a 1 TB SSD. It shares the same chassis as the M1 Pro 16‑inch but adds more graphics power.",
+   "benefit": "Picture a VFX artist rendering complex scenes on location. The M1 Max’s 32 GPU cores cut render times compared to the standard M1 Pro, and the extra RAM handles larger projects. It wins over the regular 16‑inch M1 Pro in raw graphics performance, the only model here with a 32‑core GPU. The catch: it costs more and the extra power may be unnecessary for most users.",
+   "specs": [
+    "M1 Max 10‑core CPU, 32‑core GPU",
+    "32 GB RAM",
+    "1 TB SSD",
+    "16.2\" Liquid Retina XDR display"
+   ],
+   "pros": [
+    "Highest GPU performance",
+    "More RAM for demanding apps",
+    "Same premium build"
+   ],
+   "cons": [
+    "Higher price",
+    "Potentially overkill for typical workloads"
+   ],
+   "best_for": "Professional VFX and 3D artists needing maximum GPU power",
+   "skip_if": "Your tasks don’t require extreme graphics performance",
+   "link": "https://www.amazon.com/s?k=Apple+MacBook+Pro+16%E2%80%91inch+%28M1%E2%80%AFMax%2C+2021%29&tag=zoepicks00-20",
+   "tabs": [
+    "m1-pro"
+   ]
+  },
+  {
+   "name": "Apple MacBook Pro 14‑inch (M1 Pro, lower‑spec, 2021)",
+   "short": "MacBook Pro 14‑inch M1 Pro (8‑CPU/14‑GPU)",
+   "badge": "Budget Pro",
+   "why": [
+    "Rtings notes the 14‑inch offers a lower‑end M1 Pro option with 8‑core CPU and 14‑core GPU not available on the 16‑inch.",
+    "This configuration provides a cheaper entry point while keeping the new design and display."
+   ],
+   "benefit": "Picture a student majoring in graphic design who needs a capable machine without breaking the budget. The lower‑spec 14‑inch still delivers the new design, excellent display and enough performance for most creative apps, and it’s the only model here with the 8‑core/14‑GPU combo. The catch: it has fewer GPU cores and less storage than the higher‑end 14‑inch version.",
+   "specs": [
+    "M1 Pro 8‑core CPU, 14‑core GPU",
+    "16 GB RAM",
+    "512 GB SSD",
+    "14.2\" Liquid Retina XDR display"
+   ],
+   "pros": [
+    "More affordable than other M1 Pro models",
+    "Same premium design",
+    "Good performance for most tasks"
+   ],
+   "cons": [
+    "Lower GPU core count",
+    "Smaller SSD"
+   ],
+   "best_for": "Students or budget‑conscious creators needing pro features",
+   "skip_if": "You need the highest GPU performance or larger storage",
+   "link": "https://www.amazon.com/s?k=Apple+MacBook+Pro+14%E2%80%91inch+%28M1%E2%80%AFPro%2C+lower%E2%80%91spec%2C+2021%29&tag=zoepicks00-20",
+   "tabs": [
+    "m1-pro"
+   ]
   }
  ],
  "tabs": [
@@ -559,6 +692,10 @@
   {
    "key": "used",
    "label": "Used"
+  },
+  {
+   "key": "m1-pro",
+   "label": "M1 Pro"
   }
  ],
  "intro": [

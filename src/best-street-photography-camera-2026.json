@@ -2,7 +2,7 @@
  "slug": "best-street-photography-camera-2026",
  "title": "Best Street Photography Camera (2026)",
  "category": "electronics",
- "date": "Nov 6, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The guide highlights compact and mirrorless cameras that excel in street photography, with the Fujifilm X100VI leading the pack.",
  "method": "Picks were made by cross‑referencing the PCMag, CNET, and RTINGS reviews, selecting models mentioned by more than one source and noting their stated strengths.",
  "assumptions": "Prices are omitted because none of the sources provide them.",
@@ -815,6 +815,105 @@
    "amazon_rating": "4.4",
    "amazon_reviews": 117,
    "amazon_rating_asof": "Nov 27, 2026"
+  },
+  {
+   "name": "Sony a6400",
+   "short": "a6400",
+   "badge": "Best Overall",
+   "why": [
+    "The a6400 delivers a compact build, 24 MP APS‑C sensor, 11 fps continuous drive and a large, sharp EVF. It offers 4K video without a recording limit and a flip‑up selfie screen, though it omits in‑body image stabilization.",
+    "Reviewers note its fast 0.02 s autofocus, Real‑Time Tracking and Eye AF, making it suitable for both stills and video. It earned an Editors’ Choice award from PCMag."
+   ],
+   "desc": "A compact mirrorless camera with a 24 MP APS‑C sensor, 11 fps burst, 4K video, flip‑up LCD and a large EVF. It lacks in‑body image stabilization and an external charger.",
+   "benefit": "Picture a travel photographer snapping cityscapes and street portraits on a weekend trip. The camera’s fast autofocus and weather‑sealed body let them capture sharp images in changing light. It beats the α6600 and α6100 here by offering the best combination of autofocus speed and build quality in this guide. The catch: it does not have in‑body image stabilization.",
+   "specs": [
+    "24 MP APS‑C sensor",
+    "11 fps continuous shooting",
+    "4K video without limit",
+    "Flip‑up selfie LCD",
+    "Large EVF",
+    "No in‑body image stabilization"
+   ],
+   "pros": [
+    "Compact build",
+    "Fast and accurate AF",
+    "Good battery life",
+    "Weather‑sealed body"
+   ],
+   "cons": [
+    "No in‑body stabilization",
+    "Flip‑up screen not ideal for vloggers",
+    "External charger not included"
+   ],
+   "best_for": "Travel and everyday photography",
+   "skip_if": "You need built‑in stabilization for handheld video",
+   "link": "https://www.amazon.com/s?k=Sony+a6400&tag=zoepicks00-20",
+   "tabs": [
+    "sony-a6400"
+   ]
+  },
+  {
+   "name": "Sony α6100",
+   "short": "α6100",
+   "badge": "Best Value",
+   "why": [
+    "The α6100 is the entry‑level APS‑C model, offering the same sensor at a lower price but with fewer build and feature upgrades.",
+    "It lacks the higher‑resolution EVF and weather‑sealing found on the a6400."
+   ],
+   "desc": "A budget APS‑C mirrorless camera with a 24 MP sensor, basic EVF and no weather‑sealing.",
+   "benefit": "Picture a beginner photographer learning composition on a weekend outing. The α6100 provides solid image quality at a lower cost, making it the most affordable option here. It loses to the a6400 in build quality and EVF resolution, but wins on price. The catch: it does not have weather‑sealing or the higher‑resolution EVF of the a6400.",
+   "specs": [
+    "24 MP APS‑C sensor",
+    "Basic EVF",
+    "No weather‑sealing"
+   ],
+   "pros": [
+    "Lower price",
+    "Good image quality",
+    "Lightweight"
+   ],
+   "cons": [
+    "No weather‑sealing",
+    "Lower‑resolution EVF",
+    "Less robust build"
+   ],
+   "best_for": "Entry‑level shooters",
+   "skip_if": "You need weather‑sealing or a high‑resolution viewfinder",
+   "link": "https://www.amazon.com/s?k=Sony+%CE%B16100&tag=zoepicks00-20",
+   "tabs": [
+    "sony-a6400"
+   ]
+  },
+  {
+   "name": "Sony a6300",
+   "short": "a6300",
+   "badge": "Legacy Choice",
+   "why": [
+    "The a6300 is the predecessor to the a6400, sharing the same 24 MP sensor but lacking the newer autofocus enhancements.",
+    "It offers a similar compact design but with older technology."
+   ],
+   "desc": "An earlier APS‑C mirrorless camera with a 24 MP sensor, compact body, and no in‑body stabilization.",
+   "benefit": "Picture a photographer who already owns an a6300 and wants to upgrade without changing lenses. It provides familiar handling but misses the a6400’s faster AF and newer features. It is the only older model listed, making it the fallback if the a6400 is unavailable. The catch: its autofocus is slower than the a6400.",
+   "specs": [
+    "24 MP APS‑C sensor",
+    "Compact body",
+    "No in‑body stabilization"
+   ],
+   "pros": [
+    "Compact size",
+    "Good image quality",
+    "Compatible lenses"
+   ],
+   "cons": [
+    "Older AF system",
+    "No IBIS"
+   ],
+   "best_for": "Existing Sony APS‑C users",
+   "skip_if": "You want the latest AF performance",
+   "link": "https://www.amazon.com/s?k=Sony+a6300&tag=zoepicks00-20",
+   "tabs": [
+    "sony-a6400"
+   ]
   }
  ],
  "verdict": {
@@ -855,6 +954,10 @@
   {
    "key": "large-format",
    "label": "Large Format"
+  },
+  {
+   "key": "sony-a6400",
+   "label": "Sony A6400"
   }
  ]
 }

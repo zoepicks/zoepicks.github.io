@@ -2,7 +2,7 @@
  "slug": "best-laptop-charger-2026",
  "title": "Best Laptop Charger (2026)",
  "category": "accessories",
- "date": "Nov 4, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The top laptop chargers of 2026 combine high wattage, compact GaN design, and multiple ports, with the Anker Nano Pro, Ugreen Nexode 200W, Ugreen Nexode 65W, Satechi 165W, and Anker Nano 45W standing out.",
  "method": "I selected chargers that appear in at least two of the provided sources, prioritizing those highlighted as best or best‑value. The sites used were CNET, Tom’s Guide, and PCMag. Added from Amazon listing details (not from the review sources above): Anker Nano 100W, UGREEN 6-Port Station.",
  "assumptions": "Prices are only included when a source lists them; otherwise the price field is null.",
@@ -395,6 +395,70 @@
    "amazon_rating": "4.2",
    "amazon_reviews": 33,
    "amazon_rating_asof": "Nov 30, 2026"
+  },
+  {
+   "name": "Samsung 45W Fast Charger",
+   "short": "Samsung 45W",
+   "badge": "Most Widely Available",
+   "why": [
+    "Samsung offers a 45W charger that matches the fast‑charging capability of its Galaxy S22 Plus and S22 Ultra phones.",
+    "The charger is sold separately for $50 on Samsung’s site and Amazon."
+   ],
+   "desc": "A 45W USB‑C power adapter sold by Samsung. It is not included with the phones and must be purchased separately.",
+   "benefit": "Picture a Samsung Galaxy S22 Ultra owner who wants the full 45W charge speed advertised by the phone. This charger provides the required power and is easy to find online. It wins on availability and brand matching, unlike the other picks which are third‑party. The catch: it costs $50, making it pricier than some alternatives.",
+   "specs": [
+    "45W output",
+    "USB‑C connector"
+   ],
+   "pros": [
+    "Matches Samsung fast‑charging specs",
+    "Widely stocked",
+    "Reliable brand support"
+   ],
+   "cons": [
+    "Higher price than some competitors",
+    "Must be bought separately"
+   ],
+   "best_for": "Samsung phone owners needing the official 45W adapter",
+   "skip_if": "You prefer a cheaper or multi‑port charger",
+   "price": "$50 at Samsung website",
+   "link": "https://www.amazon.com/s?k=Samsung+45W+Fast+Charger&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "45w-phone"
+   ]
+  },
+  {
+   "name": "Google 45W USB‑C Power Charger",
+   "short": "Google 45W",
+   "badge": "Cheapest",
+   "why": [
+    "Google’s charger is priced at $29.99 MSRP and supports up to 45W output for Pixel devices.",
+    "It is noted for its simple design and compatibility with USB‑PD PPS chargers."
+   ],
+   "desc": "A 45W USB‑C power charger from Google, priced at $29.99 MSRP. No extra features beyond standard fast charging are listed.",
+   "benefit": "Picture a Pixel 9 Pro XL owner who wants an affordable charger that meets the phone’s 45W requirement. This Google charger provides the needed power at the lowest listed price. It wins on cost compared to the other picks. The catch: it offers no additional ports or display features.",
+   "specs": [
+    "45W output",
+    "USB‑C connector",
+    "MSRP $29.99"
+   ],
+   "pros": [
+    "Low price",
+    "Official Google support",
+    "Standard fast charging"
+   ],
+   "cons": [
+    "No extra ports or display"
+   ],
+   "best_for": "Pixel users looking for a budget 45W charger",
+   "skip_if": "You need multi‑port or visual feedback",
+   "price": "$29.99 at Google",
+   "link": "https://www.amazon.com/s?k=Google+45W+USB%E2%80%91C+Power+Charger&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "45w-phone"
+   ]
   }
  ],
  "tabs": [
@@ -409,6 +473,10 @@
   {
    "key": "portable",
    "label": "Portable"
+  },
+  {
+   "key": "45w-phone",
+   "label": "45W Phone"
   }
  ]
 }
