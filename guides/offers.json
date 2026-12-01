@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-01T15:55:26Z",
+ "updated": "2026-12-01T16:25:53Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -2579,32 +2579,6 @@
     "label": "Sandals",
     "items": [
      {
-      "asin": "B07SMR5XHH",
-      "name": "adidas Mens Adilette Aqua Slides Casual Sandals Casual",
-      "pct": 47,
-      "rating": 4.4,
-      "t": 1796012598,
-      "img": "https://m.media-amazon.com/images/I/41tIMdMIloL.jpg",
-      "link": "https://www.amazon.com/dp/B07SMR5XHH?tag=zoepicks00-20",
-      "now": "15.95",
-      "was": "30.00",
-      "reviews": 16023,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DHWL6HR8",
-      "name": "adidas Unisex Adult Adissage 360rec Slide Sandals",
-      "pct": 51,
-      "rating": 4.5,
-      "t": 1796011685,
-      "img": "https://m.media-amazon.com/images/I/51npZPNZhyL.jpg",
-      "link": "https://www.amazon.com/dp/B0DHWL6HR8?tag=zoepicks00-20",
-      "now": "19.79",
-      "was": "40.00",
-      "reviews": 1144,
-      "tier": "mid"
-     },
-     {
       "asin": "B07SG5K4KT",
       "name": "CUSHIONAIRE Luna Cork Footbed Sandals",
       "pct": 53,
@@ -2612,8 +2586,7 @@
       "t": 1796105026,
       "img": "https://m.media-amazon.com/images/I/81ZZ08G23cL.jpg",
       "link": "https://www.amazon.com/dp/B07SG5K4KT?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
+      "reviews": 0
      }
     ]
    },
@@ -2699,19 +2672,6 @@
     "label": "Running Shoes",
     "items": [
      {
-      "asin": "B0DZWF3SPS",
-      "name": "Nike Men's Run Defy Road Running Shoes",
-      "pct": 38,
-      "rating": 4.6,
-      "t": 1796018007,
-      "img": "https://m.media-amazon.com/images/I/61uGzRfKZAL.jpg",
-      "link": "https://www.amazon.com/dp/B0DZWF3SPS?tag=zoepicks00-20",
-      "now": "39.99",
-      "was": "65.00",
-      "reviews": 3128,
-      "tier": "budget"
-     },
-     {
       "asin": "B0F348BL3R",
       "name": "Under Armour Women's Charged+ Ascend Running Shoes",
       "pct": 47,
@@ -2721,57 +2681,19 @@
       "link": "https://www.amazon.com/dp/B0F348BL3R?tag=zoepicks00-20",
       "now": "40.03",
       "was": "75.00",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      },
      {
-      "asin": "B0G2RN89YM",
-      "name": "Nike Men's Winflo 12 Road Running Shoes",
-      "pct": 33,
+      "asin": "B0DZWF3SPS",
+      "name": "Nike Men's Run Defy Road Running Shoes",
+      "pct": 38,
       "rating": 4.6,
-      "t": 1796012605,
-      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
-      "link": "https://www.amazon.com/dp/B0G2RN89YM?tag=zoepicks00-20",
-      "now": "79.97",
-      "was": "120.00",
-      "reviews": 415,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "polo-shirt",
-    "label": "Polo Shirt",
-    "items": [
-     {
-      "asin": "B0H726Q6JT",
-      "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
-      "pct": 45,
-      "rating": 4.4,
-      "t": 1796011650,
-      "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
-      "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
-      "now": "60.11",
-      "was": "110.00",
-      "reviews": 79
-     }
-    ]
-   },
-   {
-    "key": "rain-jackets",
-    "label": "Rain Jackets",
-    "items": [
-     {
-      "asin": "B0CLR45CC5",
-      "name": "Columbia Men's Watertight II Rain Jacket",
-      "pct": 43,
-      "rating": 4.7,
-      "t": 1796011656,
-      "img": "https://m.media-amazon.com/images/I/61iCUtRo44L.jpg",
-      "link": "https://www.amazon.com/dp/B0CLR45CC5?tag=zoepicks00-20",
-      "now": "57.00",
-      "was": "100.00",
-      "reviews": 3368
+      "t": 1796018007,
+      "img": "https://m.media-amazon.com/images/I/61uGzRfKZAL.jpg",
+      "link": "https://www.amazon.com/dp/B0DZWF3SPS?tag=zoepicks00-20",
+      "now": "39.99",
+      "was": "65.00",
+      "reviews": 3128
      }
     ]
    },
@@ -2969,6 +2891,16 @@
    {
     "key": "crossbody-bag",
     "label": "Crossbody Bag",
+    "items": []
+   },
+   {
+    "key": "polo-shirt",
+    "label": "Polo Shirt",
+    "items": []
+   },
+   {
+    "key": "rain-jackets",
+    "label": "Rain Jackets",
     "items": []
    },
    {
