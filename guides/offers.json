@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-01T19:44:10Z",
+ "updated": "2026-12-01T21:44:18Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -139,14 +139,16 @@
     "tier": "budget"
    },
    {
-    "asin": "B091JYX54W",
-    "name": "SWISSWELL Hoodies for Women Winter Fleece Sweatshirt Sherpa…",
-    "pct": 60,
+    "asin": "B0753FLT1D",
+    "name": "GEEK LIGHTING Hoodies",
+    "pct": 57,
     "rating": 4.4,
-    "t": 1796105053,
-    "img": "https://m.media-amazon.com/images/I/6158NLrE41L.jpg",
-    "link": "https://www.amazon.com/dp/B091JYX54W?tag=zoepicks00-20",
-    "reviews": 0,
+    "t": 1796126120,
+    "img": "https://m.media-amazon.com/images/I/61Fyew+X5jL.jpg",
+    "link": "https://www.amazon.com/dp/B0753FLT1D?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "69.99",
+    "reviews": 4204,
     "tier": "mid"
    },
    {
@@ -2773,24 +2775,6 @@
     ]
    },
    {
-    "key": "medium-luggage",
-    "label": "Medium Luggage",
-    "items": [
-     {
-      "asin": "B01LX0W74H",
-      "name": "Samsonite Freeform 24-Inch Medium Luggage",
-      "pct": 34,
-      "rating": 4.3,
-      "t": 1796026329,
-      "img": "https://m.media-amazon.com/images/I/81SdGDfp-tL.jpg",
-      "link": "https://www.amazon.com/dp/B01LX0W74H?tag=zoepicks00-20",
-      "now": "119.00",
-      "was": "179.97",
-      "reviews": 19635
-     }
-    ]
-   },
-   {
     "key": "gym-bags",
     "label": "Gym Bags",
     "items": [
@@ -2872,6 +2856,11 @@
    {
     "key": "crossbody-bag",
     "label": "Crossbody Bag",
+    "items": []
+   },
+   {
+    "key": "medium-luggage",
+    "label": "Medium Luggage",
     "items": []
    },
    {
@@ -3290,12 +3279,11 @@
       "name": "Logitech G733 Lightspeed Wireless Gaming Headset",
       "pct": 38,
       "rating": 4.4,
-      "t": 1796118207,
+      "t": 1796155072,
       "img": "https://m.media-amazon.com/images/I/710MzmBFzkL.jpg",
       "link": "https://www.amazon.com/dp/B081415GCS?tag=zoepicks00-20",
       "now": "79.96",
       "was": "129.99",
-      "deal": "Limited time deal",
       "reviews": 19954,
       "tier": "premium"
      }
