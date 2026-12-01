@@ -1849,6 +1849,95 @@
    ],
    "scanned": "2026-12-01T09:38:26.527848+00:00",
    "via": "sweep"
+  },
+  "fitness_outdoor:insulated-water-bottles": {
+   "label": "Insulated Water Bottles",
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0F45YTCGR",
+     "name": "HydroJug Traveler 40oz",
+     "pct": 40,
+     "rating": 4.6,
+     "t": 1796117985,
+     "img": "https://m.media-amazon.com/images/I/61HR-LM207L.jpg",
+     "link": "https://www.amazon.com/dp/B0F45YTCGR?tag=zoepicks00-20",
+     "now": "26.99",
+     "was": "44.99",
+     "reviews": 21668,
+     "_title": "HydroJug Traveler 40oz, Insulated Water Bottle with Handle, Wildrose | Triple wall insulated, flip straw lid, leak-resista...",
+     "_price": 26.99
+    },
+    {
+     "asin": "B0F5SK7PW5",
+     "name": "ENCOOL Insulated Water Bottle",
+     "pct": 28,
+     "rating": 4.5,
+     "t": 1796117985,
+     "img": "https://m.media-amazon.com/images/I/61xQXt-8xML.jpg",
+     "link": "https://www.amazon.com/dp/B0F5SK7PW5?tag=zoepicks00-20",
+     "now": "12.97",
+     "was": "17.99",
+     "deal": "Limited time deal",
+     "reviews": 2657,
+     "_title": "ENCOOL Insulated Water Bottle with Straw Stainless Steel Water Bottle, Leak-Proof, BPA-Free, Double Wall Vacuum Keeps Cold...",
+     "_price": 12.97
+    },
+    {
+     "asin": "B0H4W2XS5G",
+     "name": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle",
+     "pct": 25,
+     "rating": 4.5,
+     "t": 1796117985,
+     "img": "https://m.media-amazon.com/images/I/51jMi0yQ2GL.jpg",
+     "link": "https://www.amazon.com/dp/B0H4W2XS5G?tag=zoepicks00-20",
+     "now": "23.99",
+     "was": "31.99",
+     "reviews": 7508,
+     "_title": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle, Berry Pop | Ceramic-lined, triple wall vacuum insulated, lea...",
+     "_price": 23.99
+    }
+   ],
+   "scanned": "2026-12-01T09:39:45.243905+00:00",
+   "via": "sweep"
+  },
+  "fitness_outdoor:scooter": {
+   "label": "Scooter",
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0H1J5L68S",
+     "name": "WERHY Electric Scooter",
+     "pct": 30,
+     "rating": 4.3,
+     "t": 1796117985,
+     "img": "https://m.media-amazon.com/images/I/71NreVKmiwL.jpg",
+     "link": "https://www.amazon.com/dp/B0H1J5L68S?tag=zoepicks00-20",
+     "now": "159.98",
+     "was": "229.99",
+     "deal": "Limited time deal",
+     "reviews": 505,
+     "_title": "WERHY Electric Scooter, 350W/500W Powerful Motor & 8.5''/10'' Tire | Longe Range Up to 21/28Miles, Folding &Dual Braking",
+     "_price": 159.98
+    },
+    {
+     "asin": "B0CRDG6KMT",
+     "name": "Segway Ninebot C2 Pro / C2 Lite / C2 Go Kids Electric…",
+     "pct": 15,
+     "rating": 4.0,
+     "t": 1796117985,
+     "img": "https://m.media-amazon.com/images/I/517HoEH7H+L.jpg",
+     "link": "https://www.amazon.com/dp/B0CRDG6KMT?tag=zoepicks00-20",
+     "now": "237.49",
+     "was": "279.99",
+     "deal": "Limited time deal",
+     "reviews": 361,
+     "_title": "Segway Ninebot C2 Pro / C2 Lite / C2 Go Kids Electric Scooter, UL Certified.",
+     "_price": 237.49
+    }
+   ],
+   "scanned": "2026-12-01T09:39:45.243905+00:00",
+   "via": "sweep"
   }
  },
  "essentials": {
@@ -9361,6 +9450,14 @@
    "offer_cards": 232,
    "types_hit": 10,
    "types": 22
+  },
+  "fitness_outdoor": {
+   "at": "2026-12-01T09:39:45.243905+00:00",
+   "pages": 5,
+   "cards": 120,
+   "offer_cards": 117,
+   "types_hit": 2,
+   "types": 12
   }
  }
 }
