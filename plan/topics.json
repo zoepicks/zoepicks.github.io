@@ -9681,5 +9681,35 @@
   "status": "todo",
   "priority": 0,
   "source": "buyer-leads"
+ },
+ {
+  "title": "Best Carbon Fiber Mouse (2026)",
+  "slug": "best-carbon-fiber-mouse-2026",
+  "category": "accessories",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
+ },
+ {
+  "title": "Best Perfume Bottle (2026)",
+  "slug": "best-perfume-bottle-2026",
+  "category": "beauty_health",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads",
+  "parent": "best-hot-water-bottle-2026",
+  "tab": "perfume",
+  "tab_label": "Perfume"
+ },
+ {
+  "title": "Best Slim Toaster (2026)",
+  "slug": "best-slim-toaster-2026",
+  "category": "home_kitchen",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
  }
 ]
