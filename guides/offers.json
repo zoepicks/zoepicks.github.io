@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-11-30T23:42:15Z",
+ "updated": "2026-12-01T05:52:48Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -411,16 +411,6 @@
   ],
   "other": [
    {
-    "asin": "B09BKMNYQG",
-    "name": "BSIDE Digital Multimeter Color LCD 3 Results Display 9999…",
-    "pct": 50,
-    "rating": 4.3,
-    "t": 1796021321,
-    "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
-    "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
-    "reviews": 0
-   },
-   {
     "asin": "B0C3QT5T53",
     "name": "Microwavable Weighted Highland Cow Stuffed Animal",
     "pct": 47,
@@ -428,7 +418,32 @@
     "t": 1796021322,
     "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
     "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-    "reviews": 0
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B09BKMNYQG",
+    "name": "BSIDE Digital Multimeter Color LCD 3 Results Display 9999…",
+    "pct": 50,
+    "rating": 4.3,
+    "t": 1796021321,
+    "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
+    "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "mid"
+   },
+   {
+    "asin": "B0F9WBM8H3",
+    "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
+    "pct": 41,
+    "rating": 4.5,
+    "t": 1796076902,
+    "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
+    "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
+    "now": "129.96",
+    "was": "219.99",
+    "reviews": 2136,
+    "tier": "premium"
    }
   ],
   "pets": [
@@ -1946,7 +1961,8 @@
       "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
       "now": "129.96",
       "was": "219.99",
-      "reviews": 2136
+      "reviews": 2136,
+      "tier": "premium"
      }
     ]
    },
@@ -1968,6 +1984,11 @@
    {
     "key": "air-fryers",
     "label": "Air Fryers",
+    "items": []
+   },
+   {
+    "key": "big-comforter",
+    "label": "Big Comforter",
     "items": []
    },
    {
@@ -2286,7 +2307,8 @@
       "t": 1796021321,
       "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
       "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "mid"
      }
     ]
    },
@@ -2302,9 +2324,34 @@
       "t": 1796021322,
       "img": "https://m.media-amazon.com/images/I/71SIuNycn-L.jpg",
       "link": "https://www.amazon.com/dp/B0C3QT5T53?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
      }
     ]
+   },
+   {
+    "key": "cooking-pot",
+    "label": "Cooking Pot",
+    "items": [
+     {
+      "asin": "B0F9WBM8H3",
+      "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
+      "pct": 41,
+      "rating": 4.5,
+      "t": 1796076902,
+      "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
+      "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
+      "now": "129.96",
+      "was": "219.99",
+      "reviews": 2136,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "le-creuset-pot-set",
+    "label": "Le Creuset Pot Set",
+    "items": []
    },
    {
     "key": "carpet-stain-remover",
@@ -2347,6 +2394,11 @@
     "items": []
    },
    {
+    "key": "humanoid-robot",
+    "label": "Humanoid Robot",
+    "items": []
+   },
+   {
     "key": "ice-maker",
     "label": "Ice Maker",
     "items": []
@@ -2364,6 +2416,11 @@
    {
     "key": "nail-polish",
     "label": "Nail Polish",
+    "items": []
+   },
+   {
+    "key": "shower-head",
+    "label": "Shower Head",
     "items": []
    },
    {
