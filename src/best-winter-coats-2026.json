@@ -2,7 +2,7 @@
  "slug": "best-winter-coats-2026",
  "title": "Top Winter Coats for Real Cold (2026)",
  "category": "fashion",
- "date": "Oct 18, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The best winter coats for real cold in 2026 come from Fjallraven, The North Face, Outdoor Research, REI Co‑op, and Columbia, each offering proven warmth, weather‑proofing, and design suited to the harshest conditions.",
  "method": "I selected products that appear in more than one of the supplied sources (Fjallraven Nuuk Parka appears in sources 4 and 6). I also included the top picks from each source that were not repeated elsewhere, noting the source list for each item. Added from Amazon listing details (not from the review sources above): Columbia Powder Lite II.",
  "assumptions": "Prices are not provided in any source, so all price fields are null. No discount or deal information is mentioned, so deal_note fields are null.",
@@ -114,6 +114,74 @@
    "image": "https://m.media-amazon.com/images/I/61V6D-WCsrL.jpg",
    "image_asin": "B0CLR8CQ7X",
    "desc": "A hooded insulated Columbia jacket. The Amazon page shows few details."
+  },
+  {
+   "name": "The North Face Arctic Parka",
+   "short": "Arctic Parka",
+   "badge": "Best Classic Parka",
+   "why": [
+    "The North Face Arctic Parka is described as the best classic parka in the Outdoor Gear Lab review. It uses lightweight down insulation and a waterproof shell to keep users warm and dry.",
+    "The review notes that while it loses some warmth due to a shorter hem, it offers daily convenience and is well worth the tradeoff for most days."
+   ],
+   "desc": "The Arctic Parka is a classic parka with lightweight down insulation and a waterproof shell. It has a shorter hem than full‑length parkas.",
+   "benefit": "Picture a busy weekday in a lightweight parka that keeps you dry and warm on a snowy commute. It balances warmth with a shorter hem for daily convenience, making it ideal for city use. It wins against heavier parkas by being lighter and more convenient for short trips. The catch: it offers less warmth than full‑length parkas.",
+   "specs": [
+    "Lightweight down insulation",
+    "Waterproof shell",
+    "Shorter hem"
+   ],
+   "pros": [
+    "Lightweight",
+    "Waterproof",
+    "Convenient for city use"
+   ],
+   "cons": [
+    "Less warmth than full‑length parkas",
+    "Shorter hem may expose legs"
+   ],
+   "best_for": "Urban commuters who need a lightweight, waterproof option",
+   "skip_if": "You need maximum warmth for extended outdoor exposure",
+   "link": "https://www.amazon.com/s?k=The+North+Face+Arctic+Parka&tag=zoepicks00-20",
+   "tabs": [
+    "knee-length"
+   ]
+  },
+  {
+   "name": "Patagonia Hi-Loft Nano Puff Hooded Jacket",
+   "short": "Hi-Loft Nano Puff",
+   "badge": "Best Synthetic Puffer",
+   "why": [
+    "The Patagonia Hi-Loft Nano Puff Hooded Jacket is noted as the best synthetic puffer in the Outside Online review. It provides warmth and durability with synthetic insulation.",
+    "The jacket is described as durable and suitable for a range of winter activities."
+   ],
+   "desc": "The Hi-Loft Nano Puff Hooded Jacket is a synthetic puffer that offers warmth and durability.",
+   "benefit": "Picture a snowy hike with a synthetic puffer that stays warm even when wet. It delivers reliable warmth and durability, making it suitable for various winter activities. It outperforms down parkas in wet conditions. The catch: it may be bulkier than down options.",
+   "specs": [
+    "Synthetic insulation",
+    "Durable construction",
+    "Hooded design"
+   ],
+   "pros": [
+    "Wet‑weather performance",
+    "Durable",
+    "Warm"
+   ],
+   "cons": [
+    "Bulkier than down options",
+    "Heavier than some synthetic jackets"
+   ],
+   "best_for": "Outdoor enthusiasts who need a wet‑weather‑ready jacket",
+   "skip_if": "You prefer a lightweight down jacket",
+   "link": "https://www.amazon.com/s?k=Patagonia+Hi-Loft+Nano+Puff+Hooded+Jacket&tag=zoepicks00-20",
+   "tabs": [
+    "knee-length"
+   ]
+  }
+ ],
+ "tabs": [
+  {
+   "key": "knee-length",
+   "label": "Knee Length"
   }
  ]
 }

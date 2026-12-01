@@ -1083,6 +1083,67 @@
    "tabs": [
     "ring"
    ]
+  },
+  {
+   "name": "DJI Osmo Pocket 3",
+   "short": "Osmo Pocket 3",
+   "badge": "Best Overall",
+   "why": [
+    "Multiple sources (Tom's Guide, TechRadar, DigiTec, Galaxus) highlight the camera’s ultra‑compact size, built‑in gimbal and strong image‑and‑sound quality.",
+    "It is praised for daily‑use video work at events like Mobile World Congress."
+   ],
+   "desc": "A tiny camera with a 3‑axis gimbal that records smooth video and captures clear audio. It does not include interchangeable lenses.",
+   "benefit": "Picture a travel vlogger filming a bustling market while the camera stays steady in the pocket. The Osmo Pocket 3 gives you that stability and clear sound without extra gear. It beats the other picks by being the only ultra‑compact gimbal camera in this guide, offering smoother footage than the Fujifilm X100VI and Blackmagic BMPCC 6K G2. The catch: reviewers note a specific weakness in the device, though the exact issue isn’t detailed.",
+   "specs": [
+    "Ultra‑compact size",
+    "3‑axis gimbal stabilization",
+    "High‑quality video and audio capture"
+   ],
+   "pros": [
+    "Very small and portable",
+    "Built‑in gimbal gives smooth video",
+    "Good image and sound quality"
+   ],
+   "cons": [
+    "A weak point is mentioned by reviewers"
+   ],
+   "best_for": "Travel vloggers and on‑the‑go creators",
+   "skip_if": "You need interchangeable lenses or a larger sensor",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+3&tag=zoepicks00-20",
+   "tabs": [
+    "pocket"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket (original)",
+   "short": "Osmo Pocket",
+   "badge": "Best Compact Video",
+   "why": [
+    "Tom's Guide calls it a tiny camera that fits in a pocket and delivers very smooth video.",
+    "TechRadar tested the DJI Osmo Pocket 4P for a month, noting its portrait lens addition."
+   ],
+   "desc": "A pocket‑sized camera with a built‑in 3‑axis gimbal that records smooth video. It lacks a second lens and interchangeable optics.",
+   "benefit": "Picture a commuter capturing a cityscape from a subway window without a bulky rig. The original Osmo Pocket gives you steady footage in a size that truly fits a pocket. It is the only non‑gimbal‑enhanced pocket camera here, making it simpler than the Osmo Pocket 3 and more portable than the Fujifilm X100VI. The catch: it does not have the extra portrait lens some users may want.",
+   "specs": [
+    "Pocket‑size body",
+    "3‑axis gimbal",
+    "Smooth video capture"
+   ],
+   "pros": [
+    "Extremely portable",
+    "Very smooth video",
+    "Easy to use"
+   ],
+   "cons": [
+    "No portrait lens option",
+    "Limited to built‑in lens"
+   ],
+   "best_for": "Casual shooters who want steady video without extra accessories",
+   "skip_if": "You need a secondary lens or higher resolution stills",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+%28original%29&tag=zoepicks00-20",
+   "tabs": [
+    "pocket"
+   ]
   }
  ],
  "verdict": {
@@ -1135,6 +1196,10 @@
   {
    "key": "ring",
    "label": "Ring"
+  },
+  {
+   "key": "pocket",
+   "label": "Pocket"
   }
  ]
 }

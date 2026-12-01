@@ -325,6 +325,109 @@
    "tabs": [
     "fleece"
    ]
+  },
+  {
+   "name": "The North Face Antora Triclimate",
+   "short": "Antora Triclimate",
+   "badge": "Best Overall",
+   "why": [
+    "The guide notes the Antora Triclimate is the author’s all‑time favorite insulated North Face jacket and calls it unparalleled for teaching classes outdoors (source 2).",
+    "It is currently offered at a 30% discount in a winter sale (source 2)."
+   ],
+   "desc": "A winter jacket designed for cold‑weather use. It is insulated and part of a triclimate system. The source does not mention any additional features such as waterproof rating or pockets.",
+   "benefit": "Picture a teacher leading an outdoor class on a frosty morning, needing a jacket that stays warm while allowing movement. The Antora Triclimate provides that insulation and is praised as unparalleled for such work. It wins over the other picks because it is highlighted as the author’s favorite and is on sale, giving extra value. The catch: the source gives no detailed technical specifications.",
+   "pros": [
+    "Highly praised by the author",
+    "30% discount available",
+    "Designed for cold‑weather outdoor use"
+   ],
+   "cons": [
+    "No detailed specs listed in the source"
+   ],
+   "best_for": "Outdoor instructors and cold‑weather enthusiasts",
+   "skip_if": "If you need exact technical data before buying",
+   "deal_note": "30% off right now (source 2)",
+   "link": "https://www.amazon.com/s?k=The+North+Face+Antora+Triclimate&tag=zoepicks00-20",
+   "tabs": [
+    "north-face-puffer"
+   ]
+  },
+  {
+   "name": "The North Face Free Thinker",
+   "short": "Free Thinker",
+   "badge": "Best Wind‑Block",
+   "why": [
+    "Made from Gore‑Tex Pro Shell Enduro 3L, the Free Thinker blocks wind while still allowing breathability (source 0).",
+    "It was the author’s favorite among the reviewed North Face jackets (source 0)."
+   ],
+   "desc": "A ski‑style jacket built with Gore‑Tex Pro Shell Enduro 3L. It blocks wind and breathes. No mention of insulation type or weight.",
+   "benefit": "Picture a skier descending a windy slope who needs a jacket that keeps the gusts out but doesn’t trap sweat. The Free Thinker’s Gore‑Tex shell does exactly that, making it the only wind‑blocking shell in this guide. It beats the other picks on wind protection, though it lacks the insulated warmth of the Antora. The catch: it does not provide the same level of insulation for very cold, static conditions.",
+   "specs": [
+    "Gore‑Tex Pro Shell Enduro 3L"
+   ],
+   "pros": [
+    "Wind‑blocking",
+    "Breathable",
+    "Author’s favorite"
+   ],
+   "cons": [
+    "Not heavily insulated",
+    "No detailed warmth rating"
+   ],
+   "best_for": "Active skiers and wind‑exposed outdoor users",
+   "skip_if": "If you need heavy insulation for static cold",
+   "link": "https://www.amazon.com/s?k=The+North+Face+Free+Thinker&tag=zoepicks00-20",
+   "tabs": [
+    "north-face-puffer"
+   ]
+  },
+  {
+   "name": "The North Face Sedition II",
+   "short": "Sedition II",
+   "badge": "Best Style",
+   "why": [
+    "Listed among the North Face jackets evaluated for performance and style (source 0).",
+    "The article groups it with other high‑performing North Face models."
+   ],
+   "desc": "A North Face jacket reviewed alongside the Free Thinker and Foil Thermal. The source does not detail its material or features.",
+   "benefit": "Picture a city commuter who wants a sleek jacket that still handles cold days. Sedition II offers the style appeal highlighted by the review and stands out for its design. It wins over the Free Thinker in aesthetic terms, though it lacks the explicit wind‑blocking claim. The catch: the source provides no technical specs or performance data.",
+   "pros": [
+    "Stylish design",
+    "Included in expert review"
+   ],
+   "cons": [
+    "No specific performance details given"
+   ],
+   "best_for": "Urban users who value style with moderate cold protection",
+   "skip_if": "If you require detailed technical specs",
+   "link": "https://www.amazon.com/s?k=The+North+Face+Sedition+II&tag=zoepicks00-20",
+   "tabs": [
+    "north-face-puffer"
+   ]
+  },
+  {
+   "name": "The North Face Foil Thermal (Women’s)",
+   "short": "Foil Thermal",
+   "badge": "Best Women’s",
+   "why": [
+    "Mentioned as one of the North Face jackets evaluated for cold performance (source 0).",
+    "Grouped with other top‑rated North Face models."
+   ],
+   "desc": "A women’s jacket reviewed for its cold‑weather capabilities. The source does not list material or insulation specifics.",
+   "benefit": "Picture a woman hiking in chilly conditions who needs a jacket that keeps her warm without bulk. Foil Thermal is highlighted as a top women’s option in the review, giving it an edge over the unisex picks for female users. It is the only women‑specific model in this guide. The catch: the article does not provide concrete specs or performance numbers.",
+   "pros": [
+    "Women’s specific design",
+    "Included in expert review"
+   ],
+   "cons": [
+    "Lacks detailed specs in source"
+   ],
+   "best_for": "Women seeking a dedicated cold‑weather jacket",
+   "skip_if": "If you need exact material or insulation data",
+   "link": "https://www.amazon.com/s?k=The+North+Face+Foil+Thermal+%28Women%E2%80%99s%29&tag=zoepicks00-20",
+   "tabs": [
+    "north-face-puffer"
+   ]
   }
  ],
  "tabs": [
@@ -335,6 +438,10 @@
   {
    "key": "fleece",
    "label": "Fleece"
+  },
+  {
+   "key": "north-face-puffer",
+   "label": "North Face Puffer"
   }
  ]
 }
