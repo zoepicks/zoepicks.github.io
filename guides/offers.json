@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-01T13:43:42Z",
+ "updated": "2026-12-01T15:43:54Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -2000,12 +2000,11 @@
       "name": "Panasonic Epilators Hair Removal",
       "pct": 20,
       "rating": 4.4,
-      "t": 1796120399,
+      "t": 1796133123,
       "img": "https://m.media-amazon.com/images/I/71p9ii3u0FL.jpg",
       "link": "https://www.amazon.com/dp/B0CWVN3BW7?tag=zoepicks00-20",
       "now": "79.99",
       "was": "99.99",
-      "deal": "Limited time deal",
       "reviews": 339,
       "tier": "mid"
      },
@@ -2286,12 +2285,11 @@
       "name": "Sony WH-CH530 Wireless On-Ear Bluetooth Headphones",
       "pct": 46,
       "rating": 4.5,
-      "t": 1796117811,
+      "t": 1796135313,
       "img": "https://m.media-amazon.com/images/I/61l8zKF6+OL.jpg",
       "link": "https://www.amazon.com/dp/B0HFB8JYK3?tag=zoepicks00-20",
       "now": "38.00",
       "was": "69.99",
-      "deal": "Limited time deal",
       "reviews": 186,
       "tier": "budget"
      },
@@ -3711,20 +3709,6 @@
     "label": "Dishwasher",
     "items": [
      {
-      "asin": "B07SSH3D67",
-      "name": "KitchenAid 3.5 Cup Food Chopper",
-      "pct": 36,
-      "rating": 4.5,
-      "t": 1796118419,
-      "img": "https://m.media-amazon.com/images/I/71ZuBEQ1wmL.jpg",
-      "link": "https://www.amazon.com/dp/B07SSH3D67?tag=zoepicks00-20",
-      "now": "44.99",
-      "was": "69.99",
-      "deal": "Limited time deal",
-      "reviews": 31319,
-      "tier": "budget"
-     },
-     {
       "asin": "B00J9FFP98",
       "name": "Rachael Ray Cucina Dishwasher-Safe Hard-Anodized Pots and…",
       "pct": 60,
@@ -3746,8 +3730,7 @@
       "now": "149.95",
       "was": "199.99",
       "deal": "Limited time deal",
-      "reviews": 1292,
-      "tier": "premium"
+      "reviews": 1292
      }
     ]
    },
@@ -3836,12 +3819,11 @@
       "name": "Compct Vacuum Sealer",
       "pct": 55,
       "rating": 4.8,
-      "t": 1796118419,
+      "t": 1796135300,
       "img": "https://m.media-amazon.com/images/I/610FFi7gp-L.jpg",
       "link": "https://www.amazon.com/dp/B0HH8K8BYJ?tag=zoepicks00-20",
       "now": "49.99",
       "was": "109.99",
-      "deal": "Limited time deal",
       "reviews": 74,
       "tier": "premium"
      }
@@ -3867,12 +3849,11 @@
       "name": "Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville",
       "pct": 38,
       "rating": 4.3,
-      "t": 1796118419,
+      "t": 1796133650,
       "img": "https://m.media-amazon.com/images/I/71pAox7LzJL.jpg",
       "link": "https://www.amazon.com/dp/B0D712DKKD?tag=zoepicks00-20",
       "now": "99.00",
       "was": "159.95",
-      "deal": "Limited time deal",
       "reviews": 1924,
       "tier": "mid"
      },
@@ -3881,12 +3862,11 @@
       "name": "Nespresso Vertuo Next Deluxe Coffee and Espresso Maker",
       "pct": 35,
       "rating": 4.1,
-      "t": 1796118419,
+      "t": 1796133644,
       "img": "https://m.media-amazon.com/images/I/71asbAE5D2L.jpg",
       "link": "https://www.amazon.com/dp/B08VQ67TFM?tag=zoepicks00-20",
       "now": "168.00",
       "was": "259.95",
-      "deal": "Limited time deal",
       "reviews": 1367,
       "tier": "premium"
      }
@@ -4051,37 +4031,6 @@
     ]
    },
    {
-    "key": "waffle-maker",
-    "label": "Waffle Maker",
-    "items": [
-     {
-      "asin": "B0CZPFJT3B",
-      "name": "bella Fits-Anywhere™ Flip-n-Store Non-Toxic Belgian Waffle…",
-      "pct": 40,
-      "rating": 4.3,
-      "t": 1796118419,
-      "img": "https://m.media-amazon.com/images/I/71forZshicL.jpg",
-      "link": "https://www.amazon.com/dp/B0CZPFJT3B?tag=zoepicks00-20",
-      "now": "17.99",
-      "was": "29.99",
-      "reviews": 4243
-     },
-     {
-      "asin": "B0B358VDZJ",
-      "name": "Ninja Belgian Waffle Maker Pro",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1796118419,
-      "img": "https://m.media-amazon.com/images/I/71DfP9MxqNL.jpg",
-      "link": "https://www.amazon.com/dp/B0B358VDZJ?tag=zoepicks00-20",
-      "now": "69.95",
-      "was": "99.99",
-      "deal": "Limited time deal",
-      "reviews": 3799
-     }
-    ]
-   },
-   {
     "key": "juicers",
     "label": "Juicers",
     "items": [
@@ -4231,6 +4180,25 @@
       "was": "219.99",
       "reviews": 6209,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "waffle-maker",
+    "label": "Waffle Maker",
+    "items": [
+     {
+      "asin": "B0B358VDZJ",
+      "name": "Ninja Belgian Waffle Maker Pro",
+      "pct": 30,
+      "rating": 4.6,
+      "t": 1796118419,
+      "img": "https://m.media-amazon.com/images/I/71DfP9MxqNL.jpg",
+      "link": "https://www.amazon.com/dp/B0B358VDZJ?tag=zoepicks00-20",
+      "now": "69.95",
+      "was": "99.99",
+      "deal": "Limited time deal",
+      "reviews": 3799
      }
     ]
    },
@@ -4417,17 +4385,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0DSC8JF59",
-      "name": "Garmin Instinct® 3 AMOLED",
-      "pct": 44,
-      "rating": 4.6,
-      "t": 1796118660,
-      "img": "https://m.media-amazon.com/images/I/61OQIbekPNL.jpg",
-      "link": "https://www.amazon.com/dp/B0DSC8JF59?tag=zoepicks00-20",
-      "now": "249.99",
-      "was": "449.99",
-      "deal": "Limited time deal",
-      "reviews": 4205,
+      "asin": "B0HFMJFD6N",
+      "name": "Smart Watches for Men,1.85\" HD Smartwatch Fitness Trackers",
+      "pct": 50,
+      "rating": 4.1,
+      "t": 1796131776,
+      "img": "https://m.media-amazon.com/images/I/71M38t-EQUL.jpg",
+      "link": "https://www.amazon.com/dp/B0HFMJFD6N?tag=zoepicks00-20",
+      "now": "49.99",
+      "was": "99.99",
+      "reviews": 390,
       "tier": "mid"
      },
      {
@@ -4451,17 +4418,14 @@
     "label": "Fitness Trackers",
     "items": [
      {
-      "asin": "B0G7GMRDJQ",
-      "name": "Smart Watch with Alexa Built-in",
-      "pct": 40,
-      "rating": 4.9,
-      "t": 1796118660,
-      "img": "https://m.media-amazon.com/images/I/71fsgxYDAML.jpg",
-      "link": "https://www.amazon.com/dp/B0G7GMRDJQ?tag=zoepicks00-20",
-      "now": "29.98",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 59,
+      "asin": "B09N8VTCSY",
+      "name": "Fitness Tracker Watch",
+      "pct": 27,
+      "rating": 4.0,
+      "t": 1796105006,
+      "img": "https://m.media-amazon.com/images/I/718Od7YGlxL.jpg",
+      "link": "https://www.amazon.com/dp/B09N8VTCSY?tag=zoepicks00-20",
+      "reviews": 0,
       "tier": "budget"
      },
      {
@@ -4509,17 +4473,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0F2TQBG6T",
-      "name": "Life360 Tile - Bluetooth Tracker",
-      "pct": 50,
-      "rating": 4.2,
+      "asin": "B0F4QHQ83J",
+      "name": "Tracfone Samsung Galaxy A16 5G SmartPhone",
+      "pct": 25,
+      "rating": 4.3,
       "t": 1796118660,
-      "img": "https://m.media-amazon.com/images/I/71PkGb-wvBL.jpg",
-      "link": "https://www.amazon.com/dp/B0F2TQBG6T?tag=zoepicks00-20",
-      "now": "39.99",
+      "img": "https://m.media-amazon.com/images/I/61S46I3pUKL.jpg",
+      "link": "https://www.amazon.com/dp/B0F4QHQ83J?tag=zoepicks00-20",
+      "now": "59.99",
       "was": "79.99",
       "deal": "Limited time deal",
-      "reviews": 17208,
+      "reviews": 283,
       "tier": "mid"
      },
      {
@@ -4773,12 +4737,11 @@
       "name": "monTEK Ultrawide Monitor Arm Max 57\",Height Adjustable…",
       "pct": 26,
       "rating": 4.3,
-      "t": 1796118805,
+      "t": 1796135288,
       "img": "https://m.media-amazon.com/images/I/615+twH8VTL.jpg",
       "link": "https://www.amazon.com/dp/B0DW43H1JH?tag=zoepicks00-20",
       "now": "79.98",
       "was": "107.99",
-      "deal": "Limited time deal",
       "reviews": 94,
       "tier": "budget"
      },
@@ -5848,12 +5811,11 @@
       "name": "96\" Wide Reinforced Retractable Baby Gates",
       "pct": 25,
       "rating": 4.4,
-      "t": 1796119508,
+      "t": 1796133157,
       "img": "https://m.media-amazon.com/images/I/71EKqz3TOoL.jpg",
       "link": "https://www.amazon.com/dp/B0CZRGN6CD?tag=zoepicks00-20",
       "now": "52.66",
       "was": "69.82",
-      "deal": "Limited time deal",
       "reviews": 1431
      }
     ]
