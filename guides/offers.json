@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-01T16:25:53Z",
+ "updated": "2026-12-01T17:26:25Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -381,12 +381,11 @@
     "name": "Laptop Screen Extender",
     "pct": 42,
     "rating": 4.5,
-    "t": 1796118805,
+    "t": 1796144960,
     "img": "https://m.media-amazon.com/images/I/71zuMiYEeML.jpg",
     "link": "https://www.amazon.com/dp/B0HMGJ8WCK?tag=zoepicks00-20",
     "now": "109.98",
     "was": "189.98",
-    "deal": "Limited time deal",
     "reviews": 639,
     "tier": "mid"
    },
@@ -616,12 +615,11 @@
     "name": "HAPPRUN Outdoor Smart Projector 3000 ANSI",
     "pct": 55,
     "rating": 4.5,
-    "t": 1796119192,
+    "t": 1796144939,
     "img": "https://m.media-amazon.com/images/I/719P5n-jTnL.jpg",
     "link": "https://www.amazon.com/dp/B0G2LH5GRQ?tag=zoepicks00-20",
     "now": "299.99",
     "was": "669.99",
-    "deal": "Limited time deal",
     "reviews": 93,
     "tier": "premium"
    }
@@ -654,12 +652,11 @@
     "name": "SEEMOPEN 4K+4K Dash Cam Front and Rear",
     "pct": 40,
     "rating": 4.9,
-    "t": 1796119355,
+    "t": 1796144932,
     "img": "https://m.media-amazon.com/images/I/81VE7dIsfvL.jpg",
     "link": "https://www.amazon.com/dp/B0HRRDZGN9?tag=zoepicks00-20",
     "now": "129.98",
     "was": "216.00",
-    "deal": "Limited time deal",
     "reviews": 82,
     "tier": "premium"
    }
@@ -742,12 +739,11 @@
       "name": "Logitech G502 LIGHTSPEED Wireless Gaming Mouse",
       "pct": 38,
       "rating": 4.6,
-      "t": 1796120336,
+      "t": 1796142430,
       "img": "https://m.media-amazon.com/images/I/715BOo6P-BL.jpg",
       "link": "https://www.amazon.com/dp/B07L4BM851?tag=zoepicks00-20",
       "now": "74.99",
       "was": "119.99",
-      "deal": "Limited time deal",
       "reviews": 13764,
       "tier": "premium"
      }
@@ -803,6 +799,20 @@
     "label": "Mechanical Keyboards",
     "items": [
      {
+      "asin": "B0GX5ZKSKG",
+      "name": "TECURS 75% Wired Gasket Mechanical Keyboard",
+      "pct": 29,
+      "rating": 4.5,
+      "t": 1796120013,
+      "img": "https://m.media-amazon.com/images/I/618lwxAvvEL.jpg",
+      "link": "https://www.amazon.com/dp/B0GX5ZKSKG?tag=zoepicks00-20",
+      "now": "42.72",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 78,
+      "tier": "budget"
+     },
+     {
       "asin": "B0FNRJNHW8",
       "name": "YUNZII B87 TKL Wireless Mechanical Keyboard",
       "pct": 50,
@@ -811,80 +821,19 @@
       "img": "https://m.media-amazon.com/images/I/61c+if67yLL.jpg",
       "link": "https://www.amazon.com/dp/B0FNRJNHW8?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
+      "tier": "mid"
      },
      {
       "asin": "B0DF7SM7KH",
       "name": "MechLands AJAZZ AK980 V2 Mechanical Gaming Keyboard",
       "pct": 20,
       "rating": 4.6,
-      "t": 1796120013,
+      "t": 1796142420,
       "img": "https://m.media-amazon.com/images/I/61OC4zZ7n0L.jpg",
       "link": "https://www.amazon.com/dp/B0DF7SM7KH?tag=zoepicks00-20",
       "now": "60.79",
       "was": "75.99",
-      "deal": "Limited time deal",
       "reviews": 322,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DRKDNV4Z",
-      "name": "EPOMAKER Aula F108 Wireless Gaming Keyboard",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1796120013,
-      "img": "https://m.media-amazon.com/images/I/61-w7lA8POL.jpg",
-      "link": "https://www.amazon.com/dp/B0DRKDNV4Z?tag=zoepicks00-20",
-      "now": "63.99",
-      "was": "79.99",
-      "deal": "Limited time deal",
-      "reviews": 426,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "graphics-card",
-    "label": "Graphics Card",
-    "items": [
-     {
-      "asin": "B0CTK1SFVD",
-      "name": "msi Gaming RTX 3050 Ventus 2X 6G OC Graphics Card",
-      "pct": 8,
-      "rating": 4.5,
-      "t": 1796119816,
-      "img": "https://m.media-amazon.com/images/I/81GGSRNirgL.jpg",
-      "link": "https://www.amazon.com/dp/B0CTK1SFVD?tag=zoepicks00-20",
-      "now": "239.99",
-      "was": "259.97",
-      "reviews": 331,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0H4X2M3NY",
-      "name": "msi Gaming GeForce RTX 3060 Ventus 2X 12G OC V1 Graphics…",
-      "pct": 16,
-      "rating": 4.6,
-      "t": 1796119816,
-      "img": "https://m.media-amazon.com/images/I/71JfLA4oJmL.jpg",
-      "link": "https://www.amazon.com/dp/B0H4X2M3NY?tag=zoepicks00-20",
-      "now": "413.99",
-      "was": "491.99",
-      "reviews": 38,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HQH7D1G1",
-      "name": "NIMO External GPU Docking Station",
-      "pct": 35,
-      "rating": 4.4,
-      "t": 1796119816,
-      "img": "https://m.media-amazon.com/images/I/71fPPTW46uL.jpg",
-      "link": "https://www.amazon.com/dp/B0HQH7D1G1?tag=zoepicks00-20",
-      "now": "649.99",
-      "was": "999.99",
-      "deal": "Limited time deal",
-      "reviews": 58,
       "tier": "premium"
      }
     ]
@@ -1039,6 +988,51 @@
       "was": "309.99",
       "deal": "Limited time deal",
       "reviews": 1580
+     }
+    ]
+   },
+   {
+    "key": "graphics-card",
+    "label": "Graphics Card",
+    "items": [
+     {
+      "asin": "B0CTK1SFVD",
+      "name": "msi Gaming RTX 3050 Ventus 2X 6G OC Graphics Card",
+      "pct": 8,
+      "rating": 4.5,
+      "t": 1796119816,
+      "img": "https://m.media-amazon.com/images/I/81GGSRNirgL.jpg",
+      "link": "https://www.amazon.com/dp/B0CTK1SFVD?tag=zoepicks00-20",
+      "now": "239.99",
+      "was": "259.97",
+      "reviews": 331,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0H4X2M3NY",
+      "name": "msi Gaming GeForce RTX 3060 Ventus 2X 12G OC V1 Graphics…",
+      "pct": 16,
+      "rating": 4.6,
+      "t": 1796119816,
+      "img": "https://m.media-amazon.com/images/I/71JfLA4oJmL.jpg",
+      "link": "https://www.amazon.com/dp/B0H4X2M3NY?tag=zoepicks00-20",
+      "now": "413.99",
+      "was": "491.99",
+      "reviews": 38,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0F7WB6LSH",
+      "name": "ASUS Dual GeForce RTX 5060 Ti 16GB GDDR7 OC Edition Gaming…",
+      "pct": 5,
+      "rating": 4.6,
+      "t": 1796119816,
+      "img": "https://m.media-amazon.com/images/I/81kYKB0Aj5L.jpg",
+      "link": "https://www.amazon.com/dp/B0F7WB6LSH?tag=zoepicks00-20",
+      "now": "799.99",
+      "was": "839.99",
+      "reviews": 461,
+      "tier": "premium"
      }
     ]
    },
@@ -4105,12 +4099,11 @@
       "name": "Laptop Screen Extender",
       "pct": 42,
       "rating": 4.5,
-      "t": 1796118805,
+      "t": 1796144960,
       "img": "https://m.media-amazon.com/images/I/71zuMiYEeML.jpg",
       "link": "https://www.amazon.com/dp/B0HMGJ8WCK?tag=zoepicks00-20",
       "now": "109.98",
       "was": "189.98",
-      "deal": "Limited time deal",
       "reviews": 639,
       "tier": "mid"
      },
@@ -4358,17 +4351,14 @@
     "label": "USB C Monitors",
     "items": [
      {
-      "asin": "B0HMGJ8WCK",
-      "name": "Laptop Screen Extender",
-      "pct": 42,
-      "rating": 4.5,
-      "t": 1796118805,
-      "img": "https://m.media-amazon.com/images/I/71zuMiYEeML.jpg",
-      "link": "https://www.amazon.com/dp/B0HMGJ8WCK?tag=zoepicks00-20",
-      "now": "109.98",
-      "was": "189.98",
-      "deal": "Limited time deal",
-      "reviews": 639,
+      "asin": "B0D7Q7R4PP",
+      "name": "INNOCN 27\" 4K Monitor HDR400 USB C",
+      "pct": 35,
+      "rating": 4.6,
+      "t": 1796105044,
+      "img": "https://m.media-amazon.com/images/I/71LHitAMRPL.jpg",
+      "link": "https://www.amazon.com/dp/B0D7Q7R4PP?tag=zoepicks00-20",
+      "reviews": 0,
       "tier": "budget"
      },
      {
@@ -4588,14 +4578,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0D7Q7R4PP",
-      "name": "INNOCN 27\" 4K Monitor HDR400 USB C",
-      "pct": 35,
-      "rating": 4.6,
-      "t": 1796105044,
-      "img": "https://m.media-amazon.com/images/I/71LHitAMRPL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7Q7R4PP?tag=zoepicks00-20",
-      "reviews": 0,
+      "asin": "B0H85TLJML",
+      "name": "Samsung 32\" ViewFinity S7",
+      "pct": 31,
+      "rating": 4.4,
+      "t": 1796118805,
+      "img": "https://m.media-amazon.com/images/I/71pdw79S1XL.jpg",
+      "link": "https://www.amazon.com/dp/B0H85TLJML?tag=zoepicks00-20",
+      "now": "199.99",
+      "was": "289.99",
+      "deal": "Limited time deal",
+      "reviews": 161,
       "tier": "mid"
      },
      {
@@ -5187,12 +5180,11 @@
       "name": "HAPPRUN Outdoor Smart Projector 3000 ANSI",
       "pct": 55,
       "rating": 4.5,
-      "t": 1796119192,
+      "t": 1796144939,
       "img": "https://m.media-amazon.com/images/I/719P5n-jTnL.jpg",
       "link": "https://www.amazon.com/dp/B0G2LH5GRQ?tag=zoepicks00-20",
       "now": "299.99",
       "was": "669.99",
-      "deal": "Limited time deal",
       "reviews": 93,
       "tier": "premium"
      }
@@ -5399,12 +5391,11 @@
       "name": "SEEMOPEN 4K+4K Dash Cam Front and Rear",
       "pct": 40,
       "rating": 4.9,
-      "t": 1796119355,
+      "t": 1796144932,
       "img": "https://m.media-amazon.com/images/I/81VE7dIsfvL.jpg",
       "link": "https://www.amazon.com/dp/B0HRRDZGN9?tag=zoepicks00-20",
       "now": "129.98",
       "was": "216.00",
-      "deal": "Limited time deal",
       "reviews": 82,
       "tier": "premium"
      }
