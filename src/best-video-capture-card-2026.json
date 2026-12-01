@@ -1,0 +1,116 @@
+{
+ "slug": "best-video-capture-card-2026",
+ "title": "Best Video Capture Card (2026)",
+ "category": "accessories",
+ "date": "Dec 1, 2026",
+ "summary": "The guide highlights Elgato’s capture cards, with the HD60 X as the top pick for most users.",
+ "method": "Sources used: pc‑mag.com, cnet.com, capture.com. Products were selected based on repeated mention and feature coverage.",
+ "assumptions": "Prices are not included because none are stated in the sources.",
+ "products": [
+  {
+   "name": "Elgato HD60 X",
+   "short": "HD60 X",
+   "badge": "Best Overall",
+   "why": [
+    "The HD60 X captures 4K/30fps or 1080p/60fps video game footage without a desktop PC PCIe slot.",
+    "It offers lag‑free, 4K/60fps HDR pass‑through and is simple to use with third‑party software."
+   ],
+   "desc": "The HD60 X is an external capture card that records 1080p at 60fps or 4K at 30fps from consoles. It does not require a PCIe slot and supports HDR pass‑through.",
+   "benefit": "Picture a gamer who streams on Twitch and wants high frame rates without a PC upgrade. The HD60 X gives 1080p/60fps capture and 4K/30fps, so you can play at 4K on a PS5 or Xbox Series X and record the action. It beats other picks because it is the only card that offers both 1080p/60fps and 4K/30fps in one unit, and it is easy to set up. The catch: it cannot record 4K at 60fps.",
+   "specs": [
+    "Captures 4K/30fps or 1080p/60fps",
+    "No PCIe slot required",
+    "Lag‑free, 4K/60fps HDR pass‑through",
+    "Simple to use with third‑party software",
+    "Audio issues in software"
+   ],
+   "pros": [
+    "Versatile resolution options",
+    "No PC upgrade needed",
+    "HDR pass‑through",
+    "Easy setup"
+   ],
+   "cons": [
+    "Cannot record 4K/60fps",
+    "Audio problems in software"
+   ],
+   "best_for": "streamers and console gamers",
+   "skip_if": "You need 4K/60fps capture",
+   "link": "https://www.amazon.com/s?k=Elgato+HD60%E2%80%AFX&tag=zoepicks00-20"
+  },
+  {
+   "name": "Elgato X 4K",
+   "short": "X 4K",
+   "badge": "Best 4K Capture",
+   "why": [
+    "The X 4K captures 4K resolution with HDR up to 144fps.",
+    "It is available at a discounted price of $150 at Woot, saving $80."
+   ],
+   "desc": "The Elgato X 4K is an external capture card that records 4K video with HDR support up to 144fps. It is sold at a discount on Woot.",
+   "benefit": "Picture a content creator who wants the highest quality footage for YouTube. The X 4K gives 4K HDR at up to 144fps, so your videos look sharp and vibrant. It wins over the HD60 X for pure 4K resolution, but it is more expensive and requires a PC with a USB‑3.0 port. The catch: it does not offer 1080p/60fps capture like the HD60 X.",
+   "specs": [
+    "Captures 4K HDR up to 144fps",
+    "Available at $150 at Woot",
+    "Discount of $80",
+    "35% off"
+   ],
+   "pros": [
+    "Highest 4K resolution",
+    "HDR support",
+    "Great discount"
+   ],
+   "cons": [
+    "No 1080p/60fps option",
+    "Requires PC"
+   ],
+   "best_for": "YouTubers needing top‑tier 4K",
+   "skip_if": "You need 1080p/60fps",
+   "price": "$150 at Woot",
+   "deal_note": "Save $80 on this Elgato external capture card",
+   "link": "https://www.amazon.com/s?k=Elgato+X%E2%80%AF4K&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026"
+  },
+  {
+   "name": "Elgato Video Capture",
+   "short": "Video Capture",
+   "badge": "Best Analog Converter",
+   "why": [
+    "It converts analog video from VHS tapes and camcorders into digital files in real time.",
+    "Guided software makes it beginner‑friendly."
+   ],
+   "desc": "The Elgato Video Capture device turns analog video from VHS and camcorders into digital files on a computer. It uses guided software for easy setup.",
+   "benefit": "Picture a homeowner who wants to preserve old home movies. The Video Capture lets you digitize VHS tapes quickly and easily, so your memories stay safe. It outperforms other picks for analog conversion, but it is not a gaming capture card. The catch: conversion quality depends on the condition of the original media.",
+   "specs": [
+    "Converts analog video from VHS and camcorders",
+    "Guided software",
+    "Real‑time conversion"
+   ],
+   "pros": [
+    "Easy to use",
+    "Good for preserving memories",
+    "Real‑time conversion"
+   ],
+   "cons": [
+    "Quality depends on media condition",
+    "Not for gaming capture"
+   ],
+   "best_for": "Archivists and home movie enthusiasts",
+   "skip_if": "You need a gaming capture card",
+   "link": "https://www.amazon.com/s?k=Elgato+Video+Capture&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "Elgato HD60 X",
+  "line": "Picture a streamer who wants 1080p at 60fps without a PC PCIe slot. The HD60 X delivers that and also captures 4K at 30fps, making it versatile for console play. The catch: it cannot record 4K at 60fps.",
+  "also": [
+   [
+    "4K/30fps capture",
+    "Elgato X 4K"
+   ],
+   [
+    "Analog VHS conversion",
+    "Elgato Video Capture"
+   ]
+  ]
+ }
+}

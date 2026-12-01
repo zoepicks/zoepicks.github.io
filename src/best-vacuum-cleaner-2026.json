@@ -2,7 +2,7 @@
  "slug": "best-vacuum-cleaner-2026",
  "title": "Best Vacuum Cleaner (2026)",
  "category": "home_kitchen",
- "date": "Nov 7, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The guide highlights the top handheld and cordless vacuums of 2026, with the Worx Power Share Portable Vacuum Cleaner standing out as the best overall choice for most buyers.",
  "method": "Selections were made by comparing the top picks listed in Good Housekeeping, CNET, TechGearLab, and TechAdvisor. Products that appeared in more than one source were prioritized.",
  "assumptions": "Prices are not included because none of the sources provide them.",
@@ -142,6 +142,70 @@
    "fill_tries": 1,
    "fill_last": "Nov 27, 2026",
    "fill_failed": false
+  },
+  {
+   "name": "Samsung Bespoke Jet AI Ultra Cordless Stick Vacuum",
+   "short": "Bespoke Jet AI Ultra",
+   "badge": "Best for Pet Hair",
+   "why": [
+    "Good Housekeeping lists it as the best overall and best for pet hair, noting its powerful suction and smart features that pick up pet hair effectively. It is also highlighted for its ease of use and versatility.",
+    "It stands out for pet owners due to its specialized attachments and suction power."
+   ],
+   "desc": "The Samsung Bespoke Jet AI Ultra is a cordless stick vacuum with powerful suction, smart AI features, and attachments designed for pet hair. It does not have a self‑emptying base and it does not have a very long battery life.",
+   "benefit": "Picture a pet owner who struggles with shedding fur. The Bespoke Jet AI Ultra captures pet hair efficiently and its AI adjusts suction for different surfaces. It outperforms other picks in pet hair pickup thanks to its specialized attachments. The catch: it has a moderate battery life and a higher price point.",
+   "specs": [
+    "Suction: high",
+    "Battery life: moderate",
+    "AI: yes",
+    "Attachments: pet hair"
+   ],
+   "pros": [
+    "Strong pet hair pickup",
+    "AI suction control",
+    "Easy to use"
+   ],
+   "cons": [
+    "Moderate battery life",
+    "Higher price"
+   ],
+   "best_for": "Pet owners needing efficient fur removal",
+   "skip_if": "Users who only clean hard floors",
+   "link": "https://www.amazon.com/s?k=Samsung+Bespoke+Jet+AI+Ultra+Cordless+Stick+Vacuum&tag=zoepicks00-20",
+   "tabs": [
+    "cordless"
+   ]
+  },
+  {
+   "name": "Levoit Aero Cord",
+   "short": "Aero Cord",
+   "badge": "Best Self‑Emptying",
+   "why": [
+    "Tom's Guide highlights Levoit's self‑emptying vacuum as a convenient option, noting its self‑emptying base and ease of maintenance. It is praised for its convenience and user experience.",
+    "It is recommended for users who want minimal maintenance."
+   ],
+   "desc": "The Levoit Aero Cord is a cordless stick vacuum with a self‑emptying base that reduces maintenance. It does not have a long battery life and it does not have advanced sensor technology.",
+   "benefit": "Picture a busy homeowner who dislikes manual emptying. The Aero Cord’s self‑emptying base saves time and effort, making cleaning hassle‑free. It wins against other picks by offering the only self‑emptying feature in this guide. The catch: its battery life is shorter than the Dyson Gen5outsize.",
+   "specs": [
+    "Self‑emptying base: yes",
+    "Battery life: moderate",
+    "Weight: moderate",
+    "Attachments: basic"
+   ],
+   "pros": [
+    "Self‑emptying base",
+    "Low maintenance",
+    "Easy to use"
+   ],
+   "cons": [
+    "Shorter battery life",
+    "Limited attachments"
+   ],
+   "best_for": "Users who want minimal maintenance",
+   "skip_if": "Those who prefer manual emptying",
+   "link": "https://www.amazon.com/s?k=Levoit+Aero+Cord&tag=zoepicks00-20",
+   "tabs": [
+    "cordless"
+   ]
   }
  ],
  "verdict": {
@@ -162,6 +226,10 @@
   {
    "key": "shark",
    "label": "Shark"
+  },
+  {
+   "key": "cordless",
+   "label": "Cordless"
   }
  ]
 }

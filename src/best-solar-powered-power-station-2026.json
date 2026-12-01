@@ -1,0 +1,97 @@
+{
+ "slug": "best-solar-powered-power-station-2026",
+ "title": "Best Solar Powered Power Station (2026)",
+ "category": "other",
+ "date": "Dec 1, 2026",
+ "summary": "Portable solar power stations vary by capacity, portability, and price, with several top picks for different needs.",
+ "method": "Picks were based on product mentions across PCMag, CNET, Popular Mechanics, The Solar Lab, TechWriterEDC, and Good Housekeeping.",
+ "assumptions": "No price data was used because sources did not provide consistent pricing for all items.",
+ "products": [
+  {
+   "name": "Jackery HomePower 3000 Portable Power Station",
+   "short": "Jackery HomePower 3000",
+   "badge": "Best Overall",
+   "why": [
+    "Good balance of power output and portability as highlighted by Good Housekeeping.",
+    "Recommended by multiple editors for home backup and versatile use."
+   ],
+   "desc": "A portable power station that offers a mix of output capacity and size, suitable for home backup and outdoor use. It does not include built‑in solar panels.",
+   "benefit": "Picture a family facing a blackout and needing to keep lights and a small fridge running. The unit provides enough wattage to run essential appliances, outlasting smaller models in this guide. It beats the other picks by offering the best overall balance of power and size, and it is the only one labeled as best overall by a major home‑expert site. The catch: its capacity is lower than the largest home‑backup units.",
+   "pros": [
+    "Balanced power and size",
+    "Versatile for home and outdoor",
+    "Highly rated by editors"
+   ],
+   "cons": [
+    "Capacity not the highest",
+    "No built‑in solar panels"
+   ],
+   "best_for": "Home backup and general portable use",
+   "skip_if": "You need whole‑house power or the highest capacity available",
+   "link": "https://www.amazon.com/s?k=Jackery+HomePower+3000+Portable+Power+Station&tag=zoepicks00-20"
+  },
+  {
+   "name": "Anker Solix F3800 Plus Portable Power Station",
+   "short": "Anker Solix F3800 Plus",
+   "badge": "Highest Capacity",
+   "why": [
+    "Large power capacity and native 120V/240V support per PCMag review.",
+    "Features dual solar inputs and UPS with fast switchover, but solar output is below rated capacity."
+   ],
+   "desc": "A high‑capacity portable power station with dual solar inputs, UPS support, and app‑based controls. It lacks extensive cabling for longer solar runs.",
+   "benefit": "Picture a homeowner who wants to run several appliances during an extended outage. This unit’s large capacity and dual solar inputs let it keep more devices alive longer than the other picks. It is the only model in this guide with the highest listed capacity and native 240V support. The catch: solar output does not reach the rated level and extra cabling is limited.",
+   "specs": [
+    "Large power capacity",
+    "Native 120V/240V support",
+    "Dual solar inputs",
+    "Fast UPS switchover",
+    "App‑based controls"
+   ],
+   "pros": [
+    "Very high capacity",
+    "Supports 240V appliances",
+    "Dual solar inputs"
+   ],
+   "cons": [
+    "Solar output below rating",
+    "Limited cabling for longer runs"
+   ],
+   "best_for": "Home backup needing high capacity",
+   "skip_if": "You need a lightweight backpack solution",
+   "link": "https://www.amazon.com/s?k=Anker+Solix+F3800+Plus+Portable+Power+Station&tag=zoepicks00-20"
+  },
+  {
+   "name": "Bluetti Elite 200 V2 Portable Power Station",
+   "short": "Bluetti Elite 200 V2",
+   "badge": "Best Overall (Popular Mechanics)",
+   "why": [
+    "Chosen as Best Overall by Popular Mechanics editors.",
+    "Provides a balance of capacity and portability for outages and outings."
+   ],
+   "desc": "A portable power station designed for backup during outages and off‑grid trips. It does not include built‑in solar panels.",
+   "benefit": "Picture a remote worker needing reliable power for laptop and lights during a weekend outage. The Elite 200 V2 offers enough capacity for essential devices and is praised as the best overall by a major tech outlet. It stands out as the only model labeled best overall by Popular Mechanics. The catch: it lacks integrated solar panels.",
+   "pros": [
+    "Balanced capacity and size",
+    "Highly rated by editors",
+    "Good for outages and trips"
+   ],
+   "cons": [
+    "No built‑in solar panel",
+    "Capacity lower than top‑capacity home units"
+   ],
+   "best_for": "General backup and portable use",
+   "skip_if": "You require built‑in solar charging",
+   "link": "https://www.amazon.com/s?k=Bluetti+Elite+200+V2+Portable+Power+Station&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "Jackery HomePower 3000 Portable Power Station",
+  "line": "Ideal for homeowners who need reliable backup power without a gas generator. It balances output and portability, making it a solid all‑round choice, but its capacity is lower than the biggest home units.",
+  "also": [
+   [
+    "Highest capacity",
+    "Anker Solix F3800 Plus Portable Power Station"
+   ]
+  ]
+ }
+}

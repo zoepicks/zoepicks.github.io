@@ -1,0 +1,88 @@
+{
+ "slug": "best-ps5-external-storage-2026",
+ "title": "Best Ps5 External Storage (2026)",
+ "category": "gaming",
+ "date": "Dec 1, 2026",
+ "summary": "The guide highlights the top external and internal storage options for PS5 in 2026.",
+ "method": "Selected products that appear in multiple sources (TechRadar, IGN, PCMag). Ranked by performance and compatibility, with preference for items mentioned by more than one site.",
+ "assumptions": "Prices are not listed in the sources, so no cost information is included.",
+ "products": [
+  {
+   "name": "Seagate Game Drive for PS5",
+   "short": "Seagate Game Drive",
+   "badge": "Best External",
+   "why": [
+    "The Seagate Game Drive is an external USB drive designed for PS5 game storage. It is easy to set up and can be used with both PS4 and PS5 after a firmware update."
+   ],
+   "desc": "The Seagate Game Drive is an external USB storage device that can be used with PS5 games after a firmware update. It is compatible with both PS4 and PS5 systems.",
+   "benefit": "Picture a family that wants to add more games without opening the console. The Seagate Game Drive offers a plug‑and‑play external solution that works with PS5 after a firmware update. It is the only external drive mentioned in the guide that is specifically marketed for PS5. The catch: games moved to this drive cannot be played directly and must remain stored on the console for play.",
+   "specs": [
+    "USB",
+    "External enclosure"
+   ],
+   "pros": [
+    "Plug‑and‑play",
+    "Compatible with PS4 and PS5",
+    "No installation required"
+   ],
+   "cons": [
+    "Games cannot be played directly from the drive",
+    "Requires firmware update"
+   ],
+   "best_for": "Users wanting external storage",
+   "skip_if": "You need internal storage",
+   "link": "https://www.amazon.com/s?k=Seagate+Game+Drive+for+PS5&tag=zoepicks00-20"
+  },
+  {
+   "name": "Crucial T500",
+   "short": "T500",
+   "badge": "Best Budget Internal",
+   "why": [
+    "The Crucial T500 is a PCIe 4.0 NVMe SSD that meets Sony’s interface and thickness requirements. It offers a balance of speed and price."
+   ],
+   "desc": "The Crucial T500 is a PCIe 4.0 NVMe SSD that fits the PS5’s internal M.2 slot. It meets Sony’s interface and thickness specifications.",
+   "benefit": "Picture a budget‑conscious gamer who still wants fast load times. The Crucial T500 provides PCIe 4.0 speeds at a lower cost than higher‑end models. It is the only budget internal SSD highlighted in the guide. The catch: it is an internal drive, not an external enclosure.",
+   "specs": [
+    "PCIe 4.0",
+    "NVMe"
+   ],
+   "pros": [
+    "Affordable",
+    "Fast speeds",
+    "Fits PS5 M.2 slot"
+   ],
+   "cons": [
+    "Internal only",
+    "Requires installation"
+   ],
+   "best_for": "Budget gamers needing internal storage",
+   "skip_if": "You only want an external USB drive",
+   "link": "https://www.amazon.com/s?k=Crucial+T500&tag=zoepicks00-20"
+  },
+  {
+   "name": "Samsung 990 Evo Plus",
+   "short": "990 Evo Plus",
+   "badge": "High‑Speed Internal",
+   "why": [
+    "The Samsung 990 Evo Plus is a PCIe 4.0 NVMe SSD that offers high read/write speeds suitable for PS5 games. It meets Sony’s interface and thickness requirements."
+   ],
+   "desc": "The Samsung 990 Evo Plus is a PCIe 4.0 NVMe SSD that fits the PS5’s internal M.2 slot. It offers high read/write speeds and meets Sony’s specifications.",
+   "benefit": "Picture a gamer who wants the fastest possible load times. The Samsung 990 Evo Plus delivers high read/write speeds that keep games loading quickly. It is the only high‑speed internal SSD mentioned in the guide. The catch: it is an internal drive, not an external enclosure.",
+   "specs": [
+    "PCIe 4.0",
+    "NVMe"
+   ],
+   "pros": [
+    "Very fast read/write speeds",
+    "Fits PS5 M.2 slot"
+   ],
+   "cons": [
+    "Internal only",
+    "Requires installation"
+   ],
+   "best_for": "Performance‑focused gamers",
+   "skip_if": "You only want an external USB drive",
+   "link": "https://www.amazon.com/s?k=Samsung+990+Evo+Plus&tag=zoepicks00-20"
+  }
+ ]
+}
