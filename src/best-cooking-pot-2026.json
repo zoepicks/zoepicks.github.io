@@ -35,7 +35,10 @@
    "skip_if": "You prefer a simple, low‑cost cooker",
    "price": "$169.99 at Instant Brands",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Pro+Plus&tag=zoepicks00-20",
-   "price_asof": "Dec 1, 2026"
+   "price_asof": "Dec 1, 2026",
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   },
   {
    "name": "Instant Pot Rio",
@@ -65,7 +68,16 @@
    "skip_if": "You need high‑tech features",
    "price": "$99 at Tom's Guide",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Rio&tag=zoepicks00-20",
-   "price_asof": "Dec 1, 2026"
+   "price_asof": "Dec 1, 2026",
+   "asin": "B0F9B923NC",
+   "image": "https://m.media-amazon.com/images/I/71gkCf-Lo8L.jpg",
+   "image_asin": "B0F9B923NC",
+   "amazon_price": "$64.99",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Instant Pot Rio Mini 4 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice,",
+   "amazon_rating": "4.6",
+   "amazon_reviews": 5891,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Instant Pot Ace",
@@ -95,7 +107,10 @@
    "skip_if": "You only need a pressure cooker",
    "price": "$99 at Walmart",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Ace&tag=zoepicks00-20",
-   "price_asof": "Dec 1, 2026"
+   "price_asof": "Dec 1, 2026",
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   },
   {
    "name": "Instant Pot Duo",
@@ -122,7 +137,16 @@
    ],
    "best_for": "Cookers who want basic functionality",
    "skip_if": "You need advanced tech features",
-   "link": "https://www.amazon.com/s?k=Instant+Pot+Duo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Instant+Pot+Duo&tag=zoepicks00-20",
+   "asin": "B01NBKTPTS",
+   "image": "https://m.media-amazon.com/images/I/71nx65qZq6L.jpg",
+   "image_asin": "B01NBKTPTS",
+   "amazon_price": "$143.00",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, m",
+   "amazon_rating": "4.6",
+   "amazon_reviews": 53195,
+   "amazon_rating_asof": "Dec 1, 2026"
   }
  ],
  "verdict": {
