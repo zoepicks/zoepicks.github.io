@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-01T15:43:54Z",
+ "updated": "2026-12-01T15:55:26Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -19,13 +19,13 @@
     "tier": "budget"
    },
    {
-    "asin": "B0FNRJNHW8",
-    "name": "YUNZII B87 TKL Wireless Mechanical Keyboard",
-    "pct": 50,
-    "rating": 4.7,
-    "t": 1796105059,
-    "img": "https://m.media-amazon.com/images/I/61c+if67yLL.jpg",
-    "link": "https://www.amazon.com/dp/B0FNRJNHW8?tag=zoepicks00-20",
+    "asin": "B0FNBLG4SD",
+    "name": "Razer Kiyo V2 X Webcam",
+    "pct": 57,
+    "rating": 4.3,
+    "t": 1796105054,
+    "img": "https://m.media-amazon.com/images/I/71p2sEz+dvL.jpg",
+    "link": "https://www.amazon.com/dp/B0FNBLG4SD?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -166,6 +166,20 @@
   ],
   "fitness_outdoor": [
    {
+    "asin": "B0F5SK7PW5",
+    "name": "ENCOOL Insulated Water Bottle",
+    "pct": 28,
+    "rating": 4.5,
+    "t": 1796117985,
+    "img": "https://m.media-amazon.com/images/I/61xQXt-8xML.jpg",
+    "link": "https://www.amazon.com/dp/B0F5SK7PW5?tag=zoepicks00-20",
+    "now": "12.97",
+    "was": "17.99",
+    "deal": "Limited time deal",
+    "reviews": 2657,
+    "tier": "budget"
+   },
+   {
     "asin": "B0G8LSRXDT",
     "name": "bubba Dualsip Insulated Stainless Steel Water Bottle",
     "pct": 50,
@@ -175,17 +189,6 @@
     "link": "https://www.amazon.com/dp/B0G8LSRXDT?tag=zoepicks00-20",
     "now": "14.99",
     "was": "29.99",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B08ZCM11J6",
-    "name": "Jetson Jupiter Kids 2-Wheel Light-Up Kick Scooter",
-    "pct": 42,
-    "rating": 4.5,
-    "t": 1796105034,
-    "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
-    "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -932,71 +935,9 @@
     ]
    },
    {
-    "key": "internal-ssd",
-    "label": "Internal Ssd",
-    "items": [
-     {
-      "asin": "B0CM8Q9X5W",
-      "name": "fanxiang 500GB NVMe SSD PCIe Gen4 M.2 SSD",
-      "pct": 26,
-      "rating": 4.4,
-      "t": 1796119857,
-      "img": "https://m.media-amazon.com/images/I/51pS27vJ21L.jpg",
-      "link": "https://www.amazon.com/dp/B0CM8Q9X5W?tag=zoepicks00-20",
-      "now": "86.39",
-      "was": "115.99",
-      "deal": "Limited time deal",
-      "reviews": 1580,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0CM8RVVG1",
-      "name": "Fanxiang 1TB NVMe SSD PCIe Gen4 M.2 Internal Gaming SSD",
-      "pct": 19,
-      "rating": 4.4,
-      "t": 1796119857,
-      "img": "https://m.media-amazon.com/images/I/51uRiwMgHyL.jpg",
-      "link": "https://www.amazon.com/dp/B0CM8RVVG1?tag=zoepicks00-20",
-      "now": "151.19",
-      "was": "185.99",
-      "deal": "Limited time deal",
-      "reviews": 1580,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CM941D89",
-      "name": "fanxiang 2TB NVMe SSD PCIe Gen4 M.2 SSD",
-      "pct": 13,
-      "rating": 4.4,
-      "t": 1796119857,
-      "img": "https://m.media-amazon.com/images/I/51uRiwMgHyL.jpg",
-      "link": "https://www.amazon.com/dp/B0CM941D89?tag=zoepicks00-20",
-      "now": "268.19",
-      "was": "309.99",
-      "deal": "Limited time deal",
-      "reviews": 1580,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "keyboards-typing",
     "label": "Keyboards Typing",
     "items": [
-     {
-      "asin": "B0D94V544S",
-      "name": "Wireless Keyboard and Mouse Combo",
-      "pct": 21,
-      "rating": 4.1,
-      "t": 1796119906,
-      "img": "https://m.media-amazon.com/images/I/71wIK9wYO9L.jpg",
-      "link": "https://www.amazon.com/dp/B0D94V544S?tag=zoepicks00-20",
-      "now": "36.39",
-      "was": "45.99",
-      "deal": "Limited time deal",
-      "reviews": 1289,
-      "tier": "budget"
-     },
      {
       "asin": "B0BTNY72VD",
       "name": "Logitech Wave Keys Ergonomic Wireless Keyboard",
@@ -1008,22 +949,20 @@
       "now": "54.99",
       "was": "69.99",
       "deal": "Limited time deal",
-      "reviews": 3170,
-      "tier": "mid"
+      "reviews": 3170
      },
      {
-      "asin": "B0BTNXW6W2",
-      "name": "Logitech Wave Keys MK670 Wireless Ergonomic Keyboard Mouse…",
-      "pct": 22,
-      "rating": 4.2,
+      "asin": "B0D94V544S",
+      "name": "Wireless Keyboard and Mouse Combo",
+      "pct": 21,
+      "rating": 4.1,
       "t": 1796119906,
-      "img": "https://m.media-amazon.com/images/I/71ONC-gQH5L.jpg",
-      "link": "https://www.amazon.com/dp/B0BTNXW6W2?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "89.99",
+      "img": "https://m.media-amazon.com/images/I/71wIK9wYO9L.jpg",
+      "link": "https://www.amazon.com/dp/B0D94V544S?tag=zoepicks00-20",
+      "now": "36.39",
+      "was": "45.99",
       "deal": "Limited time deal",
-      "reviews": 1180,
-      "tier": "premium"
+      "reviews": 1289
      }
     ]
    },
@@ -1058,17 +997,48 @@
       "tier": "mid"
      },
      {
-      "asin": "B0DW937TH1",
-      "name": "hohem iSteady M7 Gimbal Stabilizer",
-      "pct": 21,
-      "rating": 4.6,
+      "asin": "B0G6K2DRM5",
+      "name": "Insta360 Flow 2 Pro Phone Gimbal Stabilizer",
+      "pct": 20,
+      "rating": 4.3,
       "t": 1796120160,
-      "img": "https://m.media-amazon.com/images/I/71I0hh8bn8L.jpg",
-      "link": "https://www.amazon.com/dp/B0DW937TH1?tag=zoepicks00-20",
-      "now": "169.99",
-      "was": "215.99",
-      "reviews": 90,
+      "img": "https://m.media-amazon.com/images/I/61fXCzGYL+L.jpg",
+      "link": "https://www.amazon.com/dp/B0G6K2DRM5?tag=zoepicks00-20",
+      "now": "159.99",
+      "was": "199.99",
+      "reviews": 466,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "internal-ssd",
+    "label": "Internal Ssd",
+    "items": [
+     {
+      "asin": "B0CM8RVVG1",
+      "name": "Fanxiang 1TB NVMe SSD PCIe Gen4 M.2 Internal Gaming SSD",
+      "pct": 19,
+      "rating": 4.4,
+      "t": 1796140391,
+      "img": "https://m.media-amazon.com/images/I/51uRiwMgHyL.jpg",
+      "link": "https://www.amazon.com/dp/B0CM8RVVG1?tag=zoepicks00-20",
+      "now": "151.19",
+      "was": "185.99",
+      "reviews": 1580
+     },
+     {
+      "asin": "B0CM941D89",
+      "name": "fanxiang 2TB NVMe SSD PCIe Gen4 M.2 SSD",
+      "pct": 13,
+      "rating": 4.4,
+      "t": 1796119857,
+      "img": "https://m.media-amazon.com/images/I/51uRiwMgHyL.jpg",
+      "link": "https://www.amazon.com/dp/B0CM941D89?tag=zoepicks00-20",
+      "now": "268.19",
+      "was": "309.99",
+      "deal": "Limited time deal",
+      "reviews": 1580
      }
     ]
    },
@@ -1253,18 +1223,6 @@
       "now": "28.00",
       "was": "103.70",
       "reviews": 4822
-     },
-     {
-      "asin": "B0DV8Z4L8X",
-      "name": "ColourPop Stone Cold Fox Eyeshadow Palette",
-      "pct": 30,
-      "rating": 4.7,
-      "t": 1796122864,
-      "img": "https://m.media-amazon.com/images/I/716TPLT65VL.jpg",
-      "link": "https://www.amazon.com/dp/B0DV8Z4L8X?tag=zoepicks00-20",
-      "now": "24.50",
-      "was": "35.00",
-      "reviews": 1049
      }
     ]
    },
@@ -2930,24 +2888,6 @@
     ]
    },
    {
-    "key": "walking-shoes",
-    "label": "Walking Shoes",
-    "items": [
-     {
-      "asin": "B0G5CDLSBN",
-      "name": "Reebok Rapid Strike Walking Mens Shoes",
-      "pct": 33,
-      "rating": 4.2,
-      "t": 1796010736,
-      "img": "https://m.media-amazon.com/images/I/71OZllnwAfL.jpg",
-      "link": "https://www.amazon.com/dp/B0G5CDLSBN?tag=zoepicks00-20",
-      "now": "36.95",
-      "was": "54.95",
-      "reviews": 508
-     }
-    ]
-   },
-   {
     "key": "gym-bags",
     "label": "Gym Bags",
     "items": [
@@ -3047,6 +2987,11 @@
     "items": []
    },
    {
+    "key": "walking-shoes",
+    "label": "Walking Shoes",
+    "items": []
+   },
+   {
     "key": "watch-band",
     "label": "Watch Band",
     "items": []
@@ -3128,18 +3073,6 @@
       "link": "https://www.amazon.com/dp/B0B4WZB3TN?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "premium"
-     },
-     {
-      "asin": "B0H3CS8JYH",
-      "name": "YETI Roadie 15 Hard Cooler",
-      "pct": 30,
-      "rating": 4.7,
-      "t": 1796010731,
-      "img": "https://m.media-amazon.com/images/I/71MD5Go6fbL.jpg",
-      "link": "https://www.amazon.com/dp/B0H3CS8JYH?tag=zoepicks00-20",
-      "now": "140.00",
-      "was": "200.00",
-      "reviews": 1694
      }
     ]
    },
@@ -3155,8 +3088,7 @@
       "t": 1796105034,
       "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
       "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      },
      {
       "asin": "B0H1J5L68S",
@@ -3200,87 +3132,6 @@
     ]
    },
    {
-    "key": "exercise-bikes",
-    "label": "Exercise Bikes",
-    "items": [
-     {
-      "asin": "B0HJZ1JG8Y",
-      "name": "Recumbent Exercise Bike",
-      "pct": 37,
-      "rating": 4.6,
-      "t": 1796010717,
-      "img": "https://m.media-amazon.com/images/I/71hz9yPBddL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJZ1JG8Y?tag=zoepicks00-20",
-      "now": "169.99",
-      "was": "269.99",
-      "reviews": 1958
-     }
-    ]
-   },
-   {
-    "key": "camping-tents",
-    "label": "Camping Tents",
-    "items": [
-     {
-      "asin": "B0D7QN9S9Q",
-      "name": "Coleman Sundome Camping Tent",
-      "pct": 31,
-      "rating": 4.6,
-      "t": 1796010711,
-      "img": "https://m.media-amazon.com/images/I/61NpbEE8qLL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7QN9S9Q?tag=zoepicks00-20",
-      "now": "81.68",
-      "was": "117.99",
-      "reviews": 23212
-     }
-    ]
-   },
-   {
-    "key": "hiking-backpacks",
-    "label": "Hiking Backpacks",
-    "items": [
-     {
-      "asin": "B0GKLHR7XR",
-      "name": "G4Free 20L Packable Hiking Backpack",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1796010509,
-      "img": "https://m.media-amazon.com/images/I/71AnHEiPSPL.jpg",
-      "link": "https://www.amazon.com/dp/B0GKLHR7XR?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "24.99",
-      "reviews": 161,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0G5MV3PKH",
-      "name": "BECOJADDE Hiking Backpack 15L Small Backpack Packable Day…",
-      "pct": 20,
-      "rating": 4.3,
-      "t": 1796010743,
-      "img": "https://m.media-amazon.com/images/I/815Yq1mVl7L.jpg",
-      "link": "https://www.amazon.com/dp/B0G5MV3PKH?tag=zoepicks00-20",
-      "now": "22.39",
-      "was": "27.99",
-      "reviews": 124,
-      "tier": "mid"
-     },
-     {
-      "asin": "B09XK4KGH6",
-      "name": "SKYSPER Small Hiking Backpack",
-      "pct": 27,
-      "rating": 4.6,
-      "t": 1796010504,
-      "img": "https://m.media-amazon.com/images/I/711tpAQ38LL.jpg",
-      "link": "https://www.amazon.com/dp/B09XK4KGH6?tag=zoepicks00-20",
-      "now": "28.46",
-      "was": "38.99",
-      "reviews": 6087,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "home-gym-equipment",
     "label": "Home Gym Equipment",
     "items": []
@@ -3293,6 +3144,21 @@
    {
     "key": "adjustable-dumbbells",
     "label": "Adjustable Dumbbells",
+    "items": []
+   },
+   {
+    "key": "camping-tents",
+    "label": "Camping Tents",
+    "items": []
+   },
+   {
+    "key": "exercise-bikes",
+    "label": "Exercise Bikes",
+    "items": []
+   },
+   {
+    "key": "hiking-backpacks",
+    "label": "Hiking Backpacks",
     "items": []
    },
    {
@@ -4473,6 +4339,19 @@
       "tier": "budget"
      },
      {
+      "asin": "B0C89T698J",
+      "name": "AOCHUAN Smart XE 3-Axis Gimbal Stabilizer",
+      "pct": 20,
+      "rating": 4.1,
+      "t": 1796120160,
+      "img": "https://m.media-amazon.com/images/I/61Yc634u-EL.jpg",
+      "link": "https://www.amazon.com/dp/B0C89T698J?tag=zoepicks00-20",
+      "now": "51.99",
+      "was": "64.99",
+      "reviews": 3875,
+      "tier": "mid"
+     },
+     {
       "asin": "B0F4QHQ83J",
       "name": "Tracfone Samsung Galaxy A16 5G SmartPhone",
       "pct": 25,
@@ -4484,6 +4363,40 @@
       "was": "79.99",
       "deal": "Limited time deal",
       "reviews": 283,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "iphones",
+    "label": "iPhones",
+    "items": [
+     {
+      "asin": "B0D8BM996F",
+      "name": "Military Smart Watch",
+      "pct": 10,
+      "rating": 4.0,
+      "t": 1796118660,
+      "img": "https://m.media-amazon.com/images/I/71bHmsqSnLL.jpg",
+      "link": "https://www.amazon.com/dp/B0D8BM996F?tag=zoepicks00-20",
+      "now": "36.44",
+      "was": "40.49",
+      "deal": "Limited time deal",
+      "reviews": 2614,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HL6G2JFK",
+      "name": "Smart Watch for Women",
+      "pct": 39,
+      "rating": 4.4,
+      "t": 1796118660,
+      "img": "https://m.media-amazon.com/images/I/71wmAt3+ygL.jpg",
+      "link": "https://www.amazon.com/dp/B0HL6G2JFK?tag=zoepicks00-20",
+      "now": "42.54",
+      "was": "69.99",
+      "deal": "Limited time deal",
+      "reviews": 310,
       "tier": "mid"
      },
      {
@@ -4497,53 +4410,6 @@
       "now": "159.99",
       "was": "199.99",
       "reviews": 466,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "iphones",
-    "label": "iPhones",
-    "items": [
-     {
-      "asin": "B0HL6G2JFK",
-      "name": "Smart Watch for Women",
-      "pct": 39,
-      "rating": 4.4,
-      "t": 1796118660,
-      "img": "https://m.media-amazon.com/images/I/71wmAt3+ygL.jpg",
-      "link": "https://www.amazon.com/dp/B0HL6G2JFK?tag=zoepicks00-20",
-      "now": "42.54",
-      "was": "69.99",
-      "deal": "Limited time deal",
-      "reviews": 310,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HJ4LF6FS",
-      "name": "Gydom Smart Watch for Women",
-      "pct": 29,
-      "rating": 4.4,
-      "t": 1796118660,
-      "img": "https://m.media-amazon.com/images/I/71Ec+4l25hL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJ4LF6FS?tag=zoepicks00-20",
-      "now": "49.68",
-      "was": "69.99",
-      "deal": "Limited time deal",
-      "reviews": 310,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DW937TH1",
-      "name": "hohem iSteady M7 Gimbal Stabilizer",
-      "pct": 21,
-      "rating": 4.6,
-      "t": 1796120160,
-      "img": "https://m.media-amazon.com/images/I/71I0hh8bn8L.jpg",
-      "link": "https://www.amazon.com/dp/B0DW937TH1?tag=zoepicks00-20",
-      "now": "169.99",
-      "was": "215.99",
-      "reviews": 90,
       "tier": "premium"
      }
     ]
