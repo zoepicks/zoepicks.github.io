@@ -63,7 +63,10 @@
    ],
    "best_for": "Hot sleepers who want a silky feel",
    "skip_if": "You need a heavy, winter‑only comforter",
-   "link": "https://www.amazon.com/s?k=Buffy+Cloud+Comforter&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Buffy+Cloud+Comforter&tag=zoepicks00-20",
+   "tabs": [
+    "thick"
+   ]
   },
   {
    "name": "REST Cooling Comforter",
@@ -87,6 +90,65 @@
    "best_for": "Hot sleepers",
    "skip_if": "You prefer a down‑filled or all‑season comforter",
    "link": "https://www.amazon.com/s?k=REST+Cooling+Comforter&tag=zoepicks00-20"
+  },
+  {
+   "name": "Brooklinen All-Season Down Comforter",
+   "short": "All-Season Down",
+   "badge": "Best Down",
+   "why": [
+    "Brooklinen All‑Season Down Comforter is filled with 100 % Canadian ethically sourced down and encased in a cotton cover.",
+    "It keeps you warm during winter and cool in summer, though it may not be best for very hot places."
+   ],
+   "desc": "The comforter is a down‑filled blanket with a cotton cover. It is designed to be warm in winter and cool in summer.",
+   "benefit": "Picture a winter night where you stay warm without overheating. The down fill keeps you cozy and the cotton cover lets air circulate. It beats other picks by offering a true all‑season balance, something the Brooklinen Lightweight does not provide. The catch: it may trap heat in very hot places.",
+   "specs": [
+    "100 % Canadian down",
+    "Cotton cover"
+   ],
+   "pros": [
+    "All‑season warmth",
+    "Ethically sourced down",
+    "Cotton cover"
+   ],
+   "cons": [
+    "May trap heat in hot climates"
+   ],
+   "best_for": "People who want a single blanket that works year‑round",
+   "skip_if": "You live in a very hot climate without air conditioning",
+   "link": "https://www.amazon.com/s?k=Brooklinen+All-Season+Down+Comforter&tag=zoepicks00-20",
+   "tabs": [
+    "thick"
+   ]
+  },
+  {
+   "name": "Brooklinen Lightweight Down Comforter",
+   "short": "Lightweight Down",
+   "badge": "Best Down",
+   "why": [
+    "Brooklinen Lightweight Down Comforter provides warmth without being heavy.",
+    "It is the favorite down option for its ability to keep you warm while remaining light."
+   ],
+   "desc": "A down‑filled blanket that is lightweight and warm. It is not designed for extreme cold.",
+   "benefit": "Picture a light sleeper who still wants a cozy blanket. The lightweight down keeps you warm without feeling heavy, making it ideal for those who get cold at night. It outperforms the Buffy Cloud Sleeper in warmth while being lighter. The catch: it cannot be washed in a machine.",
+   "specs": [
+    "Lightweight down fill",
+    "Not machine washable"
+   ],
+   "pros": [
+    "Warmth",
+    "Lightweight",
+    "Preferred by down lovers"
+   ],
+   "cons": [
+    "Cannot be washed in a machine",
+    "May be too warm for hot sleepers"
+   ],
+   "best_for": "Light sleepers who still want down",
+   "skip_if": "You need a machine‑washable comforter",
+   "link": "https://www.amazon.com/s?k=Brooklinen+Lightweight+Down+Comforter&tag=zoepicks00-20",
+   "tabs": [
+    "thick"
+   ]
   }
  ],
  "verdict": {
@@ -98,5 +160,11 @@
     "REST Cooling Comforter"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "thick",
+   "label": "Thick"
+  }
+ ]
 }

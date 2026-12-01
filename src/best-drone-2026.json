@@ -2,7 +2,7 @@
  "slug": "best-drone-2026",
  "title": "Best Drone (2026)",
  "category": "electronics",
- "date": "Oct 22, 2026",
+ "date": "Dec 1, 2026",
  "summary": "A concise guide to the top drones recommended by leading tech sites for 2026.",
  "method": "Products were chosen from the recommendations in PCMag, TechRadar, Tom's Guide and Popular Mechanics. Preference was given to models highlighted as top picks by any source.",
  "assumptions": "No price information was included because none of the excerpts provided explicit pricing.",
@@ -40,7 +40,10 @@
    "amazon_rating_asof": "Dec 1, 2026",
    "amazon_price": "$30.99",
    "amazon_price_asof": "Dec 1, 2026",
-   "amazon_listing": "Master Airscrew Stealth Propellers for DJI Air 3 & Air 3S - Orange, 4 pcs"
+   "amazon_listing": "Master Airscrew Stealth Propellers for DJI Air 3 & Air 3S - Orange, 4 pcs",
+   "tabs": [
+    "basic"
+   ]
   },
   {
    "name": "DJI Mini 4 Pro",
@@ -104,7 +107,40 @@
    "amazon_listing": "DJI Flip (RC-N3), Drone With 4K UHD Camera for Adults, Under 249 g, 3-Axis Gimbal Stabiliz",
    "amazon_rating": "4.4",
    "amazon_reviews": 993,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "basic"
+   ]
+  },
+  {
+   "name": "Ryze Tech Tello",
+   "short": "Ryze Tech Tello",
+   "badge": "Best Budget",
+   "why": [
+    "Tom's Guide describes the Ryze Tech Tello as a fun, simple drone to fly. It is noted as an affordable option, though its programming feature could be easier to use and its battery life is short."
+   ],
+   "desc": "The Ryze Tech Tello is a small, fast drone that is easy to control with a comfortable remote. It features a scratch programming language, which is noted as difficult to set up.",
+   "benefit": "Picture a parent buying a first drone for a child to learn basic flight. The Ryze Tech Tello suits this buyer because it is small, fast, and easy to control. It beats the DJI models in terms of simplicity and likely lower entry cost, though specific price comparisons are not in the text. The catch: the battery life is short and the scratch programming language is difficult to set up.",
+   "specs": [
+    "Small, fast drone",
+    "Comfortable remote control",
+    "Scratch programming language"
+   ],
+   "pros": [
+    "Fun to fly",
+    "Easy to control",
+    "Comfortable remote control"
+   ],
+   "cons": [
+    "Scratch programming language is difficult to set up",
+    "Battery life is short"
+   ],
+   "best_for": "Beginners and those wanting a simple, fun flying experience",
+   "skip_if": "You need long battery life or easy-to-use programming tools",
+   "link": "https://www.amazon.com/s?k=Ryze+Tech+Tello&tag=zoepicks00-20",
+   "tabs": [
+    "basic"
+   ]
   }
  ],
  "verdict": {
@@ -120,5 +156,11 @@
     "DJI Flip"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "basic",
+   "label": "Basic"
+  }
+ ]
 }

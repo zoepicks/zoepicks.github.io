@@ -584,7 +584,8 @@
    "skip_if": "You need the cheapest possible camera",
    "link": "https://www.amazon.com/s?k=Fujifilm+Instax+Mini+99&tag=zoepicks00-20",
    "tabs": [
-    "instant"
+    "instant",
+    "polaroid"
    ],
    "fill_tries": 3,
    "fill_last": "Nov 28, 2026",
@@ -617,7 +618,8 @@
    "skip_if": "You need advanced controls",
    "link": "https://www.amazon.com/s?k=Fujifilm+Instax+Mini+13&tag=zoepicks00-20",
    "tabs": [
-    "instant"
+    "instant",
+    "polaroid"
    ],
    "asin": "B0H3QLHGZS",
    "image": "https://m.media-amazon.com/images/I/71322nadnlL.jpg",
@@ -694,7 +696,8 @@
    "skip_if": "You need digital creative controls",
    "link": "https://www.amazon.com/s?k=Polaroid+Flip&tag=zoepicks00-20",
    "tabs": [
-    "instant"
+    "instant",
+    "polaroid"
    ],
    "asin": "B0GNBG82VJ",
    "image": "https://m.media-amazon.com/images/I/71oKG3U7jIL.jpg",
@@ -914,6 +917,172 @@
    "tabs": [
     "sony-a6400"
    ]
+  },
+  {
+   "name": "Polaroid Go Gen 2",
+   "short": "Go Gen 2",
+   "badge": "Best Overall",
+   "why": [
+    "The Polaroid Go Gen 2 is a compact instant camera that supports double exposure, a self‑timer, and a selfie mirror. It uses Polaroid I‑Type film and offers a rechargeable battery. The camera is praised for its easy handling and good print quality.",
+    "It is highlighted in Tom’s Guide as a powerful little camera that improves on the first‑gen model, adding creative modes and a mirror for selfies. The review notes its portability and user‑friendly design."
+   ],
+   "desc": "The Polaroid Go Gen 2 is a small instant camera that prints Polaroid I‑Type photos. It has a double exposure mode, a self‑timer, a selfie mirror, and a rechargeable battery. It does not have a built‑in flash.",
+   "benefit": "Picture a weekend trip where you want quick, on‑the‑spot photos to share with friends. The Go Gen 2’s double exposure lets you create artistic shots, and the selfie mirror makes group selfies easy. Compared to other picks, it has the longest battery life in this guide and the most creative modes. The catch: it uses Polaroid I‑Type film, which is pricier per print.",
+   "specs": [
+    "Polaroid I‑Type film",
+    "Rechargeable battery",
+    "Double exposure mode",
+    "Self‑timer",
+    "Selfie mirror"
+   ],
+   "pros": [
+    "Compact size",
+    "Creative modes",
+    "Easy to use",
+    "Good print quality"
+   ],
+   "cons": [
+    "Higher film cost",
+    "No built‑in flash"
+   ],
+   "best_for": "Casual users who want creative instant photos",
+   "skip_if": "You prefer cheaper film or a larger format",
+   "link": "https://www.amazon.com/s?k=Polaroid+Go+Gen%E2%80%AF2&tag=zoepicks00-20",
+   "tabs": [
+    "polaroid"
+   ]
+  },
+  {
+   "name": "Polaroid Snap",
+   "short": "Snap",
+   "badge": "Best Nostalgic",
+   "why": [
+    "The Polaroid Snap is a basic instant print camera that also captures 10‑megapixel photos to a memory card. It is praised for its easy and fun use, but its print quality is average and it lacks a flash.",
+    "CNET notes that the Snap is a nostalgic device that prints actual photos but is not better than a phone camera."
+   ],
+   "desc": "The Polaroid Snap is an instant camera that prints Polaroid I‑Type film and records 10‑megapixel digital photos to a memory card. It has no flash and a non‑replaceable rechargeable battery.",
+   "benefit": "Picture a family gathering where you want a tangible photo to hand out. The Snap’s instant prints give a nostalgic feel that a phone can’t duplicate. It wins over the Go Gen 2 in nostalgic appeal and over the Mini 13 in print quality. The catch: its battery is not user‑replaceable and it has no flash.",
+   "specs": [
+    "Polaroid I‑Type film",
+    "10‑megapixel digital capture",
+    "No flash",
+    "Non‑replaceable battery"
+   ],
+   "pros": [
+    "Nostalgic design",
+    "Instant prints",
+    "Digital backup"
+   ],
+   "cons": [
+    "No flash",
+    "Battery not replaceable"
+   ],
+   "best_for": "People who value nostalgia",
+   "skip_if": "You need advanced features",
+   "link": "https://www.amazon.com/s?k=Polaroid+Snap&tag=zoepicks00-20",
+   "tabs": [
+    "polaroid"
+   ]
+  },
+  {
+   "name": "Ring Outdoor Cam Pro",
+   "short": "Outdoor Cam Pro",
+   "badge": "Best Outdoor",
+   "why": [
+    "TechRadar notes the camera uses 4K resolution and 10x magnification, a step up from earlier 1080p models. It is mains‑only powered, removing the need for battery changes.",
+    "The review highlights its superior picture quality for garden monitoring, though it carries a high price tag."
+   ],
+   "desc": "A mains‑only outdoor camera with 4K video and 10x digital zoom. It lacks battery operation.",
+   "benefit": "Picture a homeowner watching their garden in crisp detail from a phone. The 4K resolution and strong zoom give clearer images than the other picks. It is the only model here with true 4K and no battery to manage. The catch: it is expensive compared to the other Ring cameras.",
+   "specs": [
+    "4K resolution",
+    "10x magnification",
+    "Mains‑only power"
+   ],
+   "pros": [
+    "Highest video resolution",
+    "Powerful zoom",
+    "No battery maintenance"
+   ],
+   "cons": [
+    "High price",
+    "Requires wired installation"
+   ],
+   "best_for": "Garden and yard monitoring",
+   "skip_if": "You need a battery‑powered camera",
+   "link": "https://www.amazon.com/s?k=Ring+Outdoor+Cam+Pro&tag=zoepicks00-20",
+   "tabs": [
+    "ring"
+   ]
+  },
+  {
+   "name": "Ring Spotlight Cam (2026) wireless model",
+   "short": "Spotlight Cam 2026",
+   "badge": "Best Overall",
+   "why": [
+    "CNET calls it the best spotlight camera they’ve tested, noting upgraded 2K resolution and two LED panels that cover a large area.",
+    "It includes an extra battery slot, optional solar or wired bundles, and a comprehensive app for settings."
+   ],
+   "desc": "A wireless spotlight camera with 2K video, two LED panels, and a slot for a second battery. It can also use a solar panel or be wired.",
+   "benefit": "Picture a family with a dark backyard needing both light and video. The 2K image and bright LEDs give clear coverage while the extra battery slot extends runtime. It beats the Indoor Cam’s lower resolution and the Outdoor Cam’s lack of battery flexibility. The catch: batteries drain quickly when the spotlight is used.",
+   "specs": [
+    "2K resolution",
+    "Two LED panels",
+    "Extra battery slot",
+    "Solar‑power or wired bundle option"
+   ],
+   "pros": [
+    "Good low‑light performance",
+    "Flexible power options",
+    "Rich app controls"
+   ],
+   "cons": [
+    "Fast battery drain with spotlight",
+    "AI subscription costs $20"
+   ],
+   "best_for": "Dark yards and flexible power needs",
+   "skip_if": "You prefer wired‑only cameras",
+   "price": "$170 at Amazon",
+   "link": "https://www.amazon.com/s?k=Ring+Spotlight+Cam+%282026%29+wireless+model&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "ring"
+   ]
+  },
+  {
+   "name": "Ring Indoor Cam 2K",
+   "short": "Indoor Cam 2K",
+   "badge": "Best Indoor",
+   "why": [
+    "PCMag highlights its sharp 2K video, vibrant low‑light colors, and AI‑generated event descriptions.",
+    "It works with Alexa and IFTTT but lacks Apple HomeKit, Google Assistant, local recording, and face recognition."
+   ],
+   "desc": "A plug‑in indoor camera using Ring’s Retinal 2K tech for clear video and low‑light color. It lacks local storage and Apple/Google smart‑home integration.",
+   "benefit": "Picture a renter wanting simple indoor monitoring without extra hardware. The 2K video and AI alerts give clear footage and useful notifications, and it’s cheaper than the outdoor models. It is the only indoor‑focused camera here and the most affordable. The catch: many features need a paid subscription.",
+   "specs": [
+    "2K video",
+    "Plug‑in power",
+    "AI event descriptions",
+    "Works with Alexa and IFTTT"
+   ],
+   "pros": [
+    "Sharp video",
+    "Low‑light performance",
+    "Affordable price"
+   ],
+   "cons": [
+    "No local recording",
+    "No Apple HomeKit or Google Assistant",
+    "Subscription required for many features"
+   ],
+   "best_for": "Indoor rooms and renters",
+   "skip_if": "You need outdoor durability or local storage",
+   "price": "$59.99 at Amazon",
+   "link": "https://www.amazon.com/s?k=Ring+Indoor+Cam+2K&tag=zoepicks00-20",
+   "price_asof": "Dec 1, 2026",
+   "tabs": [
+    "ring"
+   ]
   }
  ],
  "verdict": {
@@ -958,6 +1127,14 @@
   {
    "key": "sony-a6400",
    "label": "Sony A6400"
+  },
+  {
+   "key": "polaroid",
+   "label": "Polaroid"
+  },
+  {
+   "key": "ring",
+   "label": "Ring"
   }
  ]
 }

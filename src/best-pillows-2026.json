@@ -2,7 +2,7 @@
  "slug": "best-pillows-2026",
  "title": "Top Pillows for Side, Back & Stomach Sleepers (2026)",
  "category": "home_kitchen",
- "date": "Oct 21, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The Coop Original Adjustable is the best pillow for most sleepers, with the Saatva Latex for luxury and the Beckham Hotel Collection for budget.",
  "method": "Picks come from Tom's Guide (11 pillows, each tested for two weeks; updated Oct 6, 2026) and TechRadar's hands-on pillow guide. Note that TechRadar's page text was last updated in April 2024, so we use it only to corroborate. The Saatva Latex, Layla Kapok, Purple Harmony and Beckham pillows appear in both.",
  "assumptions": "Prices change often, so we quote only what the sources show. The two outlets disagree on a few care and cooling details, which we flag. The Coop Original Adjustable is covered by Tom's Guide alone. Pillow choice is personal, so a sleep trial matters.",
@@ -120,7 +120,10 @@
    "amazon_listing": "Layla Sleep, Adjustable Fill Kapok Pillow, Luxurious Cooling Pillow, Queen (Single), Suppo",
    "amazon_rating": "3.9",
    "amazon_reviews": 1087,
-   "amazon_rating_asof": "Nov 27, 2026"
+   "amazon_rating_asof": "Nov 27, 2026",
+   "tabs": [
+    "custom"
+   ]
   },
   {
    "name": "Purple Harmony Pillow",
@@ -268,7 +271,8 @@
    "skip_if": "You prefer a fixed‑firmness pillow",
    "link": "https://www.amazon.com/s?k=Coop+Home+Goods+Original+Adjustable+Pillow&tag=zoepicks00-20",
    "tabs": [
-    "neck"
+    "neck",
+    "custom"
    ],
    "asin": "B00EINBSEW",
    "image": "https://m.media-amazon.com/images/I/61hiruVCYbL.jpg",
@@ -424,6 +428,99 @@
    "amazon_rating": "4.6",
    "amazon_reviews": 5179,
    "amazon_rating_asof": "Nov 27, 2026"
+  },
+  {
+   "name": "TEMPUR Neck Pillow",
+   "short": "TEMPUR Neck",
+   "badge": "Best for Neck Pain",
+   "why": [
+    "The TEMPUR Neck Pillow is highlighted by Good Housekeeping as the best for neck pain.",
+    "It is a contoured pillow designed to support the neck."
+   ],
+   "desc": "The TEMPUR Neck Pillow is a contoured memory‑foam pillow that supports the neck. It does not have a removable cover.",
+   "benefit": "Picture a back sleeper who experiences neck pain after a long day. The TEMPUR Neck Pillow provides a contoured design that supports the neck and reduces pain. It wins against the other picks because it is the only pillow in this guide specifically designed for neck pain. The catch: it may be too firm for side sleepers.",
+   "specs": [
+    "Contoured design",
+    "Memory foam",
+    "Firm support",
+    "Shape‑retaining"
+   ],
+   "pros": [
+    "Contoured support",
+    "Firmness",
+    "Consistent shape",
+    "Reduces neck pain"
+   ],
+   "cons": [
+    "Too firm for side sleepers",
+    "No removable cover"
+   ],
+   "best_for": "Back sleepers with neck pain",
+   "skip_if": "You sleep on your side",
+   "link": "https://www.amazon.com/s?k=TEMPUR+Neck+Pillow&tag=zoepicks00-20",
+   "tabs": [
+    "custom"
+   ]
+  },
+  {
+   "name": "Rest Evercool Cooling Comforter",
+   "short": "Evercool Comforter",
+   "badge": "Best Overall",
+   "why": [
+    "Rest’s Evercool Comforter was named a Good Housekeeping 2026 Bedding Award winner for \"Icy Innovation\".",
+    "It features a silky‑smooth, moisture‑wicking performance fabric that feels soft to the touch and delivers unparalleled cooling."
+   ],
+   "desc": "The Rest Evercool Comforter is a lightweight, breathable comforter that uses a moisture‑wicking fabric to keep sleepers cool and dry.",
+   "benefit": "Picture a night where you stay cool and dry—Rest’s Evercool Comforter keeps you that way with its silky, moisture‑wicking fabric and lightweight construction. It’s ideal for anyone who sweats at night or lives in a warm climate, but it can feel a bit thin for those who prefer a thicker blanket. The catch: it may not provide the same warmth as a traditional comforter.",
+   "specs": [
+    "Silky‑smooth, moisture‑wicking fabric",
+    "Lightweight, breathable construction",
+    "Thin design"
+   ],
+   "pros": [
+    "Keeps sleepers cool",
+    "Breathable",
+    "Award‑winning"
+   ],
+   "cons": [
+    "Thin for some users",
+    "May not be as warm"
+   ],
+   "best_for": "Hot sleepers and those in warm climates",
+   "skip_if": "You need a heavy, warm blanket",
+   "link": "https://www.amazon.com/s?k=Rest+Evercool+Cooling+Comforter&tag=zoepicks00-20",
+   "tabs": [
+    "cooling-comforter"
+   ]
+  },
+  {
+   "name": "Slumber Cloud Lightweight Comforter",
+   "short": "Slumber Cloud",
+   "badge": "Best Lightweight",
+   "why": [
+    "Healthline lists it as the best overall cooling comforter.",
+    "It is described as lightweight and breathable."
+   ],
+   "desc": "The Slumber Cloud Lightweight Comforter is a breathable, lightweight comforter designed to keep sleepers cool.",
+   "benefit": "Picture a light sleeper who dislikes heavy blankets—this comforter stays cool and airy, making it easier to move during the night. It offers more breathability than the Evercool, but it is thinner and may not provide as much warmth. The catch: it can feel too light for those who prefer a thicker blanket.",
+   "specs": [
+    "Lightweight",
+    "Breathable"
+   ],
+   "pros": [
+    "Very airy",
+    "Keeps cool"
+   ],
+   "cons": [
+    "Too light for some",
+    "Less warmth"
+   ],
+   "best_for": "Light sleepers in hot climates",
+   "skip_if": "You need a heavy blanket",
+   "link": "https://www.amazon.com/s?k=Slumber+Cloud+Lightweight+Comforter&tag=zoepicks00-20",
+   "tabs": [
+    "cooling-comforter"
+   ]
   }
  ],
  "tips": {
@@ -473,6 +570,14 @@
   {
    "key": "poop-emoji",
    "label": "Poop Emoji"
+  },
+  {
+   "key": "custom",
+   "label": "Custom"
+  },
+  {
+   "key": "cooling-comforter",
+   "label": "Cooling Comforter"
   }
  ]
 }

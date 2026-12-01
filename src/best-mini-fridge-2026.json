@@ -2,7 +2,7 @@
  "slug": "best-mini-fridge-2026",
  "title": "Best Mini Fridge (2026)",
  "category": "home_kitchen",
- "date": "Nov 4, 2026",
+ "date": "Dec 1, 2026",
  "summary": "The guide highlights the Danby Designer Mini Fridge as the top choice for most buyers, followed by the Frigidaire Retro, Midea 3.1‑Cubic‑Foot, Igloo Single Door with Freezer, and Frigidaire 1.6‑Cubic‑Foot.",
  "method": "Picks were made by reviewing recommendations from Consumer Reports, Good Housekeeping, Family Handyman, Reviewed.com, Business Insider, and NYMag. Products mentioned by more than one source were prioritized.",
  "assumptions": "Prices are not included because none of the sources provide them.",
@@ -97,6 +97,79 @@
    "fill_tries": 6,
    "fill_last": "Nov 29, 2026",
    "fill_failed": true
+  },
+  {
+   "name": "Samsung 4-Door Flex with AI Family Hub+ and AI Vision Inside",
+   "short": "Samsung 4-Door Flex",
+   "badge": "Best Overall",
+   "why": [
+    "Good Housekeeping names this the best overall smart refrigerator. It connects to Wi-Fi and your phone, allowing you to adjust temperatures, get door alerts, and monitor the fridge remotely.",
+    "It features a built-in touchscreen for grocery lists, calendars, and recipes. The AI Vision Inside technology helps track food expiration dates."
+   ],
+   "desc": "This is a 4-door refrigerator with a built-in touchscreen and AI Vision Inside camera. It connects to Wi-Fi for remote monitoring and temperature control. It does not have the ability to download new apps on the touchscreen, as noted in reviews of similar Samsung Family Hub models.",
+   "benefit": "Picture a busy parent checking the fridge contents from the grocery store to avoid buying duplicates. This fridge wins because it is the only pick here explicitly named 'Best Overall' by Good Housekeeping for its combination of remote monitoring and smart home integration. It beats the Hisense and LG models in terms of smart feature depth and app integration. The catch: it is described as a very expensive fridge and is slightly less spacious than high-end French door competitors.",
+   "specs": [
+    "4-Door Flex",
+    "AI Family Hub+",
+    "AI Vision Inside",
+    "Wi-Fi connected",
+    "Built-in touchscreen"
+   ],
+   "pros": [
+    "Best overall pick by Good Housekeeping",
+    "Remote monitoring and temperature control",
+    "Built-in touchscreen for lists and recipes",
+    "AI Vision tracks food expiration"
+   ],
+   "cons": [
+    "Very expensive",
+    "Slightly less spacious than high-end French door competitors",
+    "Cannot download new apps on the touchscreen"
+   ],
+   "best_for": "Buyers who want the most comprehensive smart features and remote monitoring capabilities.",
+   "skip_if": "You have a tight budget or need maximum interior storage space.",
+   "link": "https://www.amazon.com/s?k=Samsung+4-Door+Flex+with+AI+Family+Hub%2B+and+AI+Vision+Inside&tag=zoepicks00-20",
+   "tabs": [
+    "smart"
+   ]
+  },
+  {
+   "name": "Samsung AI Home Side-By-Side",
+   "short": "Samsung AI Home",
+   "badge": "Smart Home Controller",
+   "why": [
+    "CHOICE describes this as a smart home controller that also performs well as a fridge. It features a 9-inch tablet display.",
+    "It helps create shopping lists and tracks food expiration dates manually entered by the user. It does not have a camera to capture groceries automatically."
+   ],
+   "desc": "This is a side-by-side refrigerator with a 9-inch tablet display. It acts as a smart home controller and manages food lists. It does not have a built-in camera for automatic grocery tracking.",
+   "benefit": "Picture a tech enthusiast who wants a central hub for their smart home devices. This fridge wins because it is positioned as a smart home controller with a large 9-inch display, a feature not highlighted in the other picks. It beats the Samsung 4-Door Flex in terms of smart home control interface size. The catch: it lacks a camera, so you must manually enter food items to track expiration.",
+   "specs": [
+    "Side-By-Side",
+    "9-inch tablet display",
+    "Smart home controller",
+    "No built-in camera"
+   ],
+   "pros": [
+    "Acts as a smart home controller",
+    "Large 9-inch display",
+    "Helps with shopping lists and expiration tracking"
+   ],
+   "cons": [
+    "No camera for automatic grocery tracking",
+    "Requires manual entry for food items"
+   ],
+   "best_for": "Users who want a smart home hub integrated into their fridge.",
+   "skip_if": "You want automatic camera-based food tracking.",
+   "link": "https://www.amazon.com/s?k=Samsung+AI+Home+Side-By-Side&tag=zoepicks00-20",
+   "tabs": [
+    "smart"
+   ]
+  }
+ ],
+ "tabs": [
+  {
+   "key": "smart",
+   "label": "Smart"
   }
  ]
 }
