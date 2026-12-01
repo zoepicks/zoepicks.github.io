@@ -198,7 +198,13 @@
    "link": "https://www.amazon.com/s?k=Breville+Super+Q+Blender&tag=zoepicks00-20",
    "tabs": [
     "quiet"
-   ]
+   ],
+   "asin": "B0CDM1N31H",
+   "image": "https://m.media-amazon.com/images/I/61OrLcmWR0L.jpg",
+   "image_asin": "B0CDM1N31H",
+   "amazon_price": "$399.95",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Breville BBL920BST Super Q Blender for Kitchens, Black Stainless Steel | Quietly blend smo"
   },
   {
    "name": "Beast Blender",
@@ -229,7 +235,10 @@
    "link": "https://www.amazon.com/s?k=Beast+Blender&tag=zoepicks00-20",
    "tabs": [
     "quiet"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   },
   {
    "name": "Hamilton Beach Quiet Shield",
