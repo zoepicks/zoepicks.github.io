@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-11-30T16:21:15.440809+00:00",
+ "generated_at": "2026-12-01T04:45:38.626055+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 54
+   "low": 38
   },
   "avg_guide_words": 936,
   "todo": [
@@ -38,18 +38,6 @@
    },
    {
     "sev": "low",
-    "code": "slow_page",
-    "count": 19,
-    "fix": "Slow pages ki images/HTML size kam karo.",
-    "example": [
-     "/g/best-hiking-boots-2026/",
-     "/g/best-4k-monitors-2026/",
-     "/g/best-makeup-primers-2026/"
-    ],
-    "detail": "load 3.5s"
-   },
-   {
-    "sev": "low",
     "code": "title_length",
     "count": 16,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
@@ -59,6 +47,18 @@
      "/g/best-self-cleaning-litter-boxes-2026/"
     ],
     "detail": "title 66 chars (best 25-65)"
+   },
+   {
+    "sev": "low",
+    "code": "slow_page",
+    "count": 3,
+    "fix": "Slow pages ki images/HTML size kam karo.",
+    "example": [
+     "/g/best-steam-mop-2026/",
+     "/g/best-stove-top-pressure-cooker-2026/",
+     "/g/best-nail-polish-2026/"
+    ],
+    "detail": "load 3.4s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-11-30T10:17:20.754175+00:00",
+    "t": "2026-11-30T22:25:02.762437+00:00",
     "indexnow": {
-     "submitted": 7,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-11-30T13:19:12.538392+00:00",
+    "t": "2026-12-01T01:26:35.840947+00:00",
     "indexnow": {
-     "submitted": 4,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-11-30T16:21:09.303465+00:00",
+    "t": "2026-12-01T04:28:06.057775+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -149,20 +149,20 @@
  },
  "bots": {
   "today": {
-   "info": 81,
-   "warn": 5,
+   "info": 110,
+   "warn": 15,
    "error": 1
   },
   "last7d": {
-   "info": 1019,
-   "warn": 52,
+   "info": 1048,
+   "warn": 62,
    "error": 2
   },
   "modules_with_errors_7d": [
    {
     "module": "Hot feed (home top discount)",
     "errors": 1,
-    "warnings": 0
+    "warnings": 3
    },
    {
     "module": "Missing topics queue",
@@ -172,17 +172,23 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 51
+    "warnings": 55
    }
   ],
   "collector": {
    "today": {
-    "total": 6,
-    "ok": 2,
-    "failed": 4,
+    "total": 9,
+    "ok": 4,
+    "failed": 5,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 573,
+      "at": "2026-11-30T23:51:51Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46540328955"
+     },
      {
       "run": 570,
       "at": "2026-11-30T15:50:18Z",
@@ -210,9 +216,9 @@
     ]
    },
    "last7d": {
-    "total": 68,
-    "ok": 32,
-    "failed": 36,
+    "total": 71,
+    "ok": 34,
+    "failed": 37,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -281,8 +287,8 @@
   },
   "site_deploys": {
    "today": {
-    "total": 145,
-    "ok": 144,
+    "total": 146,
+    "ok": 145,
     "failed": 1,
     "cancelled": 0,
     "running": 0,
@@ -342,24 +348,24 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
-    "module": "ZOEMISSING",
+    "module": "ZOEDEALSCAN",
     "level": "w",
-    "msg": "zoe missing check_built: HTTPSConnectionPool(host='api.github.com', port=443): Max retries exceeded with url: /repos/zoepicks/zoepicks.github.io/contents/src (C"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
    },
    {
     "module": "ZOEHOT",
-    "level": "e",
-    "msg": "zoe hot tick error: GitHub PUT contents/guides/hot.json -> 409: {\"message\":\"is at 3c34b87723eecb36167c272679264b91050612ed but expected 42d0fa6fdd62b7e3aa8e5d98"
+    "level": "w",
+    "msg": "zoe hot: CI essentials rows unavailable: Expecting value: line 1 column 1 (char 0)"
+   },
+   {
+    "module": "ZOEDEALSCAN",
+    "level": "w",
+    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
+   },
+   {
+    "module": "ZOEHOT",
+    "level": "w",
+    "msg": "zoe hot: CI essentials rows unavailable: Expecting value: line 1 column 1 (char 0)"
    },
    {
     "module": "ZOESEO",
@@ -367,40 +373,30 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
-    "module": "ZOESEO",
+    "module": "ZOEDEALSCAN",
     "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
    },
    {
-    "module": "ZOESEO",
+    "module": "ZOEHOT",
     "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "msg": "zoe hot: CI essentials rows unavailable: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
  "content": {
   "live_guides": 285,
   "missing_topics_by_status": {
-   "queued": 145,
+   "queued": 146,
    "covered": 34,
-   "open": 1,
    "built": 20
   },
   "missing_new": {
-   "today": 8,
-   "d7": 65,
-   "d30": 159
+   "today": 9,
+   "d7": 66,
+   "d30": 157
   },
-  "open_topics": [
-   {
-    "topic": "teen acne cream",
-    "leads": "1",
-    "budget": null,
-    "status": "open",
-    "first_at": "1796040692",
-    "last_at": "1796040692"
-   }
-  ]
+  "open_topics": []
  },
  "search_console": {
   "ok": true,
@@ -558,7 +554,7 @@
    "https://zoepicks.github.io/g/best-plush-toy-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-11-30T03:56",
+   "last_submitted": "2026-12-01T04:28",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -569,13 +565,8 @@
   "sitemap_submit": "pending: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check ",
   "perf": {
    "clicks_28d": 0,
-   "impressions_28d": 3,
+   "impressions_28d": 2,
    "last_days": [
-    {
-     "d": "2026-11-22",
-     "clicks": 0,
-     "impr": 0
-    },
     {
      "d": "2026-11-23",
      "clicks": 0,
@@ -605,14 +596,19 @@
      "d": "2026-11-28",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-11-29",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
     {
      "u": "/",
      "clicks": 0,
-     "impr": 3,
-     "pos": 6.3
+     "impr": 2,
+     "pos": 5.5
     }
    ],
    "top_queries": []
@@ -622,13 +618,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-11-16",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-11-17",
     "indexed": 1,
@@ -719,6 +708,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 3
+   },
+   {
+    "d": "2026-12-01",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 2
    }
   ],
   "sitemap_check": {
@@ -726,7 +722,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-11-30T03:56",
+    "last_submitted": "2026-12-01T04:28",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -742,8 +738,8 @@
     "live_pages_crawled": 291
    },
    "permission": "siteOwner",
-   "resubmitted": null,
-   "put": null,
+   "resubmitted": true,
+   "put": "ok",
    "listed_paths": [
     "https://zoepicks.github.io/sitemap.xml"
    ]
