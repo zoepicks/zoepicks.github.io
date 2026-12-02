@@ -2,7 +2,7 @@
  "slug": "best-phones-under-500-2026",
  "title": "Top Phones Under $500 & $300 (2026)",
  "category": "mobiles",
- "date": "Oct 18, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The Pixel 10a is the best all-rounder under $500, with the Galaxy A37 for long support, the Nothing Phone (4a) Pro for zoom and the Moto G Power for under $300.",
  "method": "Picks come from TechRepublic, PhoneArena, Mobility Arena, TechRadar, Tom's Guide and T3. Only phones named by at least two of these sources are listed.",
  "assumptions": "We show no prices because phone prices change often. OnePlus left the US market in July 2026, so we leave out OnePlus Nord phones.",
@@ -241,6 +241,84 @@
    "amazon_rating": "4.2",
    "amazon_reviews": 191,
    "amazon_rating_asof": "Nov 27, 2026"
+  },
+  {
+   "name": "Samsung Galaxy S26 Ultra",
+   "short": "Galaxy S26 Ultra",
+   "badge": "Best Overall",
+   "why": [
+    "CNET lists the S26 Ultra among its premium picks and notes it earned a CNET Lab Award for the fastest wired charging of 33 phones tested.",
+    "Wired highlights the S26’s long software support, meaning it stays updated longer than many competitors."
+   ],
+   "desc": "The Galaxy S26 Ultra is a high‑end unlocked Samsung phone with fast wired charging and extended Android updates. It does not include a foldable display.",
+   "benefit": "Picture a power user who needs quick charge between meetings and wants a phone that stays current for years. The S26 Ultra gives the quickest wired charge in the guide and the longest software support, so you spend less time upgrading. It outpaces the Z Fold 8 Ultra on charging speed and beats the S5 and S II on overall performance. The catch: it is a premium‑price device.",
+   "specs": [
+    "Fastest wired charging (CNET Lab Award)"
+   ],
+   "pros": [
+    "Fast wired charging",
+    "Long software support",
+    "High‑end performance"
+   ],
+   "cons": [
+    "Premium price"
+   ],
+   "best_for": "Power users who value speed and longevity",
+   "skip_if": "If budget is a primary concern",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+S26+Ultra&tag=zoepicks00-20",
+   "tabs": [
+    "unlocked-samsung"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Z Fold 8 Ultra",
+   "short": "Galaxy Z Fold 8 Ultra",
+   "badge": "Best Foldable",
+   "why": [
+    "CNET includes the Z Fold 8 Ultra in its 2026 Samsung lineup as a premium foldable option.",
+    "It offers a large, flexible display for multitasking."
+   ],
+   "desc": "The Galaxy Z Fold 8 Ultra is an unlocked foldable Samsung phone with a large flexible screen for multitasking. It does not mention specific battery or camera specs in the sources.",
+   "benefit": "Picture a professional who likes to run multiple apps side‑by‑side on a single device. The Z Fold 8 Ultra provides a big foldable screen that lets you work and watch content without a tablet. It is the only foldable in this guide, giving it a unique form factor advantage over the S26 Ultra, S5 and S II. The catch: foldable phones tend to be heavier and more fragile.",
+   "pros": [
+    "Large foldable display",
+    "Premium build"
+   ],
+   "cons": [
+    "Heavier than non‑foldables",
+    "Potential durability concerns"
+   ],
+   "best_for": "Users who want a tablet‑like experience in a phone",
+   "skip_if": "If you prefer a lighter, solid‑body phone",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+Z+Fold+8+Ultra&tag=zoepicks00-20",
+   "tabs": [
+    "unlocked-samsung"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy A series",
+   "short": "Galaxy A series",
+   "badge": "Best Budget",
+   "why": [
+    "CNET mentions the Galaxy A series as a more affordable Samsung option with solid performance and good cameras."
+   ],
+   "desc": "The Galaxy A series includes affordable unlocked Samsung phones that provide solid performance and decent cameras. Specific specs are not detailed in the sources.",
+   "benefit": "Picture a buyer who wants a reliable Samsung phone without spending a lot. The A series gives good overall performance at a lower cost than the S26 Ultra or Z Fold 8 Ultra. It is the most budget‑friendly pick in this guide. The catch: it does not have the premium camera or charging speeds of higher‑end models.",
+   "pros": [
+    "Affordable",
+    "Solid performance",
+    "Decent camera"
+   ],
+   "cons": [
+    "Less premium features",
+    "Lower charging speed"
+   ],
+   "best_for": "Budget‑conscious shoppers",
+   "skip_if": "If you need flagship‑level specs",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+A+series&tag=zoepicks00-20",
+   "tabs": [
+    "unlocked-samsung"
+   ]
   }
  ],
  "tabs": [
@@ -248,6 +326,10 @@
    "key": "under-300",
    "label": "Under $300",
    "max": 300
+  },
+  {
+   "key": "unlocked-samsung",
+   "label": "Unlocked Samsung"
   }
  ]
 }

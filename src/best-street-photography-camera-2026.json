@@ -2,7 +2,7 @@
  "slug": "best-street-photography-camera-2026",
  "title": "Best Street Photography Camera (2026)",
  "category": "electronics",
- "date": "Dec 1, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The guide highlights compact and mirrorless cameras that excel in street photography, with the Fujifilm X100VI leading the pack.",
  "method": "Picks were made by cross‑referencing the PCMag, CNET, and RTINGS reviews, selecting models mentioned by more than one source and noting their stated strengths.",
  "assumptions": "Prices are omitted because none of the sources provide them.",
@@ -47,7 +47,8 @@
    "amazon_price_asof": "Oct 22, 2026",
    "amazon_listing": "SMALLRIG UV Filter with Lens Hood Kit for FUJIFILM X100VI / X100V | UV Filter with 99% Lig",
    "tabs": [
-    "fujifilm"
+    "fujifilm",
+    "handheld"
    ],
    "amazon_rating": "4.3",
    "amazon_reviews": 65,
@@ -1111,7 +1112,8 @@
    "skip_if": "You need interchangeable lenses or a larger sensor",
    "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+3&tag=zoepicks00-20",
    "tabs": [
-    "pocket"
+    "pocket",
+    "osmo-pocket"
    ]
   },
   {
@@ -1143,6 +1145,103 @@
    "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+%28original%29&tag=zoepicks00-20",
    "tabs": [
     "pocket"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket 4",
+   "short": "Osmo Pocket 4",
+   "badge": "Best Overall",
+   "why": [
+    "The DJI Osmo Pocket 4 is a handheld gimbal-stabilized camera aimed at vloggers and YouTube creators. It features a 1-inch sensor class, ~20mm equivalent focal length, and f/2.0 aperture. It does not have 8K video or a larger sensor than its predecessor.",
+    "DJI focused on real-world workflow optimization for this model. It is described as a highly practical evolution rather than a revolution. It is a direct rival to the Insta360 Luna Ultra."
+   ],
+   "desc": "A compact gimbal camera with a 1-inch sensor and f/2.0 aperture. It has a ~20mm equivalent focal length. It does not have 8K video capabilities.",
+   "benefit": "Picture a vlogger recording a travel vlog in a dimly lit cafe. The 1-inch sensor helps capture usable footage in low light. It beats the Osmo Pocket 3 with improved workflow optimizations and is the current generation model. The catch: it is hard to get in the US according to one review.",
+   "specs": [
+    "1-inch sensor class",
+    "~20mm equivalent focal length",
+    "f/2.0 aperture",
+    "Built-in storage"
+   ],
+   "pros": [
+    "Real-world workflow optimization",
+    "Compact design",
+    "Stable video",
+    "Direct rival to Insta360 Luna Ultra"
+   ],
+   "cons": [
+    "No 8K video",
+    "No larger sensor than previous gen",
+    "Hard to get in the US"
+   ],
+   "best_for": "Vloggers and YouTube creators wanting higher-quality, smoother-looking footage than a phone.",
+   "skip_if": "You need 8K video or a larger sensor than the 1-inch class.",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+4&tag=zoepicks00-20",
+   "tabs": [
+    "osmo-pocket"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket 4P",
+   "short": "Osmo Pocket 4P",
+   "badge": "Best for Versatility",
+   "why": [
+    "The Osmo Pocket 4P is a powerful gimbal camera with dual lenses. It is similar to the Pocket 4 in stability and size but adds a second lens. It features fast-charging speed when paired with higher-spec chargers.",
+    "It is described as having plenty of stops for filmmakers. The dual-lens setup is the main difference from the standard Pocket 4. It is also hard to get in the US."
+   ],
+   "desc": "A tiny gimbal camera with two lenses and built-in storage. It supports fast charging with higher-spec chargers. It is not weatherproof.",
+   "benefit": "Picture a filmmaker needing different focal lengths without changing lenses. The dual-lens setup allows for varied shots in a compact form. It beats the Osmo Pocket 4 by offering two lenses instead of one. The catch: it is hard to get in the US.",
+   "specs": [
+    "Dual lenses",
+    "Built-in storage",
+    "Fast-charging speed"
+   ],
+   "pros": [
+    "Dual lenses",
+    "Fast charging",
+    "Stable and tiny",
+    "Plenty of stops for filmmakers"
+   ],
+   "cons": [
+    "Hard to get in the US",
+    "Not weatherproof"
+   ],
+   "best_for": "Filmmakers who want dual-lens flexibility in a compact gimbal camera.",
+   "skip_if": "You are in the US and need immediate availability, or you only need a single lens.",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+4P&tag=zoepicks00-20",
+   "tabs": [
+    "osmo-pocket",
+    "handheld"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket",
+   "short": "Osmo Pocket",
+   "badge": "Best Ultra‑Small",
+   "why": [
+    "The DJI Osmo Pocket is a tiny gimbal‑stabilized camera praised for its portability. It is highlighted in Tom’s Guide’s review."
+   ],
+   "desc": "The DJI Osmo Pocket is a small gimbal‑stabilized camera with a 1/2.3‑inch sensor and a 3‑axis stabilizer. It does not have a detachable lens or a large sensor.",
+   "benefit": "Picture a traveler carrying a camera in a backpack. The Pocket’s tiny size and built‑in stabilizer make it easy to shoot on the go. It wins over the X100VI in portability and over the DXO ONE in video stability. The catch: its sensor is small, which hurts low‑light performance.",
+   "specs": [
+    "1/2.3‑inch sensor",
+    "3‑axis gimbal",
+    "Compact body"
+   ],
+   "pros": [
+    "Very small",
+    "Built‑in stabilizer",
+    "Easy to carry"
+   ],
+   "cons": [
+    "Small sensor",
+    "Limited low‑light"
+   ],
+   "best_for": "Travelers who need a lightweight, stable camera",
+   "skip_if": "Need high‑resolution stills",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket&tag=zoepicks00-20",
+   "tabs": [
+    "handheld"
    ]
   }
  ],
@@ -1200,6 +1299,14 @@
   {
    "key": "pocket",
    "label": "Pocket"
+  },
+  {
+   "key": "osmo-pocket",
+   "label": "Osmo Pocket"
+  },
+  {
+   "key": "handheld",
+   "label": "Handheld"
   }
  ]
 }

@@ -2,7 +2,7 @@
  "slug": "best-weighted-blanket-2026",
  "title": "Best Weighted Blanket (2026)",
  "category": "home_kitchen",
- "date": "Nov 1, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The guide highlights four weighted blankets that appear in multiple reviews, with Luna Weighted Blanket leading for most buyers.",
  "method": "Selected products that are mentioned in at least two of the provided sources (Tom’s Guide, CNET, Good Housekeeping, WPsychService, Yahoo).",
  "assumptions": "Prices are not included because none of the sources provide them.",
@@ -193,6 +193,96 @@
    "tabs": [
     "durable"
    ]
+  },
+  {
+   "name": "Beautyrest Heated Electric Blanket",
+   "short": "Beautyrest Heated",
+   "badge": "Best Overall",
+   "why": [
+    "The blanket heats quickly and evenly in tests.",
+    "It offers up to 20 heat settings, a preheat option, and a 10‑hour auto shut‑off."
+   ],
+   "desc": "This electric blanket heats quickly and evenly, with up to 20 heat settings, a preheat option, and a 10‑hour auto shut‑off. It is machine washable.",
+   "benefit": "Picture a cold winter night and a cozy bed—this blanket heats quickly and evenly, making it ideal for anyone who wants reliable warmth without fuss. It offers precise control and safety with its many heat settings and auto shut‑off. The catch: it has no warranty listed in the sources.",
+   "specs": [
+    "Up to 20 heat settings",
+    "Preheat option",
+    "10‑hour auto shut‑off"
+   ],
+   "pros": [
+    "Heats quickly",
+    "Even heat distribution",
+    "Many heat settings"
+   ],
+   "cons": [
+    "No warranty",
+    "No mention of washability in some sources"
+   ],
+   "best_for": "People who need reliable, adjustable warmth",
+   "skip_if": "None",
+   "link": "https://www.amazon.com/s?k=Beautyrest+Heated+Electric+Blanket&tag=zoepicks00-20",
+   "tabs": [
+    "electric"
+   ]
+  },
+  {
+   "name": "L.L. Bean Wicked Cozy Heated Blanket",
+   "short": "Wicked Cozy",
+   "badge": "Best Ultrathin",
+   "why": [
+    "10 heat settings",
+    "No specified shut‑off time",
+    "Short cord"
+   ],
+   "desc": "This ultrathin heated blanket has 10 heat settings, no specified shut‑off time, and a short cord. It is machine washable.",
+   "benefit": "Picture a quick burst of warmth while reading—this ultrathin blanket’s 10 heat settings give you fast, adjustable heat. It’s lightweight and easy to use, ideal for anyone who wants a slim, portable option. The catch: it has no specified shut‑off time, so you must monitor it yourself.",
+   "specs": [
+    "10 heat settings",
+    "No specified shut‑off time",
+    "Short cord",
+    "Machine washable"
+   ],
+   "pros": [
+    "10 heat settings",
+    "Ultrathin design",
+    "Short cord"
+   ],
+   "cons": [
+    "No shut‑off time",
+    "No warranty",
+    "No mention of auto shut‑off"
+   ],
+   "best_for": "People who need a slim, portable blanket",
+   "skip_if": "None",
+   "link": "https://www.amazon.com/s?k=L.L.+Bean+Wicked+Cozy+Heated+Blanket&tag=zoepicks00-20",
+   "tabs": [
+    "electric"
+   ]
+  },
+  {
+   "name": "Sunbeam Royal Ultra Heated Blanket",
+   "short": "Sunbeam Royal Ultra",
+   "badge": "Best Affordable",
+   "why": [
+    "Affordable option",
+    "No price listed in sources"
+   ],
+   "desc": "This heated blanket is an affordable option. No additional features are listed in the sources.",
+   "benefit": "Picture a budget‑friendly way to stay warm—this blanket offers basic heating without extra cost. It’s suitable for anyone who wants simple warmth without premium features. The catch: no warranty or detailed specifications are provided.",
+   "pros": [
+    "Affordable"
+   ],
+   "cons": [
+    "No warranty",
+    "No detailed specs",
+    "No mention of heat settings"
+   ],
+   "best_for": "Budget buyers",
+   "skip_if": "None",
+   "link": "https://www.amazon.com/s?k=Sunbeam+Royal+Ultra+Heated+Blanket&tag=zoepicks00-20",
+   "tabs": [
+    "electric"
+   ]
   }
  ],
  "verdict": {
@@ -217,6 +307,10 @@
   {
    "key": "durable",
    "label": "Durable"
+  },
+  {
+   "key": "electric",
+   "label": "Electric"
   }
  ]
 }
