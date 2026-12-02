@@ -48,7 +48,8 @@
    "amazon_listing": "SMALLRIG UV Filter with Lens Hood Kit for FUJIFILM X100VI / X100V | UV Filter with 99% Lig",
    "tabs": [
     "fujifilm",
-    "handheld"
+    "handheld",
+    "point-shoot"
    ],
    "amazon_rating": "4.3",
    "amazon_reviews": 66,
@@ -92,7 +93,10 @@
    "amazon_listing": "Sony RX10 V – Premium 25x high-Zoom Camera with 24–600mm F2.4-4 Super-telephoto Lens, 20.1",
    "amazon_rating": "4",
    "amazon_reviews": 33,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "point-shoot"
+   ]
   },
   {
    "name": "Sony a7 V",
@@ -161,7 +165,8 @@
    "skip_if": "You need a built‑in viewfinder or a budget point‑and‑shoot",
    "link": "https://www.amazon.com/s?k=Sony+ZV%E2%80%91E1&tag=zoepicks00-20",
    "tabs": [
-    "vlogging"
+    "vlogging",
+    "handcam"
    ],
    "asin": "B0GKFQSJVV",
    "image": "https://m.media-amazon.com/images/I/81lJmtE8EFL.jpg",
@@ -201,7 +206,8 @@
    "skip_if": "You need interchangeable lenses or a larger sensor",
    "link": "https://www.amazon.com/s?k=DJI+Osmo+Action%E2%80%AF6&tag=zoepicks00-20",
    "tabs": [
-    "vlogging"
+    "vlogging",
+    "handcam"
    ],
    "asin": "B0FNMP8LZX",
    "image": "https://m.media-amazon.com/images/I/71DbE2888ZL.jpg",
@@ -1324,6 +1330,68 @@
    "tabs": [
     "handheld"
    ]
+  },
+  {
+   "name": "Panasonic Lumix ZS99",
+   "short": "ZS99",
+   "badge": "Best Overall",
+   "why": [
+    "The Panasonic Lumix ZS99 is the best point‑and‑shoot camera overall according to CNET.",
+    "It has a compact, pocketable size and an impressive 30x optical zoom. It also offers manual controls for experimentation."
+   ],
+   "desc": "The Panasonic Lumix ZS99 is a pocket‑sized camera with a 30x optical zoom and manual shooting options. It does not have a built‑in flash or a detachable lens.",
+   "benefit": "Picture a traveler who wants a single camera for all situations. The ZS99 gives a long zoom range and easy automatic mode for quick shots, plus manual controls for creative work. It outperforms the other picks in zoom length and still stays compact. The catch: it is larger than the Fujifilm X100VI and heavier than the Ricoh GR IV.",
+   "specs": [
+    "30x optical zoom",
+    "compact pocketable size",
+    "manual controls",
+    "full‑automatic mode"
+   ],
+   "pros": [
+    "30x zoom",
+    "compact size",
+    "manual controls",
+    "full‑automatic mode"
+   ],
+   "cons": [
+    "larger than some competitors",
+    "heavier than the X100VI"
+   ],
+   "best_for": "Travelers and casual photographers who need a versatile zoom in a small body",
+   "skip_if": "You need the smallest possible camera",
+   "link": "https://www.amazon.com/s?k=Panasonic+Lumix+ZS99&tag=zoepicks00-20",
+   "tabs": [
+    "point-shoot"
+   ]
+  },
+  {
+   "name": "Ricoh GR IV",
+   "short": "GR IV",
+   "badge": "Best for Street",
+   "why": [
+    "The Ricoh GR IV is mentioned as a recent update in CNET’s list.",
+    "It is a compact camera with a 24.2MP sensor and a fixed 28mm lens."
+   ],
+   "specs": [
+    "24.2MP sensor",
+    "fixed 28mm lens",
+    "compact size"
+   ],
+   "pros": [
+    "24.2MP sensor",
+    "fast 28mm lens",
+    "compact size"
+   ],
+   "cons": [
+    "no zoom lens",
+    "fixed focal length"
+   ],
+   "best_for": "Street photographers who prefer a lightweight, fast lens",
+   "skip_if": "You need a zoom lens",
+   "link": "https://www.amazon.com/s?k=Ricoh+GR+IV&tag=zoepicks00-20",
+   "tabs": [
+    "point-shoot"
+   ]
   }
  ],
  "verdict": {
@@ -1388,6 +1456,14 @@
   {
    "key": "handheld",
    "label": "Handheld"
+  },
+  {
+   "key": "handcam",
+   "label": "Handcam"
+  },
+  {
+   "key": "point-shoot",
+   "label": "Point Shoot"
   }
  ]
 }
