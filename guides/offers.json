@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-02T19:51:38Z",
+ "updated": "2026-12-02T21:51:52Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -158,17 +158,17 @@
   ],
   "fitness_outdoor": [
    {
-    "asin": "B0DMR4TR8J",
-    "name": "EBMORE 5 Pairs Women Merino Wool Boot Socks Warm Thermal…",
-    "pct": 25,
+    "asin": "B0F5SK7PW5",
+    "name": "ENCOOL Insulated Water Bottle",
+    "pct": 28,
     "rating": 4.5,
-    "t": 1796234180,
-    "img": "https://m.media-amazon.com/images/I/91bNJxR7IxL.jpg",
-    "link": "https://www.amazon.com/dp/B0DMR4TR8J?tag=zoepicks00-20",
-    "now": "12.70",
-    "was": "16.99",
+    "t": 1796191070,
+    "img": "https://m.media-amazon.com/images/I/61xQXt-8xML.jpg",
+    "link": "https://www.amazon.com/dp/B0F5SK7PW5?tag=zoepicks00-20",
+    "now": "12.97",
+    "was": "17.99",
     "deal": "Limited time deal",
-    "reviews": 6948,
+    "reviews": 2657,
     "tier": "budget"
    },
    {
@@ -176,7 +176,7 @@
     "name": "bubba Dualsip Insulated Stainless Steel Water Bottle",
     "pct": 50,
     "rating": 4.4,
-    "t": 1796211175,
+    "t": 1796242453,
     "img": "https://m.media-amazon.com/images/I/61wNnJY6aXL.jpg",
     "link": "https://www.amazon.com/dp/B0G8LSRXDT?tag=zoepicks00-20",
     "now": "14.99",
@@ -198,6 +198,17 @@
   ],
   "furniture_decor": [
    {
+    "asin": "B0F93XX5J1",
+    "name": "Vintage Floor Lamp",
+    "pct": 50,
+    "rating": 4.6,
+    "t": 1796191993,
+    "img": "https://m.media-amazon.com/images/I/81nLFvtf8bL.jpg",
+    "link": "https://www.amazon.com/dp/B0F93XX5J1?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
     "asin": "B0HQHFTKHC",
     "name": "Folding Desk for Small Spaces",
     "pct": 74,
@@ -205,17 +216,6 @@
     "t": 1796191992,
     "img": "https://m.media-amazon.com/images/I/61GG5d7fxiL.jpg",
     "link": "https://www.amazon.com/dp/B0HQHFTKHC?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B0DZCS3RZF",
-    "name": "Everyfun 2 Person Double Hammock",
-    "pct": 49,
-    "rating": 4.4,
-    "t": 1796191994,
-    "img": "https://m.media-amazon.com/images/I/712BCLJd5IL.jpg",
-    "link": "https://www.amazon.com/dp/B0DZCS3RZF?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -536,7 +536,7 @@
     "name": "Nulo Freeze-Dried Dog Food or Topper",
     "pct": 50,
     "rating": 4.5,
-    "t": 1796211175,
+    "t": 1796242452,
     "img": "https://m.media-amazon.com/images/I/81If1LttltL.jpg",
     "link": "https://www.amazon.com/dp/B0DDCWT2ZL?tag=zoepicks00-20",
     "now": "16.79",
@@ -1450,6 +1450,36 @@
     ]
    },
    {
+    "key": "deodorants",
+    "label": "Deodorants",
+    "items": [
+     {
+      "asin": "B09P8TLQQY",
+      "name": "Dew Well Deodorant Wipes",
+      "pct": 43,
+      "rating": 4.4,
+      "t": 1796242454,
+      "img": "https://m.media-amazon.com/images/I/71xLqKHGuDL.jpg",
+      "link": "https://www.amazon.com/dp/B09P8TLQQY?tag=zoepicks00-20",
+      "now": "10.85",
+      "was": "18.99",
+      "reviews": 0
+     },
+     {
+      "asin": "B0DBVW4SFC",
+      "name": "Armani Beauty Acqua di Giò Deodorant",
+      "pct": 30,
+      "rating": 4.4,
+      "t": 1796190782,
+      "img": "https://m.media-amazon.com/images/I/61fASLaE3ML.jpg",
+      "link": "https://www.amazon.com/dp/B0DBVW4SFC?tag=zoepicks00-20",
+      "now": "22.40",
+      "was": "32.00",
+      "reviews": 2064
+     }
+    ]
+   },
+   {
     "key": "men-s-colognes",
     "label": "Men's Colognes",
     "items": [
@@ -1731,24 +1761,6 @@
       "was": "79.99",
       "deal": "Limited time deal",
       "reviews": 520
-     }
-    ]
-   },
-   {
-    "key": "deodorants",
-    "label": "Deodorants",
-    "items": [
-     {
-      "asin": "B0DBVW4SFC",
-      "name": "Armani Beauty Acqua di Giò Deodorant",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796190782,
-      "img": "https://m.media-amazon.com/images/I/61fASLaE3ML.jpg",
-      "link": "https://www.amazon.com/dp/B0DBVW4SFC?tag=zoepicks00-20",
-      "now": "22.40",
-      "was": "32.00",
-      "reviews": 2064
      }
     ]
    },
@@ -2426,38 +2438,6 @@
     ]
    },
    {
-    "key": "bluetooth-turntable",
-    "label": "Bluetooth Turntable",
-    "items": [
-     {
-      "asin": "B0G96H73JD",
-      "name": "Sony PS-LX3BT Wireless Bluetooth Turntable",
-      "pct": 40,
-      "rating": 4.7,
-      "t": 1796117811,
-      "img": "https://m.media-amazon.com/images/I/61DLdH5-oDL.jpg",
-      "link": "https://www.amazon.com/dp/B0G96H73JD?tag=zoepicks00-20",
-      "now": "238.00",
-      "was": "398.00",
-      "deal": "Limited time deal",
-      "reviews": 112
-     },
-     {
-      "asin": "B0GV7D6MW4",
-      "name": "MANGOSTAN Walnut Wood Bluetooth Record Player",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/91JQSZM5pBL.jpg",
-      "link": "https://www.amazon.com/dp/B0GV7D6MW4?tag=zoepicks00-20",
-      "now": "119.99",
-      "was": "149.99",
-      "deal": "Limited time deal",
-      "reviews": 30
-     }
-    ]
-   },
-   {
     "key": "cameras-beginners",
     "label": "Cameras Beginners",
     "items": [
@@ -2473,6 +2453,25 @@
       "was": "99.99",
       "deal": "Limited time deal",
       "reviews": 74
+     }
+    ]
+   },
+   {
+    "key": "bluetooth-turntable",
+    "label": "Bluetooth Turntable",
+    "items": [
+     {
+      "asin": "B0GV7D6MW4",
+      "name": "MANGOSTAN Walnut Wood Bluetooth Record Player",
+      "pct": 20,
+      "rating": 4.5,
+      "t": 1796192828,
+      "img": "https://m.media-amazon.com/images/I/91JQSZM5pBL.jpg",
+      "link": "https://www.amazon.com/dp/B0GV7D6MW4?tag=zoepicks00-20",
+      "now": "119.99",
+      "was": "149.99",
+      "deal": "Limited time deal",
+      "reviews": 30
      }
     ]
    },
@@ -2739,53 +2738,6 @@
     ]
    },
    {
-    "key": "running-shoes",
-    "label": "Running Shoes",
-    "items": [
-     {
-      "asin": "B0F342D8R8",
-      "name": "Under Armour Kids Ascend Running Shoes",
-      "pct": 50,
-      "rating": 4.8,
-      "t": 1796211182,
-      "img": "https://m.media-amazon.com/images/I/511dlyi8fCL.jpg",
-      "link": "https://www.amazon.com/dp/B0F342D8R8?tag=zoepicks00-20",
-      "now": "30.15",
-      "was": "60.00",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DPHWL746",
-      "name": "Nike Women's Revolution 8 Road Running Shoes",
-      "pct": 40,
-      "rating": 4.3,
-      "t": 1796227301,
-      "img": "https://m.media-amazon.com/images/I/61vInsaLSyL.jpg",
-      "link": "https://www.amazon.com/dp/B0DPHWL746?tag=zoepicks00-20",
-      "now": "45.00",
-      "was": "75.00",
-      "deal": "Limited time deal",
-      "reviews": 4166,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0G2RN89YM",
-      "name": "Nike Men's Winflo 12 Road Running Shoes",
-      "pct": 33,
-      "rating": 4.6,
-      "t": 1796227301,
-      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
-      "link": "https://www.amazon.com/dp/B0G2RN89YM?tag=zoepicks00-20",
-      "now": "79.97",
-      "was": "120.00",
-      "deal": "Limited time deal",
-      "reviews": 418,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "leggings",
     "label": "Leggings",
     "items": [
@@ -2856,7 +2808,7 @@
       "name": "Columbia Youth Glennaker Rain Jacket",
       "pct": 46,
       "rating": 4.6,
-      "t": 1796211181,
+      "t": 1796242459,
       "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
       "link": "https://www.amazon.com/dp/B0CLR63YPZ?tag=zoepicks00-20",
       "now": "27.00",
@@ -2920,6 +2872,54 @@
       "was": "249.99",
       "deal": "Limited time deal",
       "reviews": 164,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "running-shoes",
+    "label": "Running Shoes",
+    "items": [
+     {
+      "asin": "B0FXN4LH32",
+      "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
+      "pct": 44,
+      "rating": 4.4,
+      "t": 1796227301,
+      "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
+      "now": "36.55",
+      "was": "65.00",
+      "deal": "Limited time deal",
+      "reviews": 85,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0DPHWL746",
+      "name": "Nike Women's Revolution 8 Road Running Shoes",
+      "pct": 40,
+      "rating": 4.3,
+      "t": 1796227301,
+      "img": "https://m.media-amazon.com/images/I/61vInsaLSyL.jpg",
+      "link": "https://www.amazon.com/dp/B0DPHWL746?tag=zoepicks00-20",
+      "now": "45.00",
+      "was": "75.00",
+      "deal": "Limited time deal",
+      "reviews": 4166,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0G2RN89YM",
+      "name": "Nike Men's Winflo 12 Road Running Shoes",
+      "pct": 33,
+      "rating": 4.6,
+      "t": 1796227301,
+      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
+      "link": "https://www.amazon.com/dp/B0G2RN89YM?tag=zoepicks00-20",
+      "now": "79.97",
+      "was": "120.00",
+      "deal": "Limited time deal",
+      "reviews": 418,
       "tier": "premium"
      }
     ]
@@ -3127,19 +3127,6 @@
       "was": "89.98",
       "deal": "Limited time deal",
       "reviews": 2942
-     },
-     {
-      "asin": "B0H3FRCVZK",
-      "name": "CHANGEOWN Heated Jackets",
-      "pct": 34,
-      "rating": 4.2,
-      "t": 1796234097,
-      "img": "https://m.media-amazon.com/images/I/61YYcpAXnOL.jpg",
-      "link": "https://www.amazon.com/dp/B0H3FRCVZK?tag=zoepicks00-20",
-      "now": "64.59",
-      "was": "97.99",
-      "deal": "Limited time deal",
-      "reviews": 309
      }
     ]
    },
@@ -3348,38 +3335,6 @@
     ]
    },
    {
-    "key": "wallets",
-    "label": "Wallets",
-    "items": [
-     {
-      "asin": "B0FYR14JVY",
-      "name": "Carhartt Oil Tan Leather Passcase Wallet Brown",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796117906,
-      "img": "https://m.media-amazon.com/images/I/817xaonDF5L.jpg",
-      "link": "https://www.amazon.com/dp/B0FYR14JVY?tag=zoepicks00-20",
-      "now": "32.23",
-      "was": "42.99",
-      "deal": "Limited time deal",
-      "reviews": 315
-     },
-     {
-      "asin": "B0FYPY1MTK",
-      "name": "Carhartt Men's Trifold Leather Wallet",
-      "pct": 25,
-      "rating": 4.5,
-      "t": 1796117906,
-      "img": "https://m.media-amazon.com/images/I/81gi-hVBxlL.jpg",
-      "link": "https://www.amazon.com/dp/B0FYPY1MTK?tag=zoepicks00-20",
-      "now": "32.24",
-      "was": "42.99",
-      "deal": "Limited time deal",
-      "reviews": 49
-     }
-    ]
-   },
-   {
     "key": "polo-shirt",
     "label": "Polo Shirt",
     "items": [
@@ -3411,6 +3366,11 @@
     "key": "workout-clothes",
     "label": "Workout Clothes",
     "items": []
+   },
+   {
+    "key": "wallets",
+    "label": "Wallets",
+    "items": []
    }
   ],
   "fitness_outdoor": [
@@ -3437,7 +3397,7 @@
       "name": "bubba Dualsip Insulated Stainless Steel Water Bottle",
       "pct": 50,
       "rating": 4.4,
-      "t": 1796211175,
+      "t": 1796242453,
       "img": "https://m.media-amazon.com/images/I/61wNnJY6aXL.jpg",
       "link": "https://www.amazon.com/dp/B0G8LSRXDT?tag=zoepicks00-20",
       "now": "14.99",
@@ -3474,6 +3434,24 @@
       "link": "https://www.amazon.com/dp/B0B4WZB3TN?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "yoga-mats",
+    "label": "Yoga Mats",
+    "items": [
+     {
+      "asin": "B0DSQV6VYK",
+      "name": "Sunny Health & Fitness Exercise Yoga Mats",
+      "pct": 43,
+      "rating": 4.4,
+      "t": 1796242454,
+      "img": "https://m.media-amazon.com/images/I/810az-VYLEL.jpg",
+      "link": "https://www.amazon.com/dp/B0DSQV6VYK?tag=zoepicks00-20",
+      "now": "17.09",
+      "was": "29.99",
+      "reviews": 0
      }
     ]
    },
@@ -3598,11 +3576,6 @@
     "key": "walking-pads",
     "label": "Walking Pads",
     "items": []
-   },
-   {
-    "key": "yoga-mats",
-    "label": "Yoga Mats",
-    "items": []
    }
   ],
   "furniture_decor": [
@@ -3619,7 +3592,7 @@
       "img": "https://m.media-amazon.com/images/I/61GG5d7fxiL.jpg",
       "link": "https://www.amazon.com/dp/B0HQHFTKHC?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
+      "tier": "mid"
      }
     ]
    },
@@ -3635,7 +3608,8 @@
       "t": 1796191993,
       "img": "https://m.media-amazon.com/images/I/81nLFvtf8bL.jpg",
       "link": "https://www.amazon.com/dp/B0F93XX5J1?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
      }
     ]
    },
@@ -3661,8 +3635,7 @@
       "t": 1796191994,
       "img": "https://m.media-amazon.com/images/I/712BCLJd5IL.jpg",
       "link": "https://www.amazon.com/dp/B0DZCS3RZF?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      }
     ]
    },
@@ -3671,17 +3644,17 @@
     "label": "Mattresses",
     "items": [
      {
-      "asin": "B0HP1VZRLG",
-      "name": "VISCOFLEX Firm Queen Mattress 12 Inch Hybrid Queen Size…",
-      "pct": 30,
-      "rating": 4.9,
+      "asin": "B0GZ2BCN74",
+      "name": "Full Size Mattress",
+      "pct": 10,
+      "rating": 4.3,
       "t": 1796234249,
-      "img": "https://m.media-amazon.com/images/I/916DZy5DxrL.jpg",
-      "link": "https://www.amazon.com/dp/B0HP1VZRLG?tag=zoepicks00-20",
-      "now": "229.99",
-      "was": "329.99",
+      "img": "https://m.media-amazon.com/images/I/81o5yQ+AlmL.jpg",
+      "link": "https://www.amazon.com/dp/B0GZ2BCN74?tag=zoepicks00-20",
+      "now": "269.98",
+      "was": "299.99",
       "deal": "Limited time deal",
-      "reviews": 110,
+      "reviews": 76,
       "tier": "budget"
      },
      {
@@ -4305,53 +4278,6 @@
     ]
    },
    {
-    "key": "espresso-machines",
-    "label": "Espresso Machines",
-    "items": [
-     {
-      "asin": "B0HJ5TY2KT",
-      "name": "Espresso Machine, Espresso Maker",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1796234677,
-      "img": "https://m.media-amazon.com/images/I/71dQk8feQPL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJ5TY2KT?tag=zoepicks00-20",
-      "now": "89.98",
-      "was": "139.99",
-      "deal": "Limited time deal",
-      "reviews": 119,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GLFR6Y37",
-      "name": "Nespresso Vertuo Up Coffee & Espresso Maker by De'Longhi",
-      "pct": 35,
-      "rating": 4.1,
-      "t": 1796234677,
-      "img": "https://m.media-amazon.com/images/I/71nQPOxGqYL.jpg",
-      "link": "https://www.amazon.com/dp/B0GLFR6Y37?tag=zoepicks00-20",
-      "now": "148.96",
-      "was": "229.00",
-      "deal": "Limited time deal",
-      "reviews": 292,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CT2PT244",
-      "name": "De'Longhi Dedica Maestro Plus Espresso Machine",
-      "pct": 50,
-      "rating": 4.0,
-      "t": 1796201104,
-      "img": "https://m.media-amazon.com/images/I/71Q7WHpzDXL.jpg",
-      "link": "https://www.amazon.com/dp/B0CT2PT244?tag=zoepicks00-20",
-      "now": "237.45",
-      "was": "499.95",
-      "reviews": 382,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "photo-prints",
     "label": "Photo Prints",
     "items": [
@@ -4443,14 +4369,45 @@
       "name": "Nespresso Vertuo Next Coffee and Espresso Maker by De'Longhi",
       "pct": 35,
       "rating": 4.3,
-      "t": 1796234677,
+      "t": 1796244951,
       "img": "https://m.media-amazon.com/images/I/61WlCk4HxcL.jpg",
       "link": "https://www.amazon.com/dp/B0GLFSV2XD?tag=zoepicks00-20",
       "now": "123.00",
       "was": "189.00",
-      "deal": "Limited time deal",
       "reviews": 369,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "espresso-machines",
+    "label": "Espresso Machines",
+    "items": [
+     {
+      "asin": "B0HJ5TY2KT",
+      "name": "Espresso Machine, Espresso Maker",
+      "pct": 36,
+      "rating": 4.4,
+      "t": 1796234677,
+      "img": "https://m.media-amazon.com/images/I/71dQk8feQPL.jpg",
+      "link": "https://www.amazon.com/dp/B0HJ5TY2KT?tag=zoepicks00-20",
+      "now": "89.98",
+      "was": "139.99",
+      "deal": "Limited time deal",
+      "reviews": 119
+     },
+     {
+      "asin": "B0GKQFHV6X",
+      "name": "Breville BES870BTR Barista Express Espresso Machine",
+      "pct": 29,
+      "rating": 4.4,
+      "t": 1796234677,
+      "img": "https://m.media-amazon.com/images/I/71UHGmdP6IL.jpg",
+      "link": "https://www.amazon.com/dp/B0GKQFHV6X?tag=zoepicks00-20",
+      "now": "499.95",
+      "was": "699.95",
+      "deal": "Limited time deal",
+      "reviews": 28104
      }
     ]
    },
@@ -4495,12 +4452,11 @@
       "name": "Nuwave Bravo Air Fryer Toaster Countertop Convection Oven…",
       "pct": 22,
       "rating": 4.3,
-      "t": 1796234677,
+      "t": 1796244944,
       "img": "https://m.media-amazon.com/images/I/81cWkAGPx9L.jpg",
       "link": "https://www.amazon.com/dp/B0C1LDRFSK?tag=zoepicks00-20",
       "now": "111.99",
       "was": "143.84",
-      "deal": "Limited time deal",
       "reviews": 1344,
       "tier": "budget"
      },
@@ -4509,12 +4465,11 @@
       "name": "Nuwave Bravo Pro Convection Air Fryer Toaster Oven Combo",
       "pct": 30,
       "rating": 4.4,
-      "t": 1796234677,
+      "t": 1796244937,
       "img": "https://m.media-amazon.com/images/I/71p8t5pGpJL.jpg",
       "link": "https://www.amazon.com/dp/B0DWV2N7MH?tag=zoepicks00-20",
       "now": "125.99",
       "was": "179.99",
-      "deal": "Limited time deal",
       "reviews": 715,
       "tier": "mid"
      },
@@ -4712,20 +4667,6 @@
     "label": "iPhones",
     "items": [
      {
-      "asin": "B0FMLMGPN9",
-      "name": "Sony IER-EX15C USB-C Plug",
-      "pct": 57,
-      "rating": 4.0,
-      "t": 1796234886,
-      "img": "https://m.media-amazon.com/images/I/51NS1EA4clL.jpg",
-      "link": "https://www.amazon.com/dp/B0FMLMGPN9?tag=zoepicks00-20",
-      "now": "13.00",
-      "was": "29.99",
-      "deal": "Limited time deal",
-      "reviews": 927,
-      "tier": "budget"
-     },
-     {
       "asin": "B0HM6WMZ1W",
       "name": "Smart Watch for women",
       "pct": 80,
@@ -4737,6 +4678,20 @@
       "was": "99.99",
       "deal": "Limited time deal",
       "reviews": 935,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HFJ6MRBV",
+      "name": "Smart Watches for Women Android& iPhone",
+      "pct": 36,
+      "rating": 4.0,
+      "t": 1796234886,
+      "img": "https://m.media-amazon.com/images/I/81Jb8uiiciL.jpg",
+      "link": "https://www.amazon.com/dp/B0HFJ6MRBV?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "46.93",
+      "deal": "Limited time deal",
+      "reviews": 296,
       "tier": "mid"
      },
      {
@@ -4893,27 +4848,13 @@
     ]
    },
    {
-    "key": "smartwatches",
-    "label": "Smartwatches",
-    "items": [
-     {
-      "asin": "B0HFJ6MRBV",
-      "name": "Smart Watches for Women Android& iPhone",
-      "pct": 36,
-      "rating": 4.0,
-      "t": 1796234886,
-      "img": "https://m.media-amazon.com/images/I/81Jb8uiiciL.jpg",
-      "link": "https://www.amazon.com/dp/B0HFJ6MRBV?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "46.93",
-      "deal": "Limited time deal",
-      "reviews": 296
-     }
-    ]
-   },
-   {
     "key": "oppo-reno",
     "label": "Oppo Reno",
+    "items": []
+   },
+   {
+    "key": "smartwatches",
+    "label": "Smartwatches",
     "items": []
    }
   ],
@@ -5499,7 +5440,7 @@
       "name": "Nulo Freeze-Dried Dog Food or Topper",
       "pct": 50,
       "rating": 4.5,
-      "t": 1796211175,
+      "t": 1796242452,
       "img": "https://m.media-amazon.com/images/I/81If1LttltL.jpg",
       "link": "https://www.amazon.com/dp/B0DDCWT2ZL?tag=zoepicks00-20",
       "now": "16.79",
@@ -5794,16 +5735,17 @@
       "tier": "mid"
      },
      {
-      "asin": "B0HJQFN2BV",
-      "name": "8500LL High 4K Brightess & Google TV Licensed-Projector",
-      "pct": 50,
-      "rating": 5.0,
-      "t": 1796126993,
-      "img": "https://m.media-amazon.com/images/I/71K7ZDJFi+L.jpg",
-      "link": "https://www.amazon.com/dp/B0HJQFN2BV?tag=zoepicks00-20",
-      "now": "269.99",
-      "was": "539.99",
-      "reviews": 82,
+      "asin": "B0FDQFZ6HM",
+      "name": "HAPPRUN 1500 ANSI Official Licensed Google TV Outdoor 4K…",
+      "pct": 36,
+      "rating": 4.4,
+      "t": 1796192300,
+      "img": "https://m.media-amazon.com/images/I/71PxH37BZ+L.jpg",
+      "link": "https://www.amazon.com/dp/B0FDQFZ6HM?tag=zoepicks00-20",
+      "now": "250.67",
+      "was": "389.99",
+      "deal": "Limited time deal",
+      "reviews": 346,
       "tier": "premium"
      }
     ]
