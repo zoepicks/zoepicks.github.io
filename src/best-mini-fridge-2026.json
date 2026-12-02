@@ -38,11 +38,11 @@
    "image": "https://m.media-amazon.com/images/I/71ByaTzT39L.jpg",
    "image_asin": "B0BQ7NQVBM",
    "amazon_price": "$34.99",
-   "amazon_price_asof": "Nov 27, 2026",
+   "amazon_price_asof": "Dec 1, 2026",
    "amazon_listing": "Frigidaire Retro Mini Personal Fridge Cooler, Holds up to 9 Cans, Red",
    "amazon_rating": "4.1",
-   "amazon_reviews": 13129,
-   "amazon_rating_asof": "Nov 27, 2026"
+   "amazon_reviews": 13133,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Midea 3.1-Cubic Foot Compact Refrigerator",
@@ -131,7 +131,10 @@
    "link": "https://www.amazon.com/s?k=Samsung+4-Door+Flex+with+AI+Family+Hub%2B+and+AI+Vision+Inside&tag=zoepicks00-20",
    "tabs": [
     "smart"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   },
   {
    "name": "Samsung AI Home Side-By-Side",
@@ -163,7 +166,10 @@
    "link": "https://www.amazon.com/s?k=Samsung+AI+Home+Side-By-Side&tag=zoepicks00-20",
    "tabs": [
     "smart"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   }
  ],
  "tabs": [
