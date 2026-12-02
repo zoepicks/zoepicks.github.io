@@ -33,7 +33,10 @@
    ],
    "best_for": "Warehouse operations needing assistance with repetitive lifting",
    "skip_if": "You need a fully commercial robot for home use",
-   "link": "https://www.amazon.com/s?k=Agility+Robotics+Digit&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Agility+Robotics+Digit&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   },
   {
    "name": "Unitree G1",
@@ -65,7 +68,16 @@
    "price": "$13,500 at Unitree",
    "deal_note": "Available as a one‑click Amazon purchase",
    "link": "https://www.amazon.com/s?k=Unitree+G1&tag=zoepicks00-20",
-   "price_asof": "Dec 1, 2026"
+   "price_asof": "Dec 1, 2026",
+   "asin": "B0HHP2BJPM",
+   "image": "https://m.media-amazon.com/images/I/41QRw04vRFL.jpg",
+   "image_asin": "B0HHP2BJPM",
+   "amazon_price": "$22,500.00",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Unitree G1 Pro Humanoid Robot（No Secondary Development）",
+   "amazon_rating": "4",
+   "amazon_reviews": 2,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Figure 02",
@@ -93,7 +105,16 @@
    ],
    "best_for": "Research labs exploring collaborative AI robotics",
    "skip_if": "You need a ready‑to‑buy product",
-   "link": "https://www.amazon.com/s?k=Figure+02&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Figure+02&tag=zoepicks00-20",
+   "asin": "B0CKL6C53S",
+   "image": "https://m.media-amazon.com/images/I/61YaNo0xGqL.jpg",
+   "image_asin": "B0CKL6C53S",
+   "amazon_price": "$94.99",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "DARLING in the FRANXX 02 Figure 1/7 Anime ZERO TWO PVC Figurine 9.8in",
+   "amazon_rating": "5",
+   "amazon_reviews": 2,
+   "amazon_rating_asof": "Dec 1, 2026"
   }
  ],
  "verdict": {
