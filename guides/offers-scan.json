@@ -2258,14 +2258,14 @@
   },
   "hobby_music:drawing-tablets": {
    "label": "Drawing Tablets",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
      "asin": "B0HJQW2FK8",
      "name": "16\" LED Drawing Board",
      "pct": 25,
      "rating": 4.8,
-     "t": 1796191399,
+     "t": 1796234519,
      "img": "https://m.media-amazon.com/images/I/819KGuOxiUL.jpg",
      "link": "https://www.amazon.com/dp/B0HJQW2FK8?tag=zoepicks00-20",
      "now": "29.99",
@@ -2276,40 +2276,55 @@
      "_price": 29.99
     }
    ],
-   "scanned": "2026-12-02T06:03:19.387552+00:00",
+   "scanned": "2026-12-02T18:01:59.538227+00:00",
    "via": "sweep"
   },
   "hobby_music:usb-microphones": {
    "label": "USB Microphones",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
      "asin": "B01LY6Z2M6",
      "name": "Logitech Creators Blue Yeti USB Microphone",
      "pct": 50,
      "rating": 4.6,
-     "t": 1796191399,
+     "t": 1796234519,
      "img": "https://m.media-amazon.com/images/I/61rGxyu5lUL.jpg",
      "link": "https://www.amazon.com/dp/B01LY6Z2M6?tag=zoepicks00-20",
      "now": "69.99",
      "was": "139.99",
      "deal": "Limited time deal",
-     "reviews": 57278,
+     "reviews": 57280,
      "_title": "Logitech Creators Blue Yeti USB Microphone for PC, Mac, Gaming, Streaming, Podcasting, Studio and Computer Condenser Mic w...",
      "_price": 69.99
+    },
+    {
+     "asin": "B0HKNDB429",
+     "name": "VSNICE Microphone for iPhone & Android",
+     "pct": 40,
+     "rating": 4.7,
+     "t": 1796234519,
+     "img": "https://m.media-amazon.com/images/I/71VeThkfX7L.jpg",
+     "link": "https://www.amazon.com/dp/B0HKNDB429?tag=zoepicks00-20",
+     "now": "19.99",
+     "was": "33.33",
+     "deal": "Limited time deal",
+     "reviews": 98,
+     "_title": "VSNICE Microphone for iPhone & Android, Wireless Mini Microphone for Content Creators, 2 Pack Lavalier Mic with USB-C & Li...",
+     "_price": 19.99
     },
     {
      "asin": "B07QLNYBG9",
      "name": "Logitech for Creators Blue Yeti Nano USB Microphone",
      "pct": 33,
      "rating": 4.6,
-     "t": 1796191399,
+     "t": 1796234519,
      "img": "https://m.media-amazon.com/images/I/710MINfDRFL.jpg",
      "link": "https://www.amazon.com/dp/B07QLNYBG9?tag=zoepicks00-20",
      "now": "79.99",
      "was": "119.99",
      "deal": "Limited time deal",
-     "reviews": 10340,
+     "reviews": 10341,
      "_title": "Logitech for Creators Blue Yeti Nano USB Microphone for Gaming, Streaming, Podcasting, Twitch, YouTube, Discord, Recording...",
      "_price": 79.99
     },
@@ -2317,14 +2332,14 @@
      "asin": "B0FCYHZWZ7",
      "name": "CMOCIIY Plug & Play USB Computer Microphone",
      "pct": 20,
-     "rating": 4.4,
-     "t": 1796191399,
+     "rating": 4.5,
+     "t": 1796234519,
      "img": "https://m.media-amazon.com/images/I/51WEijkoRqL.jpg",
      "link": "https://www.amazon.com/dp/B0FCYHZWZ7?tag=zoepicks00-20",
      "now": "11.19",
      "was": "13.99",
      "deal": "Limited time deal",
-     "reviews": 477,
+     "reviews": 478,
      "_title": "CMOCIIY Plug & Play USB Computer Microphone, Flexible Gooseneck & Mute Button LED – Desktop Microphone for Gaming, YouTub...",
      "_price": 11.19
     },
@@ -2333,18 +2348,18 @@
      "name": "Sennheiser Pro Audio Condenser Microphone",
      "pct": 18,
      "rating": 4.3,
-     "t": 1796191399,
+     "t": 1796234519,
      "img": "https://m.media-amazon.com/images/I/31ed4KzZzkL.jpg",
      "link": "https://www.amazon.com/dp/B08YS2G4FB?tag=zoepicks00-20",
      "now": "49.00",
      "was": "59.90",
      "deal": "Limited time deal",
-     "reviews": 509,
+     "reviews": 510,
      "_title": "Sennheiser Pro Audio Condenser Microphone, XS Lav USB-C (509261),Black",
      "_price": 49.0
     }
    ],
-   "scanned": "2026-12-02T06:03:19.387552+00:00",
+   "scanned": "2026-12-02T18:01:59.538227+00:00",
    "via": "sweep"
   },
   "home_kitchen:air-fryers": {
@@ -19936,10 +19951,10 @@
    "types": 20
   },
   "hobby_music": {
-   "at": "2026-12-02T06:03:19.387552+00:00",
+   "at": "2026-12-02T18:01:59.538227+00:00",
    "pages": 10,
-   "cards": 240,
-   "offer_cards": 240,
+   "cards": 239,
+   "offer_cards": 238,
    "types_hit": 2,
    "types": 3
   },
