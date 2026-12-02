@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-02T11:15:46Z",
+ "updated": "2026-12-02T13:16:00Z",
  "cats": [
   {
    "key": "fashion",
@@ -26,27 +26,15 @@
  "items": {
   "fashion": [
    {
-    "asin": "B0753FLT1D",
-    "name": "GEEK LIGHTING Hoodies",
-    "pct": 57,
-    "rating": 4.4,
-    "t": 1796192133,
-    "img": "https://m.media-amazon.com/images/I/61Fyew+X5jL.jpg",
-    "link": "https://www.amazon.com/dp/B0753FLT1D?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "69.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B07SG5K4KT",
-    "name": "CUSHIONAIRE Luna Cork Footbed Sandals",
-    "pct": 53,
-    "rating": 4.5,
-    "t": 1796192141,
-    "img": "https://m.media-amazon.com/images/I/81ZZ08G23cL.jpg",
-    "link": "https://www.amazon.com/dp/B07SG5K4KT?tag=zoepicks00-20",
-    "now": "23.27",
-    "was": "49.99",
+    "asin": "B0F342D8R8",
+    "name": "Under Armour Kids Ascend Running Shoes",
+    "pct": 50,
+    "rating": 4.8,
+    "t": 1796211182,
+    "img": "https://m.media-amazon.com/images/I/511dlyi8fCL.jpg",
+    "link": "https://www.amazon.com/dp/B0F342D8R8?tag=zoepicks00-20",
+    "now": "30.15",
+    "was": "60.00",
     "cat": "fashion"
    },
    {
@@ -78,7 +66,7 @@
     "name": "Columbia Youth Glennaker Rain Jacket",
     "pct": 46,
     "rating": 4.6,
-    "t": 1796201700,
+    "t": 1796211181,
     "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
     "link": "https://www.amazon.com/dp/B0CLR63YPZ?tag=zoepicks00-20",
     "now": "27.00",
@@ -582,6 +570,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0CMTT1WPV",
+    "name": "Bedsure Sage Green Comforter Set Queen Size",
+    "pct": 57,
+    "rating": 4.5,
+    "t": 1796211174,
+    "img": "https://m.media-amazon.com/images/I/91N1er5M6QL.jpg",
+    "link": "https://www.amazon.com/dp/B0CMTT1WPV?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "69.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0FLMGNBQR",
     "name": "Chefman Obliterator 48 oz Countertop Blender",
     "pct": 53,
@@ -903,18 +903,6 @@
     "link": "https://www.amazon.com/dp/B0FCXLH944?tag=zoepicks00-20",
     "now": "37.95",
     "was": "61.98",
-    "cat": "home"
-   },
-   {
-    "asin": "B0DQWC47JN",
-    "name": "De'Longhi Classic Signature Espresso Machine",
-    "pct": 35,
-    "rating": 4.2,
-    "t": 1796191558,
-    "img": "https://m.media-amazon.com/images/I/71yCSb0v5fL.jpg",
-    "link": "https://www.amazon.com/dp/B0DQWC47JN?tag=zoepicks00-20",
-    "now": "149.95",
-    "was": "229.95",
     "cat": "home"
    }
   ],
