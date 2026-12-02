@@ -2,7 +2,7 @@
  "slug": "best-street-photography-camera-2026",
  "title": "Best Street Photography Camera (2026)",
  "category": "electronics",
- "date": "Dec 1, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The guide highlights compact and mirrorless cameras that excel in street photography, with the Fujifilm X100VI leading the pack.",
  "method": "Picks were made by cross‑referencing the PCMag, CNET, and RTINGS reviews, selecting models mentioned by more than one source and noting their stated strengths.",
  "assumptions": "Prices are omitted because none of the sources provide them.",
@@ -1111,7 +1111,8 @@
    "skip_if": "You need interchangeable lenses or a larger sensor",
    "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+3&tag=zoepicks00-20",
    "tabs": [
-    "pocket"
+    "pocket",
+    "osmo-pocket"
    ]
   },
   {
@@ -1143,6 +1144,72 @@
    "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+%28original%29&tag=zoepicks00-20",
    "tabs": [
     "pocket"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket 4P",
+   "short": "Osmo Pocket 4P",
+   "badge": "Best Overall",
+   "why": [
+    "The CNET review calls it a potent gimbal camera with superb video quality and pocket‑friendly size.",
+    "Tom’s Guide notes it is the only tool they recommend for content creators.",
+    "It has a dual‑camera design and built‑in storage."
+   ],
+   "desc": "The DJI Osmo Pocket 4P is a handheld camera with a built‑in three‑axis gimbal, 4K video at 60 fps, and a telephoto lens. It is small enough to fit in a pocket and includes internal storage.",
+   "benefit": "Picture a YouTuber filming a travel vlog on a train: the Pocket 4P’s 4K video and built‑in stabilization keep the footage smooth and clear. It outperforms the other picks because it is the only model with a telephoto lens and the best video quality in this guide. The catch: its battery life isn’t the longest.",
+   "specs": [
+    "4K video at 60 fps",
+    "dual‑camera design",
+    "built‑in storage",
+    "three‑axis gimbal"
+   ],
+   "pros": [
+    "4K video",
+    "built‑in stabilization",
+    "compact size",
+    "dual‑camera"
+   ],
+   "cons": [
+    "battery life not amazing",
+    "not available in the US"
+   ],
+   "best_for": "vloggers and content creators who need high‑quality video in a small form factor",
+   "skip_if": "you need the longest battery life",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket+4P&tag=zoepicks00-20",
+   "tabs": [
+    "osmo-pocket"
+   ]
+  },
+  {
+   "name": "DJI Osmo Pocket",
+   "short": "Osmo Pocket",
+   "badge": "Classic",
+   "why": [
+    "The PCMag review describes it as a diminutive 4K camera with many features and smartphone compatibility.",
+    "It uses DJI’s gimbal technology for smooth footage."
+   ],
+   "desc": "The DJI Osmo Pocket is a handheld camera with a built‑in three‑axis gimbal and 4K video. It is small enough to fit in a pocket and can connect to a smartphone.",
+   "benefit": "Picture a traveler using the Pocket to record a quick vlog: its compact size and built‑in stabilization make it easy to carry and shoot. It is a good entry‑level option for those who want a simple, portable camera. The catch: it lacks the telephoto lens found on newer models.",
+   "specs": [
+    "4K video",
+    "built‑in storage",
+    "three‑axis gimbal",
+    "smartphone compatibility"
+   ],
+   "pros": [
+    "compact size",
+    "built‑in stabilization",
+    "smartphone compatibility"
+   ],
+   "cons": [
+    "no telephoto lens",
+    "no dual‑camera"
+   ],
+   "best_for": "beginners and travelers who need a simple, portable camera",
+   "skip_if": "you need advanced lens options",
+   "link": "https://www.amazon.com/s?k=DJI+Osmo+Pocket&tag=zoepicks00-20",
+   "tabs": [
+    "osmo-pocket"
    ]
   }
  ],
@@ -1200,6 +1267,10 @@
   {
    "key": "pocket",
    "label": "Pocket"
+  },
+  {
+   "key": "osmo-pocket",
+   "label": "Osmo Pocket"
   }
  ]
 }

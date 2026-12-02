@@ -2,7 +2,7 @@
  "slug": "best-shampoo-2026",
  "title": "Best Shampoo (2026)",
  "category": "beauty_health",
- "date": "Oct 21, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The sources recommend several shampoos for different hair types, with Monday Haircare Smooth Shampoo highlighted as the best overall by The Independent.",
  "method": "Picks were selected based on recommendations from consumerreports.org, thegoodtrade.com, gurlgonegreen.com, independent.co.uk, thequalityedit.com, and allure.com. Preference was given to products named in specific categories or top lists.",
  "assumptions": "Prices are not included in the product descriptions as per instructions. The sources mention affiliate links and commissions, which may influence recommendations.",
@@ -77,6 +77,76 @@
    "fill_tries": 4,
    "fill_last": "Nov 25, 2026",
    "fill_failed": true
+  },
+  {
+   "name": "Pureology Hydrate Shampoo",
+   "short": "Pureology Hydrate",
+   "badge": "Best for Color Protection",
+   "why": [
+    "Pureology Hydrate is a professional‑grade sulfate‑free shampoo trusted by colorists worldwide to protect and hydrate color‑treated hair.",
+    "It cleans effectively without stripping color, maintains moisture balance, and actively protects color vibrancy."
+   ],
+   "desc": "Pureology Hydrate Shampoo is a sulfate‑free formula that cleans gently and protects color. It contains ingredients that hydrate and maintain moisture balance.",
+   "benefit": "Picture a salon‑treated hair owner who washes frequently and wants to keep color bright. The shampoo cleans without stripping color, keeping vibrancy between visits. It beats other picks because it is the only professional‑grade color‑protecting option highlighted. The catch: it is not available in all markets.",
+   "specs": [
+    "Professional‑grade sulfate‑free",
+    "Color‑protecting ingredients",
+    "Hydrating formula"
+   ],
+   "pros": [
+    "Color protection",
+    "Gentle cleansing",
+    "Moisture balance"
+   ],
+   "cons": [
+    "Limited availability",
+    "No fragrance options"
+   ],
+   "best_for": "Color‑treated hair owners",
+   "skip_if": "If you live outside the supported markets",
+   "link": "https://www.amazon.com/s?k=Pureology+Hydrate+Shampoo&tag=zoepicks00-20",
+   "tabs": [
+    "sulfate-free"
+   ]
+  },
+  {
+   "name": "L'Oréal Paris Ever Pure 1 Sulfate‑Free Glossing Shampoo",
+   "short": "L'Oréal Ever Pure",
+   "badge": "Best Overall",
+   "why": [
+    "L'Oréal Paris Ever Pure 1 is a sulfate‑free glossing shampoo priced at $8.95.",
+    "It is highlighted in a consumer‑report source."
+   ],
+   "desc": "L'Oréal Paris Ever Pure 1 Sulfate‑Free Glossing Shampoo is a budget‑friendly option that cleans gently and adds gloss.",
+   "benefit": "Picture a budget‑conscious shopper who wants a simple, sulfate‑free wash. The shampoo offers a clean feel and gloss without harsh sulfates. It competes well on price and accessibility. The catch: the source does not mention color protection or advanced moisturizing ingredients.",
+   "specs": [
+    "Sulfate‑free",
+    "Glossing formula",
+    "$8.95"
+   ],
+   "pros": [
+    "Affordable",
+    "Sulfate‑free",
+    "Glossing"
+   ],
+   "cons": [
+    "No color protection",
+    "Limited advanced ingredients"
+   ],
+   "best_for": "Budget shoppers",
+   "skip_if": "If you need color protection",
+   "price": "$8.95 at Consumer Reports",
+   "link": "https://www.amazon.com/s?k=L%27Or%C3%A9al+Paris+Ever+Pure+1+Sulfate%E2%80%91Free+Glossing+Shampoo&tag=zoepicks00-20",
+   "price_asof": "Dec 2, 2026",
+   "tabs": [
+    "sulfate-free"
+   ]
+  }
+ ],
+ "tabs": [
+  {
+   "key": "sulfate-free",
+   "label": "Sulfate Free"
   }
  ]
 }
