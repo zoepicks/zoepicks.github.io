@@ -37,9 +37,12 @@
    "asin": "B0GWZM6FHB",
    "image": "https://m.media-amazon.com/images/I/51ArCONM7BL.jpg",
    "image_asin": "B0GWZM6FHB",
-   "amazon_price": "$179.99",
-   "amazon_price_asof": "Nov 2, 2026",
-   "amazon_listing": "Lululemon ABC Warpstreme Jogger (Black, Mens, Size Large)"
+   "amazon_price": "$198.00",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "lululemon Men's ABC Jogger (US, Alpha, Medium, Regular, Regular, True Navy)",
+   "amazon_rating": "5",
+   "amazon_reviews": 2,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Alo Accolade Straight Leg Sweatpant",
@@ -66,9 +69,9 @@
    "best_for": "Those who want a sleek, comfortable pair that works for casual outings and relaxed home days",
    "skip_if": "You need high stretch for active workouts",
    "link": "https://www.amazon.com/s?k=Alo+Accolade+Straight+Leg+Sweatpant&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Nov 27, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": true
   },
   {
    "name": "Uniqlo Wide Sweatpants",
@@ -95,9 +98,9 @@
    "best_for": "People who prioritize comfort and affordability for daily wear",
    "skip_if": "You need high performance or a tailored look",
    "link": "https://www.amazon.com/s?k=Uniqlo+Wide+Sweatpants&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Nov 27, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": true
   }
  ],
  "verdict": {
