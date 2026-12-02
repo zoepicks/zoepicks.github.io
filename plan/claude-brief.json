@@ -1,18 +1,18 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-01T16:52:55.216135+00:00",
+ "generated_at": "2026-12-02T05:18:44.006160+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
   "score_24h_ago": 94,
   "score_change_24h": 0,
-  "pages": 323,
+  "pages": 326,
   "issue_counts": {
    "high": 1,
    "med": 0,
    "low": 51
   },
-  "avg_guide_words": 946,
+  "avg_guide_words": 950,
   "todo": [
    {
     "sev": "high",
@@ -39,7 +39,7 @@
    {
     "sev": "low",
     "code": "title_length",
-    "count": 20,
+    "count": 21,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
     "example": [
      "/g/best-hiking-backpacks-2026/",
@@ -51,14 +51,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 9,
+    "count": 8,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-cooking-pot-2026/",
-     "/g/best-chocolate-protein-powder-2026/",
-     "/g/best-laptop-charger-2026/"
+     "/g/best-knife-set-2026/",
+     "/g/best-facial-skincare-2026/",
+     "/g/best-tire-inflators-2026/"
     ],
-    "detail": "load 3.09s"
+    "detail": "load 3.7s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -66,7 +66,7 @@
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
-   "guides_live": 317,
+   "guides_live": 320,
    "guides_enough_20plus": true,
    "thin_guides": 0,
    "own_domain": false,
@@ -74,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-01T10:49:09.546452+00:00",
+    "t": "2026-12-01T22:56:58.141102+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-01T13:50:57.644229+00:00",
+    "t": "2026-12-02T01:58:48.474301+00:00",
     "indexnow": {
-     "submitted": 29,
+     "submitted": 6,
      "http": 200
     }
    },
    {
-    "t": "2026-12-01T16:52:49.074059+00:00",
+    "t": "2026-12-02T05:00:35.568395+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -99,16 +99,10 @@
  "traffic": {
   "today_visitors": 0,
   "today_views": 0,
-  "total_visitors": 130,
-  "total_views": 867,
+  "total_visitors": 134,
+  "total_views": 871,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-11-25",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
-   },
    {
     "day": "2026-11-26",
     "visitors": 1,
@@ -141,6 +135,12 @@
    },
    {
     "day": "2026-12-01",
+    "visitors": 4,
+    "views": 4,
+    "clicks": 0
+   },
+   {
+    "day": "2026-12-02",
     "visitors": 0,
     "views": 0,
     "clicks": 0
@@ -149,13 +149,13 @@
  },
  "bots": {
   "today": {
-   "info": 113,
-   "warn": 9,
+   "info": 10,
+   "warn": 1,
    "error": 0
   },
   "last7d": {
-   "info": 969,
-   "warn": 63,
+   "info": 889,
+   "warn": 60,
    "error": 2
   },
   "modules_with_errors_7d": [
@@ -177,25 +177,55 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 51
+    "warnings": 48
    }
   ],
   "collector": {
    "today": {
-    "total": 6,
-    "ok": 6,
+    "total": 0,
+    "ok": 0,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 67,
+    "total": 63,
     "ok": 37,
-    "failed": 30,
+    "failed": 25,
     "cancelled": 0,
-    "running": 0,
+    "running": 1,
     "failed_runs": [
+     {
+      "run": 544,
+      "at": "2026-11-28T04:38:47Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46108510571"
+     },
+     {
+      "run": 543,
+      "at": "2026-11-28T00:01:05Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46085606383"
+     },
+     {
+      "run": 536,
+      "at": "2026-11-27T07:58:54Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45962201817"
+     },
+     {
+      "run": 535,
+      "at": "2026-11-27T05:45:03Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45947644226"
+     },
+     {
+      "run": 534,
+      "at": "2026-11-27T01:58:10Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45925563024"
+     },
      {
       "run": 527,
       "at": "2026-11-26T16:51:42Z",
@@ -225,44 +255,22 @@
       "at": "2026-11-26T06:49:24Z",
       "event": "repository_dispatch",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45770863768"
-     },
-     {
-      "run": 520,
-      "at": "2026-11-26T04:10:21Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45753502749"
-     },
-     {
-      "run": 519,
-      "at": "2026-11-26T00:48:41Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45731384248"
-     },
-     {
-      "run": 517,
-      "at": "2026-11-25T17:37:43Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45666767673"
-     },
-     {
-      "run": 514,
-      "at": "2026-11-25T10:36:24Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45596589498"
-     },
-     {
-      "run": 513,
-      "at": "2026-11-25T05:43:51Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/45555587627"
      }
     ]
    }
   },
   "site_deploys": {
    "today": {
-    "total": 153,
-    "ok": 147,
+    "total": 8,
+    "ok": 8,
+    "failed": 0,
+    "cancelled": 0,
+    "running": 0,
+    "failed_runs": []
+   },
+   "last7d": {
+    "total": 300,
+    "ok": 294,
     "failed": 6,
     "cancelled": 0,
     "running": 0,
@@ -304,60 +312,29 @@
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46622942505"
      }
     ]
-   },
-   "last7d": {
-    "total": 300,
-    "ok": 293,
-    "failed": 7,
-    "cancelled": 0,
-    "running": 0,
-    "failed_runs": [
-     {
-      "run": 5458,
-      "at": "2026-12-01T12:58:19Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46651485156"
-     },
-     {
-      "run": 5449,
-      "at": "2026-12-01T12:25:17Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46645952204"
-     },
-     {
-      "run": 5443,
-      "at": "2026-12-01T12:11:43Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46643709907"
-     },
-     {
-      "run": 5418,
-      "at": "2026-12-01T10:59:10Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46631994492"
-     },
-     {
-      "run": 5400,
-      "at": "2026-12-01T10:11:20Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46624047725"
-     },
-     {
-      "run": 5398,
-      "at": "2026-12-01T10:04:46Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46622942505"
-     },
-     {
-      "run": 5161,
-      "at": "2026-11-30T05:37:00Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/46360774765"
-     }
-    ]
    }
   },
   "recent_problems": [
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
    {
     "module": "ZOESEO",
     "level": "w",
@@ -377,40 +354,20 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOEDEALSCAN",
-    "level": "w",
-    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
-   },
-   {
-    "module": "ZOEHOT",
-    "level": "w",
-    "msg": "zoe hot: CI essentials rows unavailable: Expecting value: line 1 column 1 (char 0)"
-   },
-   {
-    "module": "ZOEDEALSCAN",
-    "level": "w",
-    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
-   },
-   {
-    "module": "ZOEDEALSCAN",
-    "level": "w",
-    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
    }
   ]
  },
  "content": {
-  "live_guides": 317,
+  "live_guides": 320,
   "missing_topics_by_status": {
-   "open": 3,
-   "queued": 142,
-   "covered": 35,
-   "built": 20
+   "open": 2,
+   "queued": 141,
+   "built": 22,
+   "covered": 35
   },
   "missing_new": {
-   "today": 9,
-   "d7": 68,
+   "today": 0,
+   "d7": 64,
    "d30": 157
   },
   "open_topics": [
@@ -429,14 +386,6 @@
     "status": "open",
     "first_at": "1796142827",
     "last_at": "1796143141"
-   },
-   {
-    "topic": "fountain pen",
-    "leads": "7",
-    "budget": null,
-    "status": "open",
-    "first_at": "1796141492",
-    "last_at": "1796142443"
    }
   ]
  },
@@ -483,120 +432,120 @@
     "crawled": ""
    },
    {
-    "u": "/g/best-watch-band-2026/",
+    "u": "/g/best-oppo-reno-15-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-carpet-stain-remover-2026/",
+    "u": "/g/best-dog-water-bottle-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-camera-tripod-2026/",
+    "u": "/g/best-astra-opus-gemini-argon-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-3d-printer-kit-2026/",
+    "u": "/g/best-sports-bra-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-xbox-travel-case-2026/",
+    "u": "/g/best-portable-solar-generator-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-baby-gate-2026/",
+    "u": "/g/best-iphone-with-physical-sim-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-white-noise-machine-2026/",
+    "u": "/g/best-bluetooth-turntable-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-internal-ssd-2026/",
+    "u": "/g/best-cricut-cutting-machine-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-suitcase-set-2026/",
+    "u": "/g/best-wrist-brace-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-plush-toy-2026/",
+    "u": "/g/best-video-capture-card-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-multimeter-2026/",
+    "u": "/g/best-prescription-glasses-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-nintendo-switch-controller-2026/",
+    "u": "/g/best-ps5-external-storage-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-chocolate-protein-powder-2026/",
+    "u": "/g/best-16-inch-macbook-air-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-crossbody-bag-2026/",
+    "u": "/g/best-hot-water-bottle-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-protein-powder-2026/",
+    "u": "/g/best-curling-iron-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-dog-food-2026/",
+    "u": "/g/best-large-water-bottle-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-gaming-gpu-2026/",
+    "u": "/g/best-solar-powered-power-station-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-mac-mini-vs-imac-2026/",
+    "u": "/g/best-big-comforter-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-mac-studio-2026/",
+    "u": "/g/best-webcam-microphone-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    },
    {
-    "u": "/g/best-5g-router-2026/",
+    "u": "/g/best-cooking-pot-2026/",
     "why": "URL is unknown to Google",
     "crawled": ""
    }
   ],
   "request_list": [
-   "https://zoepicks.github.io/g/best-watch-band-2026/",
-   "https://zoepicks.github.io/g/best-carpet-stain-remover-2026/",
-   "https://zoepicks.github.io/g/best-camera-tripod-2026/",
-   "https://zoepicks.github.io/g/best-3d-printer-kit-2026/",
-   "https://zoepicks.github.io/g/best-xbox-travel-case-2026/",
-   "https://zoepicks.github.io/g/best-baby-gate-2026/",
-   "https://zoepicks.github.io/g/best-white-noise-machine-2026/",
-   "https://zoepicks.github.io/g/best-internal-ssd-2026/",
-   "https://zoepicks.github.io/g/best-suitcase-set-2026/",
-   "https://zoepicks.github.io/g/best-plush-toy-2026/"
+   "https://zoepicks.github.io/g/best-oppo-reno-15-2026/",
+   "https://zoepicks.github.io/g/best-dog-water-bottle-2026/",
+   "https://zoepicks.github.io/g/best-astra-opus-gemini-argon-2026/",
+   "https://zoepicks.github.io/g/best-sports-bra-2026/",
+   "https://zoepicks.github.io/g/best-portable-solar-generator-2026/",
+   "https://zoepicks.github.io/g/best-iphone-with-physical-sim-2026/",
+   "https://zoepicks.github.io/g/best-bluetooth-turntable-2026/",
+   "https://zoepicks.github.io/g/best-cricut-cutting-machine-2026/",
+   "https://zoepicks.github.io/g/best-wrist-brace-2026/",
+   "https://zoepicks.github.io/g/best-video-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-01T04:28",
+   "last_submitted": "2026-12-02T05:00",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -607,7 +556,7 @@
   "sitemap_submit": "pending: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check ",
   "perf": {
    "clicks_28d": 0,
-   "impressions_28d": 2,
+   "impressions_28d": 1,
    "last_days": [
     {
      "d": "2026-11-23",
@@ -649,8 +598,8 @@
     {
      "u": "/",
      "clicks": 0,
-     "impr": 2,
-     "pos": 5.5
+     "impr": 1,
+     "pos": 8
     }
    ],
    "top_queries": []
@@ -660,13 +609,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-11-17",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-11-18",
     "indexed": 1,
@@ -757,6 +699,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 2
+   },
+   {
+    "d": "2026-12-02",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 1
    }
   ],
   "sitemap_check": {
@@ -764,7 +713,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-01T04:28",
+    "last_submitted": "2026-12-02T05:00",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -775,13 +724,13 @@
    "live": {
     "http": 200,
     "valid_xml": true,
-    "urls": 323,
+    "urls": 326,
     "other_host_urls": 0,
-    "live_pages_crawled": 323
+    "live_pages_crawled": 326
    },
    "permission": "siteOwner",
-   "resubmitted": null,
-   "put": null,
+   "resubmitted": true,
+   "put": "ok",
    "listed_paths": [
     "https://zoepicks.github.io/sitemap.xml"
    ]

@@ -1,11 +1,27 @@
 [
  {
+  "slug": "best-laptop-mouse-2026",
+  "title": "Best Laptop Mouse (2026)",
+  "category": "accessories",
+  "date": "Dec 2, 2026",
+  "n": 3,
+  "top": "MX Master 4"
+ },
+ {
   "slug": "best-xbox-series-x-expansion-card-2026",
   "title": "Best Xbox Series X Expansion Card (2026)",
   "category": "gaming",
   "date": "Dec 2, 2026",
-  "n": 4,
+  "n": 3,
   "top": "Seagate 4TB"
+ },
+ {
+  "slug": "best-collapsible-water-bottle-2026",
+  "title": "Best Collapsible Water Bottle (2026)",
+  "category": "other",
+  "date": "Dec 2, 2026",
+  "n": 3,
+  "top": "Platypus SoftBottle"
  },
  {
   "slug": "best-tissue-box-2026",
@@ -20,7 +36,7 @@
   "title": "Best Roku Streaming Device (2026)",
   "category": "electronics",
   "date": "Dec 2, 2026",
-  "n": 4,
+  "n": 5,
   "top": "Roku 4K Stick"
  },
  {
@@ -29,22 +45,22 @@
   "category": "home_kitchen",
   "date": "Dec 2, 2026",
   "n": 3,
-  "top": "Nesco VS-12 Deluxe"
+  "top": "Nesco VS-12"
  },
  {
-  "slug": "best-plush-mouse-2026",
-  "title": "Best Plush Mouse (2026)",
-  "category": "accessories",
+  "slug": "best-crewneck-sweatshirt-2026",
+  "title": "Best Crewneck Sweatshirt (2026)",
+  "category": "fashion",
   "date": "Dec 2, 2026",
   "n": 3,
-  "top": "MX Anywhere 3"
+  "top": "Carhartt Crew Neck Pocket"
  },
  {
   "slug": "best-books-on-b2b-selling-2026",
   "title": "Best Books On B2B Selling (2026)",
   "category": "office_books",
   "date": "Dec 2, 2026",
-  "n": 3,
+  "n": 5,
   "top": "Fanatical Prospecting"
  },
  {
@@ -77,7 +93,8 @@
   "category": "pets",
   "date": "Dec 1, 2026",
   "n": 3,
-  "top": "Springer Insulated"
+  "top": "Springer Insulated",
+  "img": "https://m.media-amazon.com/images/I/41mbE7QF7vL.jpg"
  },
  {
   "slug": "best-astra-opus-gemini-argon-2026",
@@ -127,7 +144,8 @@
   "category": "other",
   "date": "Dec 1, 2026",
   "n": 4,
-  "top": "Maker\u202f3"
+  "top": "Maker\u202f3",
+  "img": "https://m.media-amazon.com/images/I/61ofWAAOHjL.jpg"
  },
  {
   "slug": "best-wrist-brace-2026",
@@ -184,7 +202,8 @@
   "category": "other",
   "date": "Dec 1, 2026",
   "n": 3,
-  "top": "Bio Ionic Long Barrel"
+  "top": "Bio Ionic Long Barrel",
+  "img": "https://m.media-amazon.com/images/I/61YjYlHNnBL.jpg"
  },
  {
   "slug": "best-large-water-bottle-2026",
@@ -1034,7 +1053,7 @@
   "title": "Best Street Photography Camera (2026)",
   "category": "electronics",
   "date": "Oct 22, 2026",
-  "n": 32,
+  "n": 33,
   "top": "X100VI",
   "img": "https://m.media-amazon.com/images/I/61Ry9K5-PuL.jpg"
  },
@@ -1496,7 +1515,7 @@
   "title": "Best Weighted Blanket (2026)",
   "category": "home_kitchen",
   "date": "Oct 20, 2026",
-  "n": 10,
+  "n": 9,
   "top": "Luna",
   "img": "https://m.media-amazon.com/images/I/61Vfq0+VvzL.jpg"
  },
@@ -1585,7 +1604,7 @@
   "title": "Top Projectors for Movie Nights & Gaming (2026)",
   "category": "smart_home",
   "date": "Oct 18, 2026",
-  "n": 4,
+  "n": 6,
   "top": "Titan Noir Pro",
   "img": "https://m.media-amazon.com/images/I/71kc0kYwybL.jpg"
  },
@@ -2170,7 +2189,7 @@
   "title": "Top Hoodies for Cold Days (2026)",
   "category": "fashion",
   "date": "Oct 16, 2026",
-  "n": 8,
+  "n": 9,
   "img": "https://m.media-amazon.com/images/I/71aVHqmai2L.jpg",
   "top": "Flint and Tinder"
  },
@@ -2292,7 +2311,7 @@
   "title": "Top Mechanical Keyboards for Typing & Gaming (2026)",
   "category": "accessories",
   "date": "Oct 16, 2026",
-  "n": 17,
+  "n": 20,
   "img": "https://m.media-amazon.com/images/I/718yYKI5CYL.jpg",
   "top": "Keychron V1 Ultra 8K"
  },
@@ -2400,7 +2419,7 @@
   "title": "Top Phones Under $500 (2026)",
   "category": "mobiles",
   "date": "Oct 16, 2026",
-  "n": 11,
+  "n": 10,
   "img": "https://m.media-amazon.com/images/I/61-Uqovhk0L.jpg",
   "top": "Pixel 10a"
  },
@@ -3440,6 +3459,12 @@
   "slug": "best-planner-calendar-2026",
   "title": "Best Planner Calendar (2026)",
   "category": "office_books",
+  "soon": true
+ },
+ {
+  "slug": "best-plush-mouse-2026",
+  "title": "Best Plush Mouse (2026)",
+  "category": "accessories",
   "soon": true
  },
  {

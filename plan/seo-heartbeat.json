@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-02T01:58:53.196565+00:00",
+ "updated": "2026-12-02T05:19:11.226093+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,8 +14,8 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1796176731.3885198,
- "last_report_ts": 1796144006.164814,
+ "last_run_ts": 1796188720.3735898,
+ "last_report_ts": 1796188750.4652774,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
@@ -25,12 +25,6 @@
   "low": 51
  },
  "recent_runs": [
-  {
-   "t": "2026-11-30T22:25:02",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-01T01:26:35",
    "score": 94,
@@ -84,29 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 6
+  },
+  {
+   "t": "2026-12-02T05:00:35",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-01T16:53:26",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
-   "t": "2026-12-01T19:55:16",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-01T19:55:16",
-   "what": "SEO check: score 94 (+0), 323 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-01T22:57:00",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
   {
    "t": "2026-12-01T22:57:00",
    "what": "SEO check: score 94 (+0), 323 pages, 1 high issue",
@@ -125,6 +105,26 @@
   {
    "t": "2026-12-02T01:58:51",
    "what": "IndexNow: 6 URL Bing ko bheje",
+   "ok": true
+  },
+  {
+   "t": "2026-12-02T05:00:44",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-02T05:18:40",
+   "what": "Search Console: 1/150 pages Google me indexed, 28d clicks 0, sitemap pending",
+   "ok": true
+  },
+  {
+   "t": "2026-12-02T05:18:40",
+   "what": "SEO check: score 94 (+0), 326 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-02T05:19:10",
+   "what": "Report + Claude brief repo me likhe",
    "ok": true
   }
  ]

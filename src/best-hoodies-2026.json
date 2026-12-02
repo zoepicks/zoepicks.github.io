@@ -2,7 +2,7 @@
  "slug": "best-hoodies-2026",
  "title": "Top Hoodies for Cold Days (2026)",
  "category": "fashion",
- "date": "Dec 1, 2026",
+ "date": "Dec 2, 2026",
  "summary": "Gear Patrol and Men's Health both recommend the Flint and Tinder 10-Year Pullover, Champion Reverse Weave, Reigning Champ Midweight Terry and Everlane ReTrack, with Flint and Tinder as Gear Patrol's best overall hoodie.",
  "method": "Only hoodies that both guides recommend made this list. Gear Patrol's men's hoodie guide (published and last updated March 2024) tested dozens of hoodies as base layers, mid-layers and on their own. Men's Health says its style editors have worn over 50 hoodies since 2020 for at least two weeks each. Four hoodies appear in both: Flint and Tinder, Champion, Reigning Champ and Everlane. The Men's Health copy we read has no visible update date.",
  "assumptions": "The Gear Patrol guide is from 2024, so its prices and colors may have changed, and we quote the price each source showed instead of today's price. Some of these brands sell mainly on their own sites, so the Amazon link may open a search that does not list the exact hoodie. Neither source is a lab test of warmth, so for cold days we only repeat what they say about fabric weight and fit.",
@@ -191,7 +191,8 @@
    "skip_if": "You prefer a lightweight, breathable hoodie",
    "link": "https://www.amazon.com/s?k=Reigning+Champ+Midweight+Terry+Standard+Hoodie&tag=zoepicks00-20",
    "tabs": [
-    "college"
+    "college",
+    "grey"
    ],
    "asin": "B0DX3GNY99",
    "image": "https://m.media-amazon.com/images/I/61vTj8q62VL.jpg",
@@ -489,6 +490,35 @@
    "tabs": [
     "weezer"
    ]
+  },
+  {
+   "name": "Champion Reverse Weave, Fleece Comfortable Pullover",
+   "short": "Champion Reverse Weave",
+   "badge": "Best Budget",
+   "why": [
+    "Champion Reverse Weave is listed as the best budget hoodie in MensHealth’s guide.",
+    "It offers a comfortable fleece construction at a lower price point."
+   ],
+   "desc": "The Champion Reverse Weave is a fleece pullover hoodie with a relaxed fit. It is made from a soft, warm fabric and has a classic design.",
+   "benefit": "Picture a college student who wants a cozy hoodie without breaking the bank. The Reverse Weave provides a soft fleece feel and a roomy fit, making it ideal for casual wear. It wins against the other picks in this guide for its affordability. The catch: it is heavier and less breathable than the other options.",
+   "specs": [
+    "Fleece fabric"
+   ],
+   "pros": [
+    "Soft and warm",
+    "Affordable",
+    "Classic design"
+   ],
+   "cons": [
+    "Heavy",
+    "Less breathable"
+   ],
+   "best_for": "Budget‑conscious casual wearers",
+   "skip_if": "If you need a lightweight, breathable hoodie",
+   "link": "https://www.amazon.com/s?k=Champion+Reverse+Weave%2C+Fleece+Comfortable+Pullover&tag=zoepicks00-20",
+   "tabs": [
+    "grey"
+   ]
   }
  ],
  "tips": {
@@ -546,6 +576,10 @@
   {
    "key": "weezer",
    "label": "Weezer"
+  },
+  {
+   "key": "grey",
+   "label": "Grey"
   }
  ]
 }

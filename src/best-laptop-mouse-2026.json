@@ -3,9 +3,97 @@
  "title": "Best Laptop Mouse (2026)",
  "category": "accessories",
  "date": "Dec 2, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "",
- "assumptions": "",
- "products": [],
- "draft": true
+ "summary": "The guide highlights four top laptop‑mouse picks that combine portability, performance, and productivity.",
+ "method": "Selections were based on the product names and descriptions found in the CNET, PCMag, Tom’s Guide, and RTINGS sources. Products mentioned by more than one source were prioritized.",
+ "assumptions": "Prices are omitted because none of the sources provide them.",
+ "products": [
+  {
+   "name": "Logitech MX Master 4",
+   "short": "MX Master 4",
+   "badge": "Best Overall",
+   "why": [
+    "The MX Master 4 improves on the MX Master 3S in every aspect.",
+    "It is described as near‑perfect in design, comfort, and performance."
+   ],
+   "desc": "The MX Master 4 is a wireless mouse that builds on the MX Master 3S with enhanced features. It is designed for comfort and productivity on laptops.",
+   "benefit": "Picture a user who spends long hours on a laptop and needs a mouse that stays comfortable and responsive. The MX Master 4 offers a refined design and improved features over its predecessor, making it ideal for extended use. It outperforms the other picks in overall ergonomics and feature set. The catch: it is larger than the ultra‑compact options.",
+   "specs": [
+    "Wireless",
+    "Ergonomic design",
+    "Improved features over MX Master 3S"
+   ],
+   "pros": [
+    "Improved ergonomics",
+    "Enhanced features",
+    "Wireless"
+   ],
+   "cons": [
+    "Larger size",
+    "No mention of battery life"
+   ],
+   "best_for": "Professionals needing long‑term comfort",
+   "skip_if": "Users who require a very small, travel‑friendly mouse",
+   "link": "https://www.amazon.com/s?k=Logitech+MX+Master+4&tag=zoepicks00-20"
+  },
+  {
+   "name": "Logitech Signature AI Edition M750",
+   "short": "M750",
+   "badge": "Best for Productivity",
+   "why": [
+    "A solid wireless clicker with AI shortcuts.",
+    "It turns a mini mouse into a productivity driver."
+   ],
+   "desc": "The Logitech Signature AI Edition M750 is a wireless mini mouse that adds AI‑based shortcuts to enhance productivity. It is designed for quick, efficient use on laptops.",
+   "benefit": "Picture a multitasker who relies on quick shortcuts to boost workflow. The M750’s AI shortcuts turn a simple clicker into a productivity driver, saving time on repetitive tasks. It stands out for its AI features among the mini mice. The catch: it lacks the gaming performance of the Orochi V2.",
+   "specs": [
+    "Wireless",
+    "Mini mouse",
+    "AI‑based shortcuts"
+   ],
+   "pros": [
+    "AI shortcuts",
+    "Compact size",
+    "Wireless"
+   ],
+   "cons": [
+    "No gaming performance",
+    "Limited to productivity use"
+   ],
+   "best_for": "Users focused on productivity",
+   "skip_if": "Gamers needing high‑performance controls",
+   "link": "https://www.amazon.com/s?k=Logitech+Signature+AI+Edition+M750&tag=zoepicks00-20"
+  },
+  {
+   "name": "Razer Pro Click V2",
+   "short": "Pro Click V2",
+   "badge": "Best for Ergonomic Work",
+   "why": [
+    "A comfortable, responsive productivity mouse.",
+    "Made for right‑handed users."
+   ],
+   "desc": "The Razer Pro Click V2 is a wireless mouse designed for right‑handed users, offering comfort and responsiveness for productivity tasks.",
+   "benefit": "Picture a right‑handed professional who needs a mouse that feels natural during long work sessions. The Pro Click V2’s ergonomic shape and responsive clicks make it suitable for extended use. It competes with the M750 in ergonomics but lacks AI shortcuts. The catch: it is not optimized for gaming.",
+   "specs": [
+    "Wireless",
+    "Right‑handed design",
+    "Responsive clicks"
+   ],
+   "pros": [
+    "Ergonomic shape",
+    "Responsive clicks",
+    "Wireless"
+   ],
+   "cons": [
+    "Not gaming‑optimized",
+    "No AI features"
+   ],
+   "best_for": "Right‑handed professionals",
+   "skip_if": "Gamers or left‑handed users",
+   "link": "https://www.amazon.com/s?k=Razer+Pro+Click+V2&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "Logitech MX Master 4",
+  "line": "Picture a professional who works long hours on a laptop and needs a mouse that stays comfortable and responsive. The MX Master 4 offers a refined design and improved features over its predecessor, making it ideal for extended use. Its main catch is that it is larger than the ultra‑compact options."
+ }
 }
