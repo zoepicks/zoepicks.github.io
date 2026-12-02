@@ -36,9 +36,9 @@
    "price": "$169.99 at Instant Brands",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Pro+Plus&tag=zoepicks00-20",
    "price_asof": "Dec 1, 2026",
-   "fill_tries": 3,
+   "fill_tries": 4,
    "fill_last": "Dec 2, 2026",
-   "fill_failed": false
+   "fill_failed": true
   },
   {
    "name": "Instant Pot Rio",
@@ -108,8 +108,8 @@
    "price": "$99 at Walmart",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Ace&tag=zoepicks00-20",
    "price_asof": "Dec 1, 2026",
-   "fill_tries": 2,
-   "fill_last": "Dec 1, 2026",
+   "fill_tries": 3,
+   "fill_last": "Dec 2, 2026",
    "fill_failed": false
   },
   {
