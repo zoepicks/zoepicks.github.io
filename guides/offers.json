@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-02T11:50:45Z",
+ "updated": "2026-12-02T13:01:15Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -2044,6 +2044,11 @@
     "items": []
    },
    {
+    "key": "makeup-mirror-lights",
+    "label": "Makeup Mirror Lights",
+    "items": []
+   },
+   {
     "key": "makeup-vanity-bag",
     "label": "Makeup Vanity Bag",
     "items": []
@@ -3929,6 +3934,25 @@
     ]
    },
    {
+    "key": "photo-prints",
+    "label": "Photo Prints",
+    "items": [
+     {
+      "asin": "B0FMBGXC2C",
+      "name": "Canon PIXMA TS4320",
+      "pct": 48,
+      "rating": 3.9,
+      "t": 1796190924,
+      "img": "https://m.media-amazon.com/images/I/61K3tO6BI9L.jpg",
+      "link": "https://www.amazon.com/dp/B0FMBGXC2C?tag=zoepicks00-20",
+      "now": "56.05",
+      "was": "107.99",
+      "deal": "Limited time deal",
+      "reviews": 2913
+     }
+    ]
+   },
+   {
     "key": "knife-set",
     "label": "Knife Set",
     "items": [
@@ -5708,6 +5732,11 @@
     "key": "pressure-washers",
     "label": "Pressure Washers",
     "items": []
+   },
+   {
+    "key": "step-stool",
+    "label": "Step Stool",
+    "items": []
    }
   ],
   "toys_kids": [
@@ -5843,6 +5872,11 @@
    {
     "key": "chewable-fidget-toy",
     "label": "Chewable Fidget Toy",
+    "items": []
+   },
+   {
+    "key": "lego-advent-calendar",
+    "label": "Lego Advent Calendar",
     "items": []
    },
    {
