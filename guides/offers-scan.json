@@ -1805,20 +1805,20 @@
   },
   "fitness_outdoor:scooter": {
    "label": "Scooter",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
      "asin": "B0H1J5L68S",
      "name": "WERHY Electric Scooter",
      "pct": 30,
      "rating": 4.3,
-     "t": 1796191070,
+     "t": 1796234180,
      "img": "https://m.media-amazon.com/images/I/71NreVKmiwL.jpg",
      "link": "https://www.amazon.com/dp/B0H1J5L68S?tag=zoepicks00-20",
      "now": "159.98",
      "was": "229.99",
      "deal": "Limited time deal",
-     "reviews": 505,
+     "reviews": 506,
      "_title": "WERHY Electric Scooter, 350W/500W Powerful Motor & 8.5''/10'' Tire | Longe Range Up to 21/28Miles, Folding &Dual Braking",
      "_price": 159.98
     },
@@ -1827,13 +1827,13 @@
      "name": "VOLPAM Electric Scooter",
      "pct": 30,
      "rating": 4.1,
-     "t": 1796191070,
+     "t": 1796234180,
      "img": "https://m.media-amazon.com/images/I/6106dw+52JL.jpg",
      "link": "https://www.amazon.com/dp/B0H3VTHV65?tag=zoepicks00-20",
      "now": "159.98",
      "was": "229.99",
      "deal": "Limited time deal",
-     "reviews": 2269,
+     "reviews": 2271,
      "_title": "VOLPAM Electric Scooter, 350W/500W Motor, 21/28/40 Miles Long Range | 19 MPH Max Speed, 8.5\"/10'' Solid Tire, Lightweight ...",
      "_price": 159.98
     },
@@ -1842,7 +1842,7 @@
      "name": "Segway Ninebot C2 Pro / C2 Lite / C2 Go Kids Electric…",
      "pct": 15,
      "rating": 4.0,
-     "t": 1796191070,
+     "t": 1796234180,
      "img": "https://m.media-amazon.com/images/I/517HoEH7H+L.jpg",
      "link": "https://www.amazon.com/dp/B0CRDG6KMT?tag=zoepicks00-20",
      "now": "237.49",
@@ -1853,7 +1853,7 @@
      "_price": 237.49
     }
    ],
-   "scanned": "2026-12-02T05:57:50.680270+00:00",
+   "scanned": "2026-12-02T17:56:20.978378+00:00",
    "via": "sweep"
   },
   "furniture_decor:desks-small-spaces": {
@@ -8856,6 +8856,44 @@
    "tries": 0,
    "items": [],
    "blocked_at": "2026-12-02T16:26:42.785638+00:00"
+  },
+  "fitness_outdoor:hiking-boots": {
+   "label": "Hiking Boots",
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0DMR4TR8J",
+     "name": "EBMORE 5 Pairs Women Merino Wool Boot Socks Warm Thermal…",
+     "pct": 25,
+     "rating": 4.5,
+     "t": 1796234180,
+     "img": "https://m.media-amazon.com/images/I/91bNJxR7IxL.jpg",
+     "link": "https://www.amazon.com/dp/B0DMR4TR8J?tag=zoepicks00-20",
+     "now": "12.70",
+     "was": "16.99",
+     "deal": "Limited time deal",
+     "reviews": 6948,
+     "_title": "EBMORE 5 Pairs Women Merino Wool Boot Socks Warm Thermal Winter Thick Hiking Cozy Cabin Crew Comfy Socks for Ladies",
+     "_price": 12.7
+    },
+    {
+     "asin": "B0CB3BPKPJ",
+     "name": "LINEMIN Wool Socks",
+     "pct": 10,
+     "rating": 4.6,
+     "t": 1796234180,
+     "img": "https://m.media-amazon.com/images/I/91WtOuFrErL.jpg",
+     "link": "https://www.amazon.com/dp/B0CB3BPKPJ?tag=zoepicks00-20",
+     "now": "10.79",
+     "was": "11.99",
+     "deal": "Limited time deal",
+     "reviews": 1878,
+     "_title": "LINEMIN Wool Socks for Women Winter Warm Hiking Thick Warm Cozy Boot Crew Gift Socks 5 Pairs",
+     "_price": 10.79
+    }
+   ],
+   "scanned": "2026-12-02T17:56:20.978378+00:00",
+   "via": "sweep"
   }
  },
  "essentials": {
@@ -19826,10 +19864,10 @@
    "types": 24
   },
   "fitness_outdoor": {
-   "at": "2026-12-02T05:57:50.680270+00:00",
+   "at": "2026-12-02T17:56:20.978378+00:00",
    "pages": 5,
    "cards": 120,
-   "offer_cards": 117,
+   "offer_cards": 118,
    "types_hit": 2,
    "types": 12
   },
