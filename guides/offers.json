@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-02T07:50:17Z",
+ "updated": "2026-12-02T09:50:29Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -257,17 +257,17 @@
     "tier": "mid"
    },
    {
-    "asin": "B0B1SXW7LB",
-    "name": "Sony INZONE H3 Wired Over-Ear Gaming Headset",
-    "pct": 52,
-    "rating": 4.2,
+    "asin": "B08LRV49W8",
+    "name": "Wireless Xbox Gaming Headset: Razer Kaira Pro",
+    "pct": 45,
+    "rating": 4.0,
     "t": 1796191309,
-    "img": "https://m.media-amazon.com/images/I/61N9rbal60L.jpg",
-    "link": "https://www.amazon.com/dp/B0B1SXW7LB?tag=zoepicks00-20",
-    "now": "58.00",
-    "was": "119.99",
+    "img": "https://m.media-amazon.com/images/I/71GMpl+sfqL.jpg",
+    "link": "https://www.amazon.com/dp/B08LRV49W8?tag=zoepicks00-20",
+    "now": "59.99",
+    "was": "109.99",
     "deal": "Limited time deal",
-    "reviews": 978,
+    "reviews": 5083,
     "tier": "premium"
    }
   ],
@@ -438,17 +438,17 @@
     "tier": "budget"
    },
    {
-    "asin": "B0FNPSLCFL",
-    "name": "Samsung 27” Odyssey G5",
-    "pct": 32,
-    "rating": 4.5,
+    "asin": "B0FNQDNGXY",
+    "name": "Samsung 27” Odyssey OLED G5",
+    "pct": 36,
+    "rating": 4.4,
     "t": 1796191920,
-    "img": "https://m.media-amazon.com/images/I/81HRZfnHhYL.jpg",
-    "link": "https://www.amazon.com/dp/B0FNPSLCFL?tag=zoepicks00-20",
-    "now": "169.99",
-    "was": "249.99",
+    "img": "https://m.media-amazon.com/images/I/818+AiwCClL.jpg",
+    "link": "https://www.amazon.com/dp/B0FNQDNGXY?tag=zoepicks00-20",
+    "now": "319.99",
+    "was": "499.99",
     "deal": "Limited time deal",
-    "reviews": 368,
+    "reviews": 541,
     "tier": "mid"
    },
    {
@@ -601,6 +601,17 @@
   ],
   "tools_auto": [
    {
+    "asin": "B07VMM69N9",
+    "name": "AstroAI AIRUN H Tire Inflator Portable Air Compressor",
+    "pct": 46,
+    "rating": 4.5,
+    "t": 1796192037,
+    "img": "https://m.media-amazon.com/images/I/71tkH22So9L.jpg",
+    "link": "https://www.amazon.com/dp/B07VMM69N9?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
     "asin": "B0CKZ53T2W",
     "name": "Litheli 20V Cordless Drill Driver",
     "pct": 52,
@@ -608,17 +619,6 @@
     "t": 1796192036,
     "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
     "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B0H3PD5W3B",
-    "name": "JOCRELA 4K+4K Dash Cam Front and Rear",
-    "pct": 47,
-    "rating": 4.4,
-    "t": 1796192036,
-    "img": "https://m.media-amazon.com/images/I/71VW6Hc4KLL.jpg",
-    "link": "https://www.amazon.com/dp/B0H3PD5W3B?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -1524,53 +1524,6 @@
     ]
    },
    {
-    "key": "sleep-mask",
-    "label": "Sleep Mask",
-    "items": [
-     {
-      "asin": "B0DL9T5W63",
-      "name": "LitBear Breathable Sleep Mask",
-      "pct": 19,
-      "rating": 4.5,
-      "t": 1796192796,
-      "img": "https://m.media-amazon.com/images/I/81g+2anuViL.jpg",
-      "link": "https://www.amazon.com/dp/B0DL9T5W63?tag=zoepicks00-20",
-      "now": "13.76",
-      "was": "16.99",
-      "deal": "Limited time deal",
-      "reviews": 1964,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HG4SVQFM",
-      "name": "Smart Queen Weighted Blanket",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796192796,
-      "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "33.32",
-      "deal": "Limited time deal",
-      "reviews": 945,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07T6FNLQV",
-      "name": "LC-dolida Sleep Headphones",
-      "pct": 25,
-      "rating": 4.2,
-      "t": 1796192796,
-      "img": "https://m.media-amazon.com/images/I/71GGksIzY-L.jpg",
-      "link": "https://www.amazon.com/dp/B07T6FNLQV?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "39.99",
-      "reviews": 28257,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "perfumes",
     "label": "Perfumes",
     "items": [
@@ -1870,6 +1823,37 @@
       "deal": "Limited time deal",
       "reviews": 2859,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "sleep-mask",
+    "label": "Sleep Mask",
+    "items": [
+     {
+      "asin": "B07T6FNLQV",
+      "name": "LC-dolida Sleep Headphones",
+      "pct": 25,
+      "rating": 4.2,
+      "t": 1796192796,
+      "img": "https://m.media-amazon.com/images/I/71GGksIzY-L.jpg",
+      "link": "https://www.amazon.com/dp/B07T6FNLQV?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "39.99",
+      "reviews": 28257
+     },
+     {
+      "asin": "B0DL9T5W63",
+      "name": "LitBear Breathable Sleep Mask",
+      "pct": 19,
+      "rating": 4.5,
+      "t": 1796192796,
+      "img": "https://m.media-amazon.com/images/I/81g+2anuViL.jpg",
+      "link": "https://www.amazon.com/dp/B0DL9T5W63?tag=zoepicks00-20",
+      "now": "13.76",
+      "was": "16.99",
+      "deal": "Limited time deal",
+      "reviews": 1964
      }
     ]
    },
@@ -2280,31 +2264,29 @@
       "tier": "budget"
      },
      {
-      "asin": "B0DHK2HY4F",
-      "name": "Vinyl Record Player",
-      "pct": 19,
+      "asin": "B0DFPZ7SXJ",
+      "name": "Vinyl Record Player Bluetooth Vintage Portable Suitcase…",
+      "pct": 29,
       "rating": 4.4,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/61kzh+f2YoL.jpg",
-      "link": "https://www.amazon.com/dp/B0DHK2HY4F?tag=zoepicks00-20",
-      "now": "48.59",
+      "t": 1796202632,
+      "img": "https://m.media-amazon.com/images/I/71D3mvRIn+L.jpg",
+      "link": "https://www.amazon.com/dp/B0DFPZ7SXJ?tag=zoepicks00-20",
+      "now": "42.59",
       "was": "59.99",
-      "deal": "Limited time deal",
-      "reviews": 432,
+      "reviews": 353,
       "tier": "mid"
      },
      {
-      "asin": "B087F22TBH",
-      "name": "Crosley CR7014A-BK Eclipse 9-In-1 Record Player",
+      "asin": "B0GSGZ6HT7",
+      "name": "Philips Record Player",
       "pct": 29,
-      "rating": 4.0,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/81v9T8eR7YL.jpg",
-      "link": "https://www.amazon.com/dp/B087F22TBH?tag=zoepicks00-20",
-      "now": "140.82",
-      "was": "199.00",
-      "deal": "Limited time deal",
-      "reviews": 113,
+      "rating": 4.3,
+      "t": 1796202639,
+      "img": "https://m.media-amazon.com/images/I/71sWRLB+fvL.jpg",
+      "link": "https://www.amazon.com/dp/B0GSGZ6HT7?tag=zoepicks00-20",
+      "now": "197.99",
+      "was": "279.99",
+      "reviews": 75,
       "tier": "premium"
      }
     ]
@@ -2361,17 +2343,16 @@
       "tier": "mid"
      },
      {
-      "asin": "B0GSGZ6HT7",
-      "name": "Philips Record Player",
-      "pct": 29,
-      "rating": 4.3,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/71sWRLB+fvL.jpg",
-      "link": "https://www.amazon.com/dp/B0GSGZ6HT7?tag=zoepicks00-20",
-      "now": "197.99",
-      "was": "279.99",
-      "deal": "Limited time deal",
-      "reviews": 75,
+      "asin": "B0F1H9CTPQ",
+      "name": "JBL Boombox 4 Portable Bluetooth Speaker",
+      "pct": 27,
+      "rating": 4.7,
+      "t": 1796190924,
+      "img": "https://m.media-amazon.com/images/I/81Wwx8n42KL.jpg",
+      "link": "https://www.amazon.com/dp/B0F1H9CTPQ?tag=zoepicks00-20",
+      "now": "399.95",
+      "was": "549.95",
+      "reviews": 1167,
       "tier": "premium"
      }
     ]
@@ -2399,18 +2380,17 @@
     "label": "Bluetooth Turntable",
     "items": [
      {
-      "asin": "B0DFPZ7SXJ",
-      "name": "Vinyl Record Player Bluetooth Vintage Portable Suitcase…",
-      "pct": 29,
-      "rating": 4.4,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/71D3mvRIn+L.jpg",
-      "link": "https://www.amazon.com/dp/B0DFPZ7SXJ?tag=zoepicks00-20",
-      "now": "42.59",
-      "was": "59.99",
+      "asin": "B0G96H73JD",
+      "name": "Sony PS-LX3BT Wireless Bluetooth Turntable",
+      "pct": 40,
+      "rating": 4.7,
+      "t": 1796117811,
+      "img": "https://m.media-amazon.com/images/I/61DLdH5-oDL.jpg",
+      "link": "https://www.amazon.com/dp/B0G96H73JD?tag=zoepicks00-20",
+      "now": "238.00",
+      "was": "398.00",
       "deal": "Limited time deal",
-      "reviews": 353,
-      "tier": "budget"
+      "reviews": 112
      },
      {
       "asin": "B0GV7D6MW4",
@@ -2423,22 +2403,7 @@
       "now": "119.99",
       "was": "149.99",
       "deal": "Limited time deal",
-      "reviews": 30,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0G96H73JD",
-      "name": "Sony PS-LX3BT Wireless Bluetooth Turntable",
-      "pct": 40,
-      "rating": 4.7,
-      "t": 1796117811,
-      "img": "https://m.media-amazon.com/images/I/61DLdH5-oDL.jpg",
-      "link": "https://www.amazon.com/dp/B0G96H73JD?tag=zoepicks00-20",
-      "now": "238.00",
-      "was": "398.00",
-      "deal": "Limited time deal",
-      "reviews": 112,
-      "tier": "premium"
+      "reviews": 30
      }
     ]
    },
@@ -2714,20 +2679,6 @@
     "label": "Leggings",
     "items": [
      {
-      "asin": "B0D9H9TV55",
-      "name": "COPYLEAF Womens Yoga Pants",
-      "pct": 25,
-      "rating": 4.4,
-      "t": 1796190996,
-      "img": "https://m.media-amazon.com/images/I/51OwMcG10eL.jpg",
-      "link": "https://www.amazon.com/dp/B0D9H9TV55?tag=zoepicks00-20",
-      "now": "14.95",
-      "was": "19.99",
-      "deal": "Limited time deal",
-      "reviews": 4191,
-      "tier": "budget"
-     },
-     {
       "asin": "B0874WKKPC",
       "name": "Under Armour Women's Tech High Rise Leggings",
       "pct": 50,
@@ -2736,6 +2687,19 @@
       "img": "https://m.media-amazon.com/images/I/41gtTEe00VL.jpg",
       "link": "https://www.amazon.com/dp/B0874WKKPC?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B08GFX37C5",
+      "name": "Ewedoos Fleece Lined Leggings Women Thermal Warm Winter…",
+      "pct": 46,
+      "rating": 4.6,
+      "t": 1796121298,
+      "img": "https://m.media-amazon.com/images/I/61-JwC4diaL.jpg",
+      "link": "https://www.amazon.com/dp/B08GFX37C5?tag=zoepicks00-20",
+      "now": "19.98",
+      "was": "36.99",
+      "reviews": 6295,
       "tier": "mid"
      },
      {
@@ -2781,12 +2745,11 @@
       "name": "Columbia Youth Glennaker Rain Jacket",
       "pct": 46,
       "rating": 4.6,
-      "t": 1796190996,
+      "t": 1796201700,
       "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
       "link": "https://www.amazon.com/dp/B0CLR63YPZ?tag=zoepicks00-20",
       "now": "27.00",
       "was": "50.00",
-      "deal": "Limited time deal",
       "reviews": 1541
      }
     ]
@@ -2913,27 +2876,12 @@
       "name": "Vinyl Record Player Bluetooth Vintage Portable Suitcase…",
       "pct": 29,
       "rating": 4.4,
-      "t": 1796192828,
+      "t": 1796202632,
       "img": "https://m.media-amazon.com/images/I/71D3mvRIn+L.jpg",
       "link": "https://www.amazon.com/dp/B0DFPZ7SXJ?tag=zoepicks00-20",
       "now": "42.59",
       "was": "59.99",
-      "deal": "Limited time deal",
       "reviews": 353,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DHK2HY4F",
-      "name": "Vinyl Record Player",
-      "pct": 19,
-      "rating": 4.4,
-      "t": 1796192828,
-      "img": "https://m.media-amazon.com/images/I/61kzh+f2YoL.jpg",
-      "link": "https://www.amazon.com/dp/B0DHK2HY4F?tag=zoepicks00-20",
-      "now": "48.59",
-      "was": "59.99",
-      "deal": "Limited time deal",
-      "reviews": 432,
       "tier": "mid"
      }
     ]
@@ -2965,12 +2913,11 @@
       "name": "BOGG BAG Bitty Small Tote",
       "pct": 25,
       "rating": 4.8,
-      "t": 1796190996,
+      "t": 1796201693,
       "img": "https://m.media-amazon.com/images/I/51DhIBUPn9L.jpg",
       "link": "https://www.amazon.com/dp/B0H2BK5MMC?tag=zoepicks00-20",
       "now": "45.00",
       "was": "60.00",
-      "deal": "Limited time deal",
       "reviews": 1258,
       "tier": "budget"
      },
@@ -2979,12 +2926,11 @@
       "name": "BOGG BAG Medium Tote",
       "pct": 25,
       "rating": 4.8,
-      "t": 1796190996,
+      "t": 1796201688,
       "img": "https://m.media-amazon.com/images/I/51MMd+P8I7L.jpg",
       "link": "https://www.amazon.com/dp/B0H2BJB3SX?tag=zoepicks00-20",
       "now": "52.50",
       "was": "70.00",
-      "deal": "Limited time deal",
       "reviews": 1794,
       "tier": "mid"
      },
@@ -3424,27 +3370,26 @@
       "name": "Resident Evil 3 - PlayStation 5",
       "pct": 57,
       "rating": 4.8,
-      "t": 1796191309,
+      "t": 1796201125,
       "img": "https://m.media-amazon.com/images/I/81tGy+M9pBL.jpg",
       "link": "https://www.amazon.com/dp/B0DKWQ5WSZ?tag=zoepicks00-20",
       "now": "12.99",
       "was": "29.99",
-      "deal": "Limited time deal",
       "reviews": 1147,
       "tier": "mid"
      },
      {
-      "asin": "B0FN5H7FF7",
-      "name": "Vampire: The Masquerade",
-      "pct": 52,
-      "rating": 4.4,
+      "asin": "B0G888D7NF",
+      "name": "Mega Man Star Force Legacy Collection",
+      "pct": 50,
+      "rating": 4.8,
       "t": 1796191309,
-      "img": "https://m.media-amazon.com/images/I/81e4lgO5ouL.jpg",
-      "link": "https://www.amazon.com/dp/B0FN5H7FF7?tag=zoepicks00-20",
-      "now": "14.25",
-      "was": "29.99",
+      "img": "https://m.media-amazon.com/images/I/91rpXvQwbcL.jpg",
+      "link": "https://www.amazon.com/dp/B0G888D7NF?tag=zoepicks00-20",
+      "now": "19.99",
+      "was": "39.99",
       "deal": "Limited time deal",
-      "reviews": 234,
+      "reviews": 56,
       "tier": "premium"
      }
     ]
@@ -3464,8 +3409,7 @@
       "now": "58.00",
       "was": "119.99",
       "deal": "Limited time deal",
-      "reviews": 978,
-      "tier": "premium"
+      "reviews": 978
      },
      {
       "asin": "B0CJGV2DQT",
@@ -3965,12 +3909,11 @@
       "name": "Anova Culinary Sous Vide Precision Cooker 3.0",
       "pct": 52,
       "rating": 4.4,
-      "t": 1796191558,
+      "t": 1796201096,
       "img": "https://m.media-amazon.com/images/I/61ufN4G1TeL.jpg",
       "link": "https://www.amazon.com/dp/B0BQ9F56WV?tag=zoepicks00-20",
       "now": "109.65",
       "was": "229.00",
-      "deal": "Limited time deal",
       "reviews": 1580
      },
      {
@@ -4015,12 +3958,11 @@
       "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
       "pct": 38,
       "rating": 4.2,
-      "t": 1796191558,
+      "t": 1796200771,
       "img": "https://m.media-amazon.com/images/I/61eOwCeEEKL.jpg",
       "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
       "now": "98.95",
       "was": "159.00",
-      "deal": "Limited time deal",
       "reviews": 1619,
       "tier": "budget"
      },
@@ -4061,14 +4003,12 @@
       "name": "Smart Queen Weighted Blanket",
       "pct": 40,
       "rating": 4.6,
-      "t": 1796192796,
+      "t": 1796203586,
       "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
       "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
       "now": "19.99",
       "was": "33.32",
-      "deal": "Limited time deal",
-      "reviews": 945,
-      "tier": "mid"
+      "reviews": 945
      }
     ]
    },
@@ -4103,16 +4043,17 @@
       "tier": "mid"
      },
      {
-      "asin": "B016J1ICDU",
-      "name": "Breville BJE430SIL Juice Fountain Cold Fruit and Vegetable…",
+      "asin": "B0H31MVD7M",
+      "name": "Ninja NeverClog 3-in-1 Juicer",
       "pct": 25,
-      "rating": 4.4,
+      "rating": 4.2,
       "t": 1796191558,
-      "img": "https://m.media-amazon.com/images/I/51dtdMsuq-L.jpg",
-      "link": "https://www.amazon.com/dp/B016J1ICDU?tag=zoepicks00-20",
-      "now": "149.94",
-      "was": "199.95",
-      "reviews": 7984,
+      "img": "https://m.media-amazon.com/images/I/71sM4oThKNL.jpg",
+      "link": "https://www.amazon.com/dp/B0H31MVD7M?tag=zoepicks00-20",
+      "now": "149.99",
+      "was": "199.99",
+      "deal": "Limited time deal",
+      "reviews": 72,
       "tier": "premium"
      }
     ]
@@ -4354,19 +4295,6 @@
     "key": "macbooks",
     "label": "MacBooks",
     "items": [
-     {
-      "asin": "B079M6GZTG",
-      "name": "LIONWEI USB C Splitter Dual Monitors",
-      "pct": 21,
-      "rating": 4.2,
-      "t": 1796191920,
-      "img": "https://m.media-amazon.com/images/I/61ex3yCaG6L.jpg",
-      "link": "https://www.amazon.com/dp/B079M6GZTG?tag=zoepicks00-20",
-      "now": "26.99",
-      "was": "34.19",
-      "deal": "Limited time deal",
-      "reviews": 7570
-     },
      {
       "asin": "B0H15DK194",
       "name": "8 in 1 External CD DVD Drive USB 3.0 and Type-C Disc Reader…",
@@ -4643,17 +4571,17 @@
     "label": "USB C Monitors",
     "items": [
      {
-      "asin": "B0H2DDFCV1",
-      "name": "CZGG 15.6\" Portable Monitor 1.28lb Ultra-Light Travel…",
-      "pct": 40,
+      "asin": "B0DS2SL7L1",
+      "name": "LG 32U631A-B 32-inch IPS QHD 100Hz USB-C 15W Computer…",
+      "pct": 32,
       "rating": 4.4,
       "t": 1796191920,
-      "img": "https://m.media-amazon.com/images/I/81dOfrUYTuL.jpg",
-      "link": "https://www.amazon.com/dp/B0H2DDFCV1?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "99.99",
+      "img": "https://m.media-amazon.com/images/I/71o7A0jJ-pL.jpg",
+      "link": "https://www.amazon.com/dp/B0DS2SL7L1?tag=zoepicks00-20",
+      "now": "169.99",
+      "was": "249.99",
       "deal": "Limited time deal",
-      "reviews": 63,
+      "reviews": 174,
       "tier": "budget"
      },
      {
@@ -4736,6 +4664,19 @@
     "label": "Portable Monitors",
     "items": [
      {
+      "asin": "B0H2DDFCV1",
+      "name": "CZGG 15.6\" Portable Monitor 1.28lb Ultra-Light Travel…",
+      "pct": 40,
+      "rating": 4.4,
+      "t": 1796199800,
+      "img": "https://m.media-amazon.com/images/I/81dOfrUYTuL.jpg",
+      "link": "https://www.amazon.com/dp/B0H2DDFCV1?tag=zoepicks00-20",
+      "now": "59.98",
+      "was": "99.99",
+      "reviews": 63,
+      "tier": "budget"
+     },
+     {
       "asin": "B0HH9CBL44",
       "name": "Laptop Screen Extender 14.1\" 1080P",
       "pct": 40,
@@ -4747,7 +4688,7 @@
       "was": "149.99",
       "deal": "Limited time deal",
       "reviews": 337,
-      "tier": "budget"
+      "tier": "mid"
      },
      {
       "asin": "B0GS543DCX",
@@ -4761,20 +4702,6 @@
       "was": "168.99",
       "deal": "Limited time deal",
       "reviews": 115,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DP67611C",
-      "name": "Cevaton Laptop Screen Extender",
-      "pct": 33,
-      "rating": 4.1,
-      "t": 1796191920,
-      "img": "https://m.media-amazon.com/images/I/71ApmkaVqKL.jpg",
-      "link": "https://www.amazon.com/dp/B0DP67611C?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "149.59",
-      "deal": "Limited time deal",
-      "reviews": 401,
       "tier": "premium"
      }
     ]
@@ -5165,7 +5092,7 @@
       "now": "16.79",
       "was": "33.58",
       "reviews": 0,
-      "tier": "budget"
+      "tier": "mid"
      },
      {
       "asin": "B0CRMPJ49C",
@@ -5177,22 +5104,7 @@
       "link": "https://www.amazon.com/dp/B0CRMPJ49C?tag=zoepicks00-20",
       "now": "17.99",
       "was": "23.99",
-      "reviews": 701,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07DM5FRBV",
-      "name": "5Strands Pet Food Intolerance & Environmental Sensitivity…",
-      "pct": 32,
-      "rating": 4.2,
-      "t": 1796192237,
-      "img": "https://m.media-amazon.com/images/I/81jO4p13w-L.jpg",
-      "link": "https://www.amazon.com/dp/B07DM5FRBV?tag=zoepicks00-20",
-      "now": "99.94",
-      "was": "148.00",
-      "deal": "Limited time deal",
-      "reviews": 1745,
-      "tier": "premium"
+      "reviews": 701
      }
     ]
    },
@@ -5307,7 +5219,7 @@
       "name": "Arlo Essential Indoor Security Camera 2K",
       "pct": 56,
       "rating": 4.2,
-      "t": 1796192300,
+      "t": 1796199771,
       "img": "https://m.media-amazon.com/images/I/616vwxl6naL.jpg",
       "link": "https://www.amazon.com/dp/B0C67QCTFV?tag=zoepicks00-20",
       "now": "12.34",
@@ -5460,12 +5372,11 @@
       "name": "HAPPRUN 3000 ANSI Official Licensed Google TV Outdoor 4K…",
       "pct": 41,
       "rating": 4.3,
-      "t": 1796192300,
+      "t": 1796199757,
       "img": "https://m.media-amazon.com/images/I/71CHepSSxiL.jpg",
       "link": "https://www.amazon.com/dp/B0F7XBPX44?tag=zoepicks00-20",
       "now": "199.99",
       "was": "339.99",
-      "deal": "Limited time deal",
       "reviews": 87,
       "tier": "mid"
      },
@@ -5593,7 +5504,7 @@
       "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
       "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
+      "tier": "mid"
      },
      {
       "asin": "B0F917RFMN",
@@ -5672,12 +5583,11 @@
       "name": "CYCPLUS Portable Electric Tire Inflator Bike Pump,150PSI…",
       "pct": 27,
       "rating": 4.2,
-      "t": 1796192459,
+      "t": 1796199750,
       "img": "https://m.media-amazon.com/images/I/51ZHbNTkNfL.jpg",
       "link": "https://www.amazon.com/dp/B07B65GN6W?tag=zoepicks00-20",
       "now": "29.06",
       "was": "39.99",
-      "deal": "Limited time deal",
       "reviews": 5099,
       "tier": "mid"
      },
@@ -5710,36 +5620,19 @@
       "link": "https://www.amazon.com/dp/B0FCXLH944?tag=zoepicks00-20",
       "now": "37.95",
       "was": "61.98",
-      "reviews": 923,
-      "tier": "budget"
+      "reviews": 923
      },
      {
       "asin": "B0H97W4PZL",
       "name": "AUXITO Car Vacuum Portable Cordless 4-in-1 Handheld Vacuum…",
       "pct": 25,
       "rating": 4.3,
-      "t": 1796192459,
+      "t": 1796198873,
       "img": "https://m.media-amazon.com/images/I/71G0upMF1tL.jpg",
       "link": "https://www.amazon.com/dp/B0H97W4PZL?tag=zoepicks00-20",
       "now": "59.97",
       "was": "79.99",
-      "deal": "Limited time deal",
-      "reviews": 300,
-      "tier": "mid"
-     },
-     {
-      "asin": "B008R3F0J8",
-      "name": "BLACK+DECKER dustbuster 20V Hand Vacuum Cordless…",
-      "pct": 28,
-      "rating": 4.4,
-      "t": 1796192459,
-      "img": "https://m.media-amazon.com/images/I/61SrTN9bBZL.jpg",
-      "link": "https://www.amazon.com/dp/B008R3F0J8?tag=zoepicks00-20",
-      "now": "64.99",
-      "was": "89.99",
-      "deal": "Limited time deal",
-      "reviews": 11751,
-      "tier": "premium"
+      "reviews": 300
      }
     ]
    },
