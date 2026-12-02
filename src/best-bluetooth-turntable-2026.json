@@ -27,7 +27,16 @@
    ],
    "best_for": "Listeners seeking quality and Bluetooth in one unit",
    "skip_if": "You need a low‑budget option",
-   "link": "https://www.amazon.com/s?k=Audio-Technica+AT-LPW50BT-RW&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Audio-Technica+AT-LPW50BT-RW&tag=zoepicks00-20",
+   "asin": "B0BBWJF9YJ",
+   "image": "https://m.media-amazon.com/images/I/81YchOd6xpL.jpg",
+   "image_asin": "B0BBWJF9YJ",
+   "amazon_price": "$599.00",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Audio-Technica AT-LPW50BT-RW Manual Belt-Drive Turntable, Rosewood",
+   "amazon_rating": "4.8",
+   "amazon_reviews": 66,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Sony PS-LX3BT",
@@ -49,7 +58,16 @@
    ],
    "best_for": "Mid‑budget buyers wanting Bluetooth",
    "skip_if": "You need premium build quality",
-   "link": "https://www.amazon.com/s?k=Sony+PS-LX3BT&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Sony+PS-LX3BT&tag=zoepicks00-20",
+   "asin": "B0G96H73JD",
+   "image": "https://m.media-amazon.com/images/I/61DLdH5-oDL.jpg",
+   "image_asin": "B0G96H73JD",
+   "amazon_price": "$248.00",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Sony PS-LX3BT Wireless Bluetooth Turntable with Full Auto Playback | Vinyl Record Player, ",
+   "amazon_rating": "4.7",
+   "amazon_reviews": 112,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "onn. Wireless Bluetooth Turntable",
@@ -81,7 +99,10 @@
    "skip_if": "You require high‑end audio performance",
    "price": "$79.88 at Walmart",
    "link": "https://www.amazon.com/s?k=onn.+Wireless+Bluetooth+Turntable&tag=zoepicks00-20",
-   "price_asof": "Dec 1, 2026"
+   "price_asof": "Dec 1, 2026",
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
