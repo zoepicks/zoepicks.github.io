@@ -20,8 +20,8 @@
    "best_for": "busy households needing quick, versatile cleanups",
    "skip_if": "you need a full‑size vacuum for large areas",
    "link": "https://www.amazon.com/s?k=Worx+Power+Share+Portable+Vacuum+Cleaner&tag=zoepicks00-20",
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -36,8 +36,8 @@
    "best_for": "car owners needing quick, efficient cleaning",
    "skip_if": "you need a larger dust bin",
    "link": "https://www.amazon.com/s?k=Worx+20V+Power+Share+Cordless+Cube+Vac&tag=zoepicks00-20",
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -56,12 +56,12 @@
    "asin": "B0DW237ZLB",
    "image": "https://m.media-amazon.com/images/I/7181R5Z3u1L.jpg",
    "image_asin": "B0DW237ZLB",
-   "amazon_price": "$359.99",
-   "amazon_price_asof": "Nov 27, 2026",
+   "amazon_price": "$559.00",
+   "amazon_price_asof": "Dec 1, 2026",
    "amazon_listing": "Shark® PowerDetect® Pet Plus Clean & Empty Cordless Stick Vacuum, IP3253 | Auto-Empty Syst",
-   "amazon_rating": "4",
-   "amazon_reviews": 2186,
-   "amazon_rating_asof": "Nov 27, 2026"
+   "amazon_rating": "3.9",
+   "amazon_reviews": 2202,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Shark Cordless Clean and Empty (BU3521UK)",
@@ -79,8 +79,8 @@
    "tabs": [
     "shark"
    ],
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -99,8 +99,8 @@
    "tabs": [
     "shark"
    ],
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -119,8 +119,8 @@
    "tabs": [
     "shark"
    ],
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -139,8 +139,8 @@
    "tabs": [
     "shark"
    ],
-   "fill_tries": 1,
-   "fill_last": "Nov 27, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 1, 2026",
    "fill_failed": false
   },
   {
@@ -173,7 +173,16 @@
    "link": "https://www.amazon.com/s?k=Samsung+Bespoke+Jet+AI+Ultra+Cordless+Stick+Vacuum&tag=zoepicks00-20",
    "tabs": [
     "cordless"
-   ]
+   ],
+   "asin": "B0HQPD95BZ",
+   "image": "https://m.media-amazon.com/images/I/51qkmIj7tCL.jpg",
+   "image_asin": "B0HQPD95BZ",
+   "amazon_price": "$799.99",
+   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_listing": "Samsung Bespoke AI Jet Ultra Cordless Stick Vacuum w/Clean Station Plus Additional 2 Year ",
+   "amazon_rating": "5",
+   "amazon_reviews": 1,
+   "amazon_rating_asof": "Dec 1, 2026"
   },
   {
    "name": "Levoit Aero Cord",
@@ -205,7 +214,10 @@
    "link": "https://www.amazon.com/s?k=Levoit+Aero+Cord&tag=zoepicks00-20",
    "tabs": [
     "cordless"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 1, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
