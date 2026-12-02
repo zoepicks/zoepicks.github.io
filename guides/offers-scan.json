@@ -8004,9 +8004,85 @@
   },
   "electronics:tablets": {
    "label": "Tablets",
-   "tries": 0,
-   "items": [],
-   "blocked_at": "2026-12-02T08:01:01.729095+00:00"
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0CVDZ7WYW",
+     "name": "Amazon Fire HD 8 tablet",
+     "pct": 42,
+     "rating": 4.4,
+     "t": 1796227137,
+     "img": "https://m.media-amazon.com/images/I/717z5zjuBWL.jpg",
+     "link": "https://www.amazon.com/dp/B0CVDZ7WYW?tag=zoepicks00-20",
+     "now": "74.99",
+     "was": "129.99",
+     "deal": "Limited time deal",
+     "reviews": 10937,
+     "_title": "Amazon Fire HD 8 tablet, 8” HD Display, 4GB memory, 64GB, responsive and vibrant, designed for portable entertainment, Black",
+     "_price": 74.99
+    },
+    {
+     "asin": "B0GX9Y9NCY",
+     "name": "Gleeso Upgraded Tablet",
+     "pct": 38,
+     "rating": 4.8,
+     "t": 1796227137,
+     "img": "https://m.media-amazon.com/images/I/71SeqMNRLKL.jpg",
+     "link": "https://www.amazon.com/dp/B0GX9Y9NCY?tag=zoepicks00-20",
+     "now": "79.98",
+     "was": "129.99",
+     "deal": "Limited time deal",
+     "reviews": 23,
+     "_title": "Gleeso Upgraded Tablet, 10 Inch Android 16 Tablet, 24GB RAM 64GB ROM, 1TB TF, Widevine L1, Face Unlock, Dual Camera, Dual ...",
+     "_price": 79.98
+    },
+    {
+     "asin": "B0HJ7HZRGQ",
+     "name": "Tablet 14 inch Android 16",
+     "pct": 20,
+     "rating": 4.6,
+     "t": 1796227137,
+     "img": "https://m.media-amazon.com/images/I/71-r+37cffL.jpg",
+     "link": "https://www.amazon.com/dp/B0HJ7HZRGQ?tag=zoepicks00-20",
+     "now": "239.98",
+     "was": "299.99",
+     "deal": "Limited time deal",
+     "reviews": 29,
+     "_title": "Tablet 14 inch Android 16, Gemini AI, Octa-Core 36GB RAM 256GB ROM 10000mAh | Battery 30W Fast Charge, WiFi 6 Bluetooth 5....",
+     "_price": 239.98
+    },
+    {
+     "asin": "B0GZZ3WNTK",
+     "name": "11 inch Tablet with Keyboard,Android 16 Tablet",
+     "pct": 17,
+     "rating": 4.5,
+     "t": 1796227137,
+     "img": "https://m.media-amazon.com/images/I/81Caf6q15VL.jpg",
+     "link": "https://www.amazon.com/dp/B0GZZ3WNTK?tag=zoepicks00-20",
+     "now": "99.99",
+     "was": "119.99",
+     "deal": "Limited time deal",
+     "reviews": 104,
+     "_title": "11 inch Tablet with Keyboard,Android 16 Tablet with Octa Core Processor | 32GB+156GB (1TB Expand),1920x1200 IPS HD Touchsc...",
+     "_price": 99.99
+    },
+    {
+     "asin": "B0F1FQCL1R",
+     "name": "Tablet 11 inch Android 16 Tablet 2026 Latest Update…",
+     "pct": 16,
+     "rating": 4.3,
+     "t": 1796227137,
+     "img": "https://m.media-amazon.com/images/I/61mTWtlyijL.jpg",
+     "link": "https://www.amazon.com/dp/B0F1FQCL1R?tag=zoepicks00-20",
+     "now": "125.98",
+     "was": "149.99",
+     "deal": "Limited time deal",
+     "reviews": 1504,
+     "_title": "Tablet 11 inch Android 16 Tablet 2026 Latest Update Octa-Core 128GB+20GB | 4G LTE Tablets, 5G WiFi+Cellular, T-Mobile SIM ...",
+     "_price": 125.98
+    }
+   ],
+   "scanned": "2026-12-02T15:58:57.157109+00:00"
   },
   "beauty_health:makeup-mirror-lights": {
    "label": "Makeup Mirror Lights",
