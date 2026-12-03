@@ -2,7 +2,7 @@
  "slug": "best-vacuum-cleaner-2026",
  "title": "Best Vacuum Cleaner (2026)",
  "category": "home_kitchen",
- "date": "Dec 1, 2026",
+ "date": "Dec 3, 2026",
  "summary": "The guide highlights the top handheld and cordless vacuums of 2026, with the Worx Power Share Portable Vacuum Cleaner standing out as the best overall choice for most buyers.",
  "method": "Selections were made by comparing the top picks listed in Good Housekeeping, CNET, TechGearLab, and TechAdvisor. Products that appeared in more than one source were prioritized.",
  "assumptions": "Prices are not included because none of the sources provide them.",
@@ -218,6 +218,70 @@
    "fill_tries": 1,
    "fill_last": "Dec 1, 2026",
    "fill_failed": false
+  },
+  {
+   "name": "Oreck Commercial XL Vacuum Cleaner",
+   "short": "Oreck XL",
+   "badge": "Best for High‑Traffic Areas",
+   "why": [
+    "The Oreck Commercial XL is a lightweight, upright vacuum that offers pro‑grade suction without bulk.",
+    "It glides from tile to carpet, grabs grit along baseboards, and does not wear the user out."
+   ],
+   "desc": "The Oreck Commercial XL is a bagged upright vacuum with a high‑speed brush roll and automatic height adjustment. It moves from hard floor to carpet without fiddling.",
+   "benefit": "Picture a small business owner who needs to clean a busy storefront quickly. The Oreck XL provides strong suction, a wide cleaning path, and automatic height adjustment, letting the owner finish faster. It wins against the Shark Stratos by being lighter and easier to maneuver in tight spaces. The catch: it is bagged, which may require more frequent bag changes.",
+   "specs": [
+    "Bagged upright",
+    "High‑speed brush roll",
+    "Automatic height adjustment",
+    "Wide cleaning path"
+   ],
+   "pros": [
+    "Lightweight",
+    "Strong suction",
+    "Wide cleaning path",
+    "Automatic height adjustment"
+   ],
+   "cons": [
+    "Bagged requires frequent changes",
+    "Less portable than handheld models"
+   ],
+   "best_for": "Small businesses with high‑traffic floors",
+   "skip_if": "None",
+   "link": "https://www.amazon.com/s?k=Oreck+Commercial+XL+Vacuum+Cleaner&tag=zoepicks00-20",
+   "tabs": [
+    "commercial"
+   ]
+  },
+  {
+   "name": "Oreck Touch Bagless Vacuum",
+   "short": "Oreck Touch",
+   "badge": "Best Value",
+   "why": [
+    "The Oreck Touch is a powerful performer from a long‑trusted brand.",
+    "It beat the Dyson DC41 in basic cleaning tests."
+   ],
+   "desc": "The Oreck Touch is a bagless upright vacuum that offers strong cleaning performance. It is less versatile than some other models but excels in basic cleaning.",
+   "benefit": "Picture a homeowner who wants a high‑end machine without the cost of a bag. The Oreck Touch delivers powerful suction and a simple design, beating the Dyson DC41 in basic tests. It is the only model here that is bagless and affordable. The catch: it is not as versatile as the Shark Stratos or the ProTeam Super Coach.",
+   "specs": [
+    "Bagless design",
+    "Strong suction",
+    "Affordable"
+   ],
+   "pros": [
+    "Powerful suction",
+    "Bagless",
+    "Affordable"
+   ],
+   "cons": [
+    "Less versatile than other models",
+    "Not as feature‑rich"
+   ],
+   "best_for": "Homeowners seeking a powerful, bagless vacuum",
+   "skip_if": "None",
+   "link": "https://www.amazon.com/s?k=Oreck+Touch+Bagless+Vacuum&tag=zoepicks00-20",
+   "tabs": [
+    "commercial"
+   ]
   }
  ],
  "verdict": {
@@ -242,6 +306,10 @@
   {
    "key": "cordless",
    "label": "Cordless"
+  },
+  {
+   "key": "commercial",
+   "label": "Commercial"
   }
  ]
 }

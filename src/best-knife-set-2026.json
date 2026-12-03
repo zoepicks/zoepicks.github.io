@@ -2,7 +2,7 @@
  "slug": "best-knife-set-2026",
  "title": "Best Knife Set (2026)",
  "category": "home_kitchen",
- "date": "Oct 24, 2026",
+ "date": "Dec 3, 2026",
  "summary": "The guide highlights the top knife sets of 2026, focusing on performance, versatility, and value.",
  "method": "Picks were selected from Good Housekeeping, Yahoo Shopping, and TechGearLab reviews, prioritizing products mentioned by more than one source and ranking by overall performance and value.",
  "assumptions": "Prices are not provided in the sources, so no price comparison is made.",
@@ -45,7 +45,10 @@
    "amazon_listing": "Wüsthof Classic 9-Piece Knife Block Set",
    "amazon_rating": "4.8",
    "amazon_reviews": 6,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "pot"
+   ]
   },
   {
    "name": "Shun Cutlery 7-Piece Essential Knife Block Set",
@@ -107,7 +110,40 @@
    "link": "https://www.amazon.com/s?k=Material+The+Knives+%2B+Stand&tag=zoepicks00-20",
    "fill_tries": 9,
    "fill_last": "Nov 28, 2026",
-   "fill_failed": true
+   "fill_failed": true,
+   "tabs": [
+    "pot"
+   ]
+  },
+  {
+   "name": "ZWILLING PRO 7‑Piece Knife Set",
+   "short": "ZWILLING PRO 7‑Piece",
+   "badge": "Best High‑End",
+   "why": [
+    "ZWILLING PRO 7‑Piece Knife Set is highlighted as the best 7‑piece set with a knife block by Braised & Deglazed.",
+    "It offers high quality and a professional feel."
+   ],
+   "desc": "A 7‑piece set that includes a chef’s knife, paring knife, and other staples. It comes with a knife block for storage.",
+   "benefit": "Picture a professional or serious home cook who wants a high‑end set with a polished look. The knives are made from high‑quality steel and the block adds a touch of class. It outperforms other 7‑piece sets by offering superior edge retention and a refined design. The catch: it is more expensive than entry‑level options.",
+   "specs": [
+    "7‑piece set",
+    "High‑quality steel blades",
+    "Knife block"
+   ],
+   "pros": [
+    "Professional quality",
+    "Excellent edge retention",
+    "Refined design"
+   ],
+   "cons": [
+    "Higher price"
+   ],
+   "best_for": "Serious cooks who value quality and presentation",
+   "skip_if": "You are on a tight budget",
+   "link": "https://www.amazon.com/s?k=ZWILLING+PRO+7%E2%80%91Piece+Knife+Set&tag=zoepicks00-20",
+   "tabs": [
+    "pot"
+   ]
   }
  ],
  "verdict": {
@@ -123,5 +159,11 @@
     "Material The Knives + Stand"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "pot",
+   "label": "Pot"
+  }
+ ]
 }
