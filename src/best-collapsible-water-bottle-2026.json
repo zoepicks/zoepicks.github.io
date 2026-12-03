@@ -38,9 +38,9 @@
    "best_for": "Commuters and casual hikers",
    "skip_if": "You need a filter or insulation",
    "link": "https://www.amazon.com/s?k=Platypus+SoftBottle+20%E2%80%91oz+Collapsible+Water+Bottle&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Dec 2, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": true
   },
   {
    "name": "LifeStraw Peak Squeeze Water Filter System",
@@ -72,7 +72,10 @@
    "link": "https://www.amazon.com/s?k=LifeStraw+Peak+Squeeze+Water+Filter+System&tag=zoepicks00-20",
    "asin": "B09SBNDKXG",
    "image": "https://m.media-amazon.com/images/I/61+1qg0YrKL.jpg",
-   "image_asin": "B09SBNDKXG"
+   "image_asin": "B09SBNDKXG",
+   "amazon_rating": "4.4",
+   "amazon_reviews": 1433,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Hydaway Collapsible Water Bottle",
@@ -104,7 +107,13 @@
    "link": "https://www.amazon.com/s?k=Hydaway+Collapsible+Water+Bottle&tag=zoepicks00-20",
    "asin": "B07JB964VX",
    "image": "https://m.media-amazon.com/images/I/41pxebzZAVL.jpg",
-   "image_asin": "B07JB964VX"
+   "image_asin": "B07JB964VX",
+   "amazon_price": "$34.01",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "HYDAWAY 17oz Collapsible Water Bottle, Packable Leakproof for Travel | Travel-first design",
+   "amazon_rating": "4",
+   "amazon_reviews": 1226,
+   "amazon_rating_asof": "Dec 3, 2026"
   }
  ]
 }
