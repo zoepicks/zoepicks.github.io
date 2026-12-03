@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-03T13:38:03Z",
+ "updated": "2026-12-03T15:38:52Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -267,17 +267,17 @@
     "tier": "mid"
    },
    {
-    "asin": "B0CJH3DJ36",
-    "name": "Sony INZONE H9 Wireless Over-Ear Noise Cancelling Gaming…",
+    "asin": "B0HDNMMP51",
+    "name": "FWFX AR Motion Game Console",
     "pct": 58,
-    "rating": 4.1,
-    "t": 1796294278,
-    "img": "https://m.media-amazon.com/images/I/61c1VjE2mSL.jpg",
-    "link": "https://www.amazon.com/dp/B0CJH3DJ36?tag=zoepicks00-20",
-    "now": "138.00",
-    "was": "329.99",
+    "rating": 4.9,
+    "t": 1796301639,
+    "img": "https://m.media-amazon.com/images/I/71tY8fRJ5wL.jpg",
+    "link": "https://www.amazon.com/dp/B0HDNMMP51?tag=zoepicks00-20",
+    "now": "79.99",
+    "was": "189.99",
     "deal": "Limited time deal",
-    "reviews": 1432,
+    "reviews": 49,
     "tier": "premium"
    }
   ],
@@ -3601,12 +3601,11 @@
       "name": "OLIXIS 53.1 Inch L Shaped Gaming Desk",
       "pct": 34,
       "rating": 4.4,
-      "t": 1796301753,
+      "t": 1796309803,
       "img": "https://m.media-amazon.com/images/I/81aySnZkfsL.jpg",
       "link": "https://www.amazon.com/dp/B0HKNK7V2J?tag=zoepicks00-20",
       "now": "66.29",
       "was": "99.99",
-      "deal": "Limited time deal",
       "reviews": 290,
       "tier": "mid"
      },
@@ -3643,6 +3642,19 @@
       "tier": "budget"
      },
      {
+      "asin": "B0HR5ZR3CP",
+      "name": "Retro Gaming Console",
+      "pct": 34,
+      "rating": 4.5,
+      "t": 1796301639,
+      "img": "https://m.media-amazon.com/images/I/71Fuyr-s+kL.jpg",
+      "link": "https://www.amazon.com/dp/B0HR5ZR3CP?tag=zoepicks00-20",
+      "now": "45.99",
+      "was": "69.99",
+      "reviews": 246,
+      "tier": "mid"
+     },
+     {
       "asin": "B0HDNMMP51",
       "name": "FWFX AR Motion Game Console",
       "pct": 58,
@@ -3654,65 +3666,51 @@
       "was": "189.99",
       "deal": "Limited time deal",
       "reviews": 49,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0FJPH3CFC",
-      "name": "Atari 2600+ PAC-MAN Edition Console",
-      "pct": 22,
-      "rating": 4.4,
-      "t": 1796301639,
-      "img": "https://m.media-amazon.com/images/I/71bDYgcurNL.jpg",
-      "link": "https://www.amazon.com/dp/B0FJPH3CFC?tag=zoepicks00-20",
-      "now": "132.99",
-      "was": "169.99",
-      "deal": "Limited time deal",
-      "reviews": 360,
       "tier": "premium"
      }
     ]
    },
    {
-    "key": "nintendo-switch-controller",
-    "label": "Nintendo Switch Controller",
+    "key": "gaming-controllers",
+    "label": "Gaming Controllers",
     "items": [
+     {
+      "asin": "B0H7VZ2HZ9",
+      "name": "YUYIU Wireless Gaming Controller",
+      "pct": 20,
+      "rating": 4.1,
+      "t": 1796306019,
+      "img": "https://m.media-amazon.com/images/I/615XsTe-G3L.jpg",
+      "link": "https://www.amazon.com/dp/B0H7VZ2HZ9?tag=zoepicks00-20",
+      "now": "23.99",
+      "was": "29.99",
+      "reviews": 227,
+      "tier": "budget"
+     },
      {
       "asin": "B07VFCJHFQ",
       "name": "PDP Afterglow Wireless RGB Gaming Controller",
       "pct": 55,
       "rating": 4.4,
-      "t": 1796301858,
+      "t": 1796309778,
       "img": "https://m.media-amazon.com/images/I/610O+PGqkrL.jpg",
       "link": "https://www.amazon.com/dp/B07VFCJHFQ?tag=zoepicks00-20",
       "now": "24.99",
       "was": "54.99",
       "reviews": 10752,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0F59V5Y6Q",
-      "name": "AceGamer 2 Pack Wireless Controller",
-      "pct": 5,
-      "rating": 4.3,
-      "t": 1796301858,
-      "img": "https://m.media-amazon.com/images/I/61-lDYEIAoL.jpg",
-      "link": "https://www.amazon.com/dp/B0F59V5Y6Q?tag=zoepicks00-20",
-      "now": "35.99",
-      "was": "37.98",
-      "reviews": 3967,
       "tier": "mid"
      },
      {
-      "asin": "B0DDCJVX72",
-      "name": "PDP Afterglow Wave Wireless RGB Gaming Controller",
-      "pct": 25,
-      "rating": 4.5,
-      "t": 1796301858,
-      "img": "https://m.media-amazon.com/images/I/51vsE-JVLiL.jpg",
-      "link": "https://www.amazon.com/dp/B0DDCJVX72?tag=zoepicks00-20",
-      "now": "44.95",
-      "was": "59.99",
-      "reviews": 2681,
+      "asin": "B0FFP5319R",
+      "name": "Turtle Beach Afterglow Ignite Wired RGB Gaming Controller",
+      "pct": 40,
+      "rating": 4.2,
+      "t": 1796306025,
+      "img": "https://m.media-amazon.com/images/I/71N0y-sOFZL.jpg",
+      "link": "https://www.amazon.com/dp/B0FFP5319R?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "49.99",
+      "reviews": 1363,
       "tier": "premium"
      }
     ]
@@ -3726,12 +3724,11 @@
       "name": "Ferghana Velvet Fabric Gaming Chair",
       "pct": 46,
       "rating": 4.0,
-      "t": 1796301715,
+      "t": 1796306045,
       "img": "https://m.media-amazon.com/images/I/61TfUHrF+XL.jpg",
       "link": "https://www.amazon.com/dp/B0DF2FNVLW?tag=zoepicks00-20",
       "now": "81.22",
       "was": "149.99",
-      "deal": "Limited time deal",
       "reviews": 327,
       "tier": "budget"
      },
@@ -3740,60 +3737,27 @@
       "name": "GTPLAYER Gaming Chair",
       "pct": 37,
       "rating": 4.4,
-      "t": 1796301715,
+      "t": 1796306039,
       "img": "https://m.media-amazon.com/images/I/61CQcGk5y9L.jpg",
       "link": "https://www.amazon.com/dp/B0FVXRZJ12?tag=zoepicks00-20",
       "now": "85.12",
       "was": "134.81",
-      "deal": "Limited time deal",
       "reviews": 17019,
       "tier": "mid"
      },
      {
-      "asin": "B0DYNW9SW6",
-      "name": "COMHOMA Big and Tall Office Chair Heavy Duty Wide Ergonomic…",
-      "pct": 30,
+      "asin": "B0FN3JSVNZ",
+      "name": "GTPLAYER Gaming Chair Fabric",
+      "pct": 33,
       "rating": 4.4,
       "t": 1796301715,
-      "img": "https://m.media-amazon.com/images/I/813D+ccKX8L.jpg",
-      "link": "https://www.amazon.com/dp/B0DYNW9SW6?tag=zoepicks00-20",
-      "now": "159.92",
-      "was": "229.99",
+      "img": "https://m.media-amazon.com/images/I/71O3lNOwtBL.jpg",
+      "link": "https://www.amazon.com/dp/B0FN3JSVNZ?tag=zoepicks00-20",
+      "now": "113.28",
+      "was": "169.99",
       "deal": "Limited time deal",
-      "reviews": 10134,
+      "reviews": 1198,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "gaming-controllers",
-    "label": "Gaming Controllers",
-    "items": [
-     {
-      "asin": "B0FFP5319R",
-      "name": "Turtle Beach Afterglow Ignite Wired RGB Gaming Controller",
-      "pct": 40,
-      "rating": 4.2,
-      "t": 1796301737,
-      "img": "https://m.media-amazon.com/images/I/71N0y-sOFZL.jpg",
-      "link": "https://www.amazon.com/dp/B0FFP5319R?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 1363
-     },
-     {
-      "asin": "B0H7VZ2HZ9",
-      "name": "YUYIU Wireless Gaming Controller",
-      "pct": 20,
-      "rating": 4.1,
-      "t": 1796301737,
-      "img": "https://m.media-amazon.com/images/I/615XsTe-G3L.jpg",
-      "link": "https://www.amazon.com/dp/B0H7VZ2HZ9?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "29.99",
-      "deal": "Limited time deal",
-      "reviews": 227
      }
     ]
    },
@@ -3868,6 +3832,24 @@
       "was": "24.99",
       "deal": "Limited time deal",
       "reviews": 47
+     }
+    ]
+   },
+   {
+    "key": "nintendo-switch-controller",
+    "label": "Nintendo Switch Controller",
+    "items": [
+     {
+      "asin": "B0F59V5Y6Q",
+      "name": "AceGamer 2 Pack Wireless Controller",
+      "pct": 5,
+      "rating": 4.3,
+      "t": 1796301858,
+      "img": "https://m.media-amazon.com/images/I/61-lDYEIAoL.jpg",
+      "link": "https://www.amazon.com/dp/B0F59V5Y6Q?tag=zoepicks00-20",
+      "now": "35.99",
+      "was": "37.98",
+      "reviews": 3967
      }
     ]
    },
