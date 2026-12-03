@@ -3,109 +3,125 @@
  "title": "Best Apple Magic Mouse (2026)",
  "category": "accessories",
  "date": "Dec 3, 2026",
- "summary": "The guide highlights the Apple Magic Mouse (USB‑C) as the top pick for most Apple users, followed by the Logitech MX Master 3S, the Apple Magic Mouse 2, and the TeckNet 2.4G Wireless Mouse.",
- "method": "Picks were made by comparing the products mentioned in the supplied sources, prioritizing those referenced by more than one source and noting their strengths and weaknesses.",
- "assumptions": "Prices are omitted because none of the sources provide them.",
+ "summary": "Apple’s Magic Mouse line remains the only Apple‑branded mouse recommended by the sources.",
+ "method": "Sources used: pc‑mag.com, rtings.com, vividrepairs.co.uk. Picks were chosen based on repeated mention and comparison points.",
+ "assumptions": "Prices are not included because none are stated in the sources.",
  "products": [
   {
-   "name": "Apple Magic Mouse (USB‑C)",
-   "short": "Magic Mouse (USB‑C)",
+   "name": "Apple Magic Mouse (USB-C)",
+   "short": "Magic Mouse USB‑C",
    "badge": "Best Overall",
    "why": [
-    "Apple updated the Magic Mouse with a USB‑C port and a rechargeable battery, keeping the same lightweight, ambidextrous design.",
-    "It supports full multi‑finger gestures on macOS and is a good daily driver for Mac users."
+    "Apple’s latest Magic Mouse swaps the Lightning port for USB‑C, keeping the same lightweight, ambidextrous design.",
+    "It has a shallow, flat shell that fits most hands but can cause wrist fatigue for palm‑grip users.",
+    "The multi‑touch surface supports macOS gestures such as two‑finger swipes for navigation and scrolling.",
+    "It requires the latest macOS to access the full range of features.",
+    "The charging port is on the underside, so the mouse must be flipped over to charge."
    ],
-   "desc": "The Apple Magic Mouse (USB‑C) is a lightweight, ambidextrous mouse with a touch surface that supports multi‑finger gestures. It uses a rechargeable battery and charges via USB‑C.",
-   "benefit": "Picture a Mac user who wants a touch‑enabled mouse that works with the latest macOS. The Magic Mouse (USB‑C) offers a clean design, rechargeable battery, and full multi‑finger gestures, making it a solid daily driver. It is the only mouse in this guide that supports all macOS gestures natively. The catch: you must flip it over to charge, which can be inconvenient.",
+   "desc": "The Apple Magic Mouse (USB‑C) is a lightweight, ambidextrous mouse with a flat, glossy shell and a full multi‑touch surface. It charges via USB‑C and requires the latest macOS for full gesture support.",
+   "benefit": "Picture a Mac user who wants a small, gesture‑friendly mouse that plugs into any USB‑C port. The mouse offers a smooth multi‑touch surface that lets you swipe left or right to navigate web pages and scroll up or down with two fingers. It is the only Apple mouse in this guide that uses USB‑C, making it easier to charge on newer Macs. The catch: you must flip the mouse over to charge, which can be inconvenient.",
    "specs": [
+    "USB‑C charging port",
+    "Flat, low‑profile shell",
+    "Full multi‑touch surface",
+    "Requires latest macOS",
+    "Ambidextrous shell"
+   ],
+   "pros": [
     "Lightweight design",
-    "Ambidextrous shell",
-    "Multi‑touch surface",
     "USB‑C charging",
-    "Rechargeable battery"
-   ],
-   "pros": [
-    "Lightweight",
-    "Ambidextrous",
-    "Multi‑touch gestures",
-    "Rechargeable battery"
+    "Full multi‑touch surface",
+    "Ambidextrous shell"
    ],
    "cons": [
-    "Must flip to charge",
-    "Shallow design not comfortable for large hands",
-    "Glossy surface smudges"
+    "Shallow design causes wrist fatigue",
+    "No side buttons",
+    "Must flip to charge"
    ],
-   "best_for": "Mac users who need a touch‑enabled mouse",
-   "skip_if": "You need a mouse with programmable buttons or long battery life",
-   "link": "https://www.amazon.com/s?k=Apple+Magic+Mouse+%28USB%E2%80%91C%29&tag=zoepicks00-20"
+   "best_for": "Mac users who value gesture integration and USB‑C charging",
+   "skip_if": "You need programmable buttons or a scroll wheel",
+   "link": "https://www.amazon.com/s?k=Apple+Magic+Mouse+%28USB-C%29&tag=zoepicks00-20"
   },
   {
-   "name": "Logitech MX Master 3S",
-   "short": "MX Master 3S",
-   "badge": "Best Ergonomics",
+   "name": "Apple Magic Mouse 2",
+   "short": "Magic Mouse 2",
+   "badge": "Best for Travel",
    "why": [
-    "Logitech MX Master 3S has an ergonomic design that reduces discomfort during long sessions.",
-    "It features a precise sensor that works on polished glass and offers programmable buttons."
+    "The Magic Mouse 2 has a compact design that is good for traveling.",
+    "It uses a rechargeable battery and a Lightning charging port.",
+    "It has a good build quality but limited sensor performance and high click latency.",
+    "It lacks programmable buttons and only offers left/right clicks on Windows.",
+    "It is only usable with a fingertip grip due to its flat shell."
    ],
-   "desc": "The Logitech MX Master 3S is a wireless mouse with an ergonomic shape, precise sensor, and programmable buttons. It is designed for comfort during extended use.",
-   "benefit": "Picture a professional who spends long hours on a computer. The MX Master 3S provides an ergonomic shape that reduces discomfort and a precise sensor that works on polished glass, making it ideal for office work. It beats the Magic Mouse in comfort and precision. The catch: it lacks a built‑in charging port and requires a separate USB‑C cable.",
+   "desc": "The Apple Magic Mouse 2 is a compact, rechargeable mouse with a flat shell and a Lightning charging port. It offers a multi‑touch surface for gestures but has limited sensor performance and high click latency.",
+   "benefit": "Picture a traveler who needs a small, battery‑powered mouse that fits in a laptop bag. The mouse’s compact size and rechargeable battery make it easy to carry, and its multi‑touch surface lets you swipe through web pages on the go. It is the only Apple mouse in this guide that is specifically noted for its travel‑friendly design. The catch: its click latency is high, so you may notice a delay between clicking and the action on screen.",
    "specs": [
-    "Ergonomic design",
-    "Precise sensor",
-    "Programmable buttons",
-    "Wireless"
+    "Rechargeable battery",
+    "Lightning charging port",
+    "Flat shell",
+    "Fingertip grip only",
+    "Limited sensor performance",
+    "High click latency"
    ],
    "pros": [
-    "Ergonomic",
-    "Precise sensor",
-    "Programmable buttons",
-    "Wireless"
-   ],
-   "cons": [
-    "No built‑in charging port",
-    "Requires separate USB‑C cable"
-   ],
-   "best_for": "Users who need comfort for long sessions",
-   "skip_if": "You prefer a mouse with a built‑in charging port",
-   "link": "https://www.amazon.com/s?k=Logitech+MX+Master%E2%80%AF3S&tag=zoepicks00-20"
-  },
-  {
-   "name": "Apple Magic Mouse 2",
-   "short": "Magic Mouse 2",
-   "badge": "Best Value",
-   "why": [
-    "Apple Magic Mouse 2 has a compact design good for traveling.",
-    "It has a rechargeable battery and supports multi‑finger gestures on macOS."
-   ],
-   "desc": "The Apple Magic Mouse 2 is a compact wireless mouse with a rechargeable battery and multi‑finger gesture support. It is designed for travel and office use.",
-   "benefit": "Picture a traveler who needs a small mouse that fits in a bag. The Magic Mouse 2 offers a compact design and rechargeable battery, making it convenient for travel. It is the only Apple mouse in this guide that is compact and travel‑friendly. The catch: its sensor has limited performance and click latency can be noticeable.",
-   "specs": [
     "Compact design",
     "Rechargeable battery",
-    "Multi‑finger gestures",
-    "Wireless"
-   ],
-   "pros": [
-    "Compact",
-    "Rechargeable battery",
-    "Multi‑finger gestures"
+    "Good build quality",
+    "Multi‑touch gestures"
    ],
    "cons": [
     "Limited sensor performance",
-    "Click latency"
+    "High click latency",
+    "No programmable buttons",
+    "Only left/right clicks on Windows"
    ],
-   "best_for": "Travelers and office users",
-   "skip_if": "You need a mouse with programmable buttons",
-   "link": "https://www.amazon.com/s?k=Apple+Magic+Mouse%E2%80%AF2&tag=zoepicks00-20"
+   "best_for": "Travelers who need a small, battery‑powered mouse",
+   "skip_if": "You need a scroll wheel or programmable buttons",
+   "link": "https://www.amazon.com/s?k=Apple+Magic+Mouse+2&tag=zoepicks00-20"
+  },
+  {
+   "name": "Apple Magic Mouse (USB-C) Black",
+   "short": "Magic Mouse USB‑C Black",
+   "badge": "Best Color",
+   "why": [
+    "The black version of the Apple Magic Mouse (USB‑C) offers the same features as the white version but in a darker color.",
+    "It has a USB‑C charging port and a flat, low‑profile shell.",
+    "It supports full multi‑touch gestures and requires the latest macOS.",
+    "It must be flipped over to charge.",
+    "It is the only Apple mouse in this guide that comes in black."
+   ],
+   "desc": "The Apple Magic Mouse (USB‑C) Black is a lightweight, ambidextrous mouse with a flat, glossy shell and a full multi‑touch surface. It charges via USB‑C and requires the latest macOS for full gesture support.",
+   "benefit": "Picture a Mac user who prefers a darker aesthetic but still wants gesture integration. The mouse offers a smooth multi‑touch surface that lets you swipe left or right to navigate web pages and scroll up or down with two fingers. It is the only Apple mouse in this guide that uses USB‑C and comes in black. The catch: you must flip the mouse over to charge, which can be inconvenient.",
+   "specs": [
+    "USB‑C charging port",
+    "Flat, low‑profile shell",
+    "Full multi‑touch surface",
+    "Requires latest macOS",
+    "Ambidextrous shell"
+   ],
+   "pros": [
+    "Lightweight design",
+    "USB‑C charging",
+    "Full multi‑touch surface",
+    "Ambidextrous shell"
+   ],
+   "cons": [
+    "Shallow design causes wrist fatigue",
+    "No side buttons",
+    "Must flip to charge"
+   ],
+   "best_for": "Mac users who prefer a black mouse with gesture integration",
+   "skip_if": "You need programmable buttons or a scroll wheel",
+   "link": "https://www.amazon.com/s?k=Apple+Magic+Mouse+%28USB-C%29+Black&tag=zoepicks00-20"
   }
  ],
  "verdict": {
-  "pick": "Apple Magic Mouse (USB‑C)",
-  "line": "Picture a Mac user who wants a lightweight, touch‑enabled mouse that works with the latest macOS. The Apple Magic Mouse (USB‑C) offers a clean design, rechargeable battery, and full multi‑finger gestures, making it a solid daily driver. Its main catch is that you must flip it over to charge, which can be inconvenient.",
+  "pick": "Apple Magic Mouse (USB-C)",
+  "line": "Picture a Mac user who wants a lightweight, gesture‑friendly mouse that charges via USB‑C. It offers a smooth multi‑touch surface and a low‑profile design that fits most hands, but the only downside is the need to flip it over to charge.",
   "also": [
    [
-    "Best Ergonomics",
-    "Logitech MX Master 3S"
+    "No side buttons",
+    "Apple Magic Mouse 2"
    ]
   ]
  }

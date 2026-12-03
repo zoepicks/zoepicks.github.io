@@ -4,8 +4,12 @@
  "category": "accessories",
  "date": "Dec 3, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected from CNET and Rtings reviews, prioritizing products mentioned by multiple sources.",
- "assumptions": "Prices are not guaranteed; only the price stated in the source is used.",
+ "method": "Selected products that appear in at least one of the cited sources (CNET, RTINGS, TBreak, TweakTown).",
+ "assumptions": "Prices are omitted unless explicitly stated in the sources.",
  "products": [],
+ "verdict": {
+  "pick": "Corsair Sabre V2 Pro CF",
+  "line": "Gamers who need a fast, lightweight mouse with both Bluetooth and 2.4 GHz wireless will benefit from the Sabre V2 Pro CF’s 55‑gram weight and 8 K polling rate. It is best for competitive play, but the higher price may be a drawback."
+ },
  "draft": true
 }

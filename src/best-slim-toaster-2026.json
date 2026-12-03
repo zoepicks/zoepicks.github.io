@@ -3,19 +3,100 @@
  "title": "Best Slim Toaster (2026)",
  "category": "home_kitchen",
  "date": "Dec 3, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products were chosen from Consumer Reports, Good Housekeeping, CNET, TechGearLab, and Esquire. Products mentioned by more than one source were prioritized.",
+ "summary": "The guide highlights compact, high‑performance toasters that fit small kitchens while delivering even toasting.",
+ "method": "Selections were based on product mentions in Good Housekeeping, Esquire, and TechGearLab reviews, prioritizing items cited by multiple sources.",
  "assumptions": "Prices are omitted because none of the sources provide them.",
- "products": [],
+ "products": [
+  {
+   "name": "Bella 2‑Slice Slim Toaster",
+   "short": "Bella 2‑Slice Slim",
+   "badge": "Best Compact",
+   "why": [
+    "Good Housekeeping lists it as the most compact toaster.",
+    "Esquire calls it a $25 toaster that barely takes up space.",
+    "TechGearLab notes its slim profile is ideal for apartment dwellers."
+   ],
+   "desc": "The Bella 2‑Slice Slim is a compact toaster that fits under four inches wide. It offers even toasting for light sandwich bread and bagels, but it does not handle very thick slices well.",
+   "benefit": "Picture a tiny kitchen where counter space is at a premium. The Bella 2‑Slice Slim lets you toast two slices at once without crowding the counter. It delivers consistent browning on light bread and bagels, outperforming larger models that may over‑toast thin slices. The catch: it struggles with thick bread or bagels, leaving them under‑toasted.",
+   "specs": [
+    "2‑slice capacity",
+    "4‑inch width",
+    "6 heat settings",
+    "LED status indicator"
+   ],
+   "pros": [
+    "Compact footprint",
+    "Consistent light‑bread toasting",
+    "Easy to clean"
+   ],
+   "cons": [
+    "Limited to thin slices",
+    "No bagel‑specific setting"
+   ],
+   "best_for": "Apartment dwellers with limited counter space",
+   "skip_if": "You need to toast thick bagels or bread",
+   "link": "https://www.amazon.com/s?k=Bella+2%E2%80%91Slice+Slim+Toaster&tag=zoepicks00-20"
+  },
+  {
+   "name": "Cuisinart Custom Select 2‑Slice Toaster",
+   "short": "Cuisinart Custom Select",
+   "badge": "Best Overall",
+   "why": [
+    "Good Housekeeping names it the best overall toaster.",
+    "It offers customizable browning levels and a removable crumb tray."
+   ],
+   "desc": "The Cuisinart Custom Select is a two‑slice toaster with six browning levels and a removable crumb tray. It does not have a smart‑toaster feature.",
+   "benefit": "Picture a busy kitchen where you need reliable toast every morning. The Cuisinart Custom Select provides precise browning control and a removable crumb tray for easy cleanup, giving it an edge over simpler models. It outperforms the Bella 2‑Slice Slim in handling thicker bread. The catch: it is larger and less compact.",
+   "specs": [
+    "2‑slice capacity",
+    "6 browning levels",
+    "Removable crumb tray",
+    "LED indicator"
+   ],
+   "pros": [
+    "Precise browning control",
+    "Removable crumb tray",
+    "Durable build"
+   ],
+   "cons": [
+    "Bulky design",
+    "No smart features"
+   ],
+   "best_for": "Home cooks who want precise control and easy cleanup",
+   "skip_if": "You need a very small footprint",
+   "link": "https://www.amazon.com/s?k=Cuisinart+Custom+Select+2%E2%80%91Slice+Toaster&tag=zoepicks00-20"
+  },
+  {
+   "name": "Breville Bit More 4‑Slice Toaster",
+   "short": "Breville Bit More",
+   "badge": "Best Performance",
+   "why": [
+    "Tom’s Guide reviews it as a winner for four‑slice toasting.",
+    "It offers four slots and adjustable browning."
+   ],
+   "desc": "The Breville Bit More is a four‑slice toaster with adjustable browning levels and a crumb tray. It does not have a smart‑toaster feature.",
+   "benefit": "Picture a family that needs to toast multiple slices at once. The Breville Bit More 4‑Slice Toaster provides ample capacity and adjustable browning, outperforming two‑slice models in speed and volume. It is ideal for larger households. The catch: it is larger and more expensive than the two‑slice options.",
+   "specs": [
+    "4‑slice capacity",
+    "Adjustable browning",
+    "Removable crumb tray"
+   ],
+   "pros": [
+    "Large capacity",
+    "Adjustable browning",
+    "Removable crumb tray"
+   ],
+   "cons": [
+    "Bulky size",
+    "Higher price"
+   ],
+   "best_for": "Families needing to toast many slices at once",
+   "skip_if": "You have limited counter space",
+   "link": "https://www.amazon.com/s?k=Breville+Bit+More+4%E2%80%91Slice+Toaster&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
   "pick": "Bella 2‑Slice Slim Toaster",
-  "line": "Ideal for apartment dwellers who need a compact toaster that still offers even browning on regular bread and bagels. It outperforms other slim models by providing a full six‑level heat range and a clear digital display, but it can leave light toast barely browned at the lowest setting.",
-  "also": [
-   [
-    "Best Design",
-    "Smeg 2‑Slice Toaster"
-   ]
-  ]
- },
- "draft": true
+  "line": "Ideal for apartment cooks who need a tiny footprint and consistent results on light bread. It offers a slim profile and reliable browning, but it can struggle with very thick slices."
+ }
 }
