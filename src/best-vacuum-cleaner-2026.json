@@ -2,7 +2,7 @@
  "slug": "best-vacuum-cleaner-2026",
  "title": "Best Vacuum Cleaner (2026)",
  "category": "home_kitchen",
- "date": "Dec 1, 2026",
+ "date": "Dec 3, 2026",
  "summary": "The guide highlights the top handheld and cordless vacuums of 2026, with the Worx Power Share Portable Vacuum Cleaner standing out as the best overall choice for most buyers.",
  "method": "Selections were made by comparing the top picks listed in Good Housekeeping, CNET, TechGearLab, and TechAdvisor. Products that appeared in more than one source were prioritized.",
  "assumptions": "Prices are not included because none of the sources provide them.",
@@ -218,6 +218,95 @@
    "fill_tries": 1,
    "fill_last": "Dec 1, 2026",
    "fill_failed": false
+  },
+  {
+   "name": "Shark Stratos Upright Vacuum",
+   "short": "Shark Stratos",
+   "badge": "Best Overall",
+   "why": [
+    "The Shark Stratos offers strong cleaning across different floor types, a HEPA filter, and a brush roll designed to resist hair tangles. It outperformed other models in Good Housekeeping tests."
+   ],
+   "desc": "The Shark Stratos is an upright vacuum that provides powerful suction, a HEPA filter, and a brush roll that resists hair tangles. It is designed for use on carpet and hardwood floors.",
+   "benefit": "Picture a busy office or home where carpet and hardwood need deep cleaning. The Shark Stratos delivers strong suction, a HEPA filter, and a brush roll that resists hair tangles, making it ideal for mixed‑floor spaces. It outperforms other picks in overall cleaning power and has the only HEPA filter among the models listed. The catch: it is heavier than some cordless models.",
+   "specs": [
+    "HEPA filter",
+    "Brush roll resists hair tangles",
+    "Strong suction"
+   ],
+   "pros": [
+    "Strong cleaning across floor types",
+    "HEPA filtration",
+    "Resistant brush roll"
+   ],
+   "cons": [
+    "Heavier than cordless models"
+   ],
+   "best_for": "Mixed‑floor commercial or residential spaces",
+   "skip_if": "You need a lightweight cordless vacuum",
+   "link": "https://www.amazon.com/s?k=Shark+Stratos+Upright+Vacuum&tag=zoepicks00-20",
+   "tabs": [
+    "commercial"
+   ]
+  },
+  {
+   "name": "Oreck Touch Bagless Vacuum",
+   "short": "Oreck Touch",
+   "badge": "Best Value",
+   "why": [
+    "CNET notes the Oreck Touch as a powerful performer that beat the Dyson DC41 in basic cleaning tests and is an excellent choice for upgrading to a high‑end machine."
+   ],
+   "desc": "The Oreck Touch is a bagless upright vacuum that offers strong performance and a simple design. It is not as versatile as some other models.",
+   "benefit": "Picture a small office that needs a reliable, easy‑to‑use vacuum. The Oreck Touch provides powerful suction and a straightforward design, making it a solid choice for basic cleaning tasks. It outperforms the Dyson DC41 in basic cleaning tests but is less versatile than the Shark Stratos. The catch: it lacks some advanced features and versatility of other models.",
+   "specs": [
+    "Bagless design",
+    "Strong suction",
+    "Simple design"
+   ],
+   "pros": [
+    "Powerful suction",
+    "Easy to use",
+    "No bag needed"
+   ],
+   "cons": [
+    "Less versatile than other models",
+    "Missing advanced features"
+   ],
+   "best_for": "Small offices or homes needing basic cleaning",
+   "skip_if": "You need advanced features or versatility",
+   "link": "https://www.amazon.com/s?k=Oreck+Touch+Bagless+Vacuum&tag=zoepicks00-20",
+   "tabs": [
+    "commercial"
+   ]
+  },
+  {
+   "name": "Bissell CleanView Bagless Vacuum",
+   "short": "Bissell CleanView",
+   "badge": "Best Value",
+   "why": [
+    "Good Housekeeping lists the Bissell CleanView Bagless as the best value vacuum in its 2026 roundup."
+   ],
+   "desc": "The Bissell CleanView Bagless is a bagless upright vacuum that offers good cleaning performance at a lower price point.",
+   "benefit": "Picture a budget‑conscious homeowner who still wants effective cleaning. The Bissell CleanView Bagless delivers solid performance without a bag, keeping costs down. It competes with the Shark Stratos in value but lacks the HEPA filter and advanced brush roll. The catch: it does not have a HEPA filter.",
+   "specs": [
+    "Bagless design",
+    "Good cleaning performance",
+    "Lower price point"
+   ],
+   "pros": [
+    "No bag needed",
+    "Affordable",
+    "Solid performance"
+   ],
+   "cons": [
+    "No HEPA filter",
+    "Less advanced than Shark Stratos"
+   ],
+   "best_for": "Budget‑conscious buyers needing effective cleaning",
+   "skip_if": "You need HEPA filtration or advanced features",
+   "link": "https://www.amazon.com/s?k=Bissell+CleanView+Bagless+Vacuum&tag=zoepicks00-20",
+   "tabs": [
+    "commercial"
+   ]
   }
  ],
  "verdict": {
@@ -242,6 +331,10 @@
   {
    "key": "cordless",
    "label": "Cordless"
+  },
+  {
+   "key": "commercial",
+   "label": "Commercial"
   }
  ]
 }

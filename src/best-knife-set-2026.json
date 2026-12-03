@@ -2,7 +2,7 @@
  "slug": "best-knife-set-2026",
  "title": "Best Knife Set (2026)",
  "category": "home_kitchen",
- "date": "Oct 24, 2026",
+ "date": "Dec 3, 2026",
  "summary": "The guide highlights the top knife sets of 2026, focusing on performance, versatility, and value.",
  "method": "Picks were selected from Good Housekeeping, Yahoo Shopping, and TechGearLab reviews, prioritizing products mentioned by more than one source and ranking by overall performance and value.",
  "assumptions": "Prices are not provided in the sources, so no price comparison is made.",
@@ -45,7 +45,10 @@
    "amazon_listing": "Wüsthof Classic 9-Piece Knife Block Set",
    "amazon_rating": "4.8",
    "amazon_reviews": 6,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "pot"
+   ]
   },
   {
    "name": "Shun Cutlery 7-Piece Essential Knife Block Set",
@@ -107,7 +110,40 @@
    "link": "https://www.amazon.com/s?k=Material+The+Knives+%2B+Stand&tag=zoepicks00-20",
    "fill_tries": 9,
    "fill_last": "Nov 28, 2026",
-   "fill_failed": true
+   "fill_failed": true,
+   "tabs": [
+    "pot"
+   ]
+  },
+  {
+   "name": "All‑Clad 12‑Piece Knife Block Set",
+   "short": "All‑Clad 12‑Piece",
+   "badge": "Best Set with Steak Knives",
+   "why": [
+    "The set includes steak knives and is great for entertaining. Good Housekeeping rated it as the best set with steak knives."
+   ],
+   "desc": "The All‑Clad 12‑Piece Knife Block Set contains twelve knives, including steak knives, and is designed for entertaining.",
+   "benefit": "Picture a host who loves steak and wants a set that includes dedicated steak knives. The set’s steak knives make cutting meat easier, and the block keeps everything organized. It stands out by offering steak knives, which the other sets lack. The catch: it is larger and heavier, which may be inconvenient for some users.",
+   "specs": [
+    "12 pieces",
+    "Includes steak knives",
+    "Block storage"
+   ],
+   "pros": [
+    "Steak knives included",
+    "Good for entertaining",
+    "Organized block"
+   ],
+   "cons": [
+    "Larger size",
+    "Heavier weight"
+   ],
+   "best_for": "Entertaining hosts who serve steak",
+   "skip_if": "Users who prefer a lighter set",
+   "link": "https://www.amazon.com/s?k=All%E2%80%91Clad+12%E2%80%91Piece+Knife+Block+Set&tag=zoepicks00-20",
+   "tabs": [
+    "pot"
+   ]
   }
  ],
  "verdict": {
@@ -123,5 +159,11 @@
     "Material The Knives + Stand"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "pot",
+   "label": "Pot"
+  }
+ ]
 }
