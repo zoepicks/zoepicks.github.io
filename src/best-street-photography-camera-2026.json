@@ -133,7 +133,10 @@
    "amazon_listing": "Sony Alpha a7 V Full-Frame Mirrorless Camera Body AI AF 30fps | 5-Axis in-Body Stabilizati",
    "amazon_rating": "4.6",
    "amazon_reviews": 125,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "sony-a7v"
+   ]
   },
   {
    "name": "Sony ZV‑E1",
@@ -1392,6 +1395,64 @@
    "tabs": [
     "point-shoot"
    ]
+  },
+  {
+   "name": "Sony α6700",
+   "short": "α6700",
+   "badge": "Best Video",
+   "why": [
+    "The α6700 has improved autofocus subject detection, AI‑powered processor, and better ergonomics. Image quality is roughly on par with the α6600."
+   ],
+   "desc": "The Sony α6700 is a mirrorless camera with a 24‑megapixel sensor, AI‑powered autofocus, and improved video features compared to the α6600.",
+   "benefit": "Picture a vlogger who wants reliable autofocus and better video features. The α6700 offers AI‑powered autofocus and improved video capabilities, making it a solid choice for vloggers. The catch: its image quality is only roughly on par with the α6600.",
+   "specs": [
+    "24‑megapixel sensor",
+    "AI‑powered autofocus",
+    "improved video features",
+    "roughly on par image quality with α6600"
+   ],
+   "pros": [
+    "AI‑powered autofocus",
+    "improved video features",
+    "ergonomic design"
+   ],
+   "cons": [
+    "Image quality only roughly on par with α6600"
+   ],
+   "best_for": "Vloggers and video creators",
+   "skip_if": "If you need the highest image quality",
+   "link": "https://www.amazon.com/s?k=Sony+%CE%B16700&tag=zoepicks00-20",
+   "tabs": [
+    "sony-a7v"
+   ]
+  },
+  {
+   "name": "Sony α6600",
+   "short": "α6600",
+   "badge": "Best Battery Life",
+   "why": [
+    "The α6600 has a battery life that outlasts the Canon R6 Mark III and Nikon Z6 III in real use."
+   ],
+   "desc": "The Sony α6600 is a mirrorless camera with a 24‑megapixel sensor, solid battery life, and good performance for travel photography.",
+   "benefit": "Picture a traveler who needs a camera that lasts long on the road. The α6600 offers solid battery life that outlasts the Canon R6 Mark III and Nikon Z6 III, making it ideal for extended shoots. The catch: its autofocus and video features are not as advanced as the α6700.",
+   "specs": [
+    "24‑megapixel sensor",
+    "solid battery life",
+    "good performance for travel photography"
+   ],
+   "pros": [
+    "Solid battery life",
+    "good performance for travel photography"
+   ],
+   "cons": [
+    "Autofocus and video features not as advanced as α6700"
+   ],
+   "best_for": "Travel photographers",
+   "skip_if": "If you need advanced autofocus or video features",
+   "link": "https://www.amazon.com/s?k=Sony+%CE%B16600&tag=zoepicks00-20",
+   "tabs": [
+    "sony-a7v"
+   ]
   }
  ],
  "verdict": {
@@ -1464,6 +1525,10 @@
   {
    "key": "point-shoot",
    "label": "Point Shoot"
+  },
+  {
+   "key": "sony-a7v",
+   "label": "Sony A7V"
   }
  ]
 }

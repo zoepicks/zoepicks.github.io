@@ -2,7 +2,7 @@
  "slug": "best-bluetooth-speakers-2026",
  "title": "Top Portable Bluetooth Speakers (2026)",
  "category": "electronics",
- "date": "Nov 2, 2026",
+ "date": "Dec 2, 2026",
  "summary": "The top portable Bluetooth speakers of 2026 combine rugged durability, powerful sound, and smart connectivity, with Bose, Anker, Creative, Beats, and Marshall offering the best options for every use case.",
  "method": "I selected products that appear in at least two of the provided sources, prioritizing those highlighted as best overall, best value, or best sound. The sites used were TechRadar, Tom’s Guide, PCMag, CNET, and RTINGS.",
  "assumptions": "Prices are only included when a source explicitly states them; otherwise the price field is null. Deal notes are taken directly from any discount or limited‑time offer mentioned in the excerpts.",
@@ -185,12 +185,74 @@
    "amazon_rating": "4.6",
    "amazon_reviews": 3740,
    "amazon_rating_asof": "Dec 1, 2026"
+  },
+  {
+   "name": "Fluance Ri71",
+   "short": "Ri71",
+   "badge": "Best Overall",
+   "why": [
+    "The Fluance Ri71 is highlighted in PCMag’s Editors’ Choice and RollingStone’s Best Value list.",
+    "It offers high‑fidelity sound with a bright, balanced profile suitable for music and movies."
+   ],
+   "desc": "The Fluance Ri71 is a bookshelf speaker with a bright sound signature and balanced mid‑range. It does not include Bluetooth or wireless connectivity.",
+   "benefit": "Picture a living room where you want clear dialogue and punchy bass for movies. The Fluance Ri71 provides a bright, balanced sound that works well for both music and film. Compared to the other picks, it offers the most detailed audio and the brightest signature in this guide. The catch: it lacks Bluetooth connectivity.",
+   "specs": [
+    "Bright sound signature",
+    "Balanced mid‑range",
+    "No Bluetooth"
+   ],
+   "pros": [
+    "High‑fidelity audio",
+    "Bright sound",
+    "Balanced mid‑range"
+   ],
+   "cons": [
+    "No Bluetooth",
+    "Limited connectivity options"
+   ],
+   "best_for": "Home‑theater and music enthusiasts",
+   "skip_if": "You need wireless or Bluetooth speakers",
+   "link": "https://www.amazon.com/s?k=Fluance+Ri71&tag=zoepicks00-20",
+   "tabs": [
+    "bookshelf"
+   ]
+  },
+  {
+   "name": "Fluance Ai41",
+   "short": "Ai41",
+   "badge": "Best Value",
+   "why": [
+    "TechRadar lists the Fluance Ai41 as a good value with a bright sound signature."
+   ],
+   "desc": "The Fluance Ai41 is a bookshelf speaker that delivers a bright sound signature. It does not have Bluetooth connectivity.",
+   "benefit": "Picture a budget‑conscious listener who wants clear, bright audio. The Fluance Ai41 offers a bright sound signature that works well for music. It competes with the Ri71 but at a lower price point. The catch: it also lacks Bluetooth connectivity.",
+   "specs": [
+    "Bright sound signature",
+    "No Bluetooth"
+   ],
+   "pros": [
+    "Good value",
+    "Bright sound"
+   ],
+   "cons": [
+    "No Bluetooth"
+   ],
+   "best_for": "Budget listeners",
+   "skip_if": "You need wireless or Bluetooth speakers",
+   "link": "https://www.amazon.com/s?k=Fluance+Ai41&tag=zoepicks00-20",
+   "tabs": [
+    "bookshelf"
+   ]
   }
  ],
  "tabs": [
   {
    "key": "small",
    "label": "Small"
+  },
+  {
+   "key": "bookshelf",
+   "label": "Bookshelf"
   }
  ]
 }

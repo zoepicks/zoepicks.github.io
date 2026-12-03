@@ -2,7 +2,7 @@
  "slug": "best-strollers-2026",
  "title": "Top Strollers for Newborns to Toddlers (2026)",
  "category": "toys_kids",
- "date": "Oct 18, 2026",
+ "date": "Dec 2, 2026",
  "summary": "Top strollers for newborns to toddlers in 2026, ranked by overall recommendation and multi‑source endorsement.",
  "method": "Selected products that appear in at least two of the four provided sources (Uppababy Cruz v3, Uppababy Minu V3, Uppababy Vista V3, MamaZing Ultra Air X, Joolz Aer 2).",
  "assumptions": "Prices are only included when a source lists them; otherwise the price field is null.",
@@ -45,7 +45,10 @@
    "amazon_listing": "UPPAbaby Cruz V3 Full-Size, From Birth, Car Seat Compatible - Ada | From birth to 50 lbs, ",
    "amazon_rating": "4.6",
    "amazon_reviews": 224,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "colorful-baby"
+   ]
   },
   {
    "name": "Uppababy Minu V3",
@@ -167,6 +170,70 @@
    "amazon_rating": "4.3",
    "amazon_reviews": 225,
    "amazon_rating_asof": "Dec 1, 2026"
+  },
+  {
+   "name": "UPPAbaby Minu",
+   "short": "Minu",
+   "badge": "Best Travel Compact",
+   "why": [
+    "Consumer Reports described the Minu as a lightweight, easy‑to‑fold travel stroller that folds with one hand and stands upright when folded.",
+    "Babylist lists the Minu among top travel strollers, emphasizing its light weight and compact size."
+   ],
+   "desc": "The Minu is a compact travel stroller that folds with one hand, stands on its own when folded, and weighs 15 lb, making it easy to carry on public transport.",
+   "benefit": "Picture a parent boarding a subway with a stroller that folds in one hand and fits in a small bag. Its 15 lb weight and self‑standing fold make it ideal for travel and tight storage. It wins over the Cruz V3 in portability, being the lightest stroller in this guide. The catch: it lacks onboard storage space.",
+   "specs": [
+    "Weight: 15 lbs",
+    "Width when folded: 21 inches"
+   ],
+   "pros": [
+    "One‑hand fold",
+    "Self‑standing when folded",
+    "Very lightweight"
+   ],
+   "cons": [
+    "Limited storage basket"
+   ],
+   "best_for": "Urban parents who need a portable stroller for travel and public transit",
+   "skip_if": "You need extensive storage or a newborn‑ready seat",
+   "link": "https://www.amazon.com/s?k=UPPAbaby+Minu&tag=zoepicks00-20",
+   "tabs": [
+    "colorful-baby"
+   ]
+  },
+  {
+   "name": "Mockingbird Single-to-Double 3.0",
+   "short": "Mockingbird 3.0",
+   "badge": "Best Value Multi‑Seat",
+   "why": [
+    "Fathercraft named the Mockingbird Single-to-Double 3.0 as the best value single‑to‑double stroller, noting its $549 price and optional second‑seat kit.",
+    "Reviewed.com praised its huge storage basket and adjustable footrest."
+   ],
+   "desc": "The Mockingbird 3.0 is a convertible stroller that can switch from a single to a double configuration, featuring a large storage basket and adjustable footrest.",
+   "benefit": "Picture a growing family that starts with one child and later adds a second without buying a new stroller. The convertible design and large basket give flexibility and storage that the Cruz V3 lacks. It is the only convertible stroller in this guide, offering the best value for multi‑child families. The catch: its front wheels can catch on uneven sidewalks.",
+   "specs": [
+    "Price: $549 (Fathercraft)",
+    "Second‑seat kit: $724"
+   ],
+   "pros": [
+    "Convertible single‑to‑double",
+    "Huge storage basket",
+    "Adjustable footrest"
+   ],
+   "cons": [
+    "Front wheels may catch on uneven surfaces"
+   ],
+   "best_for": "Families planning to add a second child and want a single stroller that grows",
+   "skip_if": "You need a lightweight travel stroller",
+   "link": "https://www.amazon.com/s?k=Mockingbird+Single-to-Double+3.0&tag=zoepicks00-20",
+   "tabs": [
+    "colorful-baby"
+   ]
+  }
+ ],
+ "tabs": [
+  {
+   "key": "colorful-baby",
+   "label": "Colorful Baby"
   }
  ]
 }

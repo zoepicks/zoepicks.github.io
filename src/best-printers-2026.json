@@ -2,7 +2,7 @@
  "slug": "best-printers-2026",
  "title": "Top Home Printers That Won't Eat Your Ink (2026)",
  "category": "electronics",
- "date": "Dec 2, 2026",
+ "date": "Dec 3, 2026",
  "summary": "A concise guide to the best home printers that keep ink costs low in 2026.",
  "method": "Selected from CNET, TechGearLab, and PCMag reviews, prioritizing models highlighted for affordability and ink efficiency. Added from Amazon listing details (not from the review sources above): Epson EcoTank ET-1913.",
  "assumptions": "Prices are only included when explicitly stated in the source excerpts; otherwise, price is null.",
@@ -258,6 +258,74 @@
    "tabs": [
     "resin"
    ]
+  },
+  {
+   "name": "Epson EcoTank ET-2800",
+   "short": "ET-2800",
+   "badge": "Low Running Costs",
+   "why": [
+    "Cartridge‑free EcoTank",
+    "Compact design",
+    "Good color print quality"
+   ],
+   "desc": "The Epson EcoTank ET‑2800 is a cartridge‑free ink‑tank printer with a compact design and good color print quality. It does not include sublimation media or a bundled heat press.",
+   "benefit": "Picture a home office user who prints photos and documents. The ET‑2800’s low running costs and compact size make it easy to keep on a desk. It wins over the F170 in everyday printing versatility, but it lacks the fast sublimation speed and bundled kit. The catch: it does not support sublimation printing.",
+   "specs": [
+    "Cartridge‑free EcoTank",
+    "Compact design",
+    "Good color print quality"
+   ],
+   "pros": [
+    "Low running costs",
+    "Compact size",
+    "Good color quality"
+   ],
+   "cons": [
+    "No sublimation support",
+    "No bundled kit"
+   ],
+   "best_for": "Home users needing low‑cost, everyday printing",
+   "skip_if": "You need sublimation or a bundled kit",
+   "link": "https://www.amazon.com/s?k=Epson+EcoTank+ET-2800&tag=zoepicks00-20",
+   "tabs": [
+    "sublimation"
+   ]
+  },
+  {
+   "name": "Epson EcoTank ET-4800",
+   "short": "ET-4800",
+   "badge": "All‑in‑One",
+   "why": [
+    "Fax, scan, copy & print",
+    "ADF & wireless/Ethernet",
+    "Cartridge‑free ink tanks",
+    "Duplex printing"
+   ],
+   "desc": "The Epson EcoTank ET‑4800 is an all‑in‑one printer that offers fax, scan, copy, and print functions. It features an automatic document feeder, wireless and Ethernet connectivity, and duplex printing.",
+   "benefit": "Picture a small office that needs multifunction printing. The ET‑4800’s ADF and duplex printing make it efficient for bulk documents. It outperforms the ET‑2800 in connectivity and multifunctionality, but it is larger and more expensive. The catch: it does not support sublimation printing.",
+   "specs": [
+    "Fax, scan, copy & print",
+    "ADF",
+    "Wireless/Ethernet",
+    "Duplex printing",
+    "Cartridge‑free ink tanks"
+   ],
+   "pros": [
+    "Multifunction",
+    "ADF",
+    "Duplex printing",
+    "Wireless"
+   ],
+   "cons": [
+    "No sublimation support",
+    "Large footprint"
+   ],
+   "best_for": "Small offices needing multifunction printing",
+   "skip_if": "You need sublimation or a bundled kit",
+   "link": "https://www.amazon.com/s?k=Epson+EcoTank+ET-4800&tag=zoepicks00-20",
+   "tabs": [
+    "sublimation"
+   ]
   }
  ],
  "tabs": [
@@ -268,6 +336,10 @@
   {
    "key": "resin",
    "label": "Resin"
+  },
+  {
+   "key": "sublimation",
+   "label": "Sublimation"
   }
  ]
 }

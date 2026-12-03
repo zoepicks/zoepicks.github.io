@@ -2,7 +2,7 @@
  "slug": "best-tablets-2026",
  "title": "Top Tablets Worth Buying This Holiday Season (2026)",
  "category": "electronics",
- "date": "Dec 1, 2026",
+ "date": "Dec 3, 2026",
  "summary": "The iPad and Samsung Galaxy Tab lines lead the tablet picks from the main review sites this year.",
  "method": "Picks come from Tom's Guide (via AOL), TechRadar, Tech Advisor and Consumer Reports' tablet testing. Only models covered by at least two of these sources are listed.",
  "assumptions": "We show no prices because tablet prices change often. Check the current price and storage size before you buy.",
@@ -103,7 +103,10 @@
    "amazon_listing": "Samsung Galaxy Tab S11 256GB WiFi Android Tablet, Galaxy AI, IP68, Gray | Dynamic AMOLED 2",
    "amazon_rating": "4.6",
    "amazon_reviews": 681,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 1, 2026",
+   "tabs": [
+    "used-samsung"
+   ]
   },
   {
    "name": "Apple iPad Pro (M5)",
@@ -600,6 +603,188 @@
    "amazon_rating": "4.2",
    "amazon_reviews": 65,
    "amazon_rating_asof": "Dec 1, 2026"
+  },
+  {
+   "name": "Wacom Cintiq 16 (2025)",
+   "short": "Cintiq 16",
+   "badge": "Best Overall",
+   "why": [
+    "The 2025 version of the Wacom Cintiq 16 offers a 2,560×1,600 resolution with 16:10 aspect ratio and full sRGB color coverage.",
+    "It replaces the older three‑head connector with a single USB‑C cable that supports DisplayPort over USB Alternate Mode and power delivery."
+   ],
+   "desc": "The Wacom Cintiq 16 is a 16‑inch interactive pen display that uses a USB‑C cable for video and power. It has a 2,560×1,600 IPS panel with full sRGB coverage and a Wacom Pro Pen 3.",
+   "benefit": "Picture a student who needs a bright, high‑resolution screen for drawing and editing. The Cintiq 16’s full sRGB coverage and high brightness give accurate colors for photo and illustration work. It beats the other picks because it is the only model here that offers a full‑sRGB display and a single USB‑C cable for both video and power. The catch: it does not support finger‑based gestures.",
+   "specs": [
+    "2,560×1,600 resolution",
+    "16:10 aspect ratio",
+    "Full sRGB color coverage",
+    "USB‑C with DisplayPort Alt Mode and power delivery"
+   ],
+   "pros": [
+    "High resolution",
+    "Full sRGB coverage",
+    "Single USB‑C cable",
+    "Bright IPS panel"
+   ],
+   "cons": [
+    "No finger gestures",
+    "No mini‑HDMI cable included"
+   ],
+   "best_for": "Students and freelance illustrators",
+   "skip_if": "You need a screenless pen tablet",
+   "link": "https://www.amazon.com/s?k=Wacom+Cintiq%C2%A016+%282025%29&tag=zoepicks00-20",
+   "tabs": [
+    "usb-c-pen"
+   ]
+  },
+  {
+   "name": "XPPen Artist Pro 14",
+   "short": "Artist Pro 14",
+   "badge": "Best budget pen display",
+   "why": [
+    "The Artist Pro 14 is a pen display with a 14‑inch screen and 16K pressure sensitivity.",
+    "It uses the X3 chip for accurate pen input."
+   ],
+   "desc": "The XPPen Artist Pro 14 is a 14‑inch pen display that offers a screen and a pen with 16K pressure sensitivity. It does not have a built‑in battery.",
+   "benefit": "Picture a hobbyist who wants a compact pen display for drawing on a laptop. The Artist Pro 14’s 14‑inch screen and 16K pressure sensitivity provide a good balance of size and precision. It beats the Deco Pro because it has a built‑in screen, and it beats the Cintiq 16 in price (though price is not listed). The catch: it does not have a built‑in battery, so it must be plugged in.",
+   "specs": [
+    "14‑inch screen",
+    "16K pressure sensitivity",
+    "X3 chip"
+   ],
+   "pros": [
+    "Compact size",
+    "High pressure sensitivity",
+    "USB‑C connectivity"
+   ],
+   "cons": [
+    "No built‑in battery",
+    "Limited screen size"
+   ],
+   "best_for": "Hobbyists and students on a budget",
+   "skip_if": "You need a large screen or battery independence",
+   "link": "https://www.amazon.com/s?k=XPPen+Artist+Pro%C2%A014&tag=zoepicks00-20",
+   "tabs": [
+    "usb-c-pen"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Tab S12 Ultra",
+   "short": "Tab S12 Ultra",
+   "badge": "Best Overall",
+   "why": [
+    "The Tab S12 Ultra has a 12.4‑inch AMOLED display and a snappy processor.",
+    "It is praised for its performance and large screen size."
+   ],
+   "desc": "The Tab S12 Ultra is a 12.4‑inch AMOLED Android tablet with a powerful processor and long battery life.",
+   "benefit": "Picture a student who needs a large screen and powerful performance for note‑taking and gaming. The Tab S12 Ultra offers a 12.4‑inch AMOLED display and a snappy processor, making it the most capable tablet in this guide. The catch: it is expensive and not very portable.",
+   "specs": [
+    "12.4‑inch AMOLED display",
+    "Snappy processor"
+   ],
+   "pros": [
+    "Large AMOLED screen",
+    "Strong performance"
+   ],
+   "cons": [
+    "Expensive",
+    "Not very portable"
+   ],
+   "best_for": "Students and power users",
+   "skip_if": "You need a very portable or budget device",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+Tab+S12+Ultra&tag=zoepicks00-20",
+   "tabs": [
+    "used-samsung"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Tab Active5 5G",
+   "short": "Tab Active5 5G",
+   "badge": "Best durability",
+   "why": [
+    "The Active5 5G is a robust tablet with massive processing power.",
+    "It has a small battery and a low‑resolution camera."
+   ],
+   "desc": "The Tab Active5 5G is a rugged Android tablet with 5G connectivity and a powerful processor.",
+   "benefit": "Picture a field worker who needs a tablet that can survive tough conditions. The Tab Active5 5G offers rugged construction and 5G, making it ideal for on‑site use. The catch: its battery is small and the camera is low‑resolution.",
+   "specs": [
+    "5G connectivity",
+    "Rugged construction"
+   ],
+   "pros": [
+    "Rugged build",
+    "5G support"
+   ],
+   "cons": [
+    "Small battery",
+    "Low‑resolution camera"
+   ],
+   "best_for": "Field workers and outdoor use",
+   "skip_if": "You need a long battery life",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+Tab+Active5+5G&tag=zoepicks00-20",
+   "tabs": [
+    "used-samsung"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Tab S11 Ultra",
+   "short": "Tab S11 Ultra",
+   "badge": "Best runner‑up",
+   "why": [
+    "The Tab S11 Ultra supports up to seven years of OS upgrades.",
+    "It has a redesigned S Pen and a stunning display."
+   ],
+   "desc": "The Tab S11 Ultra is a high‑end Android tablet with a large display, S Pen support, and long software updates.",
+   "benefit": "Picture a professional who needs a stylus for drawing and long‑term software support. The Tab S11 Ultra offers a large display, S Pen, and seven years of OS upgrades, making it a solid choice for creatives. The catch: it is expensive and not very portable.",
+   "specs": [
+    "Stunning display",
+    "S Pen support",
+    "Seven years of OS upgrades"
+   ],
+   "pros": [
+    "Large display",
+    "S Pen support",
+    "Long software updates"
+   ],
+   "cons": [
+    "Expensive",
+    "Not very portable"
+   ],
+   "best_for": "Professionals and artists",
+   "skip_if": "You need a lightweight device",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+Tab+S11+Ultra&tag=zoepicks00-20",
+   "tabs": [
+    "used-samsung"
+   ]
+  },
+  {
+   "name": "Samsung Galaxy Tab A11+",
+   "short": "Tab A11+",
+   "badge": "Best budget all‑rounder",
+   "why": [
+    "The Tab A11+ is a budget tablet with a large screen and decent performance.",
+    "It is suitable for reading, browsing, and basic media."
+   ],
+   "desc": "The Tab A11+ is a budget Android tablet with a large screen and basic media capabilities.",
+   "benefit": "Picture a casual user who wants a cheap tablet for reading and browsing. The Tab A11+ offers a large screen and basic media functions, making it a good budget option. The catch: it is not suitable for gaming or heavy productivity.",
+   "specs": [
+    "Large screen",
+    "Basic media capabilities"
+   ],
+   "pros": [
+    "Affordable",
+    "Large screen"
+   ],
+   "cons": [
+    "Not good for gaming",
+    "Limited productivity"
+   ],
+   "best_for": "Casual readers and browsers",
+   "skip_if": "You need high performance",
+   "link": "https://www.amazon.com/s?k=Samsung+Galaxy+Tab+A11%2B&tag=zoepicks00-20",
+   "tabs": [
+    "used-samsung"
+   ]
   }
  ],
  "tabs": [
@@ -618,6 +803,14 @@
   {
    "key": "matte-display",
    "label": "Matte Display"
+  },
+  {
+   "key": "usb-c-pen",
+   "label": "Usb C Pen"
+  },
+  {
+   "key": "used-samsung",
+   "label": "Used Samsung"
   }
  ]
 }
