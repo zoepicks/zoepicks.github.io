@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-03T17:10:01Z",
+ "updated": "2026-12-03T17:53:38Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -1050,48 +1050,6 @@
       "now": "10.85",
       "was": "18.99",
       "reviews": 0
-     },
-     {
-      "asin": "B0DBVW4SFC",
-      "name": "Armani Beauty Acqua di Giò Deodorant",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796190782,
-      "img": "https://m.media-amazon.com/images/I/61fASLaE3ML.jpg",
-      "link": "https://www.amazon.com/dp/B0DBVW4SFC?tag=zoepicks00-20",
-      "now": "22.40",
-      "was": "32.00",
-      "reviews": 2064
-     }
-    ]
-   },
-   {
-    "key": "men-s-colognes",
-    "label": "Men's Colognes",
-    "items": [
-     {
-      "asin": "B000ANKXKE",
-      "name": "Armani Beauty Code Eau de Parfum",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796190782,
-      "img": "https://m.media-amazon.com/images/I/517HR8vTisL.jpg",
-      "link": "https://www.amazon.com/dp/B000ANKXKE?tag=zoepicks00-20",
-      "now": "111.00",
-      "was": "185.00",
-      "reviews": 3309
-     },
-     {
-      "asin": "B0DQVLQ1QK",
-      "name": "Armani Beauty Stronger With You Parfum",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796190782,
-      "img": "https://m.media-amazon.com/images/I/61EEmKuG0rL.jpg",
-      "link": "https://www.amazon.com/dp/B0DQVLQ1QK?tag=zoepicks00-20",
-      "now": "87.00",
-      "was": "145.00",
-      "reviews": 1497
      }
     ]
    },
@@ -1371,25 +1329,6 @@
     ]
    },
    {
-    "key": "wrist-brace",
-    "label": "Wrist Brace",
-    "items": [
-     {
-      "asin": "B0C9TT6J2N",
-      "name": "FEATOL 2-Pack Carpal Tunnel Wrist Braces",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1796190782,
-      "img": "https://m.media-amazon.com/images/I/81f-23ODuLL.jpg",
-      "link": "https://www.amazon.com/dp/B0C9TT6J2N?tag=zoepicks00-20",
-      "now": "24.22",
-      "was": "28.49",
-      "deal": "Limited time deal",
-      "reviews": 3189
-     }
-    ]
-   },
-   {
     "key": "sunscreen",
     "label": "Sunscreen",
     "items": [
@@ -1479,8 +1418,18 @@
     "items": []
    },
    {
+    "key": "men-s-colognes",
+    "label": "Men's Colognes",
+    "items": []
+   },
+   {
     "key": "protein-powder",
     "label": "Protein Powder",
+    "items": []
+   },
+   {
+    "key": "wrist-brace",
+    "label": "Wrist Brace",
     "items": []
    },
    {
