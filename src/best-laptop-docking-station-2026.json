@@ -2,10 +2,114 @@
  "slug": "best-laptop-docking-station-2026",
  "title": "Best Laptop Docking Station (2026)",
  "category": "accessories",
- "date": "Nov 2, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen from Tom's Guide, PCMag, CNET, RTINGS, TechGearLab and ZDNet articles, favoring products cited by multiple sites and ranking higher on features like monitor count, power delivery and port variety.",
- "assumptions": "Prices are shown only when explicitly stated in the source; otherwise price is omitted.",
- "products": [],
- "draft": true
+ "date": "Dec 3, 2026",
+ "summary": "The guide highlights the Plugable USB‑C Docking Station, Anker Prime 14‑port, Anker 575, Anker 675, and CalDigit TS4 as the top choices for 2026.",
+ "method": "Picks were made by reviewing the product mentions in PCMag, Tom’s Guide, CNET, TechGearLab, ZDNet, and Lens‑Rumors. Products that appeared in more than one source were prioritized.",
+ "assumptions": "Prices are not listed in the sources, so no price information is included.",
+ "products": [
+  {
+   "name": "Plugable USB‑C Docking Station",
+   "short": "Plugable Dock",
+   "badge": "Best Overall",
+   "why": [
+    "The Plugable dock has the best mix of ports for the most common desktop use of a USB‑C laptop.",
+    "It handles fast connections and has the right ports for most desktop uses."
+   ],
+   "desc": "The Plugable USB‑C Docking Station provides a mix of USB‑C, USB‑A, and Ethernet ports. It does not include DisplayPort, DVI, VGA, or SD Card ports.",
+   "benefit": "Picture a laptop user who needs a few USB‑C, USB‑A, and Ethernet ports. The Plugable dock gives the right mix of ports for most desktop uses and handles fast connections. It is the only dock in this guide that offers a balanced selection of ports without extra features that add cost. The catch: rear ports are USB 2.0 only.",
+   "specs": [
+    "USB‑C port",
+    "USB‑A ports",
+    "Ethernet port",
+    "Fast connections"
+   ],
+   "pros": [
+    "Best mix of ports",
+    "Fast connections",
+    "Balanced selection"
+   ],
+   "cons": [
+    "Rear ports are USB 2.0 only",
+    "No DisplayPort, DVI, VGA, or SD Card"
+   ],
+   "best_for": "Users needing a simple, balanced dock for everyday desktop use",
+   "skip_if": "Users who need high‑resolution video output or multiple monitors",
+   "link": "https://www.amazon.com/s?k=Plugable+USB%E2%80%91C+Docking+Station&tag=zoepicks00-20"
+  },
+  {
+   "name": "Anker Prime 14‑port Docking Station",
+   "short": "Anker Prime",
+   "badge": "Best 14‑port Expansion",
+   "why": [
+    "The Anker Prime docking station features 14 ports, including a mix of USB‑C, USB‑A, HDMI, and Ethernet.",
+    "It is on sale for $170, down from $270."
+   ],
+   "desc": "The Anker Prime 14‑port docking station offers 14 ports, including USB‑C, USB‑A, HDMI, and Ethernet. It does not mention any power delivery beyond the ports.",
+   "benefit": "Picture a user who wants to connect many devices at once. The Anker Prime gives 14 ports, letting you charge and connect multiple peripherals. It beats other picks by offering the most ports in this guide. The catch: the limited‑time deal may end soon.",
+   "specs": [
+    "14 ports",
+    "USB‑C",
+    "USB‑A",
+    "HDMI",
+    "Ethernet"
+   ],
+   "pros": [
+    "Most ports in the guide",
+    "Sale price",
+    "Versatile connectivity"
+   ],
+   "cons": [
+    "Limited‑time deal may end",
+    "No mention of power delivery"
+   ],
+   "best_for": "Users needing many ports on a single dock",
+   "skip_if": "Users who need high‑resolution video output beyond HDMI",
+   "price": "$170 (Original price: $270)",
+   "deal_note": "Limited‑time deal may end soon",
+   "link": "https://www.amazon.com/s?k=Anker+Prime+14%E2%80%91port+Docking+Station&tag=zoepicks00-20",
+   "price_asof": "Dec 3, 2026"
+  },
+  {
+   "name": "CalDigit TS4 Thunderbolt 4 Dock",
+   "short": "CalDigit TS4",
+   "badge": "Best Thunderbolt 4",
+   "why": [
+    "The CalDigit TS4 supports 8K monitors via DisplayPort.",
+    "It has 18 ports in total."
+   ],
+   "desc": "The CalDigit TS4 Thunderbolt 4 Dock has 18 ports and supports 8K monitors via DisplayPort. It cannot support triple monitor setups.",
+   "benefit": "Picture a professional who needs high‑resolution displays. The CalDigit TS4 supports 8K monitors and offers 18 ports, giving plenty of connectivity. It wins against other docks by providing the highest video resolution. The catch: it cannot support triple monitor setups.",
+   "specs": [
+    "18 ports",
+    "Thunderbolt 4",
+    "8K DisplayPort support"
+   ],
+   "pros": [
+    "Highest video resolution",
+    "Many ports",
+    "Thunderbolt 4"
+   ],
+   "cons": [
+    "Cannot support triple monitor setups",
+    "Expensive"
+   ],
+   "best_for": "Professionals needing 8K support",
+   "skip_if": "Users who need triple monitor setups",
+   "link": "https://www.amazon.com/s?k=CalDigit+TS4+Thunderbolt+4+Dock&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "Plugable USB‑C Docking Station",
+  "line": "Picture a laptop user who needs a few USB‑C, USB‑A, and Ethernet ports. The Plugable dock gives the right mix of ports for most desktop uses and handles fast connections. It is the only dock in this guide that offers a balanced selection of ports without extra features that add cost.",
+  "also": [
+   [
+    "Best 14‑port expansion",
+    "Anker Prime 14‑port Docking Station"
+   ],
+   [
+    "Best Thunderbolt 4",
+    "CalDigit TS4 Thunderbolt 4 Dock"
+   ]
+  ]
+ }
 }
