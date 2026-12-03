@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-02T23:52:02Z",
+ "updated": "2026-12-03T00:34:46Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -280,20 +280,6 @@
   ],
   "hobby_music": [
    {
-    "asin": "B0HKNDB429",
-    "name": "VSNICE Microphone for iPhone & Android",
-    "pct": 40,
-    "rating": 4.7,
-    "t": 1796234519,
-    "img": "https://m.media-amazon.com/images/I/71VeThkfX7L.jpg",
-    "link": "https://www.amazon.com/dp/B0HKNDB429?tag=zoepicks00-20",
-    "now": "19.99",
-    "was": "33.33",
-    "deal": "Limited time deal",
-    "reviews": 98,
-    "tier": "budget"
-   },
-   {
     "asin": "B0BCXF3T1W",
     "name": "JLab Go Talk USB-C Microphone",
     "pct": 56,
@@ -301,6 +287,17 @@
     "t": 1796192026,
     "img": "https://m.media-amazon.com/images/I/8170N5qtf5L.jpg",
     "link": "https://www.amazon.com/dp/B0BCXF3T1W?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B06XCKGLTP",
+    "name": "FIFINE K669B USB Microphone",
+    "pct": 38,
+    "rating": 4.5,
+    "t": 1796192027,
+    "img": "https://m.media-amazon.com/images/I/51fN+QBSWML.jpg",
+    "link": "https://www.amazon.com/dp/B06XCKGLTP?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -626,17 +623,6 @@
   ],
   "tools_auto": [
    {
-    "asin": "B07VMM69N9",
-    "name": "AstroAI AIRUN H Tire Inflator Portable Air Compressor",
-    "pct": 46,
-    "rating": 4.5,
-    "t": 1796192037,
-    "img": "https://m.media-amazon.com/images/I/71tkH22So9L.jpg",
-    "link": "https://www.amazon.com/dp/B07VMM69N9?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
     "asin": "B0CKZ53T2W",
     "name": "Litheli 20V Cordless Drill Driver",
     "pct": 52,
@@ -644,6 +630,17 @@
     "t": 1796192036,
     "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
     "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B0H3PD5W3B",
+    "name": "JOCRELA 4K+4K Dash Cam Front and Rear",
+    "pct": 47,
+    "rating": 4.4,
+    "t": 1796192036,
+    "img": "https://m.media-amazon.com/images/I/71VW6Hc4KLL.jpg",
+    "link": "https://www.amazon.com/dp/B0H3PD5W3B?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
@@ -1181,37 +1178,6 @@
     ]
    },
    {
-    "key": "makeup-mirror-lights",
-    "label": "Makeup Mirror Lights",
-    "items": [
-     {
-      "asin": "B0GQZCMCY3",
-      "name": "Amifiy Hollywood Vanity Mirror",
-      "pct": 34,
-      "rating": 4.7,
-      "t": 1796233853,
-      "img": "https://m.media-amazon.com/images/I/71Y3LOs+rNL.jpg",
-      "link": "https://www.amazon.com/dp/B0GQZCMCY3?tag=zoepicks00-20",
-      "now": "42.73",
-      "was": "64.99",
-      "reviews": 232
-     },
-     {
-      "asin": "B0DGTDMD9B",
-      "name": "Moonee Vanity Mirror",
-      "pct": 17,
-      "rating": 4.2,
-      "t": 1796233853,
-      "img": "https://m.media-amazon.com/images/I/71oGk9+R61L.jpg",
-      "link": "https://www.amazon.com/dp/B0DGTDMD9B?tag=zoepicks00-20",
-      "now": "43.99",
-      "was": "53.19",
-      "deal": "Limited time deal",
-      "reviews": 526
-     }
-    ]
-   },
-   {
     "key": "moisturizer",
     "label": "Moisturizer",
     "items": [
@@ -1436,6 +1402,25 @@
       "now": "79.99",
       "was": "99.99",
       "reviews": 339
+     }
+    ]
+   },
+   {
+    "key": "makeup-mirror-lights",
+    "label": "Makeup Mirror Lights",
+    "items": [
+     {
+      "asin": "B0DGTDMD9B",
+      "name": "Moonee Vanity Mirror",
+      "pct": 17,
+      "rating": 4.2,
+      "t": 1796233853,
+      "img": "https://m.media-amazon.com/images/I/71oGk9+R61L.jpg",
+      "link": "https://www.amazon.com/dp/B0DGTDMD9B?tag=zoepicks00-20",
+      "now": "43.99",
+      "was": "53.19",
+      "deal": "Limited time deal",
+      "reviews": 526
      }
     ]
    },
@@ -2089,12 +2074,11 @@
       "name": "HomeTop Men's Suede Memory Foam Moccasin Slippers Warm…",
       "pct": 45,
       "rating": 4.4,
-      "t": 1796234097,
+      "t": 1796256569,
       "img": "https://m.media-amazon.com/images/I/71FgPLa3+XL.jpg",
       "link": "https://www.amazon.com/dp/B09B5663L3?tag=zoepicks00-20",
       "now": "19.92",
       "was": "35.99",
-      "deal": "Limited time deal",
       "reviews": 4453,
       "tier": "premium"
      }
@@ -2283,52 +2267,6 @@
     ]
    },
    {
-    "key": "medium-luggage",
-    "label": "Medium Luggage",
-    "items": [
-     {
-      "asin": "B0GP9P6NWM",
-      "name": "American Tourister 4 KIX 3.0 Checked-Medium Softside…",
-      "pct": 45,
-      "rating": 4.5,
-      "t": 1796227207,
-      "img": "https://m.media-amazon.com/images/I/81x5qV41oaL.jpg",
-      "link": "https://www.amazon.com/dp/B0GP9P6NWM?tag=zoepicks00-20",
-      "now": "71.00",
-      "was": "129.99",
-      "reviews": 133,
-      "tier": "budget"
-     },
-     {
-      "asin": "B014TDH23G",
-      "name": "SwissGear Sion Softside Expandable Spinner Luggage Durable…",
-      "pct": 20,
-      "rating": 4.3,
-      "t": 1796227207,
-      "img": "https://m.media-amazon.com/images/I/81F5vd8vFAL.jpg",
-      "link": "https://www.amazon.com/dp/B014TDH23G?tag=zoepicks00-20",
-      "now": "116.00",
-      "was": "145.00",
-      "reviews": 26855,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0FWMFQBTW",
-      "name": "Samsonite UpLIFT Lightweight Medium Checked Softside Luggage",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796227207,
-      "img": "https://m.media-amazon.com/images/I/81DtBIDcaVL.jpg",
-      "link": "https://www.amazon.com/dp/B0FWMFQBTW?tag=zoepicks00-20",
-      "now": "175.97",
-      "was": "249.99",
-      "deal": "Limited time deal",
-      "reviews": 164,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "running-shoes",
     "label": "Running Shoes",
     "items": [
@@ -2351,12 +2289,11 @@
       "name": "Nike Women's Revolution 8 Road Running Shoes",
       "pct": 40,
       "rating": 4.3,
-      "t": 1796227301,
+      "t": 1796257334,
       "img": "https://m.media-amazon.com/images/I/61vInsaLSyL.jpg",
       "link": "https://www.amazon.com/dp/B0DPHWL746?tag=zoepicks00-20",
       "now": "45.00",
       "was": "75.00",
-      "deal": "Limited time deal",
       "reviews": 4166,
       "tier": "mid"
      },
@@ -2405,12 +2342,11 @@
       "name": "Under Armour Kids Cross-Back Mid-Impact Sports Bra",
       "pct": 30,
       "rating": 4.5,
-      "t": 1796227340,
+      "t": 1796257318,
       "img": "https://m.media-amazon.com/images/I/51djP6-W1wL.jpg",
       "link": "https://www.amazon.com/dp/B0FXNHJBBY?tag=zoepicks00-20",
       "now": "14.00",
       "was": "20.00",
-      "deal": "Limited time deal",
       "reviews": 407,
       "tier": "budget"
      },
@@ -2419,12 +2355,11 @@
       "name": "Under Armour Women's Armour Mid Heathered Sports Bra",
       "pct": 43,
       "rating": 4.5,
-      "t": 1796227340,
+      "t": 1796257311,
       "img": "https://m.media-amazon.com/images/I/51+ddxuMxyL.jpg",
       "link": "https://www.amazon.com/dp/B0CJVN3D89?tag=zoepicks00-20",
       "now": "25.43",
       "was": "45.00",
-      "deal": "Limited time deal",
       "reviews": 8140,
       "tier": "mid"
      },
@@ -2433,12 +2368,11 @@
       "name": "Nike Women's Swoosh Sports Bra",
       "pct": 25,
       "rating": 4.5,
-      "t": 1796227340,
+      "t": 1796256605,
       "img": "https://m.media-amazon.com/images/I/71gc-vUgBDL.jpg",
       "link": "https://www.amazon.com/dp/B0DYKNX5N5?tag=zoepicks00-20",
       "now": "31.48",
       "was": "42.00",
-      "deal": "Limited time deal",
       "reviews": 445,
       "tier": "premium"
      }
@@ -2683,6 +2617,51 @@
     ]
    },
    {
+    "key": "medium-luggage",
+    "label": "Medium Luggage",
+    "items": [
+     {
+      "asin": "B0FJPRMDXM",
+      "name": "American Tourister Stratum 3.0 Medium 24-Inch Spinner",
+      "pct": 30,
+      "rating": 4.4,
+      "t": 1796227207,
+      "img": "https://m.media-amazon.com/images/I/71HIGbBAG3L.jpg",
+      "link": "https://www.amazon.com/dp/B0FJPRMDXM?tag=zoepicks00-20",
+      "now": "91.00",
+      "was": "129.99",
+      "reviews": 734,
+      "tier": "budget"
+     },
+     {
+      "asin": "B085B6622L",
+      "name": "Traveler's Choice Pagosa Hardshell Expandable Luggage",
+      "pct": 16,
+      "rating": 4.4,
+      "t": 1796227207,
+      "img": "https://m.media-amazon.com/images/I/714JjX5fDTL.jpg",
+      "link": "https://www.amazon.com/dp/B085B6622L?tag=zoepicks00-20",
+      "now": "116.99",
+      "was": "139.99",
+      "reviews": 5707,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0FWMFQBTW",
+      "name": "Samsonite UpLIFT Lightweight Medium Checked Softside Luggage",
+      "pct": 30,
+      "rating": 4.5,
+      "t": 1796257324,
+      "img": "https://m.media-amazon.com/images/I/81DtBIDcaVL.jpg",
+      "link": "https://www.amazon.com/dp/B0FWMFQBTW?tag=zoepicks00-20",
+      "now": "175.97",
+      "was": "249.99",
+      "reviews": 164,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "suitcase",
     "label": "Suitcase",
     "items": [
@@ -2700,19 +2679,6 @@
       "tier": "budget"
      },
      {
-      "asin": "B0D31RQP9J",
-      "name": "Kono 24 Inch Luggage Suitcase",
-      "pct": 15,
-      "rating": 4.5,
-      "t": 1796236702,
-      "img": "https://m.media-amazon.com/images/I/61hrjX4yPZL.jpg",
-      "link": "https://www.amazon.com/dp/B0D31RQP9J?tag=zoepicks00-20",
-      "now": "69.03",
-      "was": "81.21",
-      "reviews": 216,
-      "tier": "mid"
-     },
-     {
       "asin": "B0HMQSNC22",
       "name": "Sweetcrispy 3 Piece Luggage set",
       "pct": 28,
@@ -2724,6 +2690,19 @@
       "was": "119.99",
       "deal": "Limited time deal",
       "reviews": 209,
+      "tier": "mid"
+     },
+     {
+      "asin": "B014TDH23G",
+      "name": "SwissGear Sion Softside Expandable Spinner Luggage Durable…",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1796227207,
+      "img": "https://m.media-amazon.com/images/I/81F5vd8vFAL.jpg",
+      "link": "https://www.amazon.com/dp/B014TDH23G?tag=zoepicks00-20",
+      "now": "116.00",
+      "was": "145.00",
+      "reviews": 26855,
       "tier": "premium"
      }
     ]
@@ -3400,20 +3379,6 @@
     "label": "USB Microphones",
     "items": [
      {
-      "asin": "B0HKNDB429",
-      "name": "VSNICE Microphone for iPhone & Android",
-      "pct": 40,
-      "rating": 4.7,
-      "t": 1796234519,
-      "img": "https://m.media-amazon.com/images/I/71VeThkfX7L.jpg",
-      "link": "https://www.amazon.com/dp/B0HKNDB429?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "33.33",
-      "deal": "Limited time deal",
-      "reviews": 98,
-      "tier": "budget"
-     },
-     {
       "asin": "B0BCXF3T1W",
       "name": "JLab Go Talk USB-C Microphone",
       "pct": 56,
@@ -3421,6 +3386,17 @@
       "t": 1796192026,
       "img": "https://m.media-amazon.com/images/I/8170N5qtf5L.jpg",
       "link": "https://www.amazon.com/dp/B0BCXF3T1W?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B06XCKGLTP",
+      "name": "FIFINE K669B USB Microphone",
+      "pct": 38,
+      "rating": 4.5,
+      "t": 1796192027,
+      "img": "https://m.media-amazon.com/images/I/51fN+QBSWML.jpg",
+      "link": "https://www.amazon.com/dp/B06XCKGLTP?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "mid"
      },
@@ -3960,12 +3936,13 @@
       "name": "Nuwave Bravo 30 QT Smart Air Fryer Toaster Oven",
       "pct": 30,
       "rating": 4.4,
-      "t": 1796128013,
+      "t": 1796234677,
       "img": "https://m.media-amazon.com/images/I/81UDiz1iWPL.jpg",
       "link": "https://www.amazon.com/dp/B00IXBMS6M?tag=zoepicks00-20",
       "now": "139.99",
       "was": "199.99",
-      "reviews": 7030,
+      "deal": "Limited time deal",
+      "reviews": 7032,
       "tier": "premium"
      }
     ]
@@ -4154,12 +4131,11 @@
       "name": "VSNICE Microphone for iPhone & Android",
       "pct": 40,
       "rating": 4.7,
-      "t": 1796234519,
+      "t": 1796256596,
       "img": "https://m.media-amazon.com/images/I/71VeThkfX7L.jpg",
       "link": "https://www.amazon.com/dp/B0HKNDB429?tag=zoepicks00-20",
       "now": "19.99",
       "was": "33.33",
-      "deal": "Limited time deal",
       "reviews": 98,
       "tier": "budget"
      },
@@ -4517,16 +4493,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0H2DDFCV1",
-      "name": "CZGG 15.6\" Portable Monitor 1.28lb Ultra-Light Travel…",
+      "asin": "B0HH9CBL44",
+      "name": "Laptop Screen Extender 14.1\" 1080P",
       "pct": 40,
-      "rating": 4.4,
-      "t": 1796199800,
-      "img": "https://m.media-amazon.com/images/I/81dOfrUYTuL.jpg",
-      "link": "https://www.amazon.com/dp/B0H2DDFCV1?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "99.99",
-      "reviews": 63,
+      "rating": 4.7,
+      "t": 1796234818,
+      "img": "https://m.media-amazon.com/images/I/71idJLU6G2L.jpg",
+      "link": "https://www.amazon.com/dp/B0HH9CBL44?tag=zoepicks00-20",
+      "now": "89.98",
+      "was": "149.99",
+      "deal": "Limited time deal",
+      "reviews": 337,
       "tier": "mid"
      },
      {
@@ -4546,9 +4523,42 @@
     ]
    },
    {
+    "key": "monitors-mac",
+    "label": "Monitors Mac",
+    "items": [
+     {
+      "asin": "B0H6XD31KW",
+      "name": "INNOCN 40\" 5K 115Hz Ultrawide Monitor HDR400 USB C",
+      "pct": 39,
+      "rating": 4.4,
+      "t": 1796235048,
+      "img": "https://m.media-amazon.com/images/I/71KtFmDL7WL.jpg",
+      "link": "https://www.amazon.com/dp/B0H6XD31KW?tag=zoepicks00-20",
+      "now": "639.98",
+      "was": "1,049.99",
+      "deal": "Limited time deal",
+      "reviews": 109
+     }
+    ]
+   },
+   {
     "key": "ultrawide-monitors",
     "label": "Ultrawide Monitors",
     "items": [
+     {
+      "asin": "B0GZP1HJ3X",
+      "name": "WALI Longer Dual Monitor Arm",
+      "pct": 30,
+      "rating": 4.3,
+      "t": 1796235048,
+      "img": "https://m.media-amazon.com/images/I/61Qd9FSG4kL.jpg",
+      "link": "https://www.amazon.com/dp/B0GZP1HJ3X?tag=zoepicks00-20",
+      "now": "69.98",
+      "was": "99.99",
+      "deal": "Limited time deal",
+      "reviews": 17910,
+      "tier": "budget"
+     },
      {
       "asin": "B0FDVNJ8ST",
       "name": "Sceptre 34-Inch Curved Ultrawide WQHD Monitor",
@@ -4561,33 +4571,20 @@
       "was": "289.97",
       "deal": "Limited time deal",
       "reviews": 370,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0H85H25TW",
-      "name": "Samsung 34\" ViewFinity S5",
-      "pct": 29,
-      "rating": 4.5,
-      "t": 1796235048,
-      "img": "https://m.media-amazon.com/images/I/71bwZku3pwL.jpg",
-      "link": "https://www.amazon.com/dp/B0H85H25TW?tag=zoepicks00-20",
-      "now": "246.99",
-      "was": "349.99",
-      "deal": "Limited time deal",
-      "reviews": 65,
       "tier": "mid"
      },
      {
-      "asin": "B0H6XD31KW",
-      "name": "INNOCN 40\" 5K 115Hz Ultrawide Monitor HDR400 USB C",
+      "asin": "B0BLT79X2G",
+      "name": "SAMSUNG Viewfinity S65UA Series 34-Inch Ultrawide QHD…",
       "pct": 39,
-      "rating": 4.5,
-      "t": 1796127995,
-      "img": "https://m.media-amazon.com/images/I/71KtFmDL7WL.jpg",
-      "link": "https://www.amazon.com/dp/B0H6XD31KW?tag=zoepicks00-20",
-      "now": "639.98",
-      "was": "1,049.99",
-      "reviews": 85,
+      "rating": 4.3,
+      "t": 1796235048,
+      "img": "https://m.media-amazon.com/images/I/91h5HRAzGKL.jpg",
+      "link": "https://www.amazon.com/dp/B0BLT79X2G?tag=zoepicks00-20",
+      "now": "329.99",
+      "was": "539.99",
+      "deal": "Limited time deal",
+      "reviews": 375,
       "tier": "premium"
      }
     ]
@@ -4626,11 +4623,6 @@
    {
     "key": "monitors-home-office",
     "label": "Monitors Home Office",
-    "items": []
-   },
-   {
-    "key": "monitors-mac",
-    "label": "Monitors Mac",
     "items": []
    }
   ],
@@ -4731,7 +4723,7 @@
       "was": "119.99",
       "deal": "Limited time deal",
       "reviews": 209,
-      "tier": "premium"
+      "tier": "mid"
      }
     ]
    },
@@ -4776,6 +4768,11 @@
     "items": []
    },
    {
+    "key": "led-grow-light",
+    "label": "LED Grow Light",
+    "items": []
+   },
+   {
     "key": "mac-mini-desktop",
     "label": "Mac Mini Desktop",
     "items": []
@@ -4816,8 +4813,18 @@
     "items": []
    },
    {
+    "key": "fire-pit",
+    "label": "Fire Pit",
+    "items": []
+   },
+   {
     "key": "fireproof-safes",
     "label": "Fireproof Safes",
+    "items": []
+   },
+   {
+    "key": "floor-mats",
+    "label": "Floor Mats",
     "items": []
    },
    {
@@ -5007,11 +5014,12 @@
       "name": "iYoShop Hands Free Dog Leash",
       "pct": 28,
       "rating": 4.6,
-      "t": 1796127718,
+      "t": 1796192237,
       "img": "https://m.media-amazon.com/images/I/81J3PqjxomL.jpg",
       "link": "https://www.amazon.com/dp/B07R56CBWX?tag=zoepicks00-20",
       "now": "15.83",
       "was": "21.99",
+      "deal": "Limited time deal",
       "reviews": 21381
      }
     ]
@@ -5206,30 +5214,31 @@
       "tier": "budget"
      },
      {
-      "asin": "B0F7XBPX44",
-      "name": "HAPPRUN 3000 ANSI Official Licensed Google TV Outdoor 4K…",
-      "pct": 41,
-      "rating": 4.3,
-      "t": 1796199757,
-      "img": "https://m.media-amazon.com/images/I/71CHepSSxiL.jpg",
-      "link": "https://www.amazon.com/dp/B0F7XBPX44?tag=zoepicks00-20",
+      "asin": "B0HFQPY1FW",
+      "name": "HAPPRUN 2000 ANSI Outdoor 4K Decoding Full HD Smart…",
+      "pct": 50,
+      "rating": 4.4,
+      "t": 1796192300,
+      "img": "https://m.media-amazon.com/images/I/717ciKmJZxL.jpg",
+      "link": "https://www.amazon.com/dp/B0HFQPY1FW?tag=zoepicks00-20",
       "now": "199.99",
-      "was": "339.99",
-      "reviews": 87,
+      "was": "399.99",
+      "deal": "Limited time deal",
+      "reviews": 225,
       "tier": "mid"
      },
      {
-      "asin": "B0FDQFZ6HM",
-      "name": "HAPPRUN 1500 ANSI Official Licensed Google TV Outdoor 4K…",
-      "pct": 36,
-      "rating": 4.4,
+      "asin": "B0HM7HSDFR",
+      "name": "【High Lumen & Official Google TV】4K Smart Projector",
+      "pct": 40,
+      "rating": 5.0,
       "t": 1796192300,
-      "img": "https://m.media-amazon.com/images/I/71PxH37BZ+L.jpg",
-      "link": "https://www.amazon.com/dp/B0FDQFZ6HM?tag=zoepicks00-20",
-      "now": "250.67",
-      "was": "389.99",
+      "img": "https://m.media-amazon.com/images/I/71kzPua3BSL.jpg",
+      "link": "https://www.amazon.com/dp/B0HM7HSDFR?tag=zoepicks00-20",
+      "now": "239.98",
+      "was": "399.99",
       "deal": "Limited time deal",
-      "reviews": 346,
+      "reviews": 82,
       "tier": "premium"
      }
     ]
@@ -5293,11 +5302,12 @@
       "name": "WYZE Wireless Duo Cam Doorbell Camera Video Doorbell w…",
       "pct": 25,
       "rating": 4.2,
-      "t": 1796127698,
+      "t": 1796192300,
       "img": "https://m.media-amazon.com/images/I/71gUueCJHzL.jpg",
       "link": "https://www.amazon.com/dp/B0DCJB43TH?tag=zoepicks00-20",
       "now": "89.98",
       "was": "119.98",
+      "deal": "Limited time deal",
       "reviews": 2063
      }
     ]
@@ -5327,7 +5337,7 @@
       "img": "https://m.media-amazon.com/images/I/611ywWp5f+L.jpg",
       "link": "https://www.amazon.com/dp/B0CKZ53T2W?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
+      "tier": "budget"
      },
      {
       "asin": "B0F917RFMN",
@@ -5419,11 +5429,12 @@
       "name": "JUSUOX Tire Inflator Portable Air Compressor",
       "pct": 40,
       "rating": 4.4,
-      "t": 1796126985,
+      "t": 1796192459,
       "img": "https://m.media-amazon.com/images/I/71cFjlyi92L.jpg",
       "link": "https://www.amazon.com/dp/B0D2VVLYT7?tag=zoepicks00-20",
       "now": "29.92",
       "was": "49.99",
+      "deal": "Limited time deal",
       "reviews": 538,
       "tier": "premium"
      }
@@ -5478,16 +5489,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0H3F4WYXN",
-      "name": "OBD2 Scanner AI Diagnostic Tool",
-      "pct": 16,
+      "asin": "B0BX3K8VGJ",
+      "name": "ANCEL AD410 PRO OBD2 Scanner and Battery Tester",
+      "pct": 25,
       "rating": 4.6,
-      "t": 1796126972,
-      "img": "https://m.media-amazon.com/images/I/71vn2AbS5OL.jpg",
-      "link": "https://www.amazon.com/dp/B0H3F4WYXN?tag=zoepicks00-20",
-      "now": "23.98",
-      "was": "28.49",
-      "reviews": 1093,
+      "t": 1796192459,
+      "img": "https://m.media-amazon.com/images/I/81hz-7M5LHL.jpg",
+      "link": "https://www.amazon.com/dp/B0BX3K8VGJ?tag=zoepicks00-20",
+      "now": "59.97",
+      "was": "79.99",
+      "deal": "Limited time deal",
+      "reviews": 4367,
       "tier": "mid"
      },
      {
