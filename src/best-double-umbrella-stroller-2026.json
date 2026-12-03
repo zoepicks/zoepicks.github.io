@@ -33,7 +33,16 @@
    ],
    "best_for": "Travelers with two young kids",
    "skip_if": "You need a large storage basket",
-   "link": "https://www.amazon.com/s?k=UPPAbaby+Minu+Duo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=UPPAbaby+Minu+Duo&tag=zoepicks00-20",
+   "asin": "B0DSX7TXKG",
+   "image": "https://m.media-amazon.com/images/I/81VOWSBA14L.jpg",
+   "image_asin": "B0DSX7TXKG",
+   "amazon_price": "$749.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "UPPAbaby Minu Duo Side-by-Side Double Stroller - Light & Compact - Greyson | From-birth, s",
+   "amazon_rating": "4.5",
+   "amazon_reviews": 132,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Bugaboo Donkey 3",
@@ -61,7 +70,10 @@
    ],
    "best_for": "Parents of twins who prioritize durability",
    "skip_if": "You need a lightweight, compact stroller",
-   "link": "https://www.amazon.com/s?k=Bugaboo+Donkey+3&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Bugaboo+Donkey+3&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "Thule Urban Glide 3 Double",
@@ -89,7 +101,10 @@
    ],
    "best_for": "Parents who travel on uneven terrain",
    "skip_if": "You need a lightweight, compact stroller",
-   "link": "https://www.amazon.com/s?k=Thule+Urban+Glide+3+Double&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Thule+Urban+Glide+3+Double&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   }
  ]
 }
