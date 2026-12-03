@@ -5,7 +5,7 @@
  "summary": "5 tested laptops you can find for under $1,000: a Mac, a Windows all-rounder, a gaming laptop, a Chromebook and a cheap Copilot+ PC.",
  "method": "Picks come from PCWorld's hands-on laptop testing (updated Oct 2026), plus the Lenovo IdeaPad Slim 3x from the 2026 reviews we summarize in our Black Friday guide. Specs and battery figures are for the configuration PCWorld tested; Amazon listings can differ, so check the exact configuration before buying. We don't show prices because they change daily, and some of these only dip under $1,000 at certain stores or during sales.",
  "assumptions": "\"under $1,000\" is based on the lowest prices reported in Oct 2026; list prices and some retailers (including Amazon at times) can be higher.",
- "date": "Dec 1, 2026",
+ "date": "Dec 3, 2026",
  "products": [
   {
    "name": "Apple MacBook Neo",
@@ -684,6 +684,70 @@
    "fill_tries": 1,
    "fill_last": "Dec 1, 2026",
    "fill_failed": false
+  },
+  {
+   "name": "Panasonic Toughbook 40 Mk2",
+   "short": "Toughbook 40 Mk2",
+   "badge": "Best Fully Rugged",
+   "why": [
+    "The PCMag review calls it a \"tank of a notebook\" that can work through a hurricane.",
+    "It is the current recommendation for the best fully rugged laptop in 2026."
+   ],
+   "desc": "The Toughbook 40 Mk2 is a fully rugged laptop with a waterproof rating, designed to withstand harsh environments. It has a durable chassis and is built for extreme weather conditions.",
+   "benefit": "Picture a field engineer working in a hurricane‑prone area; the Toughbook 40 Mk2’s rugged design and waterproof rating let him keep working without worry. It offers the highest level of durability among the picks, making it the only model that can handle extreme weather. The catch: its bulk and weight can be inconvenient for everyday carry.",
+   "specs": [
+    "Fully rugged design",
+    "Waterproof rating",
+    "Durable chassis",
+    "Built for extreme weather"
+   ],
+   "pros": [
+    "High durability",
+    "Waterproof",
+    "Resistant to harsh environments",
+    "Strong performance"
+   ],
+   "cons": [
+    "Bulky",
+    "Heavy"
+   ],
+   "best_for": "Field engineers and first responders",
+   "skip_if": "You need a lightweight laptop for everyday use",
+   "link": "https://www.amazon.com/s?k=Panasonic+Toughbook+40+Mk2&tag=zoepicks00-20",
+   "tabs": [
+    "waterproof"
+   ]
+  },
+  {
+   "name": "Dell Latitude 14 7414 Rugged Extreme",
+   "short": "Latitude 14 7414",
+   "badge": "Semi‑Rugged",
+   "why": [
+    "The NotebookCheck review notes it is a robust laptop for harsh environments.",
+    "It uses Skylake processors and has a 14‑inch touchscreen display."
+   ],
+   "desc": "The Dell Latitude 14 7414 Rugged Extreme is a semi‑rugged laptop with a 14‑inch touchscreen display, designed for harsh environments. It does not have a waterproof rating mentioned in the sources.",
+   "benefit": "Picture a construction worker who needs a reliable laptop that can survive spills and dust; the Latitude 14 7414’s rugged build and touchscreen make it suitable for on‑site use. It offers a balance of performance and durability, but it lacks a specific waterproof rating. The catch: it is not explicitly waterproof, so it may not survive heavy rain or flooding.",
+   "specs": [
+    "14‑inch touchscreen display",
+    "Skylake processor",
+    "Robust build for harsh environments"
+   ],
+   "pros": [
+    "Rugged build",
+    "Touchscreen",
+    "Suitable for harsh environments"
+   ],
+   "cons": [
+    "No waterproof rating",
+    "Limited to semi‑rugged"
+   ],
+   "best_for": "Construction workers and field technicians",
+   "skip_if": "You need a fully waterproof laptop",
+   "link": "https://www.amazon.com/s?k=Dell+Latitude+14+7414+Rugged+Extreme&tag=zoepicks00-20",
+   "tabs": [
+    "waterproof"
+   ]
   }
  ],
  "tabs": [
@@ -708,6 +772,10 @@
   {
    "key": "m1-pro",
    "label": "M1 Pro"
+  },
+  {
+   "key": "waterproof",
+   "label": "Waterproof"
   }
  ],
  "intro": [

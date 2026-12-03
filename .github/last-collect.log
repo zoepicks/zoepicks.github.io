@@ -1,3 +1,17 @@
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-kitchen-table-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-kling-4-0-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-knife-set-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-knife-set-2026/pot/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-kobo-case-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-and-phone-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-backpack-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-bag-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-charger-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-charger-2026/portable/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-computer-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-deals-black-friday-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-docking-station-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-for-editing-and-gaming-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-for-kids-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-mouse-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptop-privacy-screen-2026/index.html
@@ -323,7 +337,6 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-usb-microphone
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-usb-microphones-2026/studio/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vacuum-cleaner-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vacuum-cleaner-2026/shark/index.html
-ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vacuum-cleaner-2026/commercial/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vacuum-sealer-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vacuums-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-vanity-table-2026/index.html
@@ -380,22 +393,8 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-game-disc
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-series-x-expansion-card-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-travel-case-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-yoga-mats-2026/index.html
-[collect] done: best-fishing-gear-2026 draft
-[collect] progress: guide 49 done (best-fishing-gear-2026) | tried 49 | tavily keys alive 3/4
-[collect] topic: Best Pumpkin Hoodie (2026)
-[collect] tavily -> 4 pages
-[collect] 4/4 source pages fetched
-[collect] llm request: 4 sources x 1625 chars, ~2973 in + 4000 out tokens (budget 7000)
-[collect] open web (tavily) -> 15 results
-[collect] browser fetch 1114 chars: https://catsprotectionteemill.com/product/cat-pumpkin-hoodie
-[collect] http 403 https://www.petco.com/product/petco-pumpkin-pet-hoodie
-[collect] browser fetch 249 chars: https://www.petco.com/product/petco-pumpkin-pet-hoodie
-[collect] extra sources: +2 readable page(s) -> 6 total (catsprotectionteemill.com, petco.com)
-[collect] retrying with extra sources before giving up
-[collect] llm request: 6 sources x 1070 chars, ~2690 in + 4000 out tokens (budget 7000)
-[collect] drop (only 1 sources): Cat Pumpkin Hoodie
-[collect] only 0 well-sourced products for tab pumpkin -> staying todo
-[collect] progress: guide 50 done (best-pumpkin-hoodie-2026) | tried 50 | tavily keys alive 3/4
-[collect] llm summary: 5 key(s) | daily-limit: ['4zVi', '5tBZ', '8SBW', 'ITNE', 'LQ4f'] | too-large: none | per-minute: ['5tBZ', 'LQ4f']
-[collect] llm report: {"keys": 5, "models": 4, "daily": {"ITNE|openai/gpt-oss-120b": "limit 200,000 used 199,180 requested 2,421", "LQ4f|openai/gpt-oss-120b": "limit 200,000 used 199,730 requested 2,537", "4zVi|openai/gpt-oss-120b": "limit 200,000 used 199,740 requested 2,523", "5tBZ|openai/gpt-oss-120b": "limit 200,000 used 199,715 requested 2,380", "8SBW|openai/gpt-oss-120b": "limit 200,000 used 199,826 requested 2,420"}, "toolarge": {}, "minute": {"LQ4f|qwen/qwen3.8-27b": "", "5tBZ|qwen/qwen3.8-27b": ""}, "noaccess": {"5tBZ|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "5tBZ|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access", "LQ4f|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "LQ4f|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access", "ITNE|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "ITNE|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access", "4zVi|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "4zVi|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access", "8SBW|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "8SBW|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-120b", "4zVi|openai/gpt-oss-20b", "4zVi|qwen/qwen3.8-27b", "5tBZ|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-20b", "5tBZ|qwen/qwen3.8-27b", "8SBW|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-20b", "8SBW|qwen/qwen3.8-27b", "ITNE|openai/gpt-oss-20b", "ITNE|qwen/qwen3.8-27b", "LQ4f|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-20b"]}
+[collect] done: best-kayak-2026 draft
+[collect] progress: guide 50 done (best-kayak-2026) | tried 50 | tavily keys alive 3/4
+[collect] llm summary: 5 key(s) | daily-limit: ['4zVi', '5tBZ', '8SBW', 'ITNE', 'LQ4f'] | too-large: none | per-minute: none
+[collect] llm report: {"keys": 5, "models": 4, "daily": {"5tBZ|openai/gpt-oss-120b": "limit 200,000 used 199,427 requested 2,250", "LQ4f|openai/gpt-oss-120b": "limit 200,000 used 199,666 requested 2,258", "ITNE|openai/gpt-oss-120b": "limit 200,000 used 199,842 requested 2,277", "8SBW|openai/gpt-oss-120b": "limit 200,000 used 198,065 requested 2,256", "4zVi|openai/gpt-oss-120b": "limit 200,000 used 197,854 requested 2,947"}, "toolarge": {}, "minute": {}, "noaccess": {"LQ4f|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "LQ4f|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access", "8SBW|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "8SBW|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-120b", "4zVi|openai/gpt-oss-20b", "5tBZ|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-20b", "8SBW|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-20b", "8SBW|qwen/qwen3.8-27b", "ITNE|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-20b", "LQ4f|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-20b", "LQ4f|qwen/qwen3.8-27b"]}
 [collect] run finished: 50 guide(s) built, 50 topic(s) tried
