@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-03T01:17:11Z",
+ "updated": "2026-12-03T03:17:28Z",
  "cats": [
   {
    "key": "fashion",
@@ -25,6 +25,18 @@
  ],
  "items": {
   "fashion": [
+   {
+    "asin": "B0F342D8R8",
+    "name": "Under Armour Kids Ascend Running Shoes",
+    "pct": 50,
+    "rating": 4.8,
+    "t": 1796261898,
+    "img": "https://m.media-amazon.com/images/I/511dlyi8fCL.jpg",
+    "link": "https://www.amazon.com/dp/B0F342D8R8?tag=zoepicks00-20",
+    "now": "30.15",
+    "was": "60.00",
+    "cat": "fashion"
+   },
    {
     "asin": "B0HCMPPJCK",
     "name": "Hobo Crossbody Bags",
@@ -54,7 +66,7 @@
     "name": "Columbia Youth Glennaker Rain Jacket",
     "pct": 46,
     "rating": 4.6,
-    "t": 1796242459,
+    "t": 1796261898,
     "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
     "link": "https://www.amazon.com/dp/B0CLR63YPZ?tag=zoepicks00-20",
     "now": "27.00",
@@ -74,18 +86,6 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0FXN4LH32",
-    "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
-    "pct": 44,
-    "rating": 4.4,
-    "t": 1796227301,
-    "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
-    "link": "https://www.amazon.com/dp/B0FXN4LH32?tag=zoepicks00-20",
-    "now": "36.55",
-    "was": "65.00",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0CJVN3D89",
     "name": "Under Armour Women's Armour Mid Heathered Sports Bra",
     "pct": 43,
@@ -102,7 +102,7 @@
     "name": "Snug Leaves Women's Scuff Slippers Furry Cute Memory Foam…",
     "pct": 42,
     "rating": 4.6,
-    "t": 1796234097,
+    "t": 1796258264,
     "img": "https://m.media-amazon.com/images/I/81NBobvwooL.jpg",
     "link": "https://www.amazon.com/dp/B0D1K7BWB3?tag=zoepicks00-20",
     "now": "13.28",
@@ -114,7 +114,7 @@
     "name": "Womens Flat Sandals Dressy Summer Slides Comfortable…",
     "pct": 41,
     "rating": 4.4,
-    "t": 1796237727,
+    "t": 1796261898,
     "img": "https://m.media-amazon.com/images/I/71wD5dmNzJL.jpg",
     "link": "https://www.amazon.com/dp/B0DN1KS752?tag=zoepicks00-20",
     "now": "19.98",
@@ -146,27 +146,27 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0GTK8LTVT",
-    "name": "Fiiuos Anti Theft Sling Bag",
-    "pct": 37,
-    "rating": 4.6,
-    "t": 1796227193,
-    "img": "https://m.media-amazon.com/images/I/71sYOc2VTdL.jpg",
-    "link": "https://www.amazon.com/dp/B0GTK8LTVT?tag=zoepicks00-20",
-    "now": "20.15",
-    "was": "31.99",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0D33V12W8",
     "name": "WANDER+® Anti Theft Crossbody Travel Bag",
     "pct": 38,
     "rating": 4.4,
-    "t": 1796227193,
+    "t": 1796258246,
     "img": "https://m.media-amazon.com/images/I/81fMdupLf7L.jpg",
     "link": "https://www.amazon.com/dp/B0D33V12W8?tag=zoepicks00-20",
     "now": "31.19",
     "was": "49.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0G31Z37N6",
+    "name": "SYTRAH Anti Theft Crossbody Bags",
+    "pct": 34,
+    "rating": 4.6,
+    "t": 1796227193,
+    "img": "https://m.media-amazon.com/images/I/81FYOUblprL.jpg",
+    "link": "https://www.amazon.com/dp/B0G31Z37N6?tag=zoepicks00-20",
+    "now": "21.64",
+    "was": "32.99",
     "cat": "fashion"
    },
    {
@@ -530,18 +530,6 @@
     "now": "29.99",
     "was": "39.99",
     "cat": "beauty"
-   },
-   {
-    "asin": "B0CWVN3BW7",
-    "name": "Panasonic Epilators Hair Removal",
-    "pct": 20,
-    "rating": 4.4,
-    "t": 1796133123,
-    "img": "https://m.media-amazon.com/images/I/71p9ii3u0FL.jpg",
-    "link": "https://www.amazon.com/dp/B0CWVN3BW7?tag=zoepicks00-20",
-    "now": "79.99",
-    "was": "99.99",
-    "cat": "beauty"
    }
   ],
   "home": [
@@ -555,18 +543,6 @@
     "link": "https://www.amazon.com/dp/B0HQJPDYLQ?tag=zoepicks00-20",
     "now": "79.99",
     "was": "249.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HH8K8BYJ",
-    "name": "Compct Vacuum Sealer",
-    "pct": 55,
-    "rating": 4.8,
-    "t": 1796135300,
-    "img": "https://m.media-amazon.com/images/I/610FFi7gp-L.jpg",
-    "link": "https://www.amazon.com/dp/B0HH8K8BYJ?tag=zoepicks00-20",
-    "now": "49.99",
-    "was": "109.99",
     "cat": "home"
    },
    {
@@ -606,18 +582,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0CNY1YVDD",
-    "name": "Chefman Air Fryer – 6 QT Compact Airfryer",
-    "pct": 50,
-    "rating": 4.6,
-    "t": 1796131762,
-    "img": "https://m.media-amazon.com/images/I/71WCBoDBHsL.jpg",
-    "link": "https://www.amazon.com/dp/B0CNY1YVDD?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "119.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0BQ9F56WV",
     "name": "Anova Culinary Sous Vide Precision Cooker 3.0",
     "pct": 52,
@@ -651,6 +615,18 @@
     "link": "https://www.amazon.com/dp/B0CT2PT244?tag=zoepicks00-20",
     "now": "237.45",
     "was": "499.95",
+    "cat": "home"
+   },
+   {
+    "asin": "B0G86TCCQS",
+    "name": "Ninja UltraCrush Pro Kitchen System",
+    "pct": 41,
+    "rating": 4.7,
+    "t": 1796234677,
+    "img": "https://m.media-amazon.com/images/I/81MdinDfX3L.jpg",
+    "link": "https://www.amazon.com/dp/B0G86TCCQS?tag=zoepicks00-20",
+    "now": "129.99",
+    "was": "219.99",
     "cat": "home"
    },
    {
@@ -690,18 +666,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0CZPFJT3B",
-    "name": "bella Fits-Anywhere™ Flip-n-Store Non-Toxic Belgian Waffle…",
-    "pct": 40,
-    "rating": 4.3,
-    "t": 1796133632,
-    "img": "https://m.media-amazon.com/images/I/71forZshicL.jpg",
-    "link": "https://www.amazon.com/dp/B0CZPFJT3B?tag=zoepicks00-20",
-    "now": "17.99",
-    "was": "29.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0C384T4P2",
     "name": "Breville BSV600PSS Joule Turbo Sous Vide Machine",
     "pct": 40,
@@ -711,6 +675,18 @@
     "link": "https://www.amazon.com/dp/B0C384T4P2?tag=zoepicks00-20",
     "now": "149.95",
     "was": "249.95",
+    "cat": "home"
+   },
+   {
+    "asin": "B07BN5MZBW",
+    "name": "Henckels Solution 12 pc Knife Set",
+    "pct": 39,
+    "rating": 4.4,
+    "t": 1796261892,
+    "img": "https://m.media-amazon.com/images/I/71FLpchOUyL.jpg",
+    "link": "https://www.amazon.com/dp/B07BN5MZBW?tag=zoepicks00-20",
+    "now": "78.95",
+    "was": "129.99",
     "cat": "home"
    },
    {
@@ -726,26 +702,14 @@
     "cat": "home"
    },
    {
-    "asin": "B0D712DKKD",
-    "name": "Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville",
-    "pct": 38,
-    "rating": 4.3,
-    "t": 1796133650,
-    "img": "https://m.media-amazon.com/images/I/71pAox7LzJL.jpg",
-    "link": "https://www.amazon.com/dp/B0D712DKKD?tag=zoepicks00-20",
-    "now": "99.00",
-    "was": "159.95",
-    "cat": "home"
-   },
-   {
-    "asin": "B07SSH3D67",
-    "name": "KitchenAid 3.5 Cup Food Chopper",
+    "asin": "B01LX8I3R3",
+    "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
     "pct": 36,
     "rating": 4.5,
-    "t": 1796135306,
-    "img": "https://m.media-amazon.com/images/I/71ZuBEQ1wmL.jpg",
-    "link": "https://www.amazon.com/dp/B07SSH3D67?tag=zoepicks00-20",
-    "now": "44.99",
+    "t": 1796234677,
+    "img": "https://m.media-amazon.com/images/I/71b821iOFfL.jpg",
+    "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
+    "now": "44.95",
     "was": "69.99",
     "cat": "home"
    },
@@ -846,15 +810,15 @@
     "cat": "home"
    },
    {
-    "asin": "B08VQ67TFM",
-    "name": "Nespresso Vertuo Next Deluxe Coffee and Espresso Maker",
-    "pct": 35,
-    "rating": 4.1,
-    "t": 1796133644,
-    "img": "https://m.media-amazon.com/images/I/71asbAE5D2L.jpg",
-    "link": "https://www.amazon.com/dp/B08VQ67TFM?tag=zoepicks00-20",
-    "now": "168.00",
-    "was": "259.95",
+    "asin": "B0H34V6T3N",
+    "name": "Ninja French Door Premier Air Fry Oven",
+    "pct": 30,
+    "rating": 4.7,
+    "t": 1796234677,
+    "img": "https://m.media-amazon.com/images/I/71Bk6OrqIqL.jpg",
+    "link": "https://www.amazon.com/dp/B0H34V6T3N?tag=zoepicks00-20",
+    "now": "208.99",
+    "was": "299.99",
     "cat": "home"
    },
    {
@@ -904,6 +868,30 @@
     "now": "499.95",
     "was": "699.95",
     "cat": "home"
+   },
+   {
+    "asin": "B0F5SK7PW5",
+    "name": "ENCOOL Insulated Water Bottle",
+    "pct": 28,
+    "rating": 4.5,
+    "t": 1796191070,
+    "img": "https://m.media-amazon.com/images/I/61xQXt-8xML.jpg",
+    "link": "https://www.amazon.com/dp/B0F5SK7PW5?tag=zoepicks00-20",
+    "now": "12.97",
+    "was": "17.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B008R3F0J8",
+    "name": "BLACK+DECKER dustbuster 20V Hand Vacuum Cordless…",
+    "pct": 28,
+    "rating": 4.4,
+    "t": 1796198867,
+    "img": "https://m.media-amazon.com/images/I/61SrTN9bBZL.jpg",
+    "link": "https://www.amazon.com/dp/B008R3F0J8?tag=zoepicks00-20",
+    "now": "64.99",
+    "was": "89.99",
+    "cat": "home"
    }
   ],
   "kids": [
@@ -929,6 +917,18 @@
     "link": "https://www.amazon.com/dp/B0H6MCT27X?tag=zoepicks00-20",
     "now": "23.98",
     "was": "32.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0HJQW2FK8",
+    "name": "16\" LED Drawing Board",
+    "pct": 25,
+    "rating": 4.8,
+    "t": 1796234519,
+    "img": "https://m.media-amazon.com/images/I/819KGuOxiUL.jpg",
+    "link": "https://www.amazon.com/dp/B0HJQW2FK8?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "39.99",
     "cat": "kids"
    }
   ]
