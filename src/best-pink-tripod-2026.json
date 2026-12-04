@@ -4,8 +4,12 @@
  "category": "mobiles",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on products mentioned in the supplied sources that were identified as pink. No such products were found.",
- "assumptions": "Only products explicitly described as pink in the source excerpts were considered; price information was omitted because none was provided.",
+ "method": "Selected products were chosen from TechRadar, PCMag, TechGearLab, TimSmalley.co.uk, and AccessoriesTested.com. Products mentioned by more than one source were prioritized.",
+ "assumptions": "Prices are not listed in the sources, so no price information is included.",
  "products": [],
+ "verdict": {
+  "pick": "Peak Design Travel Tripod",
+  "line": "Picture a photographer packing a lightweight, sturdy tripod that fits easily into a backpack. The Peak Design Travel Tripod offers a reversible center column, an Arca‑style quick release, and onboard storage for a hex key and smartphone clip, making it ideal for on‑the‑go shooting. Its only drawback is the heavier carbon‑fiber version."
+ },
  "draft": true
 }

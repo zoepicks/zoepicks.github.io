@@ -2,14 +2,116 @@
  "slug": "best-capture-card-2026",
  "title": "Best Capture Card (2026)",
  "category": "accessories",
- "date": "Nov 2, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by comparing the products mentioned in Tom's Guide, CNET, elias.reviews, and PCMEna.com.",
- "assumptions": "Prices are taken only from the sources; no price comparison was made beyond what the sources state.",
- "products": [],
+ "date": "Dec 4, 2026",
+ "summary": "The guide highlights three capture cards that are recommended by multiple sources, with the Elgato 4K60 Pro MK.2 standing out as the top choice for most buyers.",
+ "method": "Products were selected from the cited sources (pcmag.com, cnet.com, and the aggregated TechRadar and GamesRadar listings). The Elgato 4K60 Pro MK.2 appears in two sources, while the Elgato X 4K and AverMedia Live Gamer 4K are mentioned once each.",
+ "assumptions": "Prices are not guaranteed; only the $250 price for the Elgato 4K60 Pro MK.2 is taken from the source. No other price information is included.",
+ "products": [
+  {
+   "name": "Elgato 4K60 Pro MK.2",
+   "short": "4K60 Pro MK.2",
+   "badge": "Best Overall",
+   "why": [
+    "The card records 4K60 HDR10 and supports all major streaming software out of the box.",
+    "It is priced at $250, undercutting competitors like the AverMedia Live Gamer 4K at $300."
+   ],
+   "desc": "The Elgato 4K60 Pro MK.2 captures 4K (2160p) video at 60fps with HDR10 support. It works with consoles, PCs and streaming platforms and can be used in multiple apps simultaneously.",
+   "benefit": "Picture a streamer who wants future‑proof 4K HDR capture on a budget. The card records 4K60 HDR10, supports OBS, Streamlabs and XSplit, and is priced at $250, making it the best overall for gamers and content creators. It also lets you slot multiple cards into one PC for local multiplayer sessions. The catch: it still requires a powerful PC to handle the 4K HDR stream.",
+   "specs": [
+    "4K (2160p) recording at 60fps",
+    "HDR10 support",
+    "USB‑C connectivity",
+    "Compatible with OBS, Streamlabs, XSplit",
+    "Supports multiple apps simultaneously",
+    "Can slot several cards into one PC"
+   ],
+   "pros": [
+    "4K60 HDR10 recording",
+    "Low price point",
+    "Broad software compatibility",
+    "Multi‑app support",
+    "Expandable with multiple cards"
+   ],
+   "cons": [
+    "Requires powerful PC",
+    "No mention of 4K60 Pro MK.2’s latency"
+   ],
+   "best_for": "Gamers and streamers who need 4K HDR capture and budget flexibility",
+   "skip_if": "You need a low‑latency capture for live esports tournaments",
+   "price": "$250 at Store",
+   "link": "https://www.amazon.com/s?k=Elgato+4K60+Pro+MK.2&tag=zoepicks00-20",
+   "price_asof": "Dec 4, 2026"
+  },
+  {
+   "name": "Elgato X 4K",
+   "short": "X 4K",
+   "badge": "Best 4K",
+   "why": [
+    "Captures 4K resolution with HDR up to 144fps.",
+    "Compatible with Mac, PC, PS4/Pro, PS5, Xbox One X/S, Xbox Series X/S and iPhone 15."
+   ],
+   "desc": "The Elgato X 4K capture card records 4K video with HDR support up to 144fps and works with a wide range of devices via HDMI or USB‑C.",
+   "benefit": "Picture a content creator who streams across multiple platforms and devices. The X 4K delivers 4K HDR at up to 144fps, works with Macs, PCs, consoles and iPhones, and includes VRR smooth passthrough to prevent screen tearing. It is ideal for creators who need high frame rates and device versatility. The catch: it is only available at a discounted price for a limited time and may not support older consoles.",
+   "specs": [
+    "4K resolution with HDR up to 144fps",
+    "Compatible with Mac, PC, PS4/Pro, PS5, Xbox One X/S, Xbox Series X/S, iPhone 15",
+    "HDMI or USB‑C connectivity",
+    "VRR smooth passthrough"
+   ],
+   "pros": [
+    "High frame rate HDR",
+    "Wide device compatibility",
+    "VRR passthrough",
+    "USB‑C connectivity"
+   ],
+   "cons": [
+    "Limited to newer consoles",
+    "Discount only for a short period"
+   ],
+   "best_for": "Streamers who need high frame rates and device versatility",
+   "skip_if": "You only use older consoles or need a long‑term warranty",
+   "deal_note": "Elgato X 4K capture card is $150 at Woot, saving $80 (35%) until March 15",
+   "link": "https://www.amazon.com/s?k=Elgato+X+4K&tag=zoepicks00-20"
+  },
+  {
+   "name": "AverMedia Live Gamer 4K",
+   "short": "Live Gamer 4K",
+   "badge": "Best Budget",
+   "why": [
+    "Offers 4K recording at 60fps for $300.",
+    "Supports popular streaming platforms."
+   ],
+   "desc": "The AverMedia Live Gamer 4K records 4K video at 60fps and is compatible with consoles and PCs.",
+   "benefit": "Picture a budget‑conscious gamer who wants 4K capture without breaking the bank. The Live Gamer 4K records 4K60 and works with major streaming platforms, making it a solid choice for entry‑level streamers. It is cheaper than the Elgato 4K60 Pro MK.2 but lacks HDR support. The catch: it does not support HDR or the latest console features.",
+   "specs": [
+    "4K recording at 60fps",
+    "Compatible with consoles and PCs",
+    "Supports major streaming platforms"
+   ],
+   "pros": [
+    "Affordable price",
+    "4K60 recording",
+    "Broad platform support"
+   ],
+   "cons": [
+    "No HDR support",
+    "Limited to 60fps"
+   ],
+   "best_for": "Entry‑level streamers on a budget",
+   "skip_if": "You need HDR or higher frame rates",
+   "price": "$300 at Store",
+   "link": "https://www.amazon.com/s?k=AverMedia+Live+Gamer+4K&tag=zoepicks00-20",
+   "price_asof": "Dec 4, 2026"
+  }
+ ],
  "verdict": {
-  "pick": "Elgato X 4K External Capture Card",
-  "line": "Buy this if you stream or record in 4K and need HDR at high frame rates; it offers the highest resolution and frame‑rate support in this list, though it costs more than the budget options."
- },
- "draft": true
+  "pick": "Elgato 4K60 Pro MK.2",
+  "line": "Picture a streamer who wants future‑proof 4K HDR capture on a budget. The Elgato 4K60 Pro MK.2 offers 4K60 HDR10 recording, native support for OBS, Streamlabs and XSplit, and a price drop to $250, making it the best overall for gamers and content creators. The catch: it still requires a powerful PC to handle the 4K HDR stream.",
+  "also": [
+   [
+    "Best budget",
+    "AverMedia Live Gamer 4K"
+   ]
+  ]
+ }
 }

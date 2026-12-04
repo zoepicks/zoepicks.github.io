@@ -4,12 +4,8 @@
  "category": "smart_home",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by selecting products mentioned in the provided sources that are VHS‑compatible TVs. Only source 6 listed a relevant product.",
- "assumptions": "No price comparisons were made because only one product was found; price info is taken directly from the source.",
+ "method": "Picks were chosen from the listed sources that actually name a product (CNET, TechRadar, XDA‑Developers). Products mentioned by more than one source were prioritized.",
+ "assumptions": "No price information was provided in the excerpts, so price fields are null.",
  "products": [],
- "verdict": {
-  "pick": "Panasonic DMP‑BD70V",
-  "line": "Picture a family with a large VHS collection watching on a modern TV. The DMP‑BD70V lets them play those tapes while also handling Blu‑ray, so it saves the need for a separate VHS deck. The catch: it is an older model with no modern connectivity options."
- },
  "draft": true
 }

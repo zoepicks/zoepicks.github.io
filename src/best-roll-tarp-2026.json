@@ -4,8 +4,12 @@
  "category": "tools_auto",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by extracting product mentions from the supplied sources; only source 4 referenced a roll‑tarp.",
- "assumptions": "No pricing information was given, so price fields are left null.",
+ "method": "Picks were made by reviewing the product mentions in the provided sources, specifically the campingknow.com article.",
+ "assumptions": "No price information was given in the sources, so price fields are left null.",
  "products": [],
+ "verdict": {
+  "pick": "Kelty Noah's Tarp 12",
+  "line": "Buyers who need a durable, all‑weather tarp for camping or hammock use should choose this model because it offers a 20,000 mm hydrostatic head and multiple pitching options; the main catch is that it is a polyester tarp, not a lightweight ultralight material."
+ },
  "draft": true
 }
