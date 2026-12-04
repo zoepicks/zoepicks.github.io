@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-04T19:19:22Z",
+ "updated": "2026-12-04T19:57:30Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -5852,36 +5852,6 @@
     ]
    },
    {
-    "key": "portable-solar-generator",
-    "label": "Portable Solar Generator",
-    "items": [
-     {
-      "asin": "B0GYDL6PHP",
-      "name": "Anker SOLIX C1000 Gen 2 Portable Power Station",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796402885,
-      "img": "https://m.media-amazon.com/images/I/71+heyL0wyL.jpg",
-      "link": "https://www.amazon.com/dp/B0GYDL6PHP?tag=zoepicks00-20",
-      "now": "749.99",
-      "was": "999.99",
-      "reviews": 1852
-     },
-     {
-      "asin": "B0H9RWG765",
-      "name": "LIBRIDS Portable Power Station C600",
-      "pct": 5,
-      "rating": 4.2,
-      "t": 1796402885,
-      "img": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
-      "link": "https://www.amazon.com/dp/B0H9RWG765?tag=zoepicks00-20",
-      "now": "227.99",
-      "was": "239.99",
-      "reviews": 281
-     }
-    ]
-   },
-   {
     "key": "ice-maker",
     "label": "Ice Maker",
     "items": [
@@ -6226,6 +6196,24 @@
       "now": "949.54",
       "was": "999.00",
       "reviews": 448
+     }
+    ]
+   },
+   {
+    "key": "portable-solar-generator",
+    "label": "Portable Solar Generator",
+    "items": [
+     {
+      "asin": "B0H9RWG765",
+      "name": "LIBRIDS Portable Power Station C600",
+      "pct": 5,
+      "rating": 4.2,
+      "t": 1796402885,
+      "img": "https://m.media-amazon.com/images/I/81hASwXbptL.jpg",
+      "link": "https://www.amazon.com/dp/B0H9RWG765?tag=zoepicks00-20",
+      "now": "227.99",
+      "was": "239.99",
+      "reviews": 281
      }
     ]
    },
@@ -7238,12 +7226,11 @@
       "name": "Nilight RV Steps Folding Aluminum Step Stool 16.5\"x12\" 4…",
       "pct": 15,
       "rating": 4.6,
-      "t": 1796408369,
+      "t": 1796413178,
       "img": "https://m.media-amazon.com/images/I/71Nt9Gm+2hL.jpg",
       "link": "https://www.amazon.com/dp/B0CH69GJ4N?tag=zoepicks00-20",
       "now": "42.49",
       "was": "49.99",
-      "deal": "Limited time deal",
       "reviews": 191,
       "tier": "budget"
      },
