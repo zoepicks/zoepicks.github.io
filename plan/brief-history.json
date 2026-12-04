@@ -1,21 +1,5 @@
 [
  {
-  "day": "2026-10-20",
-  "score": 94,
-  "issues": {
-   "high": 1,
-   "med": 0,
-   "low": 17
-  },
-  "visitors_today": 4,
-  "bot_errors_today": 0,
-  "focus": [
-   "Sitemap Google me OK nahi (pending): Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
-   "Google ne 138 me se 137 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
-   "Google reason 'URL is unknown to Google' (137 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot dobara submit karke har 3 ghante check karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta)."
-  ]
- },
- {
   "day": "2026-10-21",
   "score": 94,
   "issues": {
@@ -705,6 +689,22 @@
  },
  {
   "day": "2026-12-03",
+  "score": 94,
+  "issues": {
+   "high": 1,
+   "med": 0,
+   "low": 61
+  },
+  "visitors_today": 0,
+  "bot_errors_today": 0,
+  "focus": [
+   "Sitemap Google me OK nahi (pending): Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
+   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
+   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta)."
+  ]
+ },
+ {
+  "day": "2026-12-04",
   "score": 94,
   "issues": {
    "high": 1,
