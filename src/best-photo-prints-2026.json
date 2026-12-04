@@ -33,7 +33,10 @@
    ],
    "best_for": "Families and photographers who prioritize print quality",
    "skip_if": "You need the lowest possible price",
-   "link": "https://www.amazon.com/s?k=Mpix+Online+Photo+Printing+Service&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Mpix+Online+Photo+Printing+Service&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "CVS Photo",
@@ -61,7 +64,16 @@
    ],
    "best_for": "People needing quick, on‑the‑spot prints",
    "skip_if": "You want the highest print quality",
-   "link": "https://www.amazon.com/s?k=CVS+Photo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=CVS+Photo&tag=zoepicks00-20",
+   "asin": "B0GXV5PKKW",
+   "image": "https://m.media-amazon.com/images/I/51WBbn1vwKL.jpg",
+   "image_asin": "B0GXV5PKKW",
+   "amazon_price": "$9.95",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "6 (Six) USA Passport Photos, US Visa, US H1B Photo, Naturalization Photos, Pictures. Same ",
+   "amazon_rating": "5",
+   "amazon_reviews": 3,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Walmart Photo",
@@ -89,7 +101,10 @@
    ],
    "best_for": "Budget‑focused consumers",
    "skip_if": "You need top‑tier print quality",
-   "link": "https://www.amazon.com/s?k=Walmart+Photo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Walmart+Photo&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "Shutterfly",
@@ -117,7 +132,16 @@
    ],
    "best_for": "Creative users who want many product choices",
    "skip_if": "You need the lowest price",
-   "link": "https://www.amazon.com/s?k=Shutterfly&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Shutterfly&tag=zoepicks00-20",
+   "asin": "B071X51J6V",
+   "image": "https://m.media-amazon.com/images/I/81CPCT3MUpL.jpg",
+   "image_asin": "B071X51J6V",
+   "amazon_price": "$50.00",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "shutterfly Physical Gift Card - $50",
+   "amazon_rating": "4.8",
+   "amazon_reviews": 691,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Amazon Photo",
@@ -145,7 +169,10 @@
    ],
    "best_for": "Prime members looking for simple printing",
    "skip_if": "You want extensive product variety",
-   "link": "https://www.amazon.com/s?k=Amazon+Photo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Amazon+Photo&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
