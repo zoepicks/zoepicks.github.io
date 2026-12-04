@@ -35,9 +35,15 @@
    "best_for": "Users needing a simple, balanced dock for everyday desktop use",
    "skip_if": "Users who need high‑resolution video output or multiple monitors",
    "link": "https://www.amazon.com/s?k=Plugable+USB%E2%80%91C+Docking+Station&tag=zoepicks00-20",
-   "fill_tries": 1,
+   "fill_tries": 0,
    "fill_last": "Dec 3, 2026",
-   "fill_failed": false
+   "fill_failed": false,
+   "asin": "B0CKJNZRW3",
+   "image": "https://m.media-amazon.com/images/I/71L-JEYiatL.jpg",
+   "image_asin": "B0CKJNZRW3",
+   "amazon_price": "$119.95",
+   "amazon_price_asof": "Dec 4, 2026",
+   "amazon_listing": "Plugable USB-C Docking Station, Dual 4K 60Hz HDMI for Windows and ChromeOS | 65W Charging,"
   },
   {
    "name": "Anker Prime 14‑port Docking Station",
@@ -71,8 +77,8 @@
    "deal_note": "Limited‑time deal may end soon",
    "link": "https://www.amazon.com/s?k=Anker+Prime+14%E2%80%91port+Docking+Station&tag=zoepicks00-20",
    "price_asof": "Dec 3, 2026",
-   "fill_tries": 1,
-   "fill_last": "Dec 3, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 4, 2026",
    "fill_failed": false
   },
   {
@@ -143,7 +149,10 @@
    "link": "https://www.amazon.com/s?k=Ugreen+11%E2%80%91in%E2%80%911+Mac+mini+Dock+with+SSD+Expansion&tag=zoepicks00-20",
    "tabs": [
     "mac-mini"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 4, 2026",
+   "fill_failed": false
   },
   {
    "name": "Satechi Mac Mini Hub & Stand with SSD Enclosure",
