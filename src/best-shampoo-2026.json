@@ -107,7 +107,13 @@
    "link": "https://www.amazon.com/s?k=Pureology+Hydrate+Shampoo&tag=zoepicks00-20",
    "tabs": [
     "sulfate-free"
-   ]
+   ],
+   "asin": "B0891843GC",
+   "image": "https://m.media-amazon.com/images/I/31ps3BpBfoL.jpg",
+   "image_asin": "B0891843GC",
+   "amazon_rating": "4.6",
+   "amazon_reviews": 4,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "L'Oréal Paris Ever Pure 1 Sulfate‑Free Glossing Shampoo",
@@ -140,7 +146,10 @@
    "price_asof": "Dec 2, 2026",
    "tabs": [
     "sulfate-free"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   }
  ],
  "tabs": [
