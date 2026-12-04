@@ -2,7 +2,7 @@
  "slug": "best-laptop-docking-station-2026",
  "title": "Best Laptop Docking Station (2026)",
  "category": "accessories",
- "date": "Dec 3, 2026",
+ "date": "Dec 4, 2026",
  "summary": "The guide highlights the Plugable USB‑C Docking Station, Anker Prime 14‑port, Anker 575, Anker 675, and CalDigit TS4 as the top choices for 2026.",
  "method": "Picks were made by reviewing the product mentions in PCMag, Tom’s Guide, CNET, TechGearLab, ZDNet, and Lens‑Rumors. Products that appeared in more than one source were prioritized.",
  "assumptions": "Prices are not listed in the sources, so no price information is included.",
@@ -96,6 +96,70 @@
    "best_for": "Professionals needing 8K support",
    "skip_if": "Users who need triple monitor setups",
    "link": "https://www.amazon.com/s?k=CalDigit+TS4+Thunderbolt+4+Dock&tag=zoepicks00-20"
+  },
+  {
+   "name": "Ugreen 11‑in‑1 Mac mini Dock with SSD Expansion",
+   "short": "Ugreen 11‑in‑1 Dock",
+   "badge": "Best Overall",
+   "why": [
+    "The dock adds a built‑in NVMe SSD slot and matches the Mac mini M4 design.",
+    "It provides USB‑C, five USB‑A ports and SD card readers, filling the Mac mini’s port gaps."
+   ],
+   "desc": "A docking station that adds an NVMe SSD enclosure, USB‑C, five USB‑A ports and SD card readers to the Mac mini, matching its chassis.",
+   "benefit": "Picture a video editor connecting an external 4TB SSD, two monitors and a card reader without extra adapters. The dock gives fast internal storage and the most ports of any pick, so you can keep a tidy desk. It beats the other docks by offering both SSD expansion and the highest number of USB‑A ports in this guide. The catch: the SD card readers are slower than dedicated readers.",
+   "specs": [
+    "NVMe SSD slot up to 8TB",
+    "USB‑C 10Gbps",
+    "5 × USB‑A 5/10Gbps",
+    "SD card reader",
+    "Matches Mac mini M4 design"
+   ],
+   "pros": [
+    "Adds fast internal storage",
+    "Most ports among the picks",
+    "Matches Mac mini aesthetics"
+   ],
+   "cons": [
+    "SD card readers are slow",
+    "Five USB‑A may be more than needed"
+   ],
+   "best_for": "Users who need extra storage and many ports",
+   "skip_if": "You already have sufficient ports and storage",
+   "link": "https://www.amazon.com/s?k=Ugreen+11%E2%80%91in%E2%80%911+Mac+mini+Dock+with+SSD+Expansion&tag=zoepicks00-20",
+   "tabs": [
+    "mac-mini"
+   ]
+  },
+  {
+   "name": "Satechi Mac Mini Hub & Stand with SSD Enclosure",
+   "short": "Satechi Hub & Stand",
+   "badge": "Best for Design",
+   "why": [
+    "Combines a stand, hub and NVMe/SATA M.2 SSD enclosure in one unit.",
+    "Offers USB‑C 10Gbps, three USB‑A ports and a 2.0 audio jack."
+   ],
+   "desc": "A hub that also serves as a stand and includes an SSD enclosure for NVMe or SATA M.2 drives, providing USB‑C, three USB‑A ports and an audio jack.",
+   "benefit": "Picture a home office where the Mac mini sits on a sleek stand that also houses an SSD. The hub adds essential ports while keeping a tidy look. It wins over the Iogear and Targus docks by integrating storage and a stand, which they lack. The catch: it only has three USB‑A ports, fewer than the Ugreen dock.",
+   "specs": [
+    "USB‑C 10Gbps",
+    "3 × USB‑A 5/10Gbps",
+    "2.0 audio jack",
+    "NVMe/SATA M.2 SSD enclosure"
+   ],
+   "pros": [
+    "Integrated stand",
+    "SSD enclosure included",
+    "Compact design"
+   ],
+   "cons": [
+    "Only three USB‑A ports"
+   ],
+   "best_for": "Users who value a tidy desk and integrated storage",
+   "skip_if": "You need many USB‑A ports",
+   "link": "https://www.amazon.com/s?k=Satechi+Mac+Mini+Hub+%26+Stand+with+SSD+Enclosure&tag=zoepicks00-20",
+   "tabs": [
+    "mac-mini"
+   ]
   }
  ],
  "verdict": {
@@ -111,5 +175,11 @@
     "CalDigit TS4 Thunderbolt 4 Dock"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "mac-mini",
+   "label": "Mac Mini"
+  }
+ ]
 }

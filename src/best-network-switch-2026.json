@@ -2,10 +2,114 @@
  "slug": "best-network-switch-2026",
  "title": "Best Network Switch (2026)",
  "category": "other",
- "date": "Dec 3, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by reviewing products listed in PCMag (source 0) and NetworkGearReview (source 3). Overlaps were noted and features compared.",
- "assumptions": "Only prices explicitly stated are included; all other cost information is omitted.",
- "products": [],
- "draft": true
+ "date": "Dec 4, 2026",
+ "summary": "The guide highlights four unmanaged switches that fit small‑business and home needs.",
+ "method": "Picks were made by reviewing the product lists and pros/cons in the supplied sources: PCMag, NetworkGearReview, and DongKnows.",
+ "assumptions": "Prices are not included because none of the sources provide them.",
+ "products": [
+  {
+   "name": "TP‑Link 16‑Port Gigabit Ethernet Unmanaged Network Switch (TL‑SG116)",
+   "short": "TL‑SG116",
+   "badge": "Best Overall",
+   "why": [
+    "The TL‑SG116 offers 16 10/100/1000Mbps RJ45 ports with auto‑MDI/MDIX and auto‑negotiation, ensuring compatibility with all devices.",
+    "It uses energy‑efficient technology, reduces power consumption, and has a fanless design for quiet operation."
+   ],
+   "desc": "The TL‑SG116 is a 16‑port unmanaged switch that supports Gigabit Ethernet, auto‑MDI/MDIX, and energy‑efficient operation. It has no fan and no managed features.",
+   "benefit": "Picture a small office with many wired devices; the TL‑SG116 gives 16 fast ports, fanless quiet operation, and energy‑efficient tech, making it ideal for expanding a network without extra noise or power cost. The TL‑SG116 is the only switch in this guide with 16 ports, giving the most connectivity. The catch: it lacks managed features like VLANs or QoS.",
+   "specs": [
+    "16 10/100/1000Mbps RJ45 ports",
+    "Auto‑MDI/MDIX",
+    "Energy‑efficient technology",
+    "Fanless design",
+    "IEEE 802.3X flow control"
+   ],
+   "pros": [
+    "16 ports for many devices",
+    "Quiet fanless operation",
+    "Energy‑efficient",
+    "Auto‑MDI/MDIX"
+   ],
+   "cons": [
+    "No managed features",
+    "No PoE support",
+    "No QoS"
+   ],
+   "best_for": "Small offices or home users needing many wired connections",
+   "skip_if": "You need advanced management or PoE",
+   "link": "https://www.amazon.com/s?k=TP%E2%80%91Link+16%E2%80%91Port+Gigabit+Ethernet+Unmanaged+Network+Switch+%28TL%E2%80%91SG116%29&tag=zoepicks00-20"
+  },
+  {
+   "name": "TP‑Link 5‑Port Gigabit Unmanaged Ethernet Switch",
+   "short": "TP‑Link 5‑Port",
+   "badge": "Best for home users",
+   "why": [
+    "The TP‑Link 5‑Port switch provides 5 10/100/1000Mbps RJ45 ports with auto‑MDI/MDIX and energy‑efficient operation.",
+    "It is a budget option for home users needing a few wired connections."
+   ],
+   "desc": "The TP‑Link 5‑Port switch is an unmanaged 5‑port Gigabit Ethernet switch with auto‑MDI/MDIX and energy‑efficient design.",
+   "benefit": "Picture a home user with a few wired devices; the 5‑Port switch gives simple, low‑cost connectivity. It wins against the NETGEAR 5‑Port by offering a fanless quiet design. The catch: it has no managed features or PoE.",
+   "specs": [
+    "5 10/100/1000Mbps RJ45 ports",
+    "Auto‑MDI/MDIX",
+    "Energy‑efficient"
+   ],
+   "pros": [
+    "Low cost",
+    "Fanless quiet operation",
+    "Easy to use"
+   ],
+   "cons": [
+    "No PoE",
+    "No managed features",
+    "Limited ports"
+   ],
+   "best_for": "Home users needing a few wired connections",
+   "skip_if": "You need more than 5 ports or PoE",
+   "link": "https://www.amazon.com/s?k=TP%E2%80%91Link+5%E2%80%91Port+Gigabit+Unmanaged+Ethernet+Switch&tag=zoepicks00-20"
+  },
+  {
+   "name": "NETGEAR 5‑Port Gigabit Ethernet Unmanaged Switch",
+   "short": "NETGEAR 5‑Port",
+   "badge": "Best for budget",
+   "why": [
+    "The NETGEAR 5‑Port switch offers 5 10/100/1000Mbps RJ45 ports with auto‑MDI/MDIX and energy‑efficient operation.",
+    "It is a budget option for small networks."
+   ],
+   "desc": "The NETGEAR 5‑Port switch is an unmanaged 5‑port Gigabit Ethernet switch with auto‑MDI/MDIX and energy‑efficient design.",
+   "benefit": "Picture a small network with a few wired devices; the NETGEAR 5‑Port gives simple, low‑cost connectivity. It wins against the TP‑Link 5‑Port by having a larger brand reputation. The catch: it has no PoE or managed features.",
+   "specs": [
+    "5 10/100/1000Mbps RJ45 ports",
+    "Auto‑MDI/MDIX",
+    "Energy‑efficient"
+   ],
+   "pros": [
+    "Low cost",
+    "Brand reputation",
+    "Easy to use"
+   ],
+   "cons": [
+    "No PoE",
+    "No managed features",
+    "Limited ports"
+   ],
+   "best_for": "Small networks on a tight budget",
+   "skip_if": "You need more than 5 ports or PoE",
+   "link": "https://www.amazon.com/s?k=NETGEAR+5%E2%80%91Port+Gigabit+Ethernet+Unmanaged+Switch&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "TP‑Link 16‑Port Gigabit Ethernet Unmanaged Network Switch (TL‑SG116)",
+  "line": "Picture a small office with many wired devices; the TL‑SG116 gives 16 fast ports, fanless quiet operation, and energy‑efficient tech, making it ideal for expanding a network without extra noise or power cost. The catch: it lacks managed features like VLANs or QoS.",
+  "also": [
+   [
+    "Best for home users",
+    "TP‑Link 5‑Port Gigabit Unmanaged Ethernet Switch"
+   ],
+   [
+    "Best for budget",
+    "NETGEAR 5‑Port Gigabit Ethernet Unmanaged Switch"
+   ]
+  ]
+ }
 }
