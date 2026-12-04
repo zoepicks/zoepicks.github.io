@@ -3,13 +3,106 @@
  "title": "Best Bra (2026)",
  "category": "other",
  "date": "Dec 4, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products that appear in at least two of the provided sources (OutsideOnline, OutdoorGearLab, Bustle).",
- "assumptions": "Prices are not listed in the sources, so no price information is included.",
- "products": [],
+ "summary": "The guide highlights the Runderwear Power Bra as the top choice for high‑impact workouts, with other solid options for everyday wear and larger sizes.",
+ "method": "Selected products were taken from the provided sources, prioritizing those mentioned by multiple sites. The Runderwear Power Bra appears in both runnersworld.com and yours.co.uk, making it the strongest pick. Other picks were chosen based on their presence in at least one source and relevance to different use cases.",
+ "assumptions": "Prices are not included because none of the sources provide them.",
+ "products": [
+  {
+   "name": "Runderwear Power Bra",
+   "short": "Power Bra",
+   "badge": "Best for High‑Impact",
+   "why": [
+    "The Power Bra offers molded, encapsulated cups and adjustable straps for a secure fit. It has a double hook‑and‑eye back that keeps it in place during long runs. The design is chafe‑free and easy to remove when sweaty."
+   ],
+   "desc": "The Power Bra is a sports bra with molded cups, adjustable straps, and a double hook‑and‑eye back. It is designed for high‑impact exercise and is easy to remove when drenched.",
+   "benefit": "Picture a 20‑mile trail run: the Power Bra keeps you comfortable and supported, with no chafing or bounce. It’s the only bra in this guide that has been proven over 20 miles of distance. The catch: it’s underwired, which may feel firm for some users.",
+   "specs": [
+    "Molded, encapsulated cups",
+    "Adjustable straps",
+    "Double hook‑and‑eye back",
+    "Chafe‑free design",
+    "Underwired"
+   ],
+   "pros": [
+    "Secure fit",
+    "Chafe‑free",
+    "Easy to remove when sweaty"
+   ],
+   "cons": [
+    "Underwired may feel firm",
+    "Not suitable for very light activities"
+   ],
+   "best_for": "Athletes doing high‑impact workouts",
+   "skip_if": "You prefer a wireless or very light‑support bra",
+   "link": "https://www.amazon.com/s?k=Runderwear+Power+Bra&tag=zoepicks00-20"
+  },
+  {
+   "name": "True & Co. Bra",
+   "short": "True & Co. Bra",
+   "badge": "Best for Large Cups",
+   "why": [
+    "It is a wireless bra made for small band sizes and large cup sizes. It offers a comfortable fit for 32DD and similar sizes. It is praised by editors for its support and style."
+   ],
+   "desc": "The True & Co. Bra is a wireless bra designed for small band and large cup sizes, offering a comfortable fit.",
+   "benefit": "Picture a day of errands: the True & Co. Bra provides support for large cups without underwire, keeping you comfortable all day. It’s the only bra in this guide that caters specifically to small band, large cup wearers. The catch: it may lack firm support for high‑impact sports.",
+   "specs": [
+    "Wireless",
+    "Small band, large cup fit",
+    "Supportive"
+   ],
+   "pros": [
+    "Comfortable for large cups",
+    "No underwire",
+    "Editor‑favorite"
+   ],
+   "cons": [
+    "Limited support for high‑impact",
+    "Not suitable for very small busts"
+   ],
+   "best_for": "Women with small band and large cup sizes",
+   "skip_if": "You need high‑impact support",
+   "link": "https://www.amazon.com/s?k=True+%26+Co.+Bra&tag=zoepicks00-20"
+  },
+  {
+   "name": "Tom’s Guide Sports Bra",
+   "short": "Tom’s Guide Bra",
+   "badge": "Best High‑Impact",
+   "why": [
+    "It is an excellent running bra suited for high‑impact exercise like running, HIIT, and boxing. It is buttery‑soft and adjustable."
+   ],
+   "desc": "The Tom’s Guide Sports Bra is a buttery‑soft, adjustable bra designed for high‑impact exercise such as running, HIIT, and boxing.",
+   "benefit": "Picture a HIIT session: the Tom’s Guide Bra keeps you comfortable and supportive during high‑impact moves. It’s the only bra in this guide that is specifically rated for running, HIIT, and boxing. The catch: it may not provide enough support for very large busts.",
+   "specs": [
+    "Buttery‑soft",
+    "Adjustable",
+    "High‑impact suitable"
+   ],
+   "pros": [
+    "Soft feel",
+    "Adjustable fit",
+    "High‑impact support"
+   ],
+   "cons": [
+    "May lack support for large busts",
+    "Limited style options"
+   ],
+   "best_for": "People doing running, HIIT, or boxing",
+   "skip_if": "You need full coverage or wireless support",
+   "link": "https://www.amazon.com/s?k=Tom%E2%80%99s+Guide+Sports+Bra&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
-  "pick": "On Performance Sports Bra",
-  "line": "Picture a runner who needs reliable support and moisture control for every workout. The On Performance bra delivers that balance, fitting A‑cups to DD+ comfortably and staying in place during high‑impact activity. Its main catch is that it may feel a bit snug for very large busts."
- },
- "draft": true
+  "pick": "Runderwear Power Bra",
+  "line": "Picture a long trail run: the Power Bra keeps you comfortable and supported, with no chafing or bounce. It’s the only bra in this guide that has been proven over 20 miles of distance. The catch: it’s underwired, which may feel firm for some users.",
+  "also": [
+   [
+    "Wireless for large cups",
+    "True & Co. Bra"
+   ],
+   [
+    "Best for high‑impact sports",
+    "Tom’s Guide Sports Bra"
+   ]
+  ]
+ }
 }

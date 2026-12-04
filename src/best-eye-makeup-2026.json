@@ -2,7 +2,7 @@
  "slug": "best-eye-makeup-2026",
  "title": "Best Eye Makeup (2026)",
  "category": "beauty_health",
- "date": "Nov 1, 2026",
+ "date": "Dec 4, 2026",
  "summary": "BareMinerals’ creamy waterproof eyeliner leads the guide, with its mascara and eyeshadow rounding out the top picks for sensitive eyes.",
  "method": "Picks were chosen from BareMinerals US and UK site articles that list their top eye‑makeup products, favoring items mentioned in both sources.",
  "assumptions": "No pricing information was provided, so price fields are null.",
@@ -107,6 +107,64 @@
    "fill_tries": 8,
    "fill_last": "Nov 28, 2026",
    "fill_failed": true
+  },
+  {
+   "name": "White Foundation",
+   "short": "White Base",
+   "badge": "Best Base",
+   "why": [
+    "A popular choice for creepy clown or doll looks.",
+    "Included in a guide comparing various white bases."
+   ],
+   "desc": "White foundation provides a base for Halloween makeup, suitable for achieving a pale, doll-like appearance. It does not offer full coverage like greasepaint.",
+   "benefit": "Picture a Halloween enthusiast wanting a subtle, doll‑like glow. The white foundation offers a smooth base that blends well with other colors, making it easier to apply than greasepaint. It wins over greasepaint for ease of application. The catch: it offers lighter coverage, so additional layers may be needed for darker looks.",
+   "specs": [
+    "Light to medium coverage",
+    "Smooth finish"
+   ],
+   "pros": [
+    "Easy to apply",
+    "Blendable"
+   ],
+   "cons": [
+    "Lighter coverage",
+    "May need layering"
+   ],
+   "best_for": "Casual Halloween makeup users",
+   "skip_if": "You need full coverage",
+   "link": "https://www.amazon.com/s?k=White+Foundation&tag=zoepicks00-20",
+   "tabs": [
+    "halloween"
+   ]
+  },
+  {
+   "name": "Cream Foundation",
+   "short": "Cream Base",
+   "badge": "Best Texture",
+   "why": [
+    "Cream foundation is highlighted as a perfect choice for Halloween for its depth and detail.",
+    "Mentioned in a guide on choosing the best white foundation."
+   ],
+   "desc": "Cream foundation offers a creamy texture for Halloween makeup, suitable for adding depth and detail. It does not provide the same coverage as greasepaint.",
+   "benefit": "Picture a makeup artist wanting to add depth to a spooky witch look. The cream foundation gives a natural, dewy finish that enhances detail, outperforming powder bases. It wins against white foundation for richer texture. The catch: it may not provide full coverage for very pale looks.",
+   "specs": [
+    "Cream texture",
+    "Adds depth and detail"
+   ],
+   "pros": [
+    "Natural finish",
+    "Rich texture"
+   ],
+   "cons": [
+    "Not full coverage",
+    "May require blending"
+   ],
+   "best_for": "Artists seeking depth and detail",
+   "skip_if": "You need maximum coverage",
+   "link": "https://www.amazon.com/s?k=Cream+Foundation&tag=zoepicks00-20",
+   "tabs": [
+    "halloween"
+   ]
   }
  ],
  "verdict": {
@@ -122,5 +180,11 @@
     "BareMinerals Talc‑Free Eyeshadow"
    ]
   ]
- }
+ },
+ "tabs": [
+  {
+   "key": "halloween",
+   "label": "Halloween"
+  }
+ ]
 }

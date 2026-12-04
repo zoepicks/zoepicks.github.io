@@ -3386,7 +3386,7 @@
   "status": "done",
   "priority": 0,
   "source": "buyer-leads",
-  "last_try": "Dec 3, 2026"
+  "last_try": "Dec 4, 2026"
  },
  {
   "title": "Best Eye Makeup (2026)",
@@ -3559,7 +3559,7 @@
   "slug": "best-bra-2026",
   "category": "other",
   "high_ticket": false,
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "source": "buyer-leads",
   "last_try": "Dec 4, 2026"
@@ -3647,7 +3647,7 @@
   "slug": "best-halloween-makeup-2026",
   "category": "beauty_health",
   "high_ticket": false,
-  "status": "todo",
+  "status": "done",
   "priority": 0,
   "source": "buyer-leads",
   "parent": "best-eye-makeup-2026",
@@ -9590,7 +9590,8 @@
   "source": "buyer-leads",
   "parent": "best-laptop-docking-station-2026",
   "tab": "mac-mini",
-  "tab_label": "Mac Mini"
+  "tab_label": "Mac Mini",
+  "last_try": "Dec 4, 2026"
  },
  {
   "title": "Best Pot And Knife Set (2026)",
