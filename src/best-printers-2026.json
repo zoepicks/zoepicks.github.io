@@ -38,9 +38,9 @@
    "asin": "B0H5R5DXB2",
    "image": "https://m.media-amazon.com/images/I/71xfTFUi-kL.jpg",
    "image_asin": "B0H5R5DXB2",
-   "amazon_price": "$119.99",
-   "amazon_price_asof": "Dec 1, 2026",
-   "amazon_listing": "936 936XL 936e Ink Cartridges Combo Pack Replacement for HP 936e 936XL 936 | High-Yield In",
+   "amazon_price": "$135.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "936e 936XL Ink Cartridges Replacement for HP 936 Ink OfficeJet Pro 9125e | Replacement for",
    "amazon_rating": "1.5",
    "amazon_reviews": 30,
    "amazon_rating_asof": "Dec 1, 2026",
@@ -78,8 +78,8 @@
    "link": "https://www.amazon.com/s?k=Brother+All%E2%80%91in%E2%80%91one+J1010DW&tag=zoepicks00-20",
    "asin": "B09WZBZ1JQ",
    "amazon_rating": "4.1",
-   "amazon_reviews": 9145,
-   "amazon_rating_asof": "Dec 1, 2026",
+   "amazon_reviews": 9146,
+   "amazon_rating_asof": "Dec 3, 2026",
    "image": "https://m.media-amazon.com/images/I/61ZyrptvstL.jpg",
    "image_asin": "B09WZBZ1JQ",
    "fill_tries": 0,
@@ -117,11 +117,11 @@
    "benefit": "Picture a home with a printer that sat unused and dried out its cartridges: the EcoTank uses refillable tanks and keyed bottles so refills are simple. The ink in the box covers up to 3 years of printing. Epson calls it its most affordable supertank. The catch: it is a new model with very few ratings, and 11 pages per minute is not fast.",
    "asin": "B0GSSL12DG",
    "amazon_price": "$159.00",
-   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_price_asof": "Dec 3, 2026",
    "amazon_listing": "Epson EcoTank ET-1913 Wireless Color Supertank Printer with up to 3 Years of Ink, Refillab",
-   "amazon_rating": "4.3",
-   "amazon_reviews": 35,
-   "amazon_rating_asof": "Dec 1, 2026",
+   "amazon_rating": "4.4",
+   "amazon_reviews": 38,
+   "amazon_rating_asof": "Dec 3, 2026",
    "image": "https://m.media-amazon.com/images/I/61sgXgLlkgL.jpg",
    "image_asin": "B0GSSL12DG",
    "desc": "A wireless color supertank printer with refillable tanks. The listing says nothing about scanning or an automatic document feeder."
@@ -159,11 +159,11 @@
    "image": "https://m.media-amazon.com/images/I/71Slw55yW9L.jpg",
    "image_asin": "B0GWD67ZYK",
    "amazon_price": "$349.95",
-   "amazon_price_asof": "Dec 1, 2026",
+   "amazon_price_asof": "Dec 3, 2026",
    "amazon_listing": "Canon PIXMA G620 Printer (4620C002) Bundle | For Home Office, Schoolwork, Documents, Label",
    "amazon_rating": "5",
    "amazon_reviews": 4,
-   "amazon_rating_asof": "Dec 1, 2026"
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Anycubic Photon P1",
@@ -196,7 +196,16 @@
    "link": "https://www.amazon.com/s?k=Anycubic+Photon+P1&tag=zoepicks00-20",
    "tabs": [
     "resin"
-   ]
+   ],
+   "asin": "B0GFN6C3LY",
+   "image": "https://m.media-amazon.com/images/I/61zSmrEmUvL.jpg",
+   "image_asin": "B0GFN6C3LY",
+   "amazon_price": "$449.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "ANYCUBIC Photon P1 Resin 3D Printer with Dual-Color/-Material Printing | Engineering-Grade",
+   "amazon_rating": "4.5",
+   "amazon_reviews": 729,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer",
@@ -227,7 +236,16 @@
    "link": "https://www.amazon.com/s?k=ELEGOO+Saturn+4+Ultra+16K+Resin+3D+Printer&tag=zoepicks00-20",
    "tabs": [
     "resin"
-   ]
+   ],
+   "asin": "B0DT8PV51T",
+   "image": "https://m.media-amazon.com/images/I/61sDy9rRRRL.jpg",
+   "image_asin": "B0DT8PV51T",
+   "amazon_price": "$468.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "ELEGOO Saturn 4 Ultra 16K Resin 3D Printer | 10\" 16K Mono LCD and Flip-up Lid, Smart Tank ",
+   "amazon_rating": "4.3",
+   "amazon_reviews": 414,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "Elegoo Photon Mono X",
@@ -257,7 +275,10 @@
    "link": "https://www.amazon.com/s?k=Elegoo+Photon+Mono+X&tag=zoepicks00-20",
    "tabs": [
     "resin"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "Epson EcoTank ET-2800",
@@ -289,7 +310,10 @@
    "link": "https://www.amazon.com/s?k=Epson+EcoTank+ET-2800&tag=zoepicks00-20",
    "tabs": [
     "sublimation"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "Epson EcoTank ET-4800",
@@ -325,7 +349,16 @@
    "link": "https://www.amazon.com/s?k=Epson+EcoTank+ET-4800&tag=zoepicks00-20",
    "tabs": [
     "sublimation"
-   ]
+   ],
+   "asin": "B09P45LR5T",
+   "image": "https://m.media-amazon.com/images/I/71SZu6a7+RL.jpg",
+   "image_asin": "B09P45LR5T",
+   "amazon_price": "$199.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "Epson EcoTank ET-4800 Wireless Color All-in-One Supertank Printer | Cartridge-free print, ",
+   "amazon_rating": "3.9",
+   "amazon_reviews": 6664,
+   "amazon_rating_asof": "Dec 3, 2026"
   }
  ],
  "tabs": [
