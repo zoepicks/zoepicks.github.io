@@ -36,7 +36,16 @@
    ],
    "best_for": "Kids who enjoy holiday builds and need good value",
    "skip_if": "You prefer a licensed theme like Marvel or Star Wars",
-   "link": "https://www.amazon.com/s?k=LEGO+City+Advent+Calendar+2026+%2860510%29&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=LEGO+City+Advent+Calendar+2026+%2860510%29&tag=zoepicks00-20",
+   "asin": "B0G5QJP2BW",
+   "image": "https://m.media-amazon.com/images/I/81Dvy4SM6+L.jpg",
+   "image_asin": "B0G5QJP2BW",
+   "amazon_price": "$44.99",
+   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_listing": "LEGO City Advent Calendar 2026 60510 | Christmas Advent Calendar for Kids, Building Toy, B",
+   "amazon_rating": "4.8",
+   "amazon_reviews": 323,
+   "amazon_rating_asof": "Dec 3, 2026"
   },
   {
    "name": "LEGO Marvel Advent Calendar 2026",
@@ -65,7 +74,10 @@
    ],
    "best_for": "Marvel fans and older builders",
    "skip_if": "You need the lowest price or a playmat",
-   "link": "https://www.amazon.com/s?k=LEGO+Marvel+Advent+Calendar+2026&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=LEGO+Marvel+Advent+Calendar+2026&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "LEGO Star Wars Advent Calendar 2026",
@@ -94,7 +106,10 @@
    ],
    "best_for": "Star Wars enthusiasts",
    "skip_if": "You prefer non‑licensed or lower‑price options",
-   "link": "https://www.amazon.com/s?k=LEGO+Star+Wars+Advent+Calendar+2026&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=LEGO+Star+Wars+Advent+Calendar+2026&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   },
   {
    "name": "LEGO Friends Advent Calendar 2026",
@@ -123,7 +138,10 @@
    ],
    "best_for": "Fans of the Friends line on a tight budget",
    "skip_if": "You want more pieces or a playmat",
-   "link": "https://www.amazon.com/s?k=LEGO+Friends+Advent+Calendar+2026&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=LEGO+Friends+Advent+Calendar+2026&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 3, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
