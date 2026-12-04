@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-04T13:56:33Z",
+ "updated": "2026-12-04T15:56:44Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -2315,37 +2315,6 @@
     ]
    },
    {
-    "key": "crossbody-bag",
-    "label": "Crossbody Bag",
-    "items": [
-     {
-      "asin": "B0G31Z37N6",
-      "name": "SYTRAH Anti Theft Crossbody Bags",
-      "pct": 34,
-      "rating": 4.6,
-      "t": 1796263747,
-      "img": "https://m.media-amazon.com/images/I/81FYOUblprL.jpg",
-      "link": "https://www.amazon.com/dp/B0G31Z37N6?tag=zoepicks00-20",
-      "now": "21.64",
-      "was": "32.99",
-      "reviews": 820
-     },
-     {
-      "asin": "B0BM5PD5KB",
-      "name": "Pander Two Way Zipper Fanny Pack Nylon Everywhere Belt Bag",
-      "pct": 10,
-      "rating": 4.7,
-      "t": 1796384027,
-      "img": "https://m.media-amazon.com/images/I/81NeFFDFsxL.jpg",
-      "link": "https://www.amazon.com/dp/B0BM5PD5KB?tag=zoepicks00-20",
-      "now": "13.49",
-      "was": "14.99",
-      "deal": "Limited time deal",
-      "reviews": 7926
-     }
-    ]
-   },
-   {
     "key": "gym-bags",
     "label": "Gym Bags",
     "items": [
@@ -2411,6 +2380,25 @@
       "now": "158.99",
       "was": "178.45",
       "reviews": 165
+     }
+    ]
+   },
+   {
+    "key": "crossbody-bag",
+    "label": "Crossbody Bag",
+    "items": [
+     {
+      "asin": "B0BM5PD5KB",
+      "name": "Pander Two Way Zipper Fanny Pack Nylon Everywhere Belt Bag",
+      "pct": 10,
+      "rating": 4.7,
+      "t": 1796384027,
+      "img": "https://m.media-amazon.com/images/I/81NeFFDFsxL.jpg",
+      "link": "https://www.amazon.com/dp/B0BM5PD5KB?tag=zoepicks00-20",
+      "now": "13.49",
+      "was": "14.99",
+      "deal": "Limited time deal",
+      "reviews": 7926
      }
     ]
    },
