@@ -393,8 +393,8 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-game-disc
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-series-x-expansion-card-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-travel-case-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-yoga-mats-2026/index.html
-[collect] done: best-ps5-pro-2026 draft
-[collect] progress: guide 3 done (best-ps5-pro-2026) | tried 3 | tavily keys alive 2/4
-[collect] llm summary: 5 key(s) | daily-limit: ['4zVi', '5tBZ', '8SBW'] | too-large: none | per-minute: none
-[collect] llm report: {"keys": 5, "models": 4, "daily": {"5tBZ|openai/gpt-oss-120b": "limit 200,000 used 198,965 requested 2,389", "8SBW|openai/gpt-oss-120b": "limit 200,000 used 198,468 requested 2,282", "4zVi|openai/gpt-oss-120b": "limit 200,000 used 198,474 requested 2,156"}, "toolarge": {}, "minute": {}, "noaccess": {"5tBZ|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "5tBZ|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-20b", "5tBZ|openai/gpt-oss-20b", "5tBZ|qwen/qwen3.8-27b", "8SBW|openai/gpt-oss-20b", "ITNE|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-120b"]}
-[collect] run finished: 3 guide(s) built, 3 topic(s) tried
+[collect] done: best-controller-buttons-2026 draft
+[collect] progress: guide 1 done (best-controller-buttons-2026) | tried 1 | tavily keys alive 2/4
+[collect] llm summary: 5 key(s) | daily-limit: ['5tBZ', 'LQ4f'] | too-large: none | per-minute: none
+[collect] llm report: {"keys": 5, "models": 4, "daily": {"5tBZ|openai/gpt-oss-120b": "limit 200,000 used 198,532 requested 2,151", "LQ4f|openai/gpt-oss-120b": "limit 200,000 used 198,956 requested 1,998"}, "toolarge": {}, "minute": {}, "noaccess": {"LQ4f|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "LQ4f|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["5tBZ|openai/gpt-oss-20b", "LQ4f|qwen/qwen3.8-27b"]}
+[collect] run finished: 1 guide(s) built, 1 topic(s) tried
