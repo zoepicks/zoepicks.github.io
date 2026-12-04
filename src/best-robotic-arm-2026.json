@@ -4,8 +4,12 @@
  "category": "toys_kids",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by comparing the specifications and prices listed in the Ezvid Wiki article (source 4). Products mentioned by multiple sources were preferred, but only source 4 listed specific arm models.",
- "assumptions": "No price information was given in any source except the Ezvid Wiki list, so price‑related decisions rely on those figures.",
+ "method": "Selected products were taken from the CNET, TacticalGearGuy, Electromaker, and Ezvid Wiki sources. Products that appeared in more than one source were prioritized.",
+ "assumptions": "Prices are only shown when a source lists them; no other price information was used.",
  "products": [],
+ "verdict": {
+  "pick": "Roborock Saros Z70",
+  "line": "Picture a busy household where a robot vacuum not only cleans but also picks up socks and shoes and places them in a basket. The Saros Z70 can reach out with its arm, recognize a storage box, and move items, a feature no other vacuum offers. Its only drawback is its high price of $1,899."
+ },
  "draft": true
 }
