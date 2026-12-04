@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-04T07:55:28Z",
+ "updated": "2026-12-04T09:55:54Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -2250,19 +2250,6 @@
     "label": "Winter Coats",
     "items": [
      {
-      "asin": "B09M6NHW95",
-      "name": "TACVASEN Men's Winter Jacket",
-      "pct": 38,
-      "rating": 4.7,
-      "t": 1796334657,
-      "img": "https://m.media-amazon.com/images/I/61iBJGpSSVL.jpg",
-      "link": "https://www.amazon.com/dp/B09M6NHW95?tag=zoepicks00-20",
-      "now": "55.78",
-      "was": "89.98",
-      "deal": "Limited time deal",
-      "reviews": 2944
-     },
-     {
       "asin": "B07Z7B47NB",
       "name": "TACVASEN Men's Winter Skiing Jackets Waterproof Thermal…",
       "pct": 26,
@@ -2273,7 +2260,36 @@
       "now": "49.99",
       "was": "67.98",
       "deal": "Limited time deal",
-      "reviews": 6252
+      "reviews": 6252,
+      "tier": "budget"
+     },
+     {
+      "asin": "B09M6NHW95",
+      "name": "TACVASEN Men's Winter Jacket",
+      "pct": 38,
+      "rating": 4.7,
+      "t": 1796334657,
+      "img": "https://m.media-amazon.com/images/I/61iBJGpSSVL.jpg",
+      "link": "https://www.amazon.com/dp/B09M6NHW95?tag=zoepicks00-20",
+      "now": "55.78",
+      "was": "89.98",
+      "deal": "Limited time deal",
+      "reviews": 2944,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0H3FRCVZK",
+      "name": "CHANGEOWN Heated Jackets",
+      "pct": 34,
+      "rating": 4.2,
+      "t": 1796334657,
+      "img": "https://m.media-amazon.com/images/I/61YYcpAXnOL.jpg",
+      "link": "https://www.amazon.com/dp/B0H3FRCVZK?tag=zoepicks00-20",
+      "now": "64.59",
+      "was": "97.99",
+      "deal": "Limited time deal",
+      "reviews": 309,
+      "tier": "premium"
      }
     ]
    },
@@ -2530,12 +2546,11 @@
       "name": "Gaiam Folding Yoga Travel Mat",
       "pct": 27,
       "rating": 4.3,
-      "t": 1796295510,
+      "t": 1796371590,
       "img": "https://m.media-amazon.com/images/I/91++Tkv1s6L.jpg",
       "link": "https://www.amazon.com/dp/B073WRCQQK?tag=zoepicks00-20",
       "now": "18.19",
       "was": "24.98",
-      "deal": "Limited time deal",
       "reviews": 5275,
       "tier": "budget"
      },
@@ -3795,12 +3810,11 @@
       "name": "Bedsure King Size Comforter Set",
       "pct": 47,
       "rating": 4.5,
-      "t": 1796330137,
+      "t": 1796371584,
       "img": "https://m.media-amazon.com/images/I/91N1er5M6QL.jpg",
       "link": "https://www.amazon.com/dp/B0CMTRZTNS?tag=zoepicks00-20",
       "now": "35.99",
       "was": "67.99",
-      "deal": "Limited time deal",
       "reviews": 5159,
       "tier": "mid"
      },
@@ -3910,16 +3924,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0BNDJN73L",
-      "name": "Gourmia Air Fryer - 14 Qt Rotisserie Oven",
-      "pct": 36,
-      "rating": 4.5,
-      "t": 1796302060,
-      "img": "https://m.media-amazon.com/images/I/81rKFilWWpL.jpg",
-      "link": "https://www.amazon.com/dp/B0BNDJN73L?tag=zoepicks00-20",
-      "now": "89.99",
-      "was": "139.99",
-      "reviews": 1000,
+      "asin": "B0CSZ7WBYW",
+      "name": "Ninja Air Fryer Pro",
+      "pct": 39,
+      "rating": 4.7,
+      "t": 1796294515,
+      "img": "https://m.media-amazon.com/images/I/71jfzcXideL.jpg",
+      "link": "https://www.amazon.com/dp/B0CSZ7WBYW?tag=zoepicks00-20",
+      "now": "78.99",
+      "was": "129.99",
+      "deal": "Limited time deal",
+      "reviews": 11200,
       "tier": "mid"
      },
      {
@@ -4363,36 +4378,6 @@
     ]
    },
    {
-    "key": "toaster-ovens",
-    "label": "Toaster Ovens",
-    "items": [
-     {
-      "asin": "B0DWV2N7MH",
-      "name": "Nuwave Bravo Pro Convection Air Fryer Toaster Oven Combo",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796244937,
-      "img": "https://m.media-amazon.com/images/I/71p8t5pGpJL.jpg",
-      "link": "https://www.amazon.com/dp/B0DWV2N7MH?tag=zoepicks00-20",
-      "now": "125.99",
-      "was": "179.99",
-      "reviews": 715
-     },
-     {
-      "asin": "B0C1LDRFSK",
-      "name": "Nuwave Bravo Air Fryer Toaster Countertop Convection Oven…",
-      "pct": 22,
-      "rating": 4.3,
-      "t": 1796244944,
-      "img": "https://m.media-amazon.com/images/I/81cWkAGPx9L.jpg",
-      "link": "https://www.amazon.com/dp/B0C1LDRFSK?tag=zoepicks00-20",
-      "now": "111.99",
-      "was": "143.84",
-      "reviews": 1344
-     }
-    ]
-   },
-   {
     "key": "waffle-maker",
     "label": "Waffle Maker",
     "items": [
@@ -4596,6 +4581,11 @@
    {
     "key": "stand-mixers",
     "label": "Stand Mixers",
+    "items": []
+   },
+   {
+    "key": "toaster-ovens",
+    "label": "Toaster Ovens",
     "items": []
    },
    {
