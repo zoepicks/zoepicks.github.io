@@ -4,12 +4,8 @@
  "category": "other",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on mentions in the provided sources: IKEA SYMFONISK (consumerreports.org & rtings.com), Polk Monitor 30 (cnet.com) and Edifier S880DB MKII (tomsguide.com). Products cited by more than one source were ranked higher.",
- "assumptions": "No price information was given in the sources, so price was omitted.",
+ "method": "Picks were based on product mentions and evaluations in the listed sources (CNET, Rtings, Consumer Reports, TechGearLab, ToolsGearLab). Products cited by multiple sources were prioritized.",
+ "assumptions": "No pricing information was provided in the sources, so price fields are left null.",
  "products": [],
- "verdict": {
-  "pick": "IKEA SYMFONISK Bookshelf Speaker",
-  "line": "Buy this if you want a speaker that blends with home décor and works with the Sonos app on iOS. It offers balanced mids and room‑correction, but it lacks Bluetooth."
- },
  "draft": true
 }

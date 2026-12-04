@@ -4,12 +4,18 @@
  "category": "fitness_outdoor",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen from outdoorgearlab.com, anglingtimes.co.uk and tridentflyfishing.com based on the experts’ recommendations and feature descriptions.",
- "assumptions": "No price information was provided in the sources, so pricing is omitted.",
+ "method": "Picks were based on product recommendations from outdoorgearlab.com (Abu Garcia Veritas PLX, PLUSINNO Carbon Fiber Telescopic, Ugly Stik GX2) and cnet.com (Smart Rod Sensor).",
+ "assumptions": "No price information was provided in the sources, so price fields are null.",
  "products": [],
  "verdict": {
   "pick": "Abu Garcia Veritas PLX",
-  "line": "Ideal for anglers who want a balanced, high‑action rod that works for both beginners and experienced fishers. It offers outstanding action, balance and build quality, though it may be pricier than budget options."
+  "line": "Ideal for anglers who want precise casting and solid build quality. It offers outstanding action and balance, making it suitable for both experienced and beginner anglers, though it may be pricier than budget options.",
+  "also": [
+   [
+    "Durability",
+    "Ugly Stik GX2"
+   ]
+  ]
  },
  "draft": true
 }

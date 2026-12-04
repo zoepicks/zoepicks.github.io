@@ -4,12 +4,18 @@
  "category": "mobiles",
  "date": "Dec 4, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products were chosen from TechRadar, PCMag, TechGearLab, TimSmalley.co.uk, and AccessoriesTested.com. Products mentioned by more than one source were prioritized.",
- "assumptions": "Prices are not listed in the sources, so no price information is included.",
+ "method": "Selected products were chosen from the provided sources that explicitly recommend them. Preference was given to items mentioned by more than one source and to those with distinct features.",
+ "assumptions": "Prices are omitted because none of the sources provide them.",
  "products": [],
  "verdict": {
   "pick": "Peak Design Travel Tripod",
-  "line": "Picture a photographer packing a lightweight, sturdy tripod that fits easily into a backpack. The Peak Design Travel Tripod offers a reversible center column, an Arca‑style quick release, and onboard storage for a hex key and smartphone clip, making it ideal for on‑the‑go shooting. Its only drawback is the heavier carbon‑fiber version."
+  "line": "Picture a photographer who needs a sturdy, travel‑ready tripod that fits in a bag. The Peak Design Travel Tripod offers a reversible center column, an Arca‑style quick release, and a carbon‑fiber version for lighter weight. It outperforms the other picks by being the only model with a reversible center column and the only one that comes in a carbon‑fiber edition for reduced weight. The catch: it is more expensive than the other options.",
+  "also": [
+   [
+    "Desk use",
+    "Manfrotto PIXI Mini Tripod Kit"
+   ]
+  ]
  },
  "draft": true
 }

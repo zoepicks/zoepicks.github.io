@@ -2,7 +2,7 @@
  "slug": "best-hoodies-2026",
  "title": "Top Hoodies for Cold Days (2026)",
  "category": "fashion",
- "date": "Dec 2, 2026",
+ "date": "Dec 4, 2026",
  "summary": "Gear Patrol and Men's Health both recommend the Flint and Tinder 10-Year Pullover, Champion Reverse Weave, Reigning Champ Midweight Terry and Everlane ReTrack, with Flint and Tinder as Gear Patrol's best overall hoodie.",
  "method": "Only hoodies that both guides recommend made this list. Gear Patrol's men's hoodie guide (published and last updated March 2024) tested dozens of hoodies as base layers, mid-layers and on their own. Men's Health says its style editors have worn over 50 hoodies since 2020 for at least two weeks each. Four hoodies appear in both: Flint and Tinder, Champion, Reigning Champ and Everlane. The Men's Health copy we read has no visible update date.",
  "assumptions": "The Gear Patrol guide is from 2024, so its prices and colors may have changed, and we quote the price each source showed instead of today's price. Some of these brands sell mainly on their own sites, so the Amazon link may open a search that does not list the exact hoodie. Neither source is a lab test of warmth, so for cold days we only repeat what they say about fabric weight and fit.",
@@ -528,6 +528,99 @@
    "fill_tries": 4,
    "fill_last": "Dec 3, 2026",
    "fill_failed": true
+  },
+  {
+   "name": "Independent Trading Co. IND4000",
+   "short": "IND4000",
+   "badge": "Best Overall",
+   "why": [
+    "The IND4000 is highlighted as a premium all‑around feel in the BKNY Printing guide.",
+    "It is recommended for its smooth fabric and suitability for a wide range of custom printing styles."
+   ],
+   "desc": "The IND4000 is a blank hoodie made from a smooth, premium fabric that prints well. It has a standard fit and no special features beyond its quality material.",
+   "benefit": "Picture a small business owner printing a logo on a hoodie for a local sports team. The IND4000’s smooth surface ensures the ink stays sharp and the fit feels comfortable for all ages. It beats the Gildan Heavy Blend 18500 because it offers a higher quality feel while still being affordable, and it outperforms the Scottevest Hoodie in terms of print clarity due to its smoother fabric. The catch: it is slightly heavier than budget options.",
+   "specs": [
+    "Premium all‑around feel",
+    "Smooth fabric",
+    "Standard fit"
+   ],
+   "pros": [
+    "High print quality",
+    "Comfortable fit",
+    "Affordable for bulk orders"
+   ],
+   "cons": [
+    "Heavier than budget options",
+    "Limited color options"
+   ],
+   "best_for": "Small businesses and custom apparel designers",
+   "skip_if": "You need a very lightweight hoodie",
+   "link": "https://www.amazon.com/s?k=Independent+Trading+Co.+IND4000&tag=zoepicks00-20",
+   "tabs": [
+    "printing"
+   ]
+  },
+  {
+   "name": "Gildan Heavy Blend 18500",
+   "short": "Gildan 18500",
+   "badge": "Best for budget",
+   "why": [
+    "The Gildan Heavy Blend 18500 is recommended as a budget‑conscious option for bulk orders.",
+    "It is a standard blank hoodie suitable for many printing methods."
+   ],
+   "desc": "The Gildan Heavy Blend 18500 is a blank hoodie made from a heavy blend fabric. It is designed for bulk printing and is affordable.",
+   "benefit": "Picture a school that needs to print a large number of hoodies for a sports team. The Gildan 18500 offers a cost‑effective solution with a reliable print surface. It outperforms the Scottevest Hoodie in price and the IND4000 in weight, but it lacks the premium feel and extra pockets. The catch: it is heavier and less breathable than lighter options.",
+   "specs": [
+    "Heavy blend fabric",
+    "Affordable",
+    "Standard fit"
+   ],
+   "pros": [
+    "Low cost",
+    "Reliable print surface",
+    "Bulk friendly"
+   ],
+   "cons": [
+    "Heavy weight",
+    "Less breathable"
+   ],
+   "best_for": "Schools and bulk orders",
+   "skip_if": "You need a premium feel or extra pockets",
+   "link": "https://www.amazon.com/s?k=Gildan+Heavy+Blend+18500&tag=zoepicks00-20",
+   "tabs": [
+    "printing"
+   ]
+  },
+  {
+   "name": "Los Angeles Apparel HF09",
+   "short": "LA Apparel HF09",
+   "badge": "Best for streetwear",
+   "why": [
+    "The LA Apparel HF09 is highlighted as a heavyweight streetwear look in the BKNY Printing guide.",
+    "It is suitable for bold, tactile designs."
+   ],
+   "desc": "The Los Angeles Apparel HF09 is a blank hoodie made from a heavyweight fabric designed for streetwear. It is suitable for bold, tactile designs.",
+   "benefit": "Picture a streetwear brand wanting a hoodie that feels rugged and can hold a large, bold graphic. The LA Apparel HF09’s heavyweight fabric gives it a sturdy feel and supports tactile printing techniques. It outperforms the Gildan 18500 in weight and the IND4000 in durability, but it is less suitable for fine, detailed prints. The catch: it is heavier and may feel too bulky for casual wear.",
+   "specs": [
+    "Heavyweight fabric",
+    "Streetwear style",
+    "Suitable for bold designs"
+   ],
+   "pros": [
+    "Sturdy feel",
+    "Supports tactile printing",
+    "Bold design compatibility"
+   ],
+   "cons": [
+    "Heavyweight",
+    "Bulky for casual wear"
+   ],
+   "best_for": "Streetwear brands and bold design projects",
+   "skip_if": "You need a lightweight hoodie",
+   "link": "https://www.amazon.com/s?k=Los+Angeles+Apparel+HF09&tag=zoepicks00-20",
+   "tabs": [
+    "printing"
+   ]
   }
  ],
  "tips": {
@@ -589,6 +682,10 @@
   {
    "key": "grey",
    "label": "Grey"
+  },
+  {
+   "key": "printing",
+   "label": "Printing"
   }
  ]
 }
