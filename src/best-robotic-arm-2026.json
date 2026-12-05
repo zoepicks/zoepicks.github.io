@@ -4,8 +4,12 @@
  "category": "toys_kids",
  "date": "Dec 5, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen from the listed sources, favoring products that appear in multiple sources or rank highest in the Ezvid Wiki list and the ACEBOTT education kit review.",
- "assumptions": "No price information was added unless explicitly stated in a source; all products are assumed to be currently available.",
+ "method": "Picks were based on products mentioned in the provided sources. The Saros Z70 was cited by two sources (CNET and Consumer Reports). The WLKATA Mirobot was highlighted in the footballdi.com review.",
+ "assumptions": "No pricing details were included because the sources only gave a price for the Saros Z70, which is omitted per instructions.",
  "products": [],
+ "verdict": {
+  "pick": "Roborock Saros Z70 Robot Vacuum with OmniGrip Mechanical Arm",
+  "line": "Buy it if you want a robot vacuum that can also move small items around the house. It combines cleaning and a mechanical arm, as noted by CNET and Consumer Reports. The catch is its high price."
+ },
  "draft": true
 }

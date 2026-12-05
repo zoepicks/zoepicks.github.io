@@ -1,6 +1,3 @@
-ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-college-students-2026/index.html
-ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-programmers-2026/index.html
-ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-video-editing-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-work-from-home-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-under-1000-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-under-1000-2026/under-500/index.html
@@ -130,6 +127,7 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pillows-2026/n
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pillows-2026/custom/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pink-headphones-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pink-tripod-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pink-tripod-2026/phone/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-pink-xbox-controller-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-planner-calendar-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-planners-2026/index.html
@@ -385,16 +383,18 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-yoga-mats-2026
 [collect] tavily -> 4 pages
 [collect] 4/4 source pages fetched
 [collect] llm request: 4 sources x 1623 chars, ~2973 in + 4000 out tokens (budget 7000)
+[collect] drop (only 1 sources): Scottevest The Hoodie (Cotton)
+[collect] drop (only 1 sources): Yeezy x Gap Hoodie
 [collect] open web (tavily) -> 15 results
-[collect] extra sources: +2 readable page(s) -> 6 total (treelinereview.com, adventurealan.com)
+[collect] browser fetch 243 chars: https://www.uwbookstore.com/Wisconsin-Badgers/Mens/Sweatshirts
+[collect] http 403 https://www.yelp.com/search?find_desc=Sweatshirts&find_loc=Wisconsin+Dells%2C+WI+53965
+[collect] browser fetch 0 chars: https://www.yelp.com/search?find_desc=Sweatshirts&find_loc=Wisconsin+Dells%2C+WI+53965
+[collect] browser fetch 939 chars: https://shop.bigtenstore.com/wisconsin-badgers/sweatshirts-sweaters
+[collect] extra sources: +2 readable page(s) -> 6 total (yelp.com, shop.bigtenstore.com)
 [collect] retrying with extra sources before giving up
-[collect] llm request: 6 sources x 1068 chars, ~2963 in + 4000 out tokens (budget 7000)
-[collect] drop (only 1 sources): Scottevest Hoodie (Cotton)
-[collect] drop (only 1 sources): Ibex Wool Aire Hoodie
-[collect] drop (only 1 sources): Polartec Alpha Direct Hoodie (REI Co-op Screeline)
-[collect] drop (only 1 sources): Polartec Alpha Direct Hoodie (other models)
+[collect] llm request: 6 sources x 1068 chars, ~2645 in + 4000 out tokens (budget 7000)
 [collect] only 0 well-sourced products for tab wisconsin-sport -> staying todo
 [collect] progress: guide 50 done (best-wisconsin-sports-hoodie-2026) | tried 50 | tavily keys alive 2/4
 [collect] llm summary: 5 key(s) | daily-limit: ['4zVi', '5tBZ', '8SBW', 'ITNE', 'LQ4f'] | too-large: none | per-minute: none
-[collect] llm report: {"keys": 5, "models": 4, "daily": {"5tBZ|openai/gpt-oss-120b": "limit 200,000 used 196,264 requested 3,957", "LQ4f|openai/gpt-oss-120b": "limit 200,000 used 199,747 requested 3,235", "ITNE|openai/gpt-oss-120b": "limit 200,000 used 198,146 requested 3,061", "8SBW|openai/gpt-oss-120b": "limit 200,000 used 197,636 requested 2,407", "4zVi|openai/gpt-oss-120b": "limit 200,000 used 198,448 requested 3,554"}, "toolarge": {}, "minute": {}, "noaccess": {"5tBZ|openai/gpt-oss-120b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "5tBZ|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "5tBZ|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-120b", "4zVi|openai/gpt-oss-20b", "5tBZ|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-20b", "5tBZ|qwen/qwen3.8-27b", "8SBW|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-20b", "ITNE|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-20b", "LQ4f|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-20b"]}
+[collect] llm report: {"keys": 5, "models": 4, "daily": {"4zVi|openai/gpt-oss-120b": "limit 200,000 used 199,779 requested 3,990", "ITNE|openai/gpt-oss-120b": "limit 200,000 used 197,379 requested 3,463", "5tBZ|openai/gpt-oss-120b": "limit 200,000 used 196,675 requested 3,555", "8SBW|openai/gpt-oss-120b": "limit 200,000 used 199,428 requested 2,194", "LQ4f|openai/gpt-oss-120b": "limit 200,000 used 199,488 requested 3,233"}, "toolarge": {}, "minute": {}, "noaccess": {"5tBZ|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "5tBZ|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-120b", "4zVi|openai/gpt-oss-20b", "5tBZ|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-20b", "5tBZ|qwen/qwen3.8-27b", "8SBW|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-20b", "ITNE|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-20b", "LQ4f|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-20b"]}
 [collect] run finished: 50 guide(s) built, 50 topic(s) tried
