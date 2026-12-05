@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-05T11:59:25Z",
+ "updated": "2026-12-05T13:59:37Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -5241,51 +5241,6 @@
     ]
    },
    {
-    "key": "fire-pit",
-    "label": "Fire Pit",
-    "items": [
-     {
-      "asin": "B0GQGSF56D",
-      "name": "Hykolity 31 Inch Fire Pit",
-      "pct": 28,
-      "rating": 4.5,
-      "t": 1796344038,
-      "img": "https://m.media-amazon.com/images/I/71ZOe9ye+WL.jpg",
-      "link": "https://www.amazon.com/dp/B0GQGSF56D?tag=zoepicks00-20",
-      "now": "85.99",
-      "was": "119.99",
-      "reviews": 284,
-      "tier": "budget"
-     },
-     {
-      "asin": "B01DF7MKQG",
-      "name": "Pure Garden Round Outdoor Fire Pit",
-      "pct": 31,
-      "rating": 4.3,
-      "t": 1796345029,
-      "img": "https://m.media-amazon.com/images/I/71tj6v686zL.jpg",
-      "link": "https://www.amazon.com/dp/B01DF7MKQG?tag=zoepicks00-20",
-      "now": "90.20",
-      "was": "130.95",
-      "reviews": 1231,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0FDMBP1BM",
-      "name": "Ninja Fireside360 Fire Pit & Heater",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1796344032,
-      "img": "https://m.media-amazon.com/images/I/41jFd79NQ8L.jpg",
-      "link": "https://www.amazon.com/dp/B0FDMBP1BM?tag=zoepicks00-20",
-      "now": "399.99",
-      "was": "499.99",
-      "reviews": 377,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "prescription-glasses",
     "label": "Prescription Glasses",
     "items": [
@@ -5365,48 +5320,6 @@
       "now": "49.48",
       "was": "64.99",
       "reviews": 497
-     },
-     {
-      "asin": "B0GCZF3W6F",
-      "name": "CAR PASS Heavy Duty Rubber Car Floor Mats",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1796344994,
-      "img": "https://m.media-amazon.com/images/I/81JncNtvkdL.jpg",
-      "link": "https://www.amazon.com/dp/B0GCZF3W6F?tag=zoepicks00-20",
-      "now": "32.68",
-      "was": "40.88",
-      "reviews": 220
-     }
-    ]
-   },
-   {
-    "key": "ice-maker",
-    "label": "Ice Maker",
-    "items": [
-     {
-      "asin": "B0GS552T5S",
-      "name": "Kismile Nugget Ice Maker Countertop",
-      "pct": 24,
-      "rating": 4.4,
-      "t": 1796344018,
-      "img": "https://m.media-amazon.com/images/I/71y44R+0BYL.jpg",
-      "link": "https://www.amazon.com/dp/B0GS552T5S?tag=zoepicks00-20",
-      "now": "144.98",
-      "was": "189.98",
-      "reviews": 3842
-     },
-     {
-      "asin": "B0F42RRJ7L",
-      "name": "Antarctic Star Countertop Ice Maker Machine",
-      "pct": 20,
-      "rating": 4.1,
-      "t": 1796344025,
-      "img": "https://m.media-amazon.com/images/I/61juMt18+rL.jpg",
-      "link": "https://www.amazon.com/dp/B0F42RRJ7L?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "74.99",
-      "reviews": 4357
      }
     ]
    },
@@ -5680,6 +5593,11 @@
     "items": []
    },
    {
+    "key": "fire-pit",
+    "label": "Fire Pit",
+    "items": []
+   },
+   {
     "key": "fireproof-safes",
     "label": "Fireproof Safes",
     "items": []
@@ -5687,6 +5605,11 @@
    {
     "key": "humanoid-robot",
     "label": "Humanoid Robot",
+    "items": []
+   },
+   {
+    "key": "ice-maker",
+    "label": "Ice Maker",
     "items": []
    },
    {
