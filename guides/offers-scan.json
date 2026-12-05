@@ -3458,25 +3458,52 @@
   },
   "laptops:macbooks": {
    "label": "MacBooks",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
-     "asin": "B0H15DK194",
-     "name": "8 in 1 External CD DVD Drive USB 3.0 and Type-C Disc Reader…",
-     "pct": 12,
-     "rating": 4.0,
-     "t": 1796191705,
-     "img": "https://m.media-amazon.com/images/I/617g2rCOKcL.jpg",
-     "link": "https://www.amazon.com/dp/B0H15DK194?tag=zoepicks00-20",
-     "now": "21.99",
-     "was": "24.99",
-     "deal": "Limited time deal",
-     "reviews": 274,
-     "_title": "8 in 1 External CD DVD Drive USB 3.0 and Type-C Disc Reader Burner Player | Optical Drive for PC Laptop Desktop MacBook Ma...",
-     "_price": 21.99
+     "asin": "B0GR1JTFP8",
+     "name": "Apple 2026 MacBook Air 13-inch Laptop",
+     "pct": 19,
+     "rating": 4.7,
+     "t": 1796493179,
+     "img": "https://m.media-amazon.com/images/I/71pkfQGcMKL.jpg",
+     "link": "https://www.amazon.com/dp/B0GR1JTFP8?tag=zoepicks00-20",
+     "now": "1,049.00",
+     "was": "1,299.00",
+     "reviews": 1481,
+     "_title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip: Built for AI, 13.6-inch Liquid Retina Display, 16GB Unified Memory, 51...",
+     "_price": 1049.0
+    },
+    {
+     "asin": "B0GR114BV7",
+     "name": "Apple 2026 MacBook Air 15-inch Laptop",
+     "pct": 13,
+     "rating": 4.7,
+     "t": 1796493179,
+     "img": "https://m.media-amazon.com/images/I/71N5EbSaQqL.jpg",
+     "link": "https://www.amazon.com/dp/B0GR114BV7?tag=zoepicks00-20",
+     "now": "1,299.00",
+     "was": "1,499.00",
+     "reviews": 896,
+     "_title": "Apple 2026 MacBook Air 15-inch Laptop with M5 chip: Built for AI, 15.3-inch Liquid Retina Display, 16GB Unified Memory, 51...",
+     "_price": 1299.0
+    },
+    {
+     "asin": "B0GR6KJ72L",
+     "name": "Apple 2026 MacBook Neo 13-inch Laptop",
+     "pct": 7,
+     "rating": 4.6,
+     "t": 1796493179,
+     "img": "https://m.media-amazon.com/images/I/61MxIxzYvUL.jpg",
+     "link": "https://www.amazon.com/dp/B0GR6KJ72L?tag=zoepicks00-20",
+     "now": "649.99",
+     "was": "699.00",
+     "reviews": 1789,
+     "_title": "Apple 2026 MacBook Neo 13-inch Laptop with A18 Pro chip: Built for AI and Apple Intelligence, Liquid Retina Display, 8GB U...",
+     "_price": 649.99
     }
    ],
-   "scanned": "2026-12-02T06:08:25.109749+00:00",
+   "scanned": "2026-12-05T17:52:59.861879+00:00",
    "via": "sweep"
   },
   "mobiles:fitness-trackers": {
