@@ -1,18 +1,18 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-05T07:04:55.449606+00:00",
+ "generated_at": "2026-12-05T19:14:19.260776+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
   "score_24h_ago": 94,
   "score_change_24h": 0,
-  "pages": 374,
+  "pages": 375,
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 65
+   "low": 81
   },
-  "avg_guide_words": 964,
+  "avg_guide_words": 965,
   "todo": [
    {
     "sev": "high",
@@ -23,6 +23,18 @@
      "(site)"
     ],
     "detail": "contact/privacy page pe asli email nahi laga (placeholder dikh raha hai) - AdSense se pehle lagao"
+   },
+   {
+    "sev": "low",
+    "code": "slow_page",
+    "count": 28,
+    "fix": "Slow pages ki images/HTML size kam karo.",
+    "example": [
+     "/g/best-portable-solar-generator-2026/",
+     "/g/best-ps5-external-storage-2026/",
+     "/g/best-hot-water-bottle-2026/"
+    ],
+    "detail": "load 3.09s"
    },
    {
     "sev": "low",
@@ -47,18 +59,6 @@
      "/g/best-books-on-b2b-selling-2026/"
     ],
     "detail": "description 64 chars (best 70-170)"
-   },
-   {
-    "sev": "low",
-    "code": "slow_page",
-    "count": 12,
-    "fix": "Slow pages ki images/HTML size kam karo.",
-    "example": [
-     "/g/best-leggings-2026/",
-     "/g/best-iphone-vs-ipad-pro-2026/",
-     "/g/best-keyboards-for-typing-2026/"
-    ],
-    "detail": "load 3.2s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -66,7 +66,7 @@
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
-   "guides_live": 368,
+   "guides_live": 369,
    "guides_enough_20plus": true,
    "thin_guides": 0,
    "own_domain": false,
@@ -74,33 +74,33 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-05T00:42:53.050923+00:00",
+    "t": "2026-12-05T13:09:43.743230+00:00",
+    "indexnow": {
+     "submitted": 7,
+     "http": 200
+    }
+   },
+   {
+    "t": "2026-12-05T16:11:58.744647+00:00",
+    "indexnow": {
+     "submitted": 1,
+     "http": 200
+    }
+   },
+   {
+    "t": "2026-12-05T19:14:12.342450+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
-    }
-   },
-   {
-    "t": "2026-12-05T03:45:07.355738+00:00",
-    "indexnow": {
-     "submitted": 2,
-     "http": 200
-    }
-   },
-   {
-    "t": "2026-12-05T06:47:10.640609+00:00",
-    "indexnow": {
-     "submitted": 26,
-     "http": 200
     }
    }
   ]
  },
  "traffic": {
-  "today_visitors": 1,
-  "today_views": 1,
-  "total_visitors": 145,
-  "total_views": 882,
+  "today_visitors": 2,
+  "today_views": 2,
+  "total_visitors": 146,
+  "total_views": 883,
   "since": "2026-10-16",
   "last7": [
    {
@@ -141,21 +141,21 @@
    },
    {
     "day": "2026-12-05",
-    "visitors": 1,
-    "views": 1,
+    "visitors": 2,
+    "views": 2,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 18,
-   "warn": 1,
+   "info": 127,
+   "warn": 5,
    "error": 0
   },
   "last7d": {
-   "info": 1073,
-   "warn": 60,
+   "info": 1182,
+   "warn": 64,
    "error": 1
   },
   "modules_with_errors_7d": [
@@ -172,21 +172,21 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 48
+    "warnings": 52
    }
   ],
   "collector": {
    "today": {
-    "total": 1,
-    "ok": 1,
+    "total": 5,
+    "ok": 5,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 55,
-    "ok": 45,
+    "total": 59,
+    "ok": 49,
     "failed": 10,
     "cancelled": 0,
     "running": 0,
@@ -256,12 +256,18 @@
   },
   "site_deploys": {
    "today": {
-    "total": 20,
-    "ok": 19,
-    "failed": 1,
+    "total": 137,
+    "ok": 135,
+    "failed": 2,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 6024,
+      "at": "2026-12-05T08:42:53Z",
+      "event": "push",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47500507663"
+     },
      {
       "run": 5980,
       "at": "2026-12-05T06:32:05Z",
@@ -272,11 +278,17 @@
    },
    "last7d": {
     "total": 300,
-    "ok": 289,
-    "failed": 10,
-    "cancelled": 1,
+    "ok": 292,
+    "failed": 8,
+    "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 6024,
+      "at": "2026-12-05T08:42:53Z",
+      "event": "push",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47500507663"
+     },
      {
       "run": 5980,
       "at": "2026-12-05T06:32:05Z",
@@ -318,29 +330,31 @@
       "at": "2026-12-04T05:53:21Z",
       "event": "push",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47277159026"
-     },
-     {
-      "run": 5783,
-      "at": "2026-12-03T12:38:56Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47107685003"
-     },
-     {
-      "run": 5751,
-      "at": "2026-12-03T10:57:57Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47091276052"
-     },
-     {
-      "run": 5746,
-      "at": "2026-12-03T10:45:45Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47089272526"
      }
     ]
    }
   },
   "recent_problems": [
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 3 HIGH issue(s): fetch_failed, contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
    {
     "module": "ZOESEO",
     "level": "w",
@@ -360,68 +374,22 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    }
   ]
  },
  "content": {
-  "live_guides": 368,
+  "live_guides": 369,
   "missing_topics_by_status": {
-   "open": 3,
+   "built": 97,
    "covered": 32,
-   "built": 96,
-   "queued": 69
+   "queued": 71
   },
   "missing_new": {
    "today": 0,
-   "d7": 56,
+   "d7": 48,
    "d30": 158
   },
-  "open_topics": [
-   {
-    "topic": "kick scooter",
-    "leads": "1",
-    "budget": null,
-    "status": "open",
-    "first_at": "1796420889",
-    "last_at": "1796420889"
-   },
-   {
-    "topic": "eucalyptus perfume",
-    "leads": "2",
-    "budget": null,
-    "status": "open",
-    "first_at": "1796419086",
-    "last_at": "1796419244"
-   },
-   {
-    "topic": "facial cleanser",
-    "leads": "1",
-    "budget": null,
-    "status": "open",
-    "first_at": "1796419094",
-    "last_at": "1796419094"
-   }
-  ]
+  "open_topics": []
  },
  "search_console": {
   "ok": true,
@@ -758,13 +726,13 @@
    "live": {
     "http": 200,
     "valid_xml": true,
-    "urls": 374,
+    "urls": 375,
     "other_host_urls": 0,
-    "live_pages_crawled": 374
+    "live_pages_crawled": 375
    },
    "permission": "siteOwner",
-   "resubmitted": true,
-   "put": "ok",
+   "resubmitted": null,
+   "put": null,
    "listed_paths": [
     "https://zoepicks.github.io/sitemap.xml"
    ]
