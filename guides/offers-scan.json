@@ -6441,61 +6441,47 @@
   },
   "accessories:sd-card": {
    "label": "Sd Card",
-   "tries": 1,
+   "tries": 2,
    "items": [
     {
      "asin": "B0GDQW8GQX",
      "name": "SANDISK 256GB Extreme PRO SD Memory Card",
      "pct": 31,
      "rating": 4.8,
-     "t": 1796120183,
+     "t": 1796440980,
      "img": "https://m.media-amazon.com/images/I/71FqaSEmhXL.jpg",
      "link": "https://www.amazon.com/dp/B0GDQW8GQX?tag=zoepicks00-20",
      "now": "89.99",
      "was": "129.99",
-     "reviews": 1784,
+     "reviews": 1817,
      "_title": "SANDISK 256GB Extreme PRO SD Memory Card, Up to 250MB/s Read Speeds, UHS-I | V30, U3, C10, 4K UHD, Full HD, Up to 170MB/s ...",
      "_price": 89.99
     },
     {
      "asin": "B0GDQZCZB5",
      "name": "SANDISK 64GB Extreme PRO SD Memory Card",
-     "pct": 30,
+     "pct": 31,
      "rating": 4.8,
-     "t": 1796120183,
+     "t": 1796440980,
      "img": "https://m.media-amazon.com/images/I/71ajbRTlASL.jpg",
      "link": "https://www.amazon.com/dp/B0GDQZCZB5?tag=zoepicks00-20",
-     "now": "34.88",
+     "now": "34.49",
      "was": "49.99",
-     "reviews": 1784,
+     "reviews": 1817,
      "_title": "SANDISK 64GB Extreme PRO SD Memory Card, Up to 200MB/s Read Speeds, UHS-I | V30, U3, C10, 4K UHD, Full HD, Up to 90MB/s Wr...",
-     "_price": 34.88
-    },
-    {
-     "asin": "B0G8LGGX9B",
-     "name": "SANDISK 64GB Ultra SD Memory Card",
-     "pct": 15,
-     "rating": 4.6,
-     "t": 1796120183,
-     "img": "https://m.media-amazon.com/images/I/71I3OD7J3EL.jpg",
-     "link": "https://www.amazon.com/dp/B0G8LGGX9B?tag=zoepicks00-20",
-     "now": "20.39",
-     "was": "23.99",
-     "reviews": 411,
-     "_title": "SANDISK 64GB Ultra SD Memory Card, Up to 145MB/s Read Speeds, UHS-I | U1, C10, Full HD, Ideal for Compact to Mid Range Cam...",
-     "_price": 20.39
+     "_price": 34.49
     },
     {
      "asin": "B0G8LS3LXG",
      "name": "SANDISK 128GB Ultra SD Memory Card",
      "pct": 11,
      "rating": 4.6,
-     "t": 1796120183,
+     "t": 1796440980,
      "img": "https://m.media-amazon.com/images/I/71HtQWwG1DL.jpg",
      "link": "https://www.amazon.com/dp/B0G8LS3LXG?tag=zoepicks00-20",
      "now": "31.99",
      "was": "35.99",
-     "reviews": 411,
+     "reviews": 430,
      "_title": "SANDISK 128GB Ultra SD Memory Card, Up to 195MB/s Read Speeds, UHS-I | U1, C10, Full HD, Ideal for Compact to Mid Range Ca...",
      "_price": 31.99
     },
@@ -6504,7 +6490,7 @@
      "name": "DIGIERA 128GB LSU200 SDXC UHS-II Memory Card",
      "pct": 10,
      "rating": 4.1,
-     "t": 1796120183,
+     "t": 1796440980,
      "img": "https://m.media-amazon.com/images/I/71paVpWcjEL.jpg",
      "link": "https://www.amazon.com/dp/B0DQL57D32?tag=zoepicks00-20",
      "now": "107.99",
@@ -6515,21 +6501,35 @@
      "_price": 107.99
     },
     {
+     "asin": "B0G8LNFNJB",
+     "name": "SANDISK 256GB Extreme SD Memory Card",
+     "pct": 8,
+     "rating": 4.8,
+     "t": 1796440980,
+     "img": "https://m.media-amazon.com/images/I/71E74s+tVjL.jpg",
+     "link": "https://www.amazon.com/dp/B0G8LNFNJB?tag=zoepicks00-20",
+     "now": "73.49",
+     "was": "79.99",
+     "reviews": 371,
+     "_title": "SANDISK 256GB Extreme SD Memory Card, Up to 230MB/s Read Speeds, UHS-I | V30, U3, C10, 4K UHD Video Recording, Up to 160M...",
+     "_price": 73.49
+    },
+    {
      "asin": "B09X7G85JC",
      "name": "SANDISK 32GB Extreme PRO SD Memory Card",
-     "pct": 5,
+     "pct": 7,
      "rating": 4.8,
-     "t": 1796120183,
+     "t": 1796440980,
      "img": "https://m.media-amazon.com/images/I/71wUsZrs-cL.jpg",
      "link": "https://www.amazon.com/dp/B09X7G85JC?tag=zoepicks00-20",
-     "now": "27.56",
+     "now": "26.94",
      "was": "28.99",
-     "reviews": 71670,
+     "reviews": 71729,
      "_title": "SANDISK 32GB Extreme PRO SD Memory Card, Up to 100MB/s Read Speeds, UHS-I | V30, U3, C10, 4K UHD, Up to 90MB/s Write Speed...",
-     "_price": 27.56
+     "_price": 26.94
     }
    ],
-   "scanned": "2026-12-01T10:16:23.317969+00:00"
+   "scanned": "2026-12-05T03:23:00.934224+00:00"
   },
   "accessories:travel-adapters": {
    "label": "Travel Adapters",
