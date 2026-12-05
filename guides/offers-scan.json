@@ -4483,14 +4483,14 @@
   },
   "office_books:document-scanners": {
    "label": "Document Scanners",
-   "tries": 4,
+   "tries": 5,
    "items": [
     {
      "asin": "B09TRZLPXP",
      "name": "Canon PIXMA TR8620a",
      "pct": 35,
      "rating": 4.0,
-     "t": 1796382989,
+     "t": 1796438980,
      "img": "https://m.media-amazon.com/images/I/71AmpsLRRvL.jpg",
      "link": "https://www.amazon.com/dp/B09TRZLPXP?tag=zoepicks00-20",
      "now": "140.00",
@@ -4501,7 +4501,7 @@
      "_price": 140.0
     }
    ],
-   "scanned": "2026-12-04T11:16:29.960026+00:00",
+   "scanned": "2026-12-05T02:49:40.610866+00:00",
    "via": "sweep"
   },
   "pets:cat-litter": {
@@ -25340,7 +25340,7 @@
    "types": 8
   },
   "office_books": {
-   "at": "2026-12-04T11:16:29.960026+00:00",
+   "at": "2026-12-05T02:49:40.610866+00:00",
    "pages": 10,
    "cards": 200,
    "offer_cards": 196,
