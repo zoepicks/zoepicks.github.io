@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-05T00:42:56.088048+00:00",
+ "updated": "2026-12-05T03:45:12.305305+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,23 +14,17 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1796431375.32864,
+ "last_run_ts": 1796442310.654671,
  "last_report_ts": 1796409512.0421846,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 2,
+  "high": 1,
   "med": 0,
-  "low": 70
+  "low": 85
  },
  "recent_runs": [
-  {
-   "t": "2026-12-03T21:04:10",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-04T00:06:34",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-05T03:45:07",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 2
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-04T18:37:53",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-04T18:37:53",
-   "what": "IndexNow: 3 URL Bing ko bheje",
-   "ok": true
-  },
-  {
-   "t": "2026-12-04T18:38:32",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
   {
    "t": "2026-12-04T21:40:42",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-05T00:42:55",
    "what": "SEO check: score 94 (+0), 370 pages, 2 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-05T03:45:10",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-05T03:45:10",
+   "what": "SEO check: score 94 (+0), 372 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-05T03:45:10",
+   "what": "IndexNow: 2 URL Bing ko bheje",
    "ok": true
   }
  ]
