@@ -10163,5 +10163,26 @@
   "parent": "best-paperback-book-2026",
   "tab": "fiction",
   "tab_label": "Fiction"
+ },
+ {
+  "title": "Best Eucalyptus Perfume (2026)",
+  "slug": "best-eucalyptus-perfume-2026",
+  "category": "beauty_health",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads",
+  "parent": "best-perfumes-2026",
+  "tab": "eucalyptu",
+  "tab_label": "Eucalyptu"
+ },
+ {
+  "title": "Best Kick Scooter (2026)",
+  "slug": "best-kick-scooter-2026",
+  "category": "other",
+  "high_ticket": false,
+  "status": "todo",
+  "priority": 0,
+  "source": "buyer-leads"
  }
 ]
