@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-05T18:00:08Z",
+ "updated": "2026-12-05T18:33:57Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -81,29 +81,18 @@
   ],
   "electronics": [
    {
-    "asin": "B0C1QWWZR4",
-    "name": "JBL Tune Buds - Noise Cancelling Earbuds",
-    "pct": 55,
-    "rating": 4.1,
-    "t": 1796450733,
-    "img": "https://m.media-amazon.com/images/I/51EZig0rEAL.jpg",
-    "link": "https://www.amazon.com/dp/B0C1QWWZR4?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B0HMVQ5QF1",
-    "name": "GNMN Active Noise Cancelling Ear Buds Wireless Earbuds…",
-    "pct": 56,
-    "rating": 4.4,
-    "t": 1796492494,
-    "img": "https://m.media-amazon.com/images/I/717VeiPNjDL.jpg",
-    "link": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=zoepicks00-20",
-    "now": "79.98",
-    "was": "179.99",
+    "asin": "B0HQB554PL",
+    "name": "Bone Conduction Open-Ear Headphones",
+    "pct": 71,
+    "rating": 5.0,
+    "t": 1796495037,
+    "img": "https://m.media-amazon.com/images/I/61XrXyXQnDL.jpg",
+    "link": "https://www.amazon.com/dp/B0HQB554PL?tag=zoepicks00-20",
+    "now": "28.99",
+    "was": "99.99",
     "deal": "Limited time deal",
-    "reviews": 502,
-    "tier": "mid"
+    "reviews": 255,
+    "tier": "budget"
    },
    {
     "asin": "B0HR9PNVWJ",
@@ -117,6 +106,20 @@
     "was": "240.00",
     "deal": "Limited time deal",
     "reviews": 163,
+    "tier": "mid"
+   },
+   {
+    "asin": "B0H1GNCT7Q",
+    "name": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround…",
+    "pct": 55,
+    "rating": 4.8,
+    "t": 1796495156,
+    "img": "https://m.media-amazon.com/images/I/7189t8qrtiL.jpg",
+    "link": "https://www.amazon.com/dp/B0H1GNCT7Q?tag=zoepicks00-20",
+    "now": "999.00",
+    "was": "2,199.00",
+    "deal": "Limited time deal",
+    "reviews": 41,
     "tier": "premium"
    }
   ],
@@ -2432,6 +2435,26 @@
   ],
   "electronics": [
    {
+    "key": "noise-reducing-headphones",
+    "label": "Noise Reducing Headphones",
+    "items": [
+     {
+      "asin": "B0HQB554PL",
+      "name": "Bone Conduction Open-Ear Headphones",
+      "pct": 71,
+      "rating": 5.0,
+      "t": 1796495037,
+      "img": "https://m.media-amazon.com/images/I/61XrXyXQnDL.jpg",
+      "link": "https://www.amazon.com/dp/B0HQB554PL?tag=zoepicks00-20",
+      "now": "28.99",
+      "was": "99.99",
+      "deal": "Limited time deal",
+      "reviews": 255,
+      "tier": "budget"
+     }
+    ]
+   },
+   {
     "key": "noise-cancelling-headphones",
     "label": "Noise Cancelling Headphones",
     "items": [
@@ -2472,6 +2495,54 @@
       "was": "240.00",
       "deal": "Limited time deal",
       "reviews": 163,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "surround-sound-system",
+    "label": "Surround Sound System",
+    "items": [
+     {
+      "asin": "B0H4M1G5L4",
+      "name": "ULTIMEA 5.1 TV Sound Bar",
+      "pct": 41,
+      "rating": 4.2,
+      "t": 1796495156,
+      "img": "https://m.media-amazon.com/images/I/61NR7jSm-rL.jpg",
+      "link": "https://www.amazon.com/dp/B0H4M1G5L4?tag=zoepicks00-20",
+      "now": "99.99",
+      "was": "169.99",
+      "deal": "Limited time deal",
+      "reviews": 128,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FLK5VJD2",
+      "name": "ULTIMEA Skywave X40 5.1.2ch Sound Bar",
+      "pct": 35,
+      "rating": 4.5,
+      "t": 1796495156,
+      "img": "https://m.media-amazon.com/images/I/812GLPJn2aL.jpg",
+      "link": "https://www.amazon.com/dp/B0FLK5VJD2?tag=zoepicks00-20",
+      "now": "299.00",
+      "was": "459.00",
+      "deal": "Limited time deal",
+      "reviews": 280,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0H1GNCT7Q",
+      "name": "ULTIMEA Skywave X100 Dual 9.2.6 THX-Tuned Wireless Surround…",
+      "pct": 55,
+      "rating": 4.8,
+      "t": 1796495156,
+      "img": "https://m.media-amazon.com/images/I/7189t8qrtiL.jpg",
+      "link": "https://www.amazon.com/dp/B0H1GNCT7Q?tag=zoepicks00-20",
+      "now": "999.00",
+      "was": "2,199.00",
+      "deal": "Limited time deal",
+      "reviews": 41,
       "tier": "premium"
      }
     ]
@@ -2569,17 +2640,16 @@
     "label": "Bluetooth Speakers",
     "items": [
      {
-      "asin": "B0BRKPVZB4",
-      "name": "BolaButty Portable Bluetooth Speaker",
-      "pct": 33,
-      "rating": 4.5,
+      "asin": "B0CTNWBT1Z",
+      "name": "JBL Go 4 - Ultra-Portable",
+      "pct": 36,
+      "rating": 4.6,
       "t": 1796492494,
-      "img": "https://m.media-amazon.com/images/I/8165VSHcJlL.jpg",
-      "link": "https://www.amazon.com/dp/B0BRKPVZB4?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "29.99",
-      "deal": "Limited time deal",
-      "reviews": 40584,
+      "img": "https://m.media-amazon.com/images/I/71kzInVwzgL.jpg",
+      "link": "https://www.amazon.com/dp/B0CTNWBT1Z?tag=zoepicks00-20",
+      "now": "31.95",
+      "was": "49.95",
+      "reviews": 20760,
       "tier": "budget"
      },
      {
@@ -2597,16 +2667,16 @@
       "tier": "mid"
      },
      {
-      "asin": "B0D6WD2QSQ",
-      "name": "Bose SoundLink Flex Bluetooth Speaker",
-      "pct": 34,
-      "rating": 4.7,
+      "asin": "B0DN35M7S9",
+      "name": "JBL Charge 6 - Portable Waterproof & DropProof Bluetooth…",
+      "pct": 30,
+      "rating": 4.6,
       "t": 1796492494,
-      "img": "https://m.media-amazon.com/images/I/7192Qca-fUL.jpg",
-      "link": "https://www.amazon.com/dp/B0D6WD2QSQ?tag=zoepicks00-20",
-      "now": "99.00",
-      "was": "149.00",
-      "reviews": 14235,
+      "img": "https://m.media-amazon.com/images/I/8179N0kJ2QL.jpg",
+      "link": "https://www.amazon.com/dp/B0DN35M7S9?tag=zoepicks00-20",
+      "now": "139.95",
+      "was": "199.95",
+      "reviews": 7124,
       "tier": "premium"
      }
     ]
@@ -2674,38 +2744,6 @@
       "now": "88.50",
       "was": "149.99",
       "reviews": 9230
-     }
-    ]
-   },
-   {
-    "key": "surround-sound-system",
-    "label": "Surround Sound System",
-    "items": [
-     {
-      "asin": "B0C548MYF3",
-      "name": "Bose Smart Ultra Dolby Atmos Soundbar",
-      "pct": 40,
-      "rating": 4.2,
-      "t": 1796491762,
-      "img": "https://m.media-amazon.com/images/I/51Kw3PC65qL.jpg",
-      "link": "https://www.amazon.com/dp/B0C548MYF3?tag=zoepicks00-20",
-      "now": "599.00",
-      "was": "999.00",
-      "deal": "Limited time deal",
-      "reviews": 845
-     },
-     {
-      "asin": "B0DYWTWN8R",
-      "name": "Sony BRAVIA Theater System 6 5.1ch Soundbar",
-      "pct": 31,
-      "rating": 4.3,
-      "t": 1796491762,
-      "img": "https://m.media-amazon.com/images/I/71UPihjl+pL.jpg",
-      "link": "https://www.amazon.com/dp/B0DYWTWN8R?tag=zoepicks00-20",
-      "now": "548.00",
-      "was": "799.99",
-      "deal": "Limited time deal",
-      "reviews": 571
      }
     ]
    },
@@ -2824,9 +2862,52 @@
     ]
    },
    {
-    "key": "noise-reducing-headphones",
-    "label": "Noise Reducing Headphones",
-    "items": []
+    "key": "stereo-system",
+    "label": "Stereo System",
+    "items": [
+     {
+      "asin": "B08376LRQ4",
+      "name": "Philips Portable Boombox CD Player Bluetooth FM Radio MP3…",
+      "pct": 18,
+      "rating": 4.2,
+      "t": 1796495092,
+      "img": "https://m.media-amazon.com/images/I/714UYsqfdPL.jpg",
+      "link": "https://www.amazon.com/dp/B08376LRQ4?tag=zoepicks00-20",
+      "now": "139.99",
+      "was": "169.99",
+      "deal": "Limited time deal",
+      "reviews": 2987,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0H4MQSHDN",
+      "name": "Philips Bluetooth Stereo System",
+      "pct": 15,
+      "rating": 4.2,
+      "t": 1796495092,
+      "img": "https://m.media-amazon.com/images/I/61jxAZWkiUL.jpg",
+      "link": "https://www.amazon.com/dp/B0H4MQSHDN?tag=zoepicks00-20",
+      "now": "143.99",
+      "was": "169.99",
+      "deal": "Limited time deal",
+      "reviews": 5603,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HN2LYY71",
+      "name": "Philips CD Player with Speakers",
+      "pct": 10,
+      "rating": 4.2,
+      "t": 1796495092,
+      "img": "https://m.media-amazon.com/images/I/71777xSZ4OL.jpg",
+      "link": "https://www.amazon.com/dp/B0HN2LYY71?tag=zoepicks00-20",
+      "now": "224.99",
+      "was": "249.99",
+      "deal": "Limited time deal",
+      "reviews": 626,
+      "tier": "premium"
+     }
+    ]
    },
    {
     "key": "street-photography-camera",
@@ -2859,11 +2940,6 @@
     "items": []
    },
    {
-    "key": "stereo-system",
-    "label": "Stereo System",
-    "items": []
-   },
-   {
     "key": "drone",
     "label": "Drone",
     "items": []
@@ -2875,17 +2951,17 @@
     "label": "Slippers",
     "items": [
      {
-      "asin": "B0DPMCH6GB",
-      "name": "OOW Cozy House Slippers",
-      "pct": 52,
+      "asin": "B0BYNYWKC7",
+      "name": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam…",
+      "pct": 61,
       "rating": 4.6,
       "t": 1796492597,
-      "img": "https://m.media-amazon.com/images/I/61J3g8pdz7L.jpg",
-      "link": "https://www.amazon.com/dp/B0DPMCH6GB?tag=zoepicks00-20",
-      "now": "12.98",
-      "was": "26.99",
+      "img": "https://m.media-amazon.com/images/I/71yhTG8TNrL.jpg",
+      "link": "https://www.amazon.com/dp/B0BYNYWKC7?tag=zoepicks00-20",
+      "now": "13.97",
+      "was": "35.99",
       "deal": "Limited time deal",
-      "reviews": 2406,
+      "reviews": 11339,
       "tier": "budget"
      },
      {
@@ -3005,6 +3081,51 @@
     ]
    },
    {
+    "key": "crewneck-sweatshirt",
+    "label": "Crewneck Sweatshirt",
+    "items": [
+     {
+      "asin": "B07MGYHJRH",
+      "name": "Gildan Unisex Adult Fleece Crewneck Sweatshirt",
+      "pct": 35,
+      "rating": 4.6,
+      "t": 1796495173,
+      "img": "https://m.media-amazon.com/images/I/61gTb+6e+LL.jpg",
+      "link": "https://www.amazon.com/dp/B07MGYHJRH?tag=zoepicks00-20",
+      "now": "10.78",
+      "was": "16.49",
+      "reviews": 48901,
+      "tier": "budget"
+     },
+     {
+      "asin": "B08YHDZV2T",
+      "name": "Fruit of the Loom Men's Eversoft Fleece Crewneck Sweatshirts",
+      "pct": 7,
+      "rating": 4.6,
+      "t": 1796495173,
+      "img": "https://m.media-amazon.com/images/I/81X86h+nDSL.jpg",
+      "link": "https://www.amazon.com/dp/B08YHDZV2T?tag=zoepicks00-20",
+      "now": "15.83",
+      "was": "16.99",
+      "reviews": 32429,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0GFG5HVV9",
+      "name": "GAP Men's Logo Crewneck Fleece Sweatshirt",
+      "pct": 51,
+      "rating": 4.5,
+      "t": 1796495173,
+      "img": "https://m.media-amazon.com/images/I/51unkP0s8UL.jpg",
+      "link": "https://www.amazon.com/dp/B0GFG5HVV9?tag=zoepicks00-20",
+      "now": "34.00",
+      "was": "69.95",
+      "reviews": 171,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "running-shoes",
     "label": "Running Shoes",
     "items": [
@@ -3018,7 +3139,35 @@
       "link": "https://www.amazon.com/dp/B0DTF3GFVJ?tag=zoepicks00-20",
       "now": "18.45",
       "was": "36.90",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FXN2QBWW",
+      "name": "Under Armour Men's UA Surge 5 Shoe",
+      "pct": 30,
+      "rating": 4.6,
+      "t": 1796495243,
+      "img": "https://m.media-amazon.com/images/I/51sxGPMeVLL.jpg",
+      "link": "https://www.amazon.com/dp/B0FXN2QBWW?tag=zoepicks00-20",
+      "now": "45.50",
+      "was": "65.00",
+      "reviews": 266,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0G2RN89YM",
+      "name": "Nike Men's Winflo 12 Road Running Shoes",
+      "pct": 33,
+      "rating": 4.6,
+      "t": 1796495243,
+      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
+      "link": "https://www.amazon.com/dp/B0G2RN89YM?tag=zoepicks00-20",
+      "now": "79.97",
+      "was": "120.00",
+      "deal": "Limited time deal",
+      "reviews": 427,
+      "tier": "premium"
      }
     ]
    },
@@ -3082,6 +3231,53 @@
       "was": "43.97",
       "deal": "Limited time deal",
       "reviews": 15098
+     }
+    ]
+   },
+   {
+    "key": "sandals",
+    "label": "Sandals",
+    "items": [
+     {
+      "asin": "B092V4BCYD",
+      "name": "FITORY Womens Open Toe Slippers,Faux Rabbit Fur Cork Slides…",
+      "pct": 41,
+      "rating": 4.3,
+      "t": 1796495263,
+      "img": "https://m.media-amazon.com/images/I/81FmthaCwpL.jpg",
+      "link": "https://www.amazon.com/dp/B092V4BCYD?tag=zoepicks00-20",
+      "now": "18.98",
+      "was": "31.99",
+      "deal": "Limited time deal",
+      "reviews": 10783,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0BN3GQFKN",
+      "name": "FITORY Womens Flat Sandals Fashion Slides",
+      "pct": 49,
+      "rating": 4.3,
+      "t": 1796495263,
+      "img": "https://m.media-amazon.com/images/I/61cA2WpKDqL.jpg",
+      "link": "https://www.amazon.com/dp/B0BN3GQFKN?tag=zoepicks00-20",
+      "now": "19.98",
+      "was": "38.99",
+      "deal": "Limited time deal",
+      "reviews": 2739,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0F33PJBNJ",
+      "name": "Under Armour Men's Ignite Pro Slide Sandal",
+      "pct": 30,
+      "rating": 4.4,
+      "t": 1796495263,
+      "img": "https://m.media-amazon.com/images/I/411XV6R+M7L.jpg",
+      "link": "https://www.amazon.com/dp/B0F33PJBNJ?tag=zoepicks00-20",
+      "now": "28.00",
+      "was": "40.00",
+      "reviews": 2505,
+      "tier": "premium"
      }
     ]
    },
@@ -3210,6 +3406,24 @@
       "was": "32.29",
       "deal": "Limited time deal",
       "reviews": 1289
+     }
+    ]
+   },
+   {
+    "key": "polo-shirt",
+    "label": "Polo Shirt",
+    "items": [
+     {
+      "asin": "B0H726Q6JT",
+      "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
+      "pct": 38,
+      "rating": 4.3,
+      "t": 1796495203,
+      "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
+      "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
+      "now": "68.27",
+      "was": "110.00",
+      "reviews": 80
      }
     ]
    },
@@ -3363,18 +3577,8 @@
     ]
    },
    {
-    "key": "crewneck-sweatshirt",
-    "label": "Crewneck Sweatshirt",
-    "items": []
-   },
-   {
     "key": "medium-luggage",
     "label": "Medium Luggage",
-    "items": []
-   },
-   {
-    "key": "polo-shirt",
-    "label": "Polo Shirt",
     "items": []
    },
    {
@@ -3405,11 +3609,6 @@
    {
     "key": "workout-clothes",
     "label": "Workout Clothes",
-    "items": []
-   },
-   {
-    "key": "sandals",
-    "label": "Sandals",
     "items": []
    }
   ],
@@ -6500,20 +6699,6 @@
     "label": "Soundbars",
     "items": [
      {
-      "asin": "B0H93DKF1H",
-      "name": "TOVZAIX Sound Bar, 100W Sound Bar",
-      "pct": 33,
-      "rating": 4.5,
-      "t": 1796491762,
-      "img": "https://m.media-amazon.com/images/I/712HRQAqpwL.jpg",
-      "link": "https://www.amazon.com/dp/B0H93DKF1H?tag=zoepicks00-20",
-      "now": "59.99",
-      "was": "89.99",
-      "deal": "Limited time deal",
-      "reviews": 98,
-      "tier": "budget"
-     },
-     {
       "asin": "B0GWKCF7YT",
       "name": "LG S6FTR 5.1 ch. Home Theater Soundbar",
       "pct": 38,
@@ -6525,6 +6710,20 @@
       "was": "399.99",
       "deal": "Limited time deal",
       "reviews": 29,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FLK5VJD2",
+      "name": "ULTIMEA Skywave X40 5.1.2ch Sound Bar",
+      "pct": 35,
+      "rating": 4.5,
+      "t": 1796495156,
+      "img": "https://m.media-amazon.com/images/I/812GLPJn2aL.jpg",
+      "link": "https://www.amazon.com/dp/B0FLK5VJD2?tag=zoepicks00-20",
+      "now": "299.00",
+      "was": "459.00",
+      "deal": "Limited time deal",
+      "reviews": 280,
       "tier": "mid"
      },
      {
