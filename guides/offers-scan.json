@@ -12170,9 +12170,24 @@
   },
   "other:18v-battery": {
    "label": "18v Battery",
-   "tries": 1,
-   "items": [],
-   "scanned": "2026-12-03T21:29:37.164400+00:00"
+   "tries": 2,
+   "items": [
+    {
+     "asin": "B0B8TDYXBP",
+     "name": "Milwaukee 48-11-1850R M18 18V 5Ah XC Extended Capacity…",
+     "pct": 6,
+     "rating": 4.6,
+     "t": 1796582811,
+     "img": "https://m.media-amazon.com/images/I/71kNwjPWwwL.jpg",
+     "link": "https://www.amazon.com/dp/B0B8TDYXBP?tag=zoepicks00-20",
+     "now": "132.00",
+     "was": "139.99",
+     "reviews": 1336,
+     "_title": "Milwaukee 48-11-1850R M18 18V 5Ah XC Extended Capacity Resistant Battery 2 Pack, (48-11-1850Rx2)",
+     "_price": 132.0
+    }
+   ],
+   "scanned": "2026-12-06T18:46:51.502719+00:00"
   },
   "other:astra-opus-gemini-argon": {
    "label": "Astra Opus Gemini Argon",
