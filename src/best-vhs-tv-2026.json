@@ -4,12 +4,8 @@
  "category": "smart_home",
  "date": "Dec 6, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by counting product mentions across the provided sources and favoring those cited by multiple sites.",
- "assumptions": "No pricing info was given in the excerpts, so price fields are null.",
+ "method": "Picks were chosen from TechRadar (0), CNET (1), XDA‑Developers (2) and EachMoment (3). Products mentioned by more than one source were prioritized.",
+ "assumptions": "No price data was provided in the excerpts, so price fields are null.",
  "products": [],
- "verdict": {
-  "pick": "RetroBox VHS Combo TV",
-  "line": "Buy it if you want a retro‑gaming CRT that plays VHS tapes; its throwback design and CRT screen give authentic video game feel, but it’s not yet officially released."
- },
  "draft": true
 }
