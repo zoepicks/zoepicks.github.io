@@ -1,29 +1,19 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-06T10:42:52.437173+00:00",
+ "generated_at": "2026-12-06T22:52:10.436559+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
   "score_24h_ago": 94,
   "score_change_24h": 0,
-  "pages": 376,
+  "pages": 374,
   "issue_counts": {
-   "high": 2,
+   "high": 1,
    "med": 0,
-   "low": 63
+   "low": 60
   },
-  "avg_guide_words": 962,
+  "avg_guide_words": 960,
   "todo": [
-   {
-    "sev": "high",
-    "code": "http_error",
-    "count": 1,
-    "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-    "example": [
-     "/g/best-astra-opus-gemini-argon-2026/"
-    ],
-    "detail": "HTTP 503"
-   },
    {
     "sev": "high",
     "code": "contact_email_placeholder",
@@ -37,7 +27,7 @@
    {
     "sev": "low",
     "code": "title_length",
-    "count": 28,
+    "count": 27,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
     "example": [
      "/g/best-hiking-backpacks-2026/",
@@ -61,58 +51,58 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 10,
+    "count": 8,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-hair-styling-brush-2026/",
-     "/g/best-makeup-vanity-bag-2026/",
-     "/g/best-noise-reducing-headphones-2026/"
+     "/g/best-carpet-stain-remover-2026/",
+     "/g/best-3d-printer-kit-2026/",
+     "/g/best-baby-gate-2026/"
     ],
-    "detail": "load 3.1s"
+    "detail": "load 3.09s"
    }
   ],
-  "new_issue_types_since_last_brief": [
+  "new_issue_types_since_last_brief": [],
+  "fixed_issue_types_since_last_brief": [
    "http_error"
   ],
-  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
-   "guides_live": 370,
+   "guides_live": 368,
    "guides_enough_20plus": true,
-   "thin_guides": 1,
+   "thin_guides": 0,
    "own_domain": false,
    "no_broken_links": true
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-06T04:21:12.655587+00:00",
+    "t": "2026-12-06T16:47:44.151762+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-06T07:23:14.739975+00:00",
+    "t": "2026-12-06T19:49:56.345397+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-06T10:42:45.636784+00:00",
+    "t": "2026-12-06T22:52:03.249441+00:00",
     "indexnow": {
-     "submitted": 3,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    }
   ]
  },
  "traffic": {
-  "today_visitors": 1,
-  "today_views": 1,
-  "total_visitors": 147,
-  "total_views": 884,
+  "today_visitors": 2,
+  "today_views": 2,
+  "total_visitors": 148,
+  "total_views": 885,
   "since": "2026-10-16",
   "last7": [
    {
@@ -153,21 +143,21 @@
    },
    {
     "day": "2026-12-06",
-    "visitors": 1,
-    "views": 1,
+    "visitors": 2,
+    "views": 2,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 31,
-   "warn": 3,
+   "info": 105,
+   "warn": 7,
    "error": 0
   },
   "last7d": {
-   "info": 1078,
-   "warn": 62,
+   "info": 1152,
+   "warn": 66,
    "error": 1
   },
   "modules_with_errors_7d": [
@@ -184,21 +174,21 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 50
+    "warnings": 54
    }
   ],
   "collector": {
    "today": {
-    "total": 2,
-    "ok": 2,
+    "total": 4,
+    "ok": 4,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 52,
-    "ok": 47,
+    "total": 54,
+    "ok": 49,
     "failed": 5,
     "cancelled": 0,
     "running": 0,
@@ -238,10 +228,10 @@
   },
   "site_deploys": {
    "today": {
-    "total": 112,
-    "ok": 111,
+    "total": 151,
+    "ok": 149,
     "failed": 1,
-    "cancelled": 0,
+    "cancelled": 1,
     "running": 0,
     "failed_runs": [
      {
@@ -255,8 +245,8 @@
    "last7d": {
     "total": 300,
     "ok": 295,
-    "failed": 5,
-    "cancelled": 0,
+    "failed": 4,
+    "cancelled": 1,
     "running": 0,
     "failed_runs": [
      {
@@ -282,17 +272,31 @@
       "at": "2026-12-04T13:33:01Z",
       "event": "push",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47344860395"
-     },
-     {
-      "run": 5940,
-      "at": "2026-12-04T11:27:21Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/47325377212"
      }
     ]
    }
   },
   "recent_problems": [
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
    {
     "module": "ZOESEO",
     "level": "w",
@@ -312,31 +316,11 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 4 HIGH issue(s): fetch_failed, contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 3 HIGH issue(s): fetch_failed, contact_email_placeholder"
    }
   ]
  },
  "content": {
-  "live_guides": 370,
+  "live_guides": 368,
   "missing_topics_by_status": {
    "built": 98,
    "covered": 32,
@@ -344,8 +328,8 @@
   },
   "missing_new": {
    "today": 0,
-   "d7": 48,
-   "d30": 158
+   "d7": 40,
+   "d30": 157
   },
   "open_topics": []
  },
@@ -684,9 +668,9 @@
    "live": {
     "http": 200,
     "valid_xml": true,
-    "urls": 376,
+    "urls": 374,
     "other_host_urls": 0,
-    "live_pages_crawled": 375
+    "live_pages_crawled": 374
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -701,7 +685,6 @@
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "HIGH SEO: Jin pages pe HTTP error hai unhe fix ya sitemap se hatao. (1 page)",
   "Bot errors (7 din): 1 - recent_problems dekho aur root cause fix karo.",
   "Collector runs fail hue - GitHub Actions logs check karo.",
   "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye."
