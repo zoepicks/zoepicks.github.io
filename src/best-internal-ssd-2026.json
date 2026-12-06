@@ -28,12 +28,12 @@
    "asin": "B0GHYRZ1JW",
    "image": "https://m.media-amazon.com/images/I/61DyqFrgmAL.jpg",
    "image_asin": "B0GHYRZ1JW",
-   "amazon_price": "$429.99",
-   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_price": "$438.14",
+   "amazon_price_asof": "Dec 6, 2026",
    "amazon_listing": "SANDISK Optimus GX PRO 8100 2TB PCIe 5.0 NVMe SSD, M.2 2280 | Up to 14,900MB/s Read Speeds",
    "amazon_rating": "4.3",
    "amazon_reviews": 40,
-   "amazon_rating_asof": "Dec 3, 2026"
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "WD Black SN850X",
@@ -57,11 +57,11 @@
    "image": "https://m.media-amazon.com/images/I/611UB8wndCL.jpg",
    "image_asin": "B0B7CMZ3QH",
    "amazon_price": "$499.99",
-   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_price_asof": "Dec 6, 2026",
    "amazon_listing": "WD_BLACK SN850X 2TB NVMe SSD - M.2 2280, Up to 7,300 MB/s Read speeds, Up to 6,300 MB/s wr",
    "amazon_rating": "4.8",
-   "amazon_reviews": 7007,
-   "amazon_rating_asof": "Dec 3, 2026"
+   "amazon_reviews": 7021,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "WD Black SN7100",
@@ -87,12 +87,12 @@
    "asin": "B0DN6ZQ3PD",
    "image": "https://m.media-amazon.com/images/I/51FxyGBOUHL.jpg",
    "image_asin": "B0DN6ZQ3PD",
-   "amazon_price": "$338.00",
-   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_price": "$339.00",
+   "amazon_price_asof": "Dec 6, 2026",
    "amazon_listing": "WD_Black SN7100 2TB NVMe SSD - Gen4 PCIe, M.2 2280, Up to 7,250 MB/s Read Speed, Up to 6,9",
    "amazon_rating": "4.8",
-   "amazon_reviews": 6951,
-   "amazon_rating_asof": "Dec 3, 2026"
+   "amazon_reviews": 6975,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "Samsung 990 PRO",
@@ -115,11 +115,11 @@
    "image": "https://m.media-amazon.com/images/I/71OWtcxKgvL.jpg",
    "image_asin": "B0BHJJ9Y77",
    "amazon_price": "$384.99",
-   "amazon_price_asof": "Dec 3, 2026",
+   "amazon_price_asof": "Dec 6, 2026",
    "amazon_listing": "Samsung SSD 990 PRO 2TB, PCIe 4.0 M.2 2280, Up to 7,450 MB/s | NVMe Internal Solid State H",
    "amazon_rating": "4.7",
-   "amazon_reviews": 13698,
-   "amazon_rating_asof": "Dec 3, 2026"
+   "amazon_reviews": 13716,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "LaCie Rugged SSD Pro5 4TB",
@@ -156,8 +156,11 @@
    "image": "https://m.media-amazon.com/images/I/51wzqNnQlDL.jpg",
    "image_asin": "B0DJ9LTJCY",
    "amazon_price": "$1,789.99",
-   "amazon_price_asof": "Dec 5, 2026",
-   "amazon_listing": "LaCie Rugged SSD Pro5 4TB, External SSD, Thunderbolt 5, speeds 6700/5300MB/s"
+   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_listing": "LaCie Rugged SSD Pro5 4TB, External SSD, Thunderbolt 5, speeds 6700/5300MB/s",
+   "amazon_rating": "4.5",
+   "amazon_reviews": 16,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "SanDisk Professional PRO‑G40 SSD 4TB",
@@ -190,7 +193,10 @@
    ],
    "asin": "B0BW6715SV",
    "image": "https://m.media-amazon.com/images/I/713UKhxDZSL.jpg",
-   "image_asin": "B0BW6715SV"
+   "image_asin": "B0BW6715SV",
+   "amazon_rating": "3.9",
+   "amazon_reviews": 1109,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "Corsair EX400U 4TB",
@@ -221,8 +227,8 @@
    "tabs": [
     "4tb-thunderbolt"
    ],
-   "fill_tries": 1,
-   "fill_last": "Dec 5, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 6, 2026",
    "fill_failed": false
   }
  ],
