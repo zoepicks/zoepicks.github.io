@@ -2,10 +2,10 @@
  "slug": "best-paperback-book-2026",
  "title": "Best Paperback Book (2026)",
  "category": "office_books",
- "date": "Dec 5, 2026",
+ "date": "Dec 6, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected titles from BookBrowse’s recently released paperback list.",
- "assumptions": "No price information was provided in the sources.",
+ "method": "Picks were made by extracting paperback titles listed in bookbrowse.com (source 4) and ranking them by relevance to serious nonfiction versus fiction categories.",
+ "assumptions": "No price information was provided in the sources, so price fields are left null.",
  "products": [],
  "draft": true
 }
