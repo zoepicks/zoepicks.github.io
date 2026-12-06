@@ -3539,14 +3539,14 @@
   },
   "laptops:laptops": {
    "label": "Laptops",
-   "tries": 7,
+   "tries": 8,
    "items": [
     {
      "asin": "B0GN1XZMGF",
      "name": "NIMO 15.6\" FHD Light-Gaming-Laptop",
      "pct": 58,
      "rating": 4.7,
-     "t": 1796491130,
+     "t": 1796577486,
      "img": "https://m.media-amazon.com/images/I/71kq9INo5wL.jpg",
      "link": "https://www.amazon.com/dp/B0GN1XZMGF?tag=zoepicks00-20",
      "now": "549.99",
@@ -3560,14 +3560,14 @@
      "asin": "B0H37KJW9D",
      "name": "HP New Everyday Slim Laptop • 2027 Edition • Microsoft…",
      "pct": 54,
-     "rating": 4.2,
-     "t": 1796491130,
+     "rating": 4.0,
+     "t": 1796577486,
      "img": "https://m.media-amazon.com/images/I/71qrmEMOYcL.jpg",
      "link": "https://www.amazon.com/dp/B0H37KJW9D?tag=zoepicks00-20",
      "now": "329.99",
      "was": "719.99",
      "deal": "Limited time deal",
-     "reviews": 22,
+     "reviews": 26,
      "_title": "HP New Everyday Slim Laptop • 2027 Edition • Microsoft Office 365 Included • Intel N150 CPU • 128GB SSD + 1TB Cloud Storag...",
      "_price": 329.99
     },
@@ -3576,7 +3576,7 @@
      "name": "Acer Aspire Go 15 AI Ready Laptop",
      "pct": 24,
      "rating": 4.0,
-     "t": 1796491130,
+     "t": 1796577486,
      "img": "https://m.media-amazon.com/images/I/71H8XhwlwpL.jpg",
      "link": "https://www.amazon.com/dp/B0GTFH1DNL?tag=zoepicks00-20",
      "now": "299.99",
@@ -3590,14 +3590,14 @@
      "asin": "B0H5X2GC1Y",
      "name": "Dell 15.6 Laptop, FHD",
      "pct": 23,
-     "rating": 3.8,
-     "t": 1796491130,
+     "rating": 3.9,
+     "t": 1796577486,
      "img": "https://m.media-amazon.com/images/I/71Jz4wLU8JL.jpg",
      "link": "https://www.amazon.com/dp/B0H5X2GC1Y?tag=zoepicks00-20",
      "now": "399.99",
      "was": "519.00",
      "deal": "Limited time deal",
-     "reviews": 77,
+     "reviews": 83,
      "_title": "Dell 15.6 Laptop, FHD, Intel Core 3 100U, 8GB RAM, Windows 11 Home | 300 nits Anti-Glare WVA, Intel UHD Graphics, DDR5, 51...",
      "_price": 399.99
     },
@@ -3606,7 +3606,7 @@
      "name": "NIMO 15.6\" FHD AI Laptop",
      "pct": 17,
      "rating": 4.4,
-     "t": 1796491130,
+     "t": 1796577486,
      "img": "https://m.media-amazon.com/images/I/71aXGED4vaL.jpg",
      "link": "https://www.amazon.com/dp/B0HN19T9ND?tag=zoepicks00-20",
      "now": "749.99",
@@ -3617,7 +3617,7 @@
      "_price": 749.99
     }
    ],
-   "scanned": "2026-12-05T17:18:50.246497+00:00",
+   "scanned": "2026-12-06T17:18:06.708796+00:00",
    "via": "sweep"
   },
   "laptops:macbooks": {
@@ -25962,10 +25962,10 @@
    "types": 33
   },
   "laptops": {
-   "at": "2026-12-05T17:18:50.246497+00:00",
+   "at": "2026-12-06T17:18:06.708796+00:00",
    "pages": 5,
    "cards": 120,
-   "offer_cards": 119,
+   "offer_cards": 120,
    "types_hit": 1,
    "types": 2
   },
