@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-06T01:19:07.226950+00:00",
+ "updated": "2026-12-06T04:21:15.332949+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,23 +14,17 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1796519946.4608974,
+ "last_run_ts": 1796530874.5603886,
  "last_report_ts": 1796498084.2824442,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 1,
+  "high": 4,
   "med": 0,
-  "low": 68
+  "low": 69
  },
  "recent_runs": [
-  {
-   "t": "2026-12-04T21:40:40",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 2
-  },
   {
    "t": "2026-12-05T00:42:53",
    "score": 94,
@@ -84,19 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-06T04:21:12",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-05T16:12:04",
-   "what": "IndexNow: 1 URL Bing ko bheje",
-   "ok": true
-  },
-  {
-   "t": "2026-12-05T19:14:15",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
   {
    "t": "2026-12-05T19:14:15",
    "what": "SEO check: score 94 (+0), 375 pages, 1 high issue",
@@ -125,6 +115,16 @@
   {
    "t": "2026-12-06T01:19:06",
    "what": "SEO check: score 94 (+0), 375 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-06T04:21:14",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-06T04:21:14",
+   "what": "SEO check: score 94 (+0), 375 pages, 4 high issue",
    "ok": true
   }
  ]
