@@ -10083,39 +10083,54 @@
   },
   "fitness_outdoor:home-gym-equipment": {
    "label": "Home Gym Equipment",
-   "tries": 1,
+   "tries": 2,
    "items": [
     {
-     "asin": "B0FVFT2YLT",
+     "asin": "B0HLK3SKX4",
+     "name": "Pull Up Bar Power Tower Dip Station",
+     "pct": 35,
+     "rating": 4.8,
+     "t": 1796522123,
+     "img": "https://m.media-amazon.com/images/I/71igWV7h4xL.jpg",
+     "link": "https://www.amazon.com/dp/B0HLK3SKX4?tag=zoepicks00-20",
+     "now": "149.99",
+     "was": "229.99",
+     "deal": "Limited time deal",
+     "reviews": 344,
+     "_title": "Pull Up Bar Power Tower Dip Station, 450LB Adjustable Home Gym Equipment | 11-height adjustment supports pull ups, dips, k...",
+     "_price": 149.99
+    },
+    {
+     "asin": "B0F93YV14C",
      "name": "SPORTSROYALS Home Gym",
-     "pct": 27,
+     "pct": 16,
      "rating": 4.5,
-     "t": 1796295407,
-     "img": "https://m.media-amazon.com/images/I/71-z-XgNWJL.jpg",
-     "link": "https://www.amazon.com/dp/B0FVFT2YLT?tag=zoepicks00-20",
-     "now": "512.99",
-     "was": "699.99",
-     "reviews": 187,
+     "t": 1796522123,
+     "img": "https://m.media-amazon.com/images/I/71eyGCbUT9L.jpg",
+     "link": "https://www.amazon.com/dp/B0F93YV14C?tag=zoepicks00-20",
+     "now": "503.49",
+     "was": "599.99",
+     "reviews": 190,
      "_title": "SPORTSROYALS Home Gym, Workout Station with 150LBS Weight Stack, Multifunctional Home Gym Equipment, Exercise Equipment fo...",
-     "_price": 512.99
+     "_price": 503.49
     },
     {
      "asin": "B0GSV7DD5M",
      "name": "HA1 2-in-1 Hip Abductor and Adductor Machine",
      "pct": 10,
      "rating": 4.4,
-     "t": 1796295407,
+     "t": 1796522123,
      "img": "https://m.media-amazon.com/images/I/71CH0trWtvL.jpg",
      "link": "https://www.amazon.com/dp/B0GSV7DD5M?tag=zoepicks00-20",
      "now": "233.97",
      "was": "259.99",
      "deal": "Limited time deal",
-     "reviews": 88,
+     "reviews": 91,
      "_title": "HA1 2-in-1 Hip Abductor and Adductor Machine, Glute & Inner Thigh Workout Equipment for Home Gym, Leg Workout and Booty Bu...",
      "_price": 233.97
     }
    ],
-   "scanned": "2026-12-03T10:56:47.021394+00:00"
+   "scanned": "2026-12-06T01:55:23.026622+00:00"
   },
   "fitness_outdoor:large-water-bottle": {
    "label": "Large Water Bottle",
