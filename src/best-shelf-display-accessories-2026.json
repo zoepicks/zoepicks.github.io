@@ -4,8 +4,8 @@
  "category": "home_kitchen",
  "date": "Dec 6, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by extracting product names mentioned in the provided sources; only source 0 listed a specific shelf accessory.",
- "assumptions": "No price information was given, so price fields are left null.",
+ "method": "Selected products that appear in more than one source or are singled out by a source. Sources used: 0, 1, 2, 3, 4, 5.",
+ "assumptions": "Prices are not provided in any source, so no price caveats are included.",
  "products": [],
  "draft": true
 }

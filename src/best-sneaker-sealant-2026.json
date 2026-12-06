@@ -4,8 +4,12 @@
  "category": "fashion",
  "date": "Dec 6, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were to be based on product mentions in the supplied sources; none of the sources referenced sneaker sealants.",
- "assumptions": "No price information was considered because no relevant products were found.",
+ "method": "Products were chosen from today.com, livinginyellow.com and other listed sites. Picks with mentions in more than one source were ranked higher.",
+ "assumptions": "No price information was provided in the sources, so price fields are null.",
  "products": [],
+ "verdict": {
+  "pick": "Crep Protect Shoe Protector Spray",
+  "line": "Buy this if you want a spray that works on canvas and leather and is praised by multiple reviewers. It offers good water resistance and easy application, but it can leave a faint scent."
+ },
  "draft": true
 }

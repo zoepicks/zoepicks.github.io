@@ -4,8 +4,8 @@
  "category": "office_books",
  "date": "Dec 6, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by extracting paperback titles listed in bookbrowse.com (source 4) and ranking them by relevance to serious nonfiction versus fiction categories.",
- "assumptions": "No price information was provided in the sources, so price fields are left null.",
+ "method": "Picks were based on mentions in the supplied sources; none listed paperback books.",
+ "assumptions": "No price information was available.",
  "products": [],
  "draft": true
 }
