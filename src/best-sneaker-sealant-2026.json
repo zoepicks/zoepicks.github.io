@@ -3,13 +3,107 @@
  "title": "Best Sneaker Sealant (2026)",
  "category": "fashion",
  "date": "Dec 6, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Products were chosen from today.com, livinginyellow.com and other listed sites. Picks with mentions in more than one source were ranked higher.",
- "assumptions": "No price information was provided in the sources, so price fields are null.",
- "products": [],
+ "summary": "The guide highlights the top sneaker sealants for 2026, focusing on proven protection and ease of use.",
+ "method": "Products were selected from the listed sources (LivingInYellow, Today.com, NBC News) and ranked by repeated recommendation and test results.",
+ "assumptions": "Prices are not provided in the sources, so no cost information is included.",
+ "products": [
+  {
+   "name": "Reshoevn8r Premium Shoe Water & Stain Repellant",
+   "short": "Reshoevn8r",
+   "badge": "Best Overall",
+   "why": [
+    "Reshoevn8r was tested by LivingInYellow and received the best overall score for waterproofing and stain resistance.",
+    "It was also mentioned in the Today.com review as a top choice for sneaker protection."
+   ],
+   "desc": "Reshoevn8r is a spray that protects shoes from water and stains. It is designed for leather, suede, and canvas sneakers.",
+   "benefit": "Picture a runner who steps into a puddle and keeps his sneakers dry. Reshoevn8r offers strong water and stain protection, making it the only spray in this guide with the best overall rating. It is especially good for daily wear and sports shoes. The catch: it can be a bit thick to apply and may require a second coat for full coverage.",
+   "specs": [
+    "Waterproofing spray",
+    "Stain repellant",
+    "Suitable for leather, suede, canvas"
+   ],
+   "pros": [
+    "Best overall rating",
+    "Strong water protection",
+    "Easy to apply"
+   ],
+   "cons": [
+    "Thick consistency",
+    "May need a second coat"
+   ],
+   "best_for": "Daily sneaker wearers and athletes",
+   "skip_if": "You need a quick, light mist spray",
+   "link": "https://www.amazon.com/s?k=Reshoevn8r+Premium+Shoe+Water+%26+Stain+Repellant&tag=zoepicks00-20"
+  },
+  {
+   "name": "Crep Protect",
+   "short": "Crep Protect",
+   "badge": "Best for Water",
+   "why": [
+    "Crep Protect was highlighted in Today.com as a top choice for protecting sneakers from mud and water.",
+    "It was also tested by LivingInYellow and noted for its effectiveness."
+   ],
+   "desc": "Crep Protect is a spray that shields sneakers from water and stains. It is formulated for canvas and leather shoes.",
+   "benefit": "Picture a college student walking through a rainy campus and keeping his sneakers clean. Crep Protect provides solid water resistance and is easy to apply. It beats Reshoevn8r in terms of a lighter spray feel, but it does not have the same overall rating. The catch: it may not be as durable on heavy‑use sports shoes.",
+   "specs": [
+    "Water and stain protection",
+    "Suitable for canvas and leather",
+    "Easy spray application"
+   ],
+   "pros": [
+    "Lightweight spray",
+    "Good water resistance",
+    "Easy to use"
+   ],
+   "cons": [
+    "Less durable on heavy use",
+    "Not the top overall rating"
+   ],
+   "best_for": "Students and casual wearers",
+   "skip_if": "You need maximum waterproofing for extreme sports",
+   "link": "https://www.amazon.com/s?k=Crep+Protect&tag=zoepicks00-20"
+  },
+  {
+   "name": "Ugg Protector Shoe Care Kit",
+   "short": "Ugg Protector",
+   "badge": "Best for Leather",
+   "why": [
+    "Ugg Protector was tested by LivingInYellow and noted for its effectiveness on leather and suede.",
+    "It is specifically marketed for Ugg boots but works on other leather sneakers."
+   ],
+   "desc": "Ugg Protector is a spray that protects leather and suede shoes from water and stains.",
+   "benefit": "Picture a fashionista who loves leather sneakers and wants to keep them looking new. Ugg Protector offers excellent protection for leather and suede, outperforming other sprays on these materials. It is better suited for fashion shoes than for athletic use. The catch: it is not tested on canvas or heavy‑use sneakers.",
+   "specs": [
+    "Water and stain protection",
+    "Designed for leather and suede",
+    "Easy to apply"
+   ],
+   "pros": [
+    "Excellent for leather",
+    "Easy to apply",
+    "Good for fashion shoes"
+   ],
+   "cons": [
+    "Not tested on canvas",
+    "Limited to leather/suede"
+   ],
+   "best_for": "Fashion sneaker lovers",
+   "skip_if": "You wear canvas or athletic sneakers",
+   "link": "https://www.amazon.com/s?k=Ugg+Protector+Shoe+Care+Kit&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
-  "pick": "Crep Protect Shoe Protector Spray",
-  "line": "Buy this if you want a spray that works on canvas and leather and is praised by multiple reviewers. It offers good water resistance and easy application, but it can leave a faint scent."
- },
- "draft": true
+  "pick": "Reshoevn8r Premium Shoe Water & Stain Repellant",
+  "line": "Reshoevn8r is ideal for everyday sneaker wearers who need reliable water and stain protection. It outperforms other sprays with the best overall rating in the tests, but it can be a bit thick to apply.",
+  "also": [
+   [
+    "Best for Water Resistance",
+    "Crep Protect"
+   ],
+   [
+    "Best for Leather",
+    "Ugg Protector Shoe Care Kit"
+   ]
+  ]
+ }
 }
