@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-06T05:00:32Z",
+ "updated": "2026-12-06T07:26:22Z",
  "cats": [
   {
    "key": "fashion",
@@ -107,6 +107,42 @@
     "link": "https://www.amazon.com/dp/B0BN3GQFKN?tag=zoepicks00-20",
     "now": "19.98",
     "was": "38.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0HFQXT9HL",
+    "name": "1.83\" Smart Watches",
+    "pct": 50,
+    "rating": 4.2,
+    "t": 1796491206,
+    "img": "https://m.media-amazon.com/images/I/81ePaM1W12L.jpg",
+    "link": "https://www.amazon.com/dp/B0HFQXT9HL?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "39.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B074KV9TT4",
+    "name": "MATEIN Business Laptop Backpack",
+    "pct": 44,
+    "rating": 4.7,
+    "t": 1796492597,
+    "img": "https://m.media-amazon.com/images/I/71MYX92oOEL.jpg",
+    "link": "https://www.amazon.com/dp/B074KV9TT4?tag=zoepicks00-20",
+    "now": "23.99",
+    "was": "42.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0FXN3ZRW6",
+    "name": "Under Armour Women's Charged+ Surge 5 Running Shoes",
+    "pct": 44,
+    "rating": 4.4,
+    "t": 1796495243,
+    "img": "https://m.media-amazon.com/images/I/51YSzXkL4-L.jpg",
+    "link": "https://www.amazon.com/dp/B0FXN3ZRW6?tag=zoepicks00-20",
+    "now": "36.55",
+    "was": "65.00",
     "cat": "fashion"
    },
    {
@@ -218,6 +254,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0C5X6LWB8",
+    "name": "Nike Kids' Sportswear Club Fleece Pullover Hoodie",
+    "pct": 30,
+    "rating": 4.4,
+    "t": 1796492597,
+    "img": "https://m.media-amazon.com/images/I/71oQ0Kq4TBL.jpg",
+    "link": "https://www.amazon.com/dp/B0C5X6LWB8?tag=zoepicks00-20",
+    "now": "31.50",
+    "was": "45.00",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0DWSBL3KJ",
     "name": "BOGG BAG Original Large Tote",
     "pct": 25,
@@ -266,6 +314,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0F5WFVGL5",
+    "name": "HONGTEYA 2 Pairs Fleece Lined Tights Women",
+    "pct": 22,
+    "rating": 4.2,
+    "t": 1796492597,
+    "img": "https://m.media-amazon.com/images/I/71gMPsSnz6L.jpg",
+    "link": "https://www.amazon.com/dp/B0F5WFVGL5?tag=zoepicks00-20",
+    "now": "17.99",
+    "was": "22.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0F1Y278LX",
     "name": "Jmzb Barefoot Shoes",
     "pct": 21,
@@ -279,6 +339,30 @@
    }
   ],
   "beauty": [
+   {
+    "asin": "B073ZBGLJF",
+    "name": "BOLOPER 2 Pack 12 Colors Makeup Nude Colors Eyeshadow…",
+    "pct": 82,
+    "rating": 4.3,
+    "t": 1796441166,
+    "img": "https://m.media-amazon.com/images/I/61j6kx0t-BL.jpg",
+    "link": "https://www.amazon.com/dp/B073ZBGLJF?tag=zoepicks00-20",
+    "now": "12.88",
+    "was": "71.56",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B0BNX2HMJD",
+    "name": "4D Silk Fiber Lash mascara",
+    "pct": 80,
+    "rating": 4.2,
+    "t": 1796442497,
+    "img": "https://m.media-amazon.com/images/I/61k4zphW3rL.jpg",
+    "link": "https://www.amazon.com/dp/B0BNX2HMJD?tag=zoepicks00-20",
+    "now": "11.33",
+    "was": "56.65",
+    "cat": "beauty"
+   },
    {
     "asin": "B08FBH945J",
     "name": "Urban Decay All Nighter Face Makeup Primer",
@@ -323,6 +407,18 @@
     "t": 1796442497,
     "img": "https://m.media-amazon.com/images/I/61knxgOA2EL.jpg",
     "link": "https://www.amazon.com/dp/B0HFM14G89?tag=zoepicks00-20",
+    "now": "11.03",
+    "was": "34.47",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B089QJSTHH",
+    "name": "Maydear White Mascara",
+    "pct": 68,
+    "rating": 4.1,
+    "t": 1796442497,
+    "img": "https://m.media-amazon.com/images/I/71FVS3ACYqL.jpg",
+    "link": "https://www.amazon.com/dp/B089QJSTHH?tag=zoepicks00-20",
     "now": "11.03",
     "was": "34.47",
     "cat": "beauty"
@@ -602,42 +698,6 @@
     "now": "11.50",
     "was": "15.00",
     "cat": "beauty"
-   },
-   {
-    "asin": "B07N5JG7RX",
-    "name": "Milani Make It Last Matte Setting Spray",
-    "pct": 22,
-    "rating": 4.4,
-    "t": 1796442405,
-    "img": "https://m.media-amazon.com/images/I/61azvTRJjpL.jpg",
-    "link": "https://www.amazon.com/dp/B07N5JG7RX?tag=zoepicks00-20",
-    "now": "10.97",
-    "was": "13.99",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0D3LPLNGL",
-    "name": "Makeup Brushes 20PCs Makeup Brush Set",
-    "pct": 20,
-    "rating": 4.7,
-    "t": 1796442318,
-    "img": "https://m.media-amazon.com/images/I/71EvSZuo4cL.jpg",
-    "link": "https://www.amazon.com/dp/B0D3LPLNGL?tag=zoepicks00-20",
-    "now": "15.97",
-    "was": "19.99",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0CWVN3BW7",
-    "name": "Panasonic Epilators Hair Removal",
-    "pct": 20,
-    "rating": 4.4,
-    "t": 1796441134,
-    "img": "https://m.media-amazon.com/images/I/71p9ii3u0FL.jpg",
-    "link": "https://www.amazon.com/dp/B0CWVN3BW7?tag=zoepicks00-20",
-    "now": "79.99",
-    "was": "99.99",
-    "cat": "beauty"
    }
   ],
   "home": [
@@ -738,6 +798,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0DSPBGR31",
+    "name": "﻿Lulladle Camping Hammock",
+    "pct": 50,
+    "rating": 4.1,
+    "t": 1796522238,
+    "img": "https://m.media-amazon.com/images/I/81UCOYxaXyL.jpg",
+    "link": "https://www.amazon.com/dp/B0DSPBGR31?tag=zoepicks00-20",
+    "now": "24.99",
+    "was": "49.99",
+    "cat": "home"
+   },
+   {
     "asin": "B09RTFBBQM",
     "name": "Henckels Forged Accent 2 pc Paring Knife Set",
     "pct": 44,
@@ -747,6 +819,18 @@
     "link": "https://www.amazon.com/dp/B09RTFBBQM?tag=zoepicks00-20",
     "now": "22.26",
     "was": "39.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0BN5TKJ8D",
+    "name": "Bedsure Queen Comforter Set",
+    "pct": 44,
+    "rating": 4.4,
+    "t": 1796538252,
+    "img": "https://m.media-amazon.com/images/I/91f+rSX72OL.jpg",
+    "link": "https://www.amazon.com/dp/B0BN5TKJ8D?tag=zoepicks00-20",
+    "now": "55.99",
+    "was": "99.99",
     "cat": "home"
    },
    {
@@ -795,6 +879,18 @@
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
     "was": "159.00",
+    "cat": "home"
+   },
+   {
+    "asin": "B0CVVJ5D94",
+    "name": "CozyLux Queen Comforter Set Black",
+    "pct": 41,
+    "rating": 4.5,
+    "t": 1796527475,
+    "img": "https://m.media-amazon.com/images/I/71ICgsQ7t1L.jpg",
+    "link": "https://www.amazon.com/dp/B0CVVJ5D94?tag=zoepicks00-20",
+    "now": "26.98",
+    "was": "45.99",
     "cat": "home"
    },
    {
@@ -855,6 +951,18 @@
     "link": "https://www.amazon.com/dp/B0GN96ZH2F?tag=zoepicks00-20",
     "now": "20.99",
     "was": "34.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0D9PM84JD",
+    "name": "Everlasting Comfort 6L Large Humidifier",
+    "pct": 39,
+    "rating": 4.3,
+    "t": 1796538258,
+    "img": "https://m.media-amazon.com/images/I/71BWstSUX6L.jpg",
+    "link": "https://www.amazon.com/dp/B0D9PM84JD?tag=zoepicks00-20",
+    "now": "42.99",
+    "was": "69.99",
     "cat": "home"
    },
    {
@@ -952,54 +1060,6 @@
     "now": "148.96",
     "was": "229.00",
     "cat": "home"
-   },
-   {
-    "asin": "B0F18JRPKC",
-    "name": "Tastyle Single Serve Coffee Maker",
-    "pct": 33,
-    "rating": 4.3,
-    "t": 1796490995,
-    "img": "https://m.media-amazon.com/images/I/71f-ibfi1lL.jpg",
-    "link": "https://www.amazon.com/dp/B0F18JRPKC?tag=zoepicks00-20",
-    "now": "59.97",
-    "was": "89.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B08BHPMYGK",
-    "name": "FLEXISPOT EN1 One-Piece Standing Desk",
-    "pct": 31,
-    "rating": 4.5,
-    "t": 1796522296,
-    "img": "https://m.media-amazon.com/images/I/61ZR4GuC3FL.jpg",
-    "link": "https://www.amazon.com/dp/B08BHPMYGK?tag=zoepicks00-20",
-    "now": "109.95",
-    "was": "159.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0B358VDZJ",
-    "name": "Ninja Belgian Waffle Maker Pro",
-    "pct": 30,
-    "rating": 4.6,
-    "t": 1796490995,
-    "img": "https://m.media-amazon.com/images/I/71DfP9MxqNL.jpg",
-    "link": "https://www.amazon.com/dp/B0B358VDZJ?tag=zoepicks00-20",
-    "now": "69.95",
-    "was": "99.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0D7D3CZ1S",
-    "name": "Nuwave Bravo XL Pro Air Fryer Toaster Oven w/Grill Combo",
-    "pct": 30,
-    "rating": 4.4,
-    "t": 1796444159,
-    "img": "https://m.media-amazon.com/images/I/91FlivXjBCL.jpg",
-    "link": "https://www.amazon.com/dp/B0D7D3CZ1S?tag=zoepicks00-20",
-    "now": "160.99",
-    "was": "229.99",
-    "cat": "home"
    }
   ],
   "kids": [
@@ -1013,6 +1073,18 @@
     "link": "https://www.amazon.com/dp/B0CYCDTZ6G?tag=zoepicks00-20",
     "now": "56.98",
     "was": "109.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0GZ2MFZNH",
+    "name": "InnoTruth 29.6-39.1 in Wide Baby Gate",
+    "pct": 44,
+    "rating": 4.5,
+    "t": 1796492093,
+    "img": "https://m.media-amazon.com/images/I/81viV8Uy22L.jpg",
+    "link": "https://www.amazon.com/dp/B0GZ2MFZNH?tag=zoepicks00-20",
+    "now": "39.98",
+    "was": "70.99",
     "cat": "kids"
    },
    {
@@ -1037,54 +1109,6 @@
     "link": "https://www.amazon.com/dp/B0HJQW2FK8?tag=zoepicks00-20",
     "now": "29.99",
     "was": "39.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B08323MMYC",
-    "name": "Thule Spring Compact Stroller",
-    "pct": 25,
-    "rating": 4.6,
-    "t": 1796410505,
-    "img": "https://m.media-amazon.com/images/I/41+FCMAmiuL.jpg",
-    "link": "https://www.amazon.com/dp/B08323MMYC?tag=zoepicks00-20",
-    "now": "299.94",
-    "was": "399.95",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0FMS7HMNN",
-    "name": "LEGO Technic 1966 Ford GT40 MKII Race Car 42223",
-    "pct": 20,
-    "rating": 4.9,
-    "t": 1796408522,
-    "img": "https://m.media-amazon.com/images/I/81DrgJZjcNL.jpg",
-    "link": "https://www.amazon.com/dp/B0FMS7HMNN?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "74.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0G2T2471K",
-    "name": "LEGO Shrek: Shrek, Donkey & Puss in Boots 72423",
-    "pct": 20,
-    "rating": 4.9,
-    "t": 1796408522,
-    "img": "https://m.media-amazon.com/images/I/81GSJzA4laL.jpg",
-    "link": "https://www.amazon.com/dp/B0G2T2471K?tag=zoepicks00-20",
-    "now": "103.95",
-    "was": "129.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0DJ19VGDD",
-    "name": "LEGO Botanicals Mini Orchid 10343",
-    "pct": 20,
-    "rating": 4.8,
-    "t": 1796408522,
-    "img": "https://m.media-amazon.com/images/I/71NV9KyLMPL.jpg",
-    "link": "https://www.amazon.com/dp/B0DJ19VGDD?tag=zoepicks00-20",
-    "now": "23.95",
-    "was": "29.99",
     "cat": "kids"
    }
   ]
