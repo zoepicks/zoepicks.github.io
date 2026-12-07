@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T21:30:28Z",
+ "updated": "2026-12-07T23:30:44Z",
  "cats": [
   {
    "key": "fashion",
@@ -30,7 +30,7 @@
     "name": "taopodo Smart Watches",
     "pct": 67,
     "rating": 5.0,
-    "t": 1796577564,
+    "t": 1796680750,
     "img": "https://m.media-amazon.com/images/I/71W9g5+owLL.jpg",
     "link": "https://www.amazon.com/dp/B0HQ71DHH6?tag=zoepicks00-20",
     "now": "49.99",
@@ -54,11 +54,23 @@
     "name": "Fitness Tracker, Smart Watches",
     "pct": 60,
     "rating": 4.6,
-    "t": 1796577564,
+    "t": 1796680750,
     "img": "https://m.media-amazon.com/images/I/71QYBSKVYqL.jpg",
     "link": "https://www.amazon.com/dp/B0HRZ2R2FC?tag=zoepicks00-20",
     "now": "39.99",
     "was": "99.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0HFJ6MRBV",
+    "name": "Smart Watches for Women Android& iPhone",
+    "pct": 60,
+    "rating": 4.0,
+    "t": 1796680750,
+    "img": "https://m.media-amazon.com/images/I/81Jb8uiiciL.jpg",
+    "link": "https://www.amazon.com/dp/B0HFJ6MRBV?tag=zoepicks00-20",
+    "now": "18.99",
+    "was": "46.93",
     "cat": "fashion"
    },
    {
@@ -358,7 +370,7 @@
     "name": "95KPa 10-in-1 Commercial Vacuum Sealer Double Heat Seal…",
     "pct": 68,
     "rating": 4.9,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/71MaBwYfqCL.jpg",
     "link": "https://www.amazon.com/dp/B0HQJPDYLQ?tag=zoepicks00-20",
     "now": "79.99",
@@ -378,23 +390,11 @@
     "cat": "home"
    },
    {
-    "asin": "B0HR99CLR5",
-    "name": "Vacuum Sealer Machine 75KPa",
-    "pct": 68,
-    "rating": 4.4,
-    "t": 1796577337,
-    "img": "https://m.media-amazon.com/images/I/71eeKieayaL.jpg",
-    "link": "https://www.amazon.com/dp/B0HR99CLR5?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "93.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0HH8K8BYJ",
     "name": "Compct Vacuum Sealer",
     "pct": 55,
     "rating": 4.7,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/610FFi7gp-L.jpg",
     "link": "https://www.amazon.com/dp/B0HH8K8BYJ?tag=zoepicks00-20",
     "now": "49.99",
@@ -406,7 +406,7 @@
     "name": "HOSHANHO Butcher Knife Set",
     "pct": 47,
     "rating": 4.7,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/815BeI+xFSL.jpg",
     "link": "https://www.amazon.com/dp/B0DB4W8FB1?tag=zoepicks00-20",
     "now": "109.99",
@@ -426,11 +426,23 @@
     "cat": "home"
    },
    {
+    "asin": "B0G86TCCQS",
+    "name": "Ninja UltraCrush Pro Kitchen System",
+    "pct": 45,
+    "rating": 4.7,
+    "t": 1796680528,
+    "img": "https://m.media-amazon.com/images/I/81MdinDfX3L.jpg",
+    "link": "https://www.amazon.com/dp/B0G86TCCQS?tag=zoepicks00-20",
+    "now": "119.99",
+    "was": "219.99",
+    "cat": "home"
+   },
+   {
     "asin": "B09RTFBBQM",
     "name": "Henckels Forged Accent 2 pc Paring Knife Set",
     "pct": 44,
     "rating": 4.5,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/51LIHZCM60L.jpg",
     "link": "https://www.amazon.com/dp/B09RTFBBQM?tag=zoepicks00-20",
     "now": "22.26",
@@ -438,11 +450,23 @@
     "cat": "home"
    },
    {
+    "asin": "B09Y8WF8WQ",
+    "name": "Amorston Steak Knives",
+    "pct": 40,
+    "rating": 4.7,
+    "t": 1796680528,
+    "img": "https://m.media-amazon.com/images/I/7125-lwYKkL.jpg",
+    "link": "https://www.amazon.com/dp/B09Y8WF8WQ?tag=zoepicks00-20",
+    "now": "14.98",
+    "was": "24.98",
+    "cat": "home"
+   },
+   {
     "asin": "B0H9DC6DD8",
     "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
     "pct": 44,
     "rating": 4.2,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/61eOwCeEEKL.jpg",
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
@@ -490,7 +514,7 @@
     "name": "Smoothie Blender Grinder Combo",
     "pct": 40,
     "rating": 4.4,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/711DikwDGHL.jpg",
     "link": "https://www.amazon.com/dp/B0HCNRZGS2?tag=zoepicks00-20",
     "now": "29.98",
@@ -502,7 +526,7 @@
     "name": "Chefman Crispinator Air Fryer 7-in-1",
     "pct": 38,
     "rating": 4.6,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/717+91CG5oL.jpg",
     "link": "https://www.amazon.com/dp/B0FR7HYFNP?tag=zoepicks00-20",
     "now": "99.99",
@@ -514,7 +538,7 @@
     "name": "Keurig K-Elite Single Serve Coffee Maker",
     "pct": 38,
     "rating": 4.6,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/71zUY9qXunL.jpg",
     "link": "https://www.amazon.com/dp/B0788F3R8X?tag=zoepicks00-20",
     "now": "129.99",
@@ -551,7 +575,7 @@
     "name": "Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville",
     "pct": 38,
     "rating": 4.3,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/71pAox7LzJL.jpg",
     "link": "https://www.amazon.com/dp/B0D712DKKD?tag=zoepicks00-20",
     "now": "99.00",
@@ -575,35 +599,11 @@
     "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
     "pct": 36,
     "rating": 4.5,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/71b821iOFfL.jpg",
     "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
     "now": "44.95",
     "was": "69.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HFN5JCRH",
-    "name": "Titanium Cutting Board 3-Piece Set—100% Titanium Cutting…",
-    "pct": 40,
-    "rating": 4.0,
-    "t": 1796577337,
-    "img": "https://m.media-amazon.com/images/I/71ppcAcLAzL.jpg",
-    "link": "https://www.amazon.com/dp/B0HFN5JCRH?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "99.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HLDS69F1",
-    "name": "3-in-1 Juicer Machines Cold Press Juicer Easy to Clean…",
-    "pct": 33,
-    "rating": 4.8,
-    "t": 1796577337,
-    "img": "https://m.media-amazon.com/images/I/71zwR4ZbahL.jpg",
-    "link": "https://www.amazon.com/dp/B0HLDS69F1?tag=zoepicks00-20",
-    "now": "119.99",
-    "was": "179.99",
     "cat": "home"
    },
    {
@@ -616,6 +616,18 @@
     "link": "https://www.amazon.com/dp/B0D66TQFK5?tag=zoepicks00-20",
     "now": "44.98",
     "was": "69.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HGMYQH27",
+    "name": "Keurig K-Express Compact Single Serve Coffee Maker",
+    "pct": 36,
+    "rating": 4.3,
+    "t": 1796680528,
+    "img": "https://m.media-amazon.com/images/I/71zpb36F+5L.jpg",
+    "link": "https://www.amazon.com/dp/B0HGMYQH27?tag=zoepicks00-20",
+    "now": "69.99",
+    "was": "109.99",
     "cat": "home"
    },
    {
@@ -647,23 +659,11 @@
     "name": "Nespresso Vertuo Up Coffee & Espresso Maker by De'Longhi",
     "pct": 35,
     "rating": 4.1,
-    "t": 1796577337,
+    "t": 1796680528,
     "img": "https://m.media-amazon.com/images/I/71nQPOxGqYL.jpg",
     "link": "https://www.amazon.com/dp/B0GLFR6Y37?tag=zoepicks00-20",
     "now": "148.96",
     "was": "229.00",
-    "cat": "home"
-   },
-   {
-    "asin": "B0F18JRPKC",
-    "name": "Tastyle Single Serve Coffee Maker",
-    "pct": 33,
-    "rating": 4.3,
-    "t": 1796577337,
-    "img": "https://m.media-amazon.com/images/I/71f-ibfi1lL.jpg",
-    "link": "https://www.amazon.com/dp/B0F18JRPKC?tag=zoepicks00-20",
-    "now": "59.97",
-    "was": "89.99",
     "cat": "home"
    },
    {
@@ -701,6 +701,18 @@
     "now": "129.99",
     "was": "194.99",
     "cat": "home"
+   },
+   {
+    "asin": "B0DBVZMHL7",
+    "name": "Electric Wine Opener Set",
+    "pct": 30,
+    "rating": 4.6,
+    "t": 1796680528,
+    "img": "https://m.media-amazon.com/images/I/713BUDGJHdL.jpg",
+    "link": "https://www.amazon.com/dp/B0DBVZMHL7?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "42.99",
+    "cat": "home"
    }
   ],
   "kids": [
@@ -729,18 +741,6 @@
     "cat": "kids"
    },
    {
-    "asin": "B0HKHFLCH7",
-    "name": "UJJ Kids Tablet, Latest Android 17 Tablet",
-    "pct": 39,
-    "rating": 5.0,
-    "t": 1796608252,
-    "img": "https://m.media-amazon.com/images/I/71fxVfOIXSL.jpg",
-    "link": "https://www.amazon.com/dp/B0HKHFLCH7?tag=zoepicks00-20",
-    "now": "109.99",
-    "was": "179.99",
-    "cat": "kids"
-   },
-   {
     "asin": "B0H94FX9K4",
     "name": "Gleeso Android 16 Kids Tablet",
     "pct": 39,
@@ -750,6 +750,18 @@
     "link": "https://www.amazon.com/dp/B0H94FX9K4?tag=zoepicks00-20",
     "now": "85.49",
     "was": "139.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0H2VHPQY4",
+    "name": "16\" LED Drawing Board",
+    "pct": 25,
+    "rating": 4.7,
+    "t": 1796680380,
+    "img": "https://m.media-amazon.com/images/I/81uMkh2zXgL.jpg",
+    "link": "https://www.amazon.com/dp/B0H2VHPQY4?tag=zoepicks00-20",
+    "now": "29.98",
+    "was": "39.99",
     "cat": "kids"
    },
    {
