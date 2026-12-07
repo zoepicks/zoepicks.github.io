@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-07T11:19:15.287393+00:00",
+ "generated_at": "2026-12-07T23:28:37.453419+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -8,22 +8,12 @@
   "score_change_24h": 0,
   "pages": 377,
   "issue_counts": {
-   "high": 2,
+   "high": 1,
    "med": 0,
-   "low": 70
+   "low": 60
   },
-  "avg_guide_words": 954,
+  "avg_guide_words": 959,
   "todo": [
-   {
-    "sev": "high",
-    "code": "http_error",
-    "count": 1,
-    "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-    "example": [
-     "/g/best-espresso-machines-2026/"
-    ],
-    "detail": "HTTP 503"
-   },
    {
     "sev": "high",
     "code": "contact_email_placeholder",
@@ -61,58 +51,58 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 17,
+    "count": 7,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-sneaker-sealant-2026/",
-     "/g/best-oscillating-heater-2026/",
-     "/g/best-sd-card-2026/"
+     "/g/best-portable-solar-generator-2026/",
+     "/g/best-hiking-backpacks-2026/",
+     "/g/best-imac-2026/"
     ],
-    "detail": "load 3.01s"
+    "detail": "load 3.1s"
    }
   ],
-  "new_issue_types_since_last_brief": [
+  "new_issue_types_since_last_brief": [],
+  "fixed_issue_types_since_last_brief": [
    "http_error"
   ],
-  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
    "guides_live": 371,
    "guides_enough_20plus": true,
-   "thin_guides": 1,
+   "thin_guides": 0,
    "own_domain": false,
    "no_broken_links": true
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-07T04:57:13.151065+00:00",
+    "t": "2026-12-07T17:24:20.152161+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-07T07:59:16.648430+00:00",
+    "t": "2026-12-07T20:26:26.377481+00:00",
     "indexnow": {
-     "submitted": 20,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-07T11:19:08.545755+00:00",
+    "t": "2026-12-07T23:28:30.842733+00:00",
     "indexnow": {
-     "submitted": 6,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    }
   ]
  },
  "traffic": {
-  "today_visitors": 0,
-  "today_views": 0,
-  "total_visitors": 148,
-  "total_views": 885,
+  "today_visitors": 3,
+  "today_views": 3,
+  "total_visitors": 151,
+  "total_views": 888,
   "since": "2026-10-16",
   "last7": [
    {
@@ -153,42 +143,42 @@
    },
    {
     "day": "2026-12-07",
-    "visitors": 0,
-    "views": 0,
+    "visitors": 3,
+    "views": 3,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 120,
-   "warn": 2,
+   "info": 171,
+   "warn": 6,
    "error": 0
   },
   "last7d": {
-   "info": 1183,
-   "warn": 55,
+   "info": 1234,
+   "warn": 59,
    "error": 0
   },
   "modules_with_errors_7d": [
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 50
+    "warnings": 54
    }
   ],
   "collector": {
    "today": {
-    "total": 1,
-    "ok": 1,
+    "total": 3,
+    "ok": 3,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 48,
-    "ok": 48,
+    "total": 50,
+    "ok": 50,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
@@ -197,19 +187,19 @@
   },
   "site_deploys": {
    "today": {
-    "total": 117,
-    "ok": 116,
+    "total": 152,
+    "ok": 152,
     "failed": 0,
     "cancelled": 0,
-    "running": 1,
+    "running": 0,
     "failed_runs": []
    },
    "last7d": {
     "total": 300,
-    "ok": 297,
+    "ok": 298,
     "failed": 1,
     "cancelled": 1,
-    "running": 1,
+    "running": 0,
     "failed_runs": [
      {
       "run": 6204,
@@ -224,6 +214,26 @@
    {
     "module": "ZOESEO",
     "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
     "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
    },
    {
@@ -240,26 +250,6 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    }
   ]
  },
@@ -272,7 +262,7 @@
   },
   "missing_new": {
    "today": 0,
-   "d7": 40,
+   "d7": 31,
    "d30": 157
   },
   "open_topics": []
@@ -620,7 +610,7 @@
     "valid_xml": true,
     "urls": 377,
     "other_host_urls": 0,
-    "live_pages_crawled": 376
+    "live_pages_crawled": 377
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -635,9 +625,6 @@
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
   "Google reason 'URL is unknown to Google' (148 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Google reason 'ERROR' (1 pages): Google ka reason dekho: ERROR",
-  "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "HIGH SEO: Jin pages pe HTTP error hai unhe fix ya sitemap se hatao. (1 page)",
-  "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye.",
-  "1 guides thin hain - content badhao."
+  "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker)."
  ]
 }
