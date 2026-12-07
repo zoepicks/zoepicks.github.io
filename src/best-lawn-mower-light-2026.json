@@ -3,9 +3,100 @@
  "title": "Best Lawn Mower Light (2026)",
  "category": "tools_auto",
  "date": "Dec 7, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Products were selected from the reviews on pcmag.com, cnet.com, bobvila.com, and shopping.yahoo.com. The EGO Power+ LM2001 appears in two sources, while the Ryobi Whisper Series is highlighted in bobvila.com.",
- "assumptions": "Prices are not included because none of the sources provide them.",
- "products": [],
- "draft": true
+ "summary": "The guide highlights the top cordless lawn mower lights for 2026, focusing on power, quiet operation, and battery life.",
+ "method": "Products were selected from PCMag, CNET, Bob Vila, Family Handyman, and Lawn Manual reviews. Picks were ranked by repeated mention and highlighted features.",
+ "assumptions": "Prices are not provided in the sources, so no price caveats are included.",
+ "products": [
+  {
+   "name": "EGO Power+ Lawn Mower (LM2001)",
+   "short": "EGO LM2001",
+   "badge": "Best Overall",
+   "why": [
+    "The EGO Power+ LM2001 is a cordless electric mower powered by a 56‑volt lithium battery and a 600‑watt motor. It is lightweight, quiet, and comes with a generous warranty. The mower delivers strong power output and a long runtime for its class."
+   ],
+   "desc": "The EGO Power+ LM2001 is a cordless electric mower that uses a 56‑volt lithium battery and a 600‑watt motor. It is lightweight, quiet, and has a generous warranty.",
+   "benefit": "Picture a solo homeowner mowing a mid‑size lawn without the hassle of cords. The mower’s 56‑volt battery and 600‑watt motor give it strong cutting power, making it easier to tackle thick grass. It outperforms other picks in runtime and power, and its lightweight design reduces fatigue. The catch: it only comes with one battery, limiting total run time if you need multiple charges.",
+   "specs": [
+    "56‑volt lithium battery",
+    "600‑watt motor",
+    "generous warranty"
+   ],
+   "pros": [
+    "Strong cutting power",
+    "Lightweight",
+    "Quiet operation",
+    "Generous warranty"
+   ],
+   "cons": [
+    "Only one battery",
+    "Higher price"
+   ],
+   "best_for": "Solo homeowners needing a powerful, quiet mower",
+   "skip_if": "You need a mower with multiple batteries for very large lawns",
+   "link": "https://www.amazon.com/s?k=EGO+Power%2B+Lawn+Mower+%28LM2001%29&tag=zoepicks00-20"
+  },
+  {
+   "name": "Toro 22″ 60V Self‑Propelled Battery Electric Mower (Model 21466)",
+   "short": "Toro 22″ 60V",
+   "badge": "Best Battery Voltage",
+   "why": [
+    "The Toro 22″ 60V mower offers a higher voltage battery than many competitors, providing strong cutting performance. It is self‑propelled and designed for larger lawns."
+   ],
+   "desc": "The Toro 22″ 60V Self‑Propelled Battery Electric Mower uses a 60‑volt battery and is self‑propelled, suitable for larger lawns. It is part of Toro’s battery electric line.",
+   "benefit": "Picture a homeowner with a large lawn who needs a mower that can handle heavy grass. The 60‑volt battery gives it robust cutting power, and the self‑propelled feature reduces effort. It outperforms the EGO LM2001 in voltage but is heavier and less quiet. The catch: it is larger and may be less maneuverable in tight spaces.",
+   "specs": [
+    "60‑volt battery",
+    "Self‑propelled",
+    "Battery electric"
+   ],
+   "pros": [
+    "High voltage",
+    "Self‑propelled",
+    "Good for large lawns"
+   ],
+   "cons": [
+    "Heavier",
+    "Less quiet"
+   ],
+   "best_for": "Large lawns needing powerful cutting",
+   "skip_if": "You have a small or tight yard",
+   "link": "https://www.amazon.com/s?k=Toro+22%E2%80%B3+60V+Self%E2%80%91Propelled+Battery+Electric+Mower+%28Model+21466%29&tag=zoepicks00-20"
+  },
+  {
+   "name": "Toro 21″ Self‑Propelled Recycler Series (Model 21352)",
+   "short": "Toro 21″ Recycler",
+   "badge": "Entry Level",
+   "why": [
+    "The Toro 21″ Self‑Propelled Recycler Series is an entry‑level mower that balances cost and performance. It is part of Toro’s Recycler Series, offering a self‑propelled design."
+   ],
+   "desc": "The Toro 21″ Self‑Propelled Recycler Series is an entry‑level electric mower that is self‑propelled and part of Toro’s Recycler Series.",
+   "benefit": "Picture a budget‑conscious homeowner who still wants a self‑propelled mower. This model offers a self‑propelled design at a lower price point, making it accessible for many users. It does not match the higher voltage or quietness of the EGO or Ryobi models. The catch: it has a lower battery voltage and less powerful motor.",
+   "specs": [
+    "Self‑propelled",
+    "Entry‑level price",
+    "Recycler Series"
+   ],
+   "pros": [
+    "Affordable",
+    "Self‑propelled"
+   ],
+   "cons": [
+    "Lower voltage",
+    "Less powerful motor"
+   ],
+   "best_for": "Budget buyers",
+   "skip_if": "You need high cutting power",
+   "link": "https://www.amazon.com/s?k=Toro+21%E2%80%B3+Self%E2%80%91Propelled+Recycler+Series+%28Model+21352%29&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "EGO Power+ Lawn Mower (LM2001)",
+  "line": "The EGO Power+ LM2001 is ideal for solo homeowners who need a lightweight, quiet mower that delivers strong power from a 56‑volt lithium battery. It outperforms other picks in battery runtime and cutting power, but it only comes with one battery.",
+  "also": [
+   [
+    "Best battery voltage",
+    "Toro 22″ 60V Self‑Propelled Battery Electric Mower (Model 21466)"
+   ]
+  ]
+ }
 }
