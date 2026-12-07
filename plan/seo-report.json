@@ -1,84 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-07T11:19:08.545755+00:00",
+ "generated_at": "2026-12-07T23:28:30.842733+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-06T13:45:26.043066+00:00",
-   "score": 94,
-   "pages": 374,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 79
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex27",
-    "title_lengthx27",
-    "desc_lengthx25"
-   ],
-   "avg_words": 960,
-   "why": "schedule",
-   "indexnow": 6
-  },
-  {
-   "t": "2026-12-06T16:47:44.151762+00:00",
-   "score": 94,
-   "pages": 374,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 79
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex27",
-    "title_lengthx27",
-    "desc_lengthx25"
-   ],
-   "avg_words": 960,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-06T19:49:56.345397+00:00",
-   "score": 94,
-   "pages": 374,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 85
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex33",
-    "title_lengthx27",
-    "desc_lengthx25"
-   ],
-   "avg_words": 960,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-06T22:52:03.249441+00:00",
-   "score": 94,
-   "pages": 374,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 60
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "title_lengthx27",
-    "desc_lengthx25",
-    "slow_pagex8"
-   ],
-   "avg_words": 960,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-07T01:54:50.940051+00:00",
    "score": 94,
@@ -157,19 +81,85 @@
    "avg_words": 954,
    "why": "schedule",
    "indexnow": 6
+  },
+  {
+   "t": "2026-12-07T14:21:53.741430+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 76
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex23"
+   ],
+   "avg_words": 959,
+   "why": "schedule",
+   "indexnow": 3
+  },
+  {
+   "t": "2026-12-07T17:24:20.152161+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 89
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "slow_pagex36",
+    "title_lengthx27",
+    "desc_lengthx26"
+   ],
+   "avg_words": 959,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-07T20:26:26.377481+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 62
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex9"
+   ],
+   "avg_words": 959,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-07T23:28:30.842733+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 60
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex7"
+   ],
+   "avg_words": 959,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
-  {
-   "sev": "high",
-   "code": "http_error",
-   "count": 1,
-   "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-   "example": [
-    "/g/best-espresso-machines-2026/"
-   ],
-   "detail": "HTTP 503"
-  },
   {
    "sev": "high",
    "code": "contact_email_placeholder",
@@ -207,14 +197,14 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 17,
+   "count": 7,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-sneaker-sealant-2026/",
-    "/g/best-oscillating-heater-2026/",
-    "/g/best-sd-card-2026/"
+    "/g/best-portable-solar-generator-2026/",
+    "/g/best-hiking-backpacks-2026/",
+    "/g/best-imac-2026/"
    ],
-   "detail": "load 3.01s"
+   "detail": "load 3.1s"
   }
  ],
  "adsense_checklist": {
@@ -222,28 +212,28 @@
   "contact_email_set": false,
   "guides_live": 371,
   "guides_enough_20plus": true,
-  "thin_guides": 1,
+  "thin_guides": 0,
   "own_domain": false,
   "no_broken_links": true
  },
  "issue_counts": {
-  "high": 2,
+  "high": 1,
   "med": 0,
-  "low": 70
+  "low": 60
  },
- "avg_guide_words": 954,
+ "avg_guide_words": 959,
  "slowest": [
   {
-   "url": "/g/best-sd-card-2026/",
-   "secs": 5.8
+   "url": "/g/best-hiking-backpacks-2026/",
+   "secs": 3.9
   },
   {
-   "url": "/g/best-vacuum-cleaner-2026/shark/",
-   "secs": 5.79
+   "url": "/g/best-lego-sets-for-adults-2026/",
+   "secs": 3.89
   },
   {
-   "url": "/g/best-oscillating-heater-2026/",
-   "secs": 5.7
+   "url": "/g/best-chewable-fidget-toy-2026/",
+   "secs": 3.6
   }
  ],
  "broken_links": [],
@@ -316,7 +306,7 @@
    "s": 200,
    "t": 36,
    "d": 102,
-   "w": 755,
+   "w": 765,
    "i": 0,
    "h": "569ffea77d"
   },
@@ -334,7 +324,7 @@
    "s": 200,
    "t": 36,
    "d": 57,
-   "w": 717,
+   "w": 719,
    "i": 1,
    "h": "024fdfdb1d"
   },
@@ -344,7 +334,7 @@
    "t": 39,
    "d": 102,
    "w": 749,
-   "i": 1,
+   "i": 0,
    "h": "dbc7ea8c95"
   },
   {
@@ -496,9 +486,9 @@
    "s": 200,
    "t": 34,
    "d": 104,
-   "w": 894,
+   "w": 900,
    "i": 0,
-   "h": "7acd7d08a9"
+   "h": "49a43a17aa"
   },
   {
    "u": "/g/best-portable-heating-pad-2026/",
@@ -523,7 +513,7 @@
    "s": 200,
    "t": 44,
    "d": 111,
-   "w": 1009,
+   "w": 1011,
    "i": 0,
    "h": "5713b2cf5c"
   },
@@ -659,7 +649,7 @@
    "t": 48,
    "d": 132,
    "w": 960,
-   "i": 0,
+   "i": 1,
    "h": "f5f6c181af"
   },
   {
@@ -874,7 +864,7 @@
    "s": 200,
    "t": 38,
    "d": 42,
-   "w": 718,
+   "w": 717,
    "i": 1,
    "h": "4eadc7f744"
   },
@@ -1028,7 +1018,7 @@
    "t": 42,
    "d": 102,
    "w": 885,
-   "i": 1,
+   "i": 0,
    "h": "02c4b3f4aa"
   },
   {
@@ -1037,7 +1027,7 @@
    "t": 31,
    "d": 150,
    "w": 846,
-   "i": 1,
+   "i": 0,
    "h": "3f3e198d89"
   },
   {
@@ -1046,7 +1036,7 @@
    "t": 52,
    "d": 124,
    "w": 743,
-   "i": 1,
+   "i": 0,
    "h": "902ac0fca1"
   },
   {
@@ -1055,7 +1045,7 @@
    "t": 34,
    "d": 63,
    "w": 762,
-   "i": 2,
+   "i": 1,
    "h": "3dc68fe205"
   },
   {
@@ -1064,7 +1054,7 @@
    "t": 35,
    "d": 156,
    "w": 930,
-   "i": 1,
+   "i": 0,
    "h": "f475f4dba4"
   },
   {
@@ -1073,7 +1063,7 @@
    "t": 51,
    "d": 102,
    "w": 790,
-   "i": 1,
+   "i": 0,
    "h": "c920c4600e"
   },
   {
@@ -1136,7 +1126,7 @@
    "t": 39,
    "d": 66,
    "w": 644,
-   "i": 2,
+   "i": 1,
    "h": "45d91f925f"
   },
   {
@@ -1216,7 +1206,7 @@
    "s": 200,
    "t": 44,
    "d": 129,
-   "w": 855,
+   "w": 861,
    "i": 0,
    "h": "0e8c7de024"
   },
@@ -1261,7 +1251,7 @@
    "s": 200,
    "t": 37,
    "d": 107,
-   "w": 787,
+   "w": 792,
    "i": 0,
    "h": "2c2b3a5279"
   },
@@ -1621,9 +1611,9 @@
    "s": 200,
    "t": 49,
    "d": 128,
-   "w": 6348,
+   "w": 6375,
    "i": 0,
-   "h": "a4acfbc4ce"
+   "h": "80fe4414cf"
   },
   {
    "u": "/g/best-polo-shirt-2026/",
@@ -1685,7 +1675,7 @@
    "t": 66,
    "d": 68,
    "w": 866,
-   "i": 2,
+   "i": 3,
    "h": "0b6d740f35"
   },
   {
@@ -1694,7 +1684,7 @@
    "t": 28,
    "d": 89,
    "w": 839,
-   "i": 0,
+   "i": 1,
    "h": "6a30ec3cd3"
   },
   {
@@ -1703,7 +1693,7 @@
    "t": 66,
    "d": 154,
    "w": 1082,
-   "i": 1,
+   "i": 2,
    "h": "38696e7732"
   },
   {
@@ -1748,7 +1738,7 @@
    "t": 62,
    "d": 143,
    "w": 915,
-   "i": 0,
+   "i": 1,
    "h": "bfe865bf69"
   },
   {
@@ -1811,7 +1801,7 @@
    "t": 43,
    "d": 95,
    "w": 693,
-   "i": 0,
+   "i": 1,
    "h": "9e9bda70ac"
   },
   {
@@ -1954,7 +1944,7 @@
    "s": 200,
    "t": 55,
    "d": 63,
-   "w": 962,
+   "w": 968,
    "i": 1,
    "h": "38aecf7aa9"
   },
@@ -2107,7 +2097,7 @@
    "s": 200,
    "t": 33,
    "d": 143,
-   "w": 560,
+   "w": 564,
    "i": 0,
    "h": "cc742d9960"
   },
@@ -2116,7 +2106,7 @@
    "s": 200,
    "t": 49,
    "d": 148,
-   "w": 560,
+   "w": 566,
    "i": 0,
    "h": "298f77339f"
   },
@@ -2143,7 +2133,7 @@
    "s": 200,
    "t": 55,
    "d": 153,
-   "w": 822,
+   "w": 828,
    "i": 0,
    "h": "88ba1b6d7a"
   },
@@ -2638,9 +2628,9 @@
    "s": 200,
    "t": 58,
    "d": 155,
-   "w": 795,
+   "w": 805,
    "i": 0,
-   "h": "5680d748b0"
+   "h": "06b0534183"
   },
   {
    "u": "/g/best-smart-thermostats-2026/",
@@ -2674,7 +2664,7 @@
    "s": 200,
    "t": 55,
    "d": 154,
-   "w": 1468,
+   "w": 1474,
    "i": 0,
    "h": "04c2d79c4f"
   },
@@ -2720,7 +2710,7 @@
    "t": 47,
    "d": 138,
    "w": 576,
-   "i": 0,
+   "i": 1,
    "h": "b6521d4b49"
   },
   {
@@ -2882,7 +2872,7 @@
    "t": 63,
    "d": 129,
    "w": 3022,
-   "i": 1,
+   "i": 0,
    "h": "ba5176d05c"
   },
   {
@@ -2891,7 +2881,7 @@
    "t": 54,
    "d": 150,
    "w": 1709,
-   "i": 1,
+   "i": 0,
    "h": "8f7c534b5e"
   },
   {
@@ -2905,12 +2895,12 @@
   },
   {
    "u": "/g/best-espresso-machines-2026/",
-   "s": 503,
-   "t": 0,
-   "d": 0,
-   "w": 0,
-   "i": 1,
-   "h": "86bab4e514"
+   "s": 200,
+   "t": 58,
+   "d": 152,
+   "w": 1701,
+   "i": 0,
+   "h": "306fa84534"
   },
   {
    "u": "/g/best-noise-cancelling-headphones-2026/",
@@ -2980,7 +2970,7 @@
    "s": 200,
    "t": 60,
    "d": 152,
-   "w": 1856,
+   "w": 1854,
    "i": 0,
    "h": "fa89ac7af7"
   },
@@ -3088,7 +3078,7 @@
    "s": 200,
    "t": 61,
    "d": 115,
-   "w": 1303,
+   "w": 1302,
    "i": 0,
    "h": "5b7fb50cad"
   },
@@ -3143,7 +3133,7 @@
    "t": 47,
    "d": 102,
    "w": 721,
-   "i": 1,
+   "i": 0,
    "h": "e8259c9c37"
   },
   {
@@ -3152,7 +3142,7 @@
    "t": 44,
    "d": 127,
    "w": 730,
-   "i": 1,
+   "i": 0,
    "h": "073920027c"
   },
   {
@@ -3161,7 +3151,7 @@
    "t": 42,
    "d": 146,
    "w": 778,
-   "i": 1,
+   "i": 0,
    "h": "76cab8ebe0"
   },
   {
@@ -3170,7 +3160,7 @@
    "t": 45,
    "d": 151,
    "w": 830,
-   "i": 1,
+   "i": 0,
    "h": "cd1395ea3f"
   },
   {
@@ -3179,7 +3169,7 @@
    "t": 38,
    "d": 128,
    "w": 806,
-   "i": 1,
+   "i": 0,
    "h": "899cb87608"
   },
   {
@@ -3188,7 +3178,7 @@
    "t": 50,
    "d": 151,
    "w": 794,
-   "i": 1,
+   "i": 0,
    "h": "d007356ed0"
   },
   {
@@ -3205,7 +3195,7 @@
    "s": 200,
    "t": 59,
    "d": 155,
-   "w": 876,
+   "w": 883,
    "i": 0,
    "h": "ce8374769c"
   },
@@ -3214,7 +3204,7 @@
    "s": 200,
    "t": 55,
    "d": 151,
-   "w": 780,
+   "w": 786,
    "i": 0,
    "h": "6c6d7ca86c"
   },
@@ -3223,7 +3213,7 @@
    "s": 200,
    "t": 58,
    "d": 154,
-   "w": 1002,
+   "w": 1004,
    "i": 0,
    "h": "8607d8ef25"
   },
@@ -3241,7 +3231,7 @@
    "s": 200,
    "t": 59,
    "d": 155,
-   "w": 1090,
+   "w": 1092,
    "i": 0,
    "h": "4492b81938"
   },
@@ -3268,7 +3258,7 @@
    "s": 200,
    "t": 59,
    "d": 155,
-   "w": 872,
+   "w": 874,
    "i": 0,
    "h": "a1d3953d8e"
   },
@@ -3277,7 +3267,7 @@
    "s": 200,
    "t": 62,
    "d": 150,
-   "w": 922,
+   "w": 927,
    "i": 0,
    "h": "b148556bd2"
   },
@@ -3286,7 +3276,7 @@
    "s": 200,
    "t": 59,
    "d": 155,
-   "w": 706,
+   "w": 709,
    "i": 0,
    "h": "45d7e94704"
   },
@@ -3386,7 +3376,7 @@
    "t": 68,
    "d": 154,
    "w": 995,
-   "i": 2,
+   "i": 1,
    "h": "d70134d957"
   },
   {
@@ -3644,34 +3634,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-06T07:23:14.739975+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-06T10:42:45.636784+00:00",
-   "indexnow": {
-    "submitted": 3,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-06T13:45:26.043066+00:00",
-   "indexnow": {
-    "submitted": 6,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-06T16:47:44.151762+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-06T19:49:56.345397+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3711,6 +3673,34 @@
    "indexnow": {
     "submitted": 6,
     "http": 200
+   }
+  },
+  {
+   "t": "2026-12-07T14:21:53.741430+00:00",
+   "indexnow": {
+    "submitted": 3,
+    "http": 200
+   }
+  },
+  {
+   "t": "2026-12-07T17:24:20.152161+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-07T20:26:26.377481+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-07T23:28:30.842733+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
    }
   }
  ]
