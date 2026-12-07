@@ -31,7 +31,16 @@
    ],
    "best_for": "People seeking a concise, rejuvenating serum",
    "skip_if": "You dislike any stickiness on the skin",
-   "link": "https://www.amazon.com/s?k=B+Pure+Facial+Serum&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=B+Pure+Facial+Serum&tag=zoepicks00-20",
+   "asin": "B0GKFWYGNQ",
+   "image": "https://m.media-amazon.com/images/I/71PLkerI6rL.jpg",
+   "image_asin": "B0GKFWYGNQ",
+   "amazon_price": "$11.50",
+   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_listing": "b.pure Complete Concentrated Facial Serum Variety Pack | Hyaluronic Acid, Niacinamide, Ret",
+   "amazon_rating": "4.3",
+   "amazon_reviews": 32,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "Retinol Serum for Face",
@@ -57,7 +66,10 @@
    ],
    "best_for": "Women seeking retinol anti‑aging benefits",
    "skip_if": "You have sensitive skin prone to retinol irritation",
-   "link": "https://www.amazon.com/s?k=Retinol+Serum+for+Face&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Retinol+Serum+for+Face&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   },
   {
    "name": "b.pure Glow Up Serum Watermelon Extract + Niacin",
@@ -84,7 +96,10 @@
    ],
    "best_for": "Young adults wanting a brightening boost",
    "skip_if": "You need deep hydration",
-   "link": "https://www.amazon.com/s?k=b.pure+Glow+Up+Serum+Watermelon+Extract+%2B+Niacin&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=b.pure+Glow+Up+Serum+Watermelon+Extract+%2B+Niacin&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
