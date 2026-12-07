@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-07T01:28:20Z",
+ "updated": "2026-12-07T03:28:31Z",
  "cats": [
   {
    "key": "fashion",
@@ -654,6 +654,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0DGH1XSPP",
+    "name": "Zwilling Fresh & Save 30-Pc Vacuum Sealer Bags",
+    "pct": 40,
+    "rating": 4.3,
+    "t": 1796608185,
+    "img": "https://m.media-amazon.com/images/I/81Z2NJ5F0-L.jpg",
+    "link": "https://www.amazon.com/dp/B0DGH1XSPP?tag=zoepicks00-20",
+    "now": "29.94",
+    "was": "49.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0FLQ68XSW",
     "name": "Tineco Corded 3-in-1 Wet Dry Vacuum Mop",
     "pct": 40,
@@ -796,21 +808,57 @@
     "now": "32.27",
     "was": "49.99",
     "cat": "home"
-   },
-   {
-    "asin": "B085FRKBMF",
-    "name": "Braun MultiQuick 7 3-in-1 Immersion Blender & Food Processor",
-    "pct": 33,
-    "rating": 4.5,
-    "t": 1796490995,
-    "img": "https://m.media-amazon.com/images/I/71Ch0rJRJdL.jpg",
-    "link": "https://www.amazon.com/dp/B085FRKBMF?tag=zoepicks00-20",
-    "now": "73.99",
-    "was": "109.95",
-    "cat": "home"
    }
   ],
   "kids": [
+   {
+    "asin": "B0H79Q7Q4R",
+    "name": "4 Pack Baby Toddler Kids Beanie Hat",
+    "pct": 50,
+    "rating": 4.8,
+    "t": 1796608231,
+    "img": "https://m.media-amazon.com/images/I/81xPhnAcVAL.jpg",
+    "link": "https://www.amazon.com/dp/B0H79Q7Q4R?tag=zoepicks00-20",
+    "now": "14.99",
+    "was": "29.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0FRN92R1K",
+    "name": "Hip Baby Wrap Hip Sling Carrier",
+    "pct": 50,
+    "rating": 4.4,
+    "t": 1796608214,
+    "img": "https://m.media-amazon.com/images/I/71emuiVln+L.jpg",
+    "link": "https://www.amazon.com/dp/B0FRN92R1K?tag=zoepicks00-20",
+    "now": "12.48",
+    "was": "24.97",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0D38FT41H",
+    "name": "Amazon Fire HD 8 Kids tablet",
+    "pct": 44,
+    "rating": 4.6,
+    "t": 1796608252,
+    "img": "https://m.media-amazon.com/images/I/61ugA0LAAjL.jpg",
+    "link": "https://www.amazon.com/dp/B0D38FT41H?tag=zoepicks00-20",
+    "now": "94.99",
+    "was": "169.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0H94FX9K4",
+    "name": "Gleeso Android 16 Kids Tablet",
+    "pct": 39,
+    "rating": 4.1,
+    "t": 1796608252,
+    "img": "https://m.media-amazon.com/images/I/71qVtj5iWYL.jpg",
+    "link": "https://www.amazon.com/dp/B0H94FX9K4?tag=zoepicks00-20",
+    "now": "85.49",
+    "was": "139.99",
+    "cat": "kids"
+   },
    {
     "asin": "B0FNRHY9MK",
     "name": "HelloBaby No WiFi Baby Monitor 2 Cameras Audio",
@@ -824,6 +872,18 @@
     "cat": "kids"
    },
    {
+    "asin": "B0GFDQHGHT",
+    "name": "Baby Carrier Newborn to Toddler,Cotton Infant…",
+    "pct": 31,
+    "rating": 4.6,
+    "t": 1796608214,
+    "img": "https://m.media-amazon.com/images/I/71hQXzQ71oL.jpg",
+    "link": "https://www.amazon.com/dp/B0GFDQHGHT?tag=zoepicks00-20",
+    "now": "34.42",
+    "was": "49.99",
+    "cat": "kids"
+   },
+   {
     "asin": "B0HJQW2FK8",
     "name": "16\" LED Drawing Board",
     "pct": 25,
@@ -833,6 +893,30 @@
     "link": "https://www.amazon.com/dp/B0HJQW2FK8?tag=zoepicks00-20",
     "now": "29.99",
     "was": "39.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0FCYD7H86",
+    "name": "FURTALK Baby Winter Hat Pom Pom Beanie",
+    "pct": 24,
+    "rating": 4.7,
+    "t": 1796608231,
+    "img": "https://m.media-amazon.com/images/I/71HldQS5x-L.jpg",
+    "link": "https://www.amazon.com/dp/B0FCYD7H86?tag=zoepicks00-20",
+    "now": "14.44",
+    "was": "18.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B07QPYZMH4",
+    "name": "Acrabros Baby Wrap Carrier,Hands Free Baby Carrier…",
+    "pct": 20,
+    "rating": 4.5,
+    "t": 1796608214,
+    "img": "https://m.media-amazon.com/images/I/61uAPw2e-OL.jpg",
+    "link": "https://www.amazon.com/dp/B07QPYZMH4?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "25.00",
     "cat": "kids"
    }
   ]
