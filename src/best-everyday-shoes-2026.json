@@ -4,8 +4,8 @@
  "category": "fashion",
  "date": "Dec 7, 2026",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products from Tom’s Guide, Rtings, CNET, TrailineReview, OutdoorGearLab, and TheSavvyBackpacker. Chosen based on repeated mentions and detailed reviews.",
- "assumptions": "Prices are not listed in the sources, so no cost information is provided.",
+ "method": "Selected products that appear in at least one source, ranked by the number of mentions and overall recommendation strength. Sources used: rtings.com, Tom’s Guide, Yahoo Health, Women’s Health.",
+ "assumptions": "Prices are not provided in the sources, so no price information is included.",
  "products": [],
  "draft": true
 }

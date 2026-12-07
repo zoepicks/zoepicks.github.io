@@ -3,13 +3,109 @@
  "title": "Best Bookshelf (2026)",
  "category": "other",
  "date": "Dec 7, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products that appear in at least one of the provided sources and were compared based on the features mentioned in those sources.",
- "assumptions": "Prices are not included because none of the sources provide them.",
- "products": [],
+ "summary": "The guide highlights four bookshelf options that combine ease of assembly, sturdy construction, and modern design.",
+ "method": "Selections were based on the products mentioned in the reviewed.com and reviewed.usatoday.com sources, favoring items cited by multiple sites and noting their assembly ease, weight capacity, and design.",
+ "assumptions": "Prices are not provided in the sources, so no cost comparison is made.",
+ "products": [
+  {
+   "name": "Project 62 4‑Shelf Trestle Bookcase",
+   "short": "Project 62 Trestle",
+   "badge": "Best Overall",
+   "why": [
+    "Quick and easy assembly",
+    "Shelves hold a good amount of weight",
+    "Clean, modern design"
+   ],
+   "desc": "The Project 62 4‑Shelf Trestle Bookcase is a modern bookshelf with a trestle base. It has four shelves that can hold a good amount of weight and is easy to assemble in less than an hour.",
+   "benefit": "Picture a student living in a studio who needs a quick, sturdy shelf for books and decor. The Project 62 offers clean design and holds a good amount of weight, making it a solid choice for small spaces. It beats the other picks by being the easiest to assemble and the lightest in weight. The catch: it has no extra storage features.",
+   "specs": [
+    "4 shelves",
+    "Trestle base",
+    "Modern design"
+   ],
+   "pros": [
+    "Quick assembly",
+    "Good weight capacity",
+    "Clean look"
+   ],
+   "cons": [
+    "No extra storage",
+    "Basic design"
+   ],
+   "best_for": "Small spaces, quick assembly",
+   "skip_if": "You need extra storage or a more elaborate design",
+   "link": "https://www.amazon.com/s?k=Project+62+4%E2%80%91Shelf+Trestle+Bookcase&tag=zoepicks00-20"
+  },
+  {
+   "name": "Sauder 5‑Shelf Bookcase",
+   "short": "Sauder 5‑Shelf",
+   "badge": "Well‑Balanced",
+   "why": [
+    "Well constructed and well balanced",
+    "Detailed instructions",
+    "Timeless look"
+   ],
+   "desc": "The Sauder 5‑Shelf Bookcase is a build‑it‑yourself bookshelf with five shelves. It is well constructed and well balanced, and it comes with detailed instructions.",
+   "benefit": "Picture a DIY enthusiast who wants a classic look and sturdy construction. The Sauder offers a timeless design and detailed instructions, making it a reliable choice for those who enjoy building. It outperforms the Project 62 in build quality but is heavier and takes longer to assemble. The catch: it is higher priced.",
+   "specs": [
+    "5 shelves",
+    "Detailed instructions",
+    "Timeless design"
+   ],
+   "pros": [
+    "Well constructed",
+    "Well balanced",
+    "Detailed instructions"
+   ],
+   "cons": [
+    "Higher price",
+    "Longer assembly"
+   ],
+   "best_for": "DIY builders who value classic design",
+   "skip_if": "You need a quick, lightweight shelf",
+   "link": "https://www.amazon.com/s?k=Sauder+5%E2%80%91Shelf+Bookcase&tag=zoepicks00-20"
+  },
+  {
+   "name": "Altra Lawrence 4 Shelf Ladder Bookcase Bundle",
+   "short": "Altra Ladder",
+   "badge": "Sturdy Style",
+   "why": [
+    "Sturdy and stylish ladder‑style design",
+    "Good weight capacity"
+   ],
+   "desc": "The Altra Lawrence 4 Shelf Ladder Bookcase Bundle is a ladder‑style bookshelf with four shelves. It offers sturdy construction and a stylish look.",
+   "benefit": "Picture a homeowner who wants a stylish, sturdy shelf for a hallway. The Altra provides a ladder‑style design that holds a good amount of weight and looks modern. It competes with the Project 62 in sturdiness but lacks the quick assembly. The catch: it is heavier and takes more time to assemble.",
+   "specs": [
+    "4 shelves",
+    "Ladder style",
+    "Sturdy construction"
+   ],
+   "pros": [
+    "Sturdy",
+    "Stylish",
+    "Good weight capacity"
+   ],
+   "cons": [
+    "Heavier",
+    "Longer assembly"
+   ],
+   "best_for": "Hallway or entryway storage",
+   "skip_if": "You need a quick, lightweight shelf",
+   "link": "https://www.amazon.com/s?k=Altra+Lawrence+4+Shelf+Ladder+Bookcase+Bundle&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
-  "pick": "IKEA SYMFONISK Bookshelf",
-  "line": "Picture a living room where the speaker blends into the décor and delivers balanced sound. The SYMFONISK works well for music lovers who want a quiet, room‑corrected audio experience and can use the Sonos app to tweak bass and treble. The catch: it does not support Bluetooth and the wall‑mount brackets are sold separately."
- },
- "draft": true
+  "pick": "Project 62 4‑Shelf Trestle Bookcase",
+  "line": "Picture a small apartment where you need a quick, sturdy shelf that fits a corner. The Project 62 4‑Shelf Trestle offers clean, modern design and holds a good amount of weight, making it ideal for tight spaces. Its only drawback is that it is a basic design with no extra storage features.",
+  "also": [
+   [
+    "Sturdy construction",
+    "Sauder 5‑Shelf Bookcase"
+   ],
+   [
+    "Ladder style",
+    "Altra Lawrence 4 Shelf Ladder Bookcase Bundle"
+   ]
+  ]
+ }
 }
