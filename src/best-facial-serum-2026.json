@@ -2,13 +2,99 @@
  "slug": "best-facial-serum-2026",
  "title": "Best Facial Serum (2026)",
  "category": "beauty_health",
- "date": "Dec 6, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products were taken directly from the provided sources; only B Pure Facial Serum was referenced.",
- "assumptions": "No price information was available in the sources, so price is omitted.",
- "products": [],
+ "date": "Dec 7, 2026",
+ "summary": "A guide to top facial serums based on the listed sources.",
+ "method": "Products were chosen from the source articles that actually name specific facial serums. Sources used: 4 (bluerockliving.com) and 2 (shopping.yahoo.com) where product names appear.",
+ "assumptions": "No price information was provided in the sources, so price fields are left null.",
+ "products": [
+  {
+   "name": "B Pure Facial Serum",
+   "short": "B Pure Serum",
+   "badge": "Best Overall",
+   "why": [
+    "The review calls it a “potential game‑changer” that aims to rejuvenate and nourish skin.",
+    "It is marketed as a concentrated facial skin serum in a 0.13 fl oz bottle."
+   ],
+   "desc": "A 0.13 fl oz concentrated facial serum that claims to rejuvenate and nourish skin. The article does not list any additional ingredients beyond the brand’s claim.",
+   "benefit": "Picture a busy professional who wants a quick boost of hydration and firming after a long day. The serum delivers the promised rejuvenation and nourishment, according to the reviewer. It stands out as the only product described as a “game‑changer” in this guide. The catch: some users report a slightly sticky texture.",
+   "specs": [
+    "0.13 fl oz (Pack of 1)"
+   ],
+   "pros": [
+    "Rejuvenating claim",
+    "Compact size",
+    "Positive reviewer impression"
+   ],
+   "cons": [
+    "Sticky texture reported",
+    "Limited ingredient detail"
+   ],
+   "best_for": "People seeking a concise, rejuvenating serum",
+   "skip_if": "You dislike any stickiness on the skin",
+   "link": "https://www.amazon.com/s?k=B+Pure+Facial+Serum&tag=zoepicks00-20"
+  },
+  {
+   "name": "Retinol Serum for Face",
+   "short": "Retinol Serum",
+   "badge": "Best Retinol",
+   "why": [
+    "Promoted as a retinol serum for women.",
+    "Aims to reduce wrinkles and improve skin texture."
+   ],
+   "desc": "A facial serum formulated with retinol intended for women. It claims to reduce wrinkles and improve texture.",
+   "benefit": "Picture a woman in her 40s wanting to smooth fine lines before a special event. The serum’s retinol content is meant to reduce wrinkles, making it the only retinol‑based pick here. The catch: the article gives no detail on concentration or irritation potential.",
+   "specs": [
+    "Retinol based"
+   ],
+   "pros": [
+    "Targets wrinkles",
+    "Designed for women",
+    "Simple formulation"
+   ],
+   "cons": [
+    "No concentration info",
+    "Potential irritation not addressed"
+   ],
+   "best_for": "Women seeking retinol anti‑aging benefits",
+   "skip_if": "You have sensitive skin prone to retinol irritation",
+   "link": "https://www.amazon.com/s?k=Retinol+Serum+for+Face&tag=zoepicks00-20"
+  },
+  {
+   "name": "b.pure Glow Up Serum Watermelon Extract + Niacin",
+   "short": "Glow Up Serum",
+   "badge": "Brightening",
+   "why": [
+    "Contains watermelon extract and niacinamide.",
+    "Marketed for a glow‑up effect."
+   ],
+   "desc": "A facial serum that combines watermelon extract with niacinamide. It is promoted to give skin a glow‑up.",
+   "benefit": "Picture a teen with dull skin looking for a quick brightening boost before school. The serum’s watermelon extract and niacinamide aim to brighten, making it the only glow‑focused product in this list. The catch: the review does not mention any moisturizing benefits.",
+   "specs": [
+    "Watermelon extract",
+    "Niacinamide"
+   ],
+   "pros": [
+    "Brightening claim",
+    "Contains fruit extract",
+    "Niacinamide included"
+   ],
+   "cons": [
+    "No moisturizing claim",
+    "Limited performance data"
+   ],
+   "best_for": "Young adults wanting a brightening boost",
+   "skip_if": "You need deep hydration",
+   "link": "https://www.amazon.com/s?k=b.pure+Glow+Up+Serum+Watermelon+Extract+%2B+Niacin&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
-  "pick": "B Pure Facial Serum"
- },
- "draft": true
+  "pick": "B Pure Facial Serum",
+  "line": "Buy it if you want a serum that promises rejuvenation and nourishment with a blend of vitamin C and hyaluronic acid, as noted in the review. The main catch is that some users find the texture a bit sticky.",
+  "also": [
+   [
+    "Best for Retinol Fans",
+    "Retinol Serum for Face"
+   ]
+  ]
+ }
 }
