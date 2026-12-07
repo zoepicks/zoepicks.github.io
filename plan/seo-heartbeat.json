@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-06T22:52:38.825820+00:00",
+ "updated": "2026-12-07T01:54:56.998488+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,23 +14,17 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1796597525.5532463,
+ "last_run_ts": 1796608495.7529495,
  "last_report_ts": 1796597557.2706726,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 1,
+  "high": 2,
   "med": 0,
-  "low": 60
+  "low": 86
  },
  "recent_runs": [
-  {
-   "t": "2026-12-05T19:14:12",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-05T22:16:56",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-07T01:54:50",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 1
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-06T13:45:29",
-   "what": "IndexNow: 6 URL Bing ko bheje",
-   "ok": true
-  },
-  {
-   "t": "2026-12-06T16:47:46",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-06T16:47:46",
-   "what": "SEO check: score 94 (+0), 374 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-06T19:49:59",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-06T22:52:37",
    "what": "Report + Claude brief repo me likhe",
+   "ok": true
+  },
+  {
+   "t": "2026-12-07T01:54:55",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-07T01:54:55",
+   "what": "SEO check: score 94 (+0), 375 pages, 2 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-07T01:54:55",
+   "what": "IndexNow: 1 URL Bing ko bheje",
    "ok": true
   }
  ]
