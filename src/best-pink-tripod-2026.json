@@ -32,7 +32,16 @@
    ],
    "best_for": "Travel photographers",
    "skip_if": "Budget constraints",
-   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Tripod&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Tripod&tag=zoepicks00-20",
+   "asin": "B0G4NNGBZQ",
+   "image": "https://m.media-amazon.com/images/I/612+kj3SVIL.jpg",
+   "image_asin": "B0G4NNGBZQ",
+   "amazon_price": "$899.95",
+   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_listing": "Peak Design Pro Tripod, Compact Professional Photo and Video Camera Tripod, 40lb Capacity,",
+   "amazon_rating": "4",
+   "amazon_reviews": 1,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "Peak Design Pro Lite Tripod",
@@ -58,7 +67,10 @@
    ],
    "best_for": "Vloggers",
    "skip_if": "Heavy camera setups",
-   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Lite+Tripod&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Lite+Tripod&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   },
   {
    "name": "Peak Design Pro Tall Tripod",
@@ -85,7 +97,16 @@
    ],
    "best_for": "Landscape photography",
    "skip_if": "Need ultra‑portable gear",
-   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Tall+Tripod&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Tall+Tripod&tag=zoepicks00-20",
+   "asin": "B0G4NLPCKF",
+   "image": "https://m.media-amazon.com/images/I/61c+tSlKovL.jpg",
+   "image_asin": "B0G4NLPCKF",
+   "amazon_price": "$999.95",
+   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_listing": "Peak Design Pro Tall Tripod, Compact Professional Photo and Video Camera Tripod, 40lb Capa",
+   "amazon_rating": "4.3",
+   "amazon_reviews": 3,
+   "amazon_rating_asof": "Dec 6, 2026"
   },
   {
    "name": "Peak Design Travel Tripod",
@@ -115,7 +136,10 @@
    "link": "https://www.amazon.com/s?k=Peak+Design+Travel+Tripod&tag=zoepicks00-20",
    "tabs": [
     "phone"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   },
   {
    "name": "Joby GripTight Pro Telepod",
@@ -146,7 +170,10 @@
    "link": "https://www.amazon.com/s?k=Joby+GripTight+Pro+Telepod&tag=zoepicks00-20",
    "tabs": [
     "phone"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   },
   {
    "name": "Manfrotto PIXI Mini Tripod Kit",
@@ -176,7 +203,10 @@
    "link": "https://www.amazon.com/s?k=Manfrotto+PIXI+Mini+Tripod+Kit&tag=zoepicks00-20",
    "tabs": [
     "phone"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Dec 6, 2026",
+   "fill_failed": false
   }
  ],
  "verdict": {
