@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-07T08:16:52.482498+00:00",
+ "updated": "2026-12-07T11:19:43.692370+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,23 +14,17 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1796631410.9429438,
- "last_report_ts": 1796597557.2706726,
+ "last_run_ts": 1796642351.4550064,
+ "last_report_ts": 1796642382.8989863,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 1,
+  "high": 2,
   "med": 0,
-  "low": 62
+  "low": 70
  },
  "recent_runs": [
-  {
-   "t": "2026-12-06T04:21:12",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-06T07:23:14",
    "score": 94,
@@ -84,29 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 20
+  },
+  {
+   "t": "2026-12-07T11:19:08",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 6
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-07T01:54:55",
-   "what": "SEO check: score 94 (+0), 375 pages, 2 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-07T01:54:55",
-   "what": "IndexNow: 1 URL Bing ko bheje",
-   "ok": true
-  },
-  {
-   "t": "2026-12-07T04:57:15",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-07T04:57:15",
-   "what": "SEO check: score 94 (+0), 375 pages, 2 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-07T07:59:22",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
@@ -125,6 +105,26 @@
   {
    "t": "2026-12-07T08:16:50",
    "what": "IndexNow: 20 URL Bing ko bheje",
+   "ok": true
+  },
+  {
+   "t": "2026-12-07T11:19:11",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-07T11:19:11",
+   "what": "SEO check: score 94 (+0), 377 pages, 2 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-07T11:19:11",
+   "what": "IndexNow: 6 URL Bing ko bheje",
+   "ok": true
+  },
+  {
+   "t": "2026-12-07T11:19:42",
+   "what": "Report + Claude brief repo me likhe",
    "ok": true
   }
  ]
