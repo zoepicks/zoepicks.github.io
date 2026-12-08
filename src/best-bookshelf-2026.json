@@ -35,9 +35,9 @@
    "best_for": "Small spaces, quick assembly",
    "skip_if": "You need extra storage or a more elaborate design",
    "link": "https://www.amazon.com/s?k=Project+62+4%E2%80%91Shelf+Trestle+Bookcase&tag=zoepicks00-20",
-   "fill_tries": 3,
+   "fill_tries": 4,
    "fill_last": "Dec 8, 2026",
-   "fill_failed": false
+   "fill_failed": true
   },
   {
    "name": "Sauder 5‑Shelf Bookcase",
@@ -107,9 +107,15 @@
    "best_for": "Hallway or entryway storage",
    "skip_if": "You need a quick, lightweight shelf",
    "link": "https://www.amazon.com/s?k=Altra+Lawrence+4+Shelf+Ladder+Bookcase+Bundle&tag=zoepicks00-20",
-   "fill_tries": 3,
+   "fill_tries": 0,
    "fill_last": "Dec 8, 2026",
-   "fill_failed": false
+   "fill_failed": false,
+   "asin": "B01LW5I8MG",
+   "image": "https://m.media-amazon.com/images/I/81GyCyiZlnL.jpg",
+   "image_asin": "B01LW5I8MG",
+   "amazon_price": "$229.31",
+   "amazon_price_asof": "Dec 8, 2026",
+   "amazon_listing": "Home Indoor or Outdoor Altra Metal Black Ladder Bookcase Bundle Set of 2 Furniture Frame 4"
   }
  ],
  "verdict": {
