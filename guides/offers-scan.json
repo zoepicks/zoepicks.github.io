@@ -8624,24 +8624,40 @@
   },
   "fashion:polo-shirt": {
    "label": "Polo Shirt",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
-     "asin": "B0H726Q6JT",
-     "name": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
-     "pct": 38,
+     "asin": "B0C7KF419H",
+     "name": "adidas Men's Performance Primegreen Polo Shirt",
+     "pct": 68,
+     "rating": 4.6,
+     "t": 1796766809,
+     "img": "https://m.media-amazon.com/images/I/614lfpcY3sL.jpg",
+     "link": "https://www.amazon.com/dp/B0C7KF419H?tag=zoepicks00-20",
+     "now": "19.50",
+     "was": "60.00",
+     "deal": "Limited time deal",
+     "reviews": 1940,
+     "_title": "adidas Men's Performance Primegreen Polo Shirt",
+     "_price": 19.5
+    },
+    {
+     "asin": "B01IXFPJEK",
+     "name": "Amazon Essentials Men's Regular-Fit Cotton Pique Polo Shirt",
+     "pct": 26,
      "rating": 4.3,
-     "t": 1796495203,
-     "img": "https://m.media-amazon.com/images/I/61JnZjwAEVL.jpg",
-     "link": "https://www.amazon.com/dp/B0H726Q6JT?tag=zoepicks00-20",
-     "now": "68.27",
-     "was": "110.00",
-     "reviews": 80,
-     "_title": "Lacoste Men's Regular Fit Cotton Pima Interlock Polo Shirt",
-     "_price": 68.27
+     "t": 1796766809,
+     "img": "https://m.media-amazon.com/images/I/81qozQm60uL.jpg",
+     "link": "https://www.amazon.com/dp/B01IXFPJEK?tag=zoepicks00-20",
+     "now": "10.50",
+     "was": "14.20",
+     "deal": "Limited time deal",
+     "reviews": 53667,
+     "_title": "Amazon Essentials Men's Regular-Fit Cotton Pique Polo Shirt",
+     "_price": 10.5
     }
    ],
-   "scanned": "2026-12-05T18:26:43.111980+00:00"
+   "scanned": "2026-12-08T21:53:29.781179+00:00"
   },
   "fashion:running-shoes": {
    "label": "Running Shoes",
