@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-08T16:09:36Z",
+ "updated": "2026-12-08T18:09:49Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -939,54 +939,6 @@
     ]
    },
    {
-    "key": "internal-ssd",
-    "label": "Internal Ssd",
-    "items": [
-     {
-      "asin": "B0CNSV1M47",
-      "name": "fanxiang S501Q SSD 512GB PCle 3.0x4 Internal Solid State…",
-      "pct": 10,
-      "rating": 4.4,
-      "t": 1796712145,
-      "img": "https://m.media-amazon.com/images/I/51tSeu7wBKL.jpg",
-      "link": "https://www.amazon.com/dp/B0CNSV1M47?tag=zoepicks00-20",
-      "now": "77.39",
-      "was": "85.99",
-      "deal": "Limited time deal",
-      "reviews": 1112,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0CNSVG1QB",
-      "name": "fanxiang S501Q SSD 1TB PCle 3.0x4 Internal Solid State Drive",
-      "pct": 13,
-      "rating": 4.4,
-      "t": 1796712145,
-      "img": "https://m.media-amazon.com/images/I/51tSeu7wBKL.jpg",
-      "link": "https://www.amazon.com/dp/B0CNSVG1QB?tag=zoepicks00-20",
-      "now": "134.99",
-      "was": "154.99",
-      "deal": "Limited time deal",
-      "reviews": 1112,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BNQ2JZQJ",
-      "name": "fanxiang S660 PCIe 4.0 2TB SSD",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1796712145,
-      "img": "https://m.media-amazon.com/images/I/51uJ2CBdIBL.jpg",
-      "link": "https://www.amazon.com/dp/B0BNQ2JZQJ?tag=zoepicks00-20",
-      "now": "319.98",
-      "was": "399.99",
-      "deal": "Limited time deal",
-      "reviews": 3825,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "phone-gimbal",
     "label": "Phone Gimbal",
     "items": [
@@ -1125,6 +1077,54 @@
       "was": "119.99",
       "deal": "Limited time deal",
       "reviews": 36,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "internal-ssd",
+    "label": "Internal Ssd",
+    "items": [
+     {
+      "asin": "B0CNSV1M47",
+      "name": "fanxiang S501Q SSD 512GB PCle 3.0x4 Internal Solid State…",
+      "pct": 10,
+      "rating": 4.4,
+      "t": 1796712145,
+      "img": "https://m.media-amazon.com/images/I/51tSeu7wBKL.jpg",
+      "link": "https://www.amazon.com/dp/B0CNSV1M47?tag=zoepicks00-20",
+      "now": "77.39",
+      "was": "85.99",
+      "deal": "Limited time deal",
+      "reviews": 1112,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0CNSVG1QB",
+      "name": "fanxiang S501Q SSD 1TB PCle 3.0x4 Internal Solid State Drive",
+      "pct": 13,
+      "rating": 4.4,
+      "t": 1796712145,
+      "img": "https://m.media-amazon.com/images/I/51tSeu7wBKL.jpg",
+      "link": "https://www.amazon.com/dp/B0CNSVG1QB?tag=zoepicks00-20",
+      "now": "134.99",
+      "was": "154.99",
+      "deal": "Limited time deal",
+      "reviews": 1112,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0G42YVQRJ",
+      "name": "Silicon Power 2TB SSD 3D NAND A55 SLC Cache Performance…",
+      "pct": 10,
+      "rating": 4.2,
+      "t": 1796712145,
+      "img": "https://m.media-amazon.com/images/I/7142R45OcHL.jpg",
+      "link": "https://www.amazon.com/dp/B0G42YVQRJ?tag=zoepicks00-20",
+      "now": "211.47",
+      "was": "234.97",
+      "deal": "Limited time deal",
+      "reviews": 1821,
       "tier": "premium"
      }
     ]
@@ -3318,16 +3318,17 @@
     "label": "Suitcase",
     "items": [
      {
-      "asin": "B0DP2DSVG2",
-      "name": "Cosbarn Luggage Sets Hardshell 5 Piece Durable Suitcases",
-      "pct": 34,
-      "rating": 4.4,
-      "t": 1796621878,
-      "img": "https://m.media-amazon.com/images/I/71FOf1WoZrL.jpg",
-      "link": "https://www.amazon.com/dp/B0DP2DSVG2?tag=zoepicks00-20",
-      "now": "99.74",
-      "was": "149.99",
-      "reviews": 1290,
+      "asin": "B0FMJZL62T",
+      "name": "Expandable Luggage Sets 5 Piece Suitcases",
+      "pct": 29,
+      "rating": 4.6,
+      "t": 1796682157,
+      "img": "https://m.media-amazon.com/images/I/81C-XMKUHAL.jpg",
+      "link": "https://www.amazon.com/dp/B0FMJZL62T?tag=zoepicks00-20",
+      "now": "99.98",
+      "was": "139.99",
+      "deal": "Limited time deal",
+      "reviews": 532,
       "tier": "budget"
      },
      {
@@ -5288,20 +5289,6 @@
     "label": "USB C Monitors",
     "items": [
      {
-      "asin": "B0HGFTF6YM",
-      "name": "UGREEN USB C Laptop Docking Station Triple Monitor",
-      "pct": 32,
-      "rating": 4.5,
-      "t": 1796680907,
-      "img": "https://m.media-amazon.com/images/I/61AuBDPwDvL.jpg",
-      "link": "https://www.amazon.com/dp/B0HGFTF6YM?tag=zoepicks00-20",
-      "now": "115.49",
-      "was": "169.99",
-      "deal": "Limited time deal",
-      "reviews": 143,
-      "tier": "budget"
-     },
-     {
       "asin": "B0B5GRGCX5",
       "name": "Lenovo L15 Portable Monitor",
       "pct": 37,
@@ -5313,6 +5300,19 @@
       "was": "189.99",
       "deal": "Limited time deal",
       "reviews": 353,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HBWVHQG3",
+      "name": "SANSUI 27 Inch 4K 120Hz USB-C Monitor",
+      "pct": 33,
+      "rating": 4.4,
+      "t": 1796684268,
+      "img": "https://m.media-amazon.com/images/I/71M3HC76yVL.jpg",
+      "link": "https://www.amazon.com/dp/B0HBWVHQG3?tag=zoepicks00-20",
+      "now": "219.98",
+      "was": "329.99",
+      "reviews": 6335,
       "tier": "mid"
      },
      {
@@ -5336,30 +5336,31 @@
     "label": "4K Monitors",
     "items": [
      {
-      "asin": "B0FZT2V5HW",
-      "name": "EVICIV Portable Monitor 4K 1200 Nits 16\"",
-      "pct": 26,
-      "rating": 4.4,
+      "asin": "B0HGFTF6YM",
+      "name": "UGREEN USB C Laptop Docking Station Triple Monitor",
+      "pct": 32,
+      "rating": 4.5,
       "t": 1796680907,
-      "img": "https://m.media-amazon.com/images/I/71J3gbOqvWL.jpg",
-      "link": "https://www.amazon.com/dp/B0FZT2V5HW?tag=zoepicks00-20",
-      "now": "194.98",
-      "was": "262.99",
+      "img": "https://m.media-amazon.com/images/I/61AuBDPwDvL.jpg",
+      "link": "https://www.amazon.com/dp/B0HGFTF6YM?tag=zoepicks00-20",
+      "now": "115.49",
+      "was": "169.99",
       "deal": "Limited time deal",
-      "reviews": 8967,
+      "reviews": 143,
       "tier": "budget"
      },
      {
-      "asin": "B0HBWVHQG3",
-      "name": "SANSUI 27 Inch 4K 120Hz USB-C Monitor",
-      "pct": 33,
+      "asin": "B0H9XK1T3Z",
+      "name": "Amzfast 27\" 4K 120Hz Monitor USB-C HDMI 2.1 Fast IPS…",
+      "pct": 27,
       "rating": 4.4,
-      "t": 1796684268,
-      "img": "https://m.media-amazon.com/images/I/71M3HC76yVL.jpg",
-      "link": "https://www.amazon.com/dp/B0HBWVHQG3?tag=zoepicks00-20",
+      "t": 1796680907,
+      "img": "https://m.media-amazon.com/images/I/71v7ztn-i+L.jpg",
+      "link": "https://www.amazon.com/dp/B0H9XK1T3Z?tag=zoepicks00-20",
       "now": "219.98",
-      "was": "329.99",
-      "reviews": 6335,
+      "was": "299.99",
+      "deal": "Limited time deal",
+      "reviews": 1488,
       "tier": "mid"
      },
      {
@@ -5552,18 +5553,6 @@
       "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
       "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
       "reviews": 0
-     },
-     {
-      "asin": "B08MTCMWLB",
-      "name": "AstroAI Digital Clamp Meter Multimeter 4000 Counts…",
-      "pct": 22,
-      "rating": 4.5,
-      "t": 1796621861,
-      "img": "https://m.media-amazon.com/images/I/71PR207ZfeL.jpg",
-      "link": "https://www.amazon.com/dp/B08MTCMWLB?tag=zoepicks00-20",
-      "now": "35.98",
-      "was": "45.99",
-      "reviews": 3418
      }
     ]
    },
@@ -5656,16 +5645,17 @@
     "label": "Luggage Sets",
     "items": [
      {
-      "asin": "B0DP2DSVG2",
-      "name": "Cosbarn Luggage Sets Hardshell 5 Piece Durable Suitcases",
-      "pct": 34,
-      "rating": 4.4,
-      "t": 1796621878,
-      "img": "https://m.media-amazon.com/images/I/71FOf1WoZrL.jpg",
-      "link": "https://www.amazon.com/dp/B0DP2DSVG2?tag=zoepicks00-20",
-      "now": "99.74",
-      "was": "149.99",
-      "reviews": 1290,
+      "asin": "B0FMJZL62T",
+      "name": "Expandable Luggage Sets 5 Piece Suitcases",
+      "pct": 29,
+      "rating": 4.6,
+      "t": 1796682157,
+      "img": "https://m.media-amazon.com/images/I/81C-XMKUHAL.jpg",
+      "link": "https://www.amazon.com/dp/B0FMJZL62T?tag=zoepicks00-20",
+      "now": "99.98",
+      "was": "139.99",
+      "deal": "Limited time deal",
+      "reviews": 532,
       "tier": "budget"
      },
      {
@@ -5695,24 +5685,6 @@
       "deal": "Limited time deal",
       "reviews": 24521,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "shower-head",
-    "label": "Shower Head",
-    "items": [
-     {
-      "asin": "B0DT21C66M",
-      "name": "Delta 6-Setting In2ition 2-in-1 Dual Shower Head",
-      "pct": 31,
-      "rating": 4.0,
-      "t": 1796618763,
-      "img": "https://m.media-amazon.com/images/I/51BXTSlBBCL.jpg",
-      "link": "https://www.amazon.com/dp/B0DT21C66M?tag=zoepicks00-20",
-      "now": "52.34",
-      "was": "75.53",
-      "reviews": 349
      }
     ]
    },
@@ -5927,6 +5899,11 @@
    {
     "key": "prescription-glasses",
     "label": "Prescription Glasses",
+    "items": []
+   },
+   {
+    "key": "shower-head",
+    "label": "Shower Head",
     "items": []
    },
    {
@@ -6590,24 +6567,6 @@
     ]
    },
    {
-    "key": "lawn-mowers",
-    "label": "Lawn Mowers",
-    "items": [
-     {
-      "asin": "B0CT3TB8SH",
-      "name": "Greenworks Self-Propelled Electric Lawn Mower",
-      "pct": 20,
-      "rating": 4.0,
-      "t": 1796618730,
-      "img": "https://m.media-amazon.com/images/I/7101SA0sPRL.jpg",
-      "link": "https://www.amazon.com/dp/B0CT3TB8SH?tag=zoepicks00-20",
-      "now": "562.46",
-      "was": "699.99",
-      "reviews": 341
-     }
-    ]
-   },
-   {
     "key": "step-stool",
     "label": "Step Stool",
     "items": [
@@ -6662,6 +6621,11 @@
    {
     "key": "impact-drivers",
     "label": "Impact Drivers",
+    "items": []
+   },
+   {
+    "key": "lawn-mowers",
+    "label": "Lawn Mowers",
     "items": []
    }
   ],
