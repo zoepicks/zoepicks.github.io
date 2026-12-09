@@ -36,9 +36,18 @@
    "price": "$169.99 at Instant Brands",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Pro+Plus&tag=zoepicks00-20",
    "price_asof": "Dec 1, 2026",
-   "fill_tries": 4,
+   "fill_tries": 0,
    "fill_last": "Dec 2, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B08TMTJZ8L",
+   "image": "https://m.media-amazon.com/images/I/71P6O0B4mJL.jpg",
+   "image_asin": "B08TMTJZ8L",
+   "amazon_price": "$229.99",
+   "amazon_price_asof": "Dec 9, 2026",
+   "amazon_listing": "Instant Pot Pro Plus 6 Qt 10-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice",
+   "amazon_rating": "4.3",
+   "amazon_reviews": 1421,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Instant Pot Rio",
@@ -76,8 +85,8 @@
    "amazon_price_asof": "Dec 8, 2026",
    "amazon_listing": "Instant Pot Rio Mini 4 Qt 7-in-1 Electric Pressure Cooker, Black | Slow cooks, makes rice,",
    "amazon_rating": "4.6",
-   "amazon_reviews": 5953,
-   "amazon_rating_asof": "Dec 8, 2026"
+   "amazon_reviews": 5960,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Instant Pot Ace",
@@ -108,8 +117,8 @@
    "price": "$99 at Walmart",
    "link": "https://www.amazon.com/s?k=Instant+Pot+Ace&tag=zoepicks00-20",
    "price_asof": "Dec 1, 2026",
-   "fill_tries": 4,
-   "fill_last": "Dec 2, 2026",
+   "fill_tries": 5,
+   "fill_last": "Dec 9, 2026",
    "fill_failed": true
   },
   {
@@ -142,11 +151,11 @@
    "image": "https://m.media-amazon.com/images/I/71nx65qZq6L.jpg",
    "image_asin": "B01NBKTPTS",
    "amazon_price": "$128.95",
-   "amazon_price_asof": "Dec 8, 2026",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "Instant Pot Duo Plus 6 Qt 9-in-1 Electric Pressure Cooker, Stainless Steel | Slow cooks, m",
    "amazon_rating": "4.6",
-   "amazon_reviews": 53235,
-   "amazon_rating_asof": "Dec 8, 2026"
+   "amazon_reviews": 53242,
+   "amazon_rating_asof": "Dec 9, 2026"
   }
  ],
  "verdict": {
