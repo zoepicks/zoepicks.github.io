@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-09T07:34:32Z",
+ "updated": "2026-12-09T09:35:01Z",
  "cats": [
   {
    "key": "fashion",
@@ -50,18 +50,6 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0HRZ2R2FC",
-    "name": "Fitness Tracker, Smart Watches",
-    "pct": 60,
-    "rating": 4.3,
-    "t": 1796764847,
-    "img": "https://m.media-amazon.com/images/I/71QYBSKVYqL.jpg",
-    "link": "https://www.amazon.com/dp/B0HRZ2R2FC?tag=zoepicks00-20",
-    "now": "39.99",
-    "was": "99.99",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0H5J4C8K9",
     "name": "LOMON Wide Leg Sweatpants Women Fleece Fall Spring Sweat…",
     "pct": 57,
@@ -90,11 +78,23 @@
     "name": "Zigzagger Women's Moccasin Slip-on Fuzzy House Slippers…",
     "pct": 49,
     "rating": 4.6,
-    "t": 1796698835,
+    "t": 1796799400,
     "img": "https://m.media-amazon.com/images/I/51s7rGTqMkL.jpg",
     "link": "https://www.amazon.com/dp/B0FY5Z7VNH?tag=zoepicks00-20",
     "now": "16.98",
     "was": "32.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0GCVWZ7L9",
+    "name": "ESVAN Diaper Tote Bag Totepack Backpack 2 in 1",
+    "pct": 50,
+    "rating": 4.4,
+    "t": 1796799393,
+    "img": "https://m.media-amazon.com/images/I/71iK3qlunRL.jpg",
+    "link": "https://www.amazon.com/dp/B0GCVWZ7L9?tag=zoepicks00-20",
+    "now": "17.99",
+    "was": "35.99",
     "cat": "fashion"
    },
    {
@@ -242,18 +242,6 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0C5X6LWB8",
-    "name": "Nike Kids' Sportswear Club Fleece Pullover Hoodie",
-    "pct": 30,
-    "rating": 4.4,
-    "t": 1796766212,
-    "img": "https://m.media-amazon.com/images/I/71oQ0Kq4TBL.jpg",
-    "link": "https://www.amazon.com/dp/B0C5X6LWB8?tag=zoepicks00-20",
-    "now": "31.50",
-    "was": "45.00",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0CS2X23RY",
     "name": "BAGSMART Puffy Tote Bag",
     "pct": 27,
@@ -336,33 +324,9 @@
     "now": "18.99",
     "was": "23.99",
     "cat": "fashion"
-   },
-   {
-    "asin": "B0DYJGLBTJ",
-    "name": "ALLSWIFIT Women's Slip On Walking Shoes Running Sneakers",
-    "pct": 20,
-    "rating": 4.4,
-    "t": 1796766916,
-    "img": "https://m.media-amazon.com/images/I/61+ZHhLxypL.jpg",
-    "link": "https://www.amazon.com/dp/B0DYJGLBTJ?tag=zoepicks00-20",
-    "now": "47.98",
-    "was": "59.99",
-    "cat": "fashion"
    }
   ],
   "beauty": [
-   {
-    "asin": "B073ZBGLJF",
-    "name": "BOLOPER 2 Pack 12 Colors Makeup Nude Colors Eyeshadow…",
-    "pct": 82,
-    "rating": 4.3,
-    "t": 1796713043,
-    "img": "https://m.media-amazon.com/images/I/61j6kx0t-BL.jpg",
-    "link": "https://www.amazon.com/dp/B073ZBGLJF?tag=zoepicks00-20",
-    "now": "12.88",
-    "was": "71.56",
-    "cat": "beauty"
-   },
    {
     "asin": "B0BB6B581W",
     "name": "tarte tartelette tubing mascara",
@@ -376,18 +340,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B08TPCHYLW",
-    "name": "Lancôme Lash Idôle Mascara",
-    "pct": 73,
-    "rating": 4.4,
-    "t": 1796765991,
-    "img": "https://m.media-amazon.com/images/I/51Nj0hcoopL.jpg",
-    "link": "https://www.amazon.com/dp/B08TPCHYLW?tag=zoepicks00-20",
-    "now": "15.00",
-    "was": "55.56",
-    "cat": "beauty"
-   },
-   {
     "asin": "B09MFSJS87",
     "name": "TYMO Flat Iron Hair Straightener and Curler 2 in 1",
     "pct": 43,
@@ -397,6 +349,18 @@
     "link": "https://www.amazon.com/dp/B09MFSJS87?tag=zoepicks00-20",
     "now": "39.76",
     "was": "69.99",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B0HG4SVQFM",
+    "name": "Smart Queen Weighted Blanket",
+    "pct": 40,
+    "rating": 4.6,
+    "t": 1796799294,
+    "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
+    "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "33.32",
     "cat": "beauty"
    },
    {
@@ -568,6 +532,18 @@
     "cat": "beauty"
    },
    {
+    "asin": "B0HQZK3RN4",
+    "name": "Weighted Blanket for Adults",
+    "pct": 25,
+    "rating": 4.6,
+    "t": 1796807029,
+    "img": "https://m.media-amazon.com/images/I/911DcSQoRWL.jpg",
+    "link": "https://www.amazon.com/dp/B0HQZK3RN4?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "39.99",
+    "cat": "beauty"
+   },
+   {
     "asin": "B09B2Q7KRB",
     "name": "REVLON One-Step Root Booster Round Brush Hair Dryer and…",
     "pct": 27,
@@ -702,6 +678,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0HC9ZZK9G",
+    "name": "Electric Space Heater",
+    "pct": 75,
+    "rating": 4.4,
+    "t": 1796799127,
+    "img": "https://m.media-amazon.com/images/I/71q+9nL+pHL.jpg",
+    "link": "https://www.amazon.com/dp/B0HC9ZZK9G?tag=zoepicks00-20",
+    "now": "69.99",
+    "was": "284.95",
+    "cat": "home"
+   },
+   {
     "asin": "B0HQJPDYLQ",
     "name": "95KPa 10-in-1 Commercial Vacuum Sealer Double Heat Seal…",
     "pct": 68,
@@ -726,18 +714,6 @@
     "cat": "home"
    },
    {
-    "asin": "B09G6QX21B",
-    "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
-    "pct": 58,
-    "rating": 4.6,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
-    "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
-    "now": "52.59",
-    "was": "125.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0CMTT1WPV",
     "name": "Bedsure Queen Size Comforter Set",
     "pct": 57,
@@ -759,18 +735,6 @@
     "link": "https://www.amazon.com/dp/B0C648SZYL?tag=zoepicks00-20",
     "now": "24.96",
     "was": "56.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B08R6KMBQT",
-    "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
-    "pct": 54,
-    "rating": 4.5,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/71XyGxT1ITL.jpg",
-    "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "129.99",
     "cat": "home"
    },
    {
@@ -810,15 +774,15 @@
     "cat": "home"
    },
    {
-    "asin": "B0FR3QM75P",
-    "name": "Plateful VacuFresh Vacuum Sealer",
-    "pct": 43,
-    "rating": 4.5,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/71xtuDcKKjL.jpg",
-    "link": "https://www.amazon.com/dp/B0FR3QM75P?tag=zoepicks00-20",
-    "now": "39.99",
-    "was": "69.99",
+    "asin": "B0HJQJZRPS",
+    "name": "Missleep Cervical Neck Pillow",
+    "pct": 40,
+    "rating": 4.8,
+    "t": 1796799110,
+    "img": "https://m.media-amazon.com/images/I/61GXYdLRsjL.jpg",
+    "link": "https://www.amazon.com/dp/B0HJQJZRPS?tag=zoepicks00-20",
+    "now": "35.99",
+    "was": "59.99",
     "cat": "home"
    },
    {
@@ -834,15 +798,15 @@
     "cat": "home"
    },
    {
-    "asin": "B0F2937DQQ",
-    "name": "Astercook 21 Pcs Pots and Pans Set Non Stick",
+    "asin": "B0HG4SVQFM",
+    "name": "Smart Queen Weighted Blanket",
     "pct": 40,
-    "rating": 4.5,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/71QGP9TL77L.jpg",
-    "link": "https://www.amazon.com/dp/B0F2937DQQ?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "99.98",
+    "rating": 4.6,
+    "t": 1796799294,
+    "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
+    "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "33.32",
     "cat": "home"
    },
    {
@@ -894,6 +858,18 @@
     "cat": "home"
    },
    {
+    "asin": "B082YPRJV3",
+    "name": "BISSELL PowerSteamer Heavy Duty 3-in-1 Steam Mop",
+    "pct": 41,
+    "rating": 4.2,
+    "t": 1796799238,
+    "img": "https://m.media-amazon.com/images/I/81AAroYEuaL.jpg",
+    "link": "https://www.amazon.com/dp/B082YPRJV3?tag=zoepicks00-20",
+    "now": "114.99",
+    "was": "194.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0GN8XHYV1",
     "name": "HydroJug Ease2o 24oz Insulated Water Bottle",
     "pct": 40,
@@ -906,15 +882,27 @@
     "cat": "home"
    },
    {
-    "asin": "B0D9PM84JD",
-    "name": "Everlasting Comfort 6L Large Humidifier",
+    "asin": "B0GTCLN8JB",
+    "name": "CosBed Cervical Neck Pillow",
     "pct": 39,
-    "rating": 4.3,
-    "t": 1796796527,
-    "img": "https://m.media-amazon.com/images/I/71BWstSUX6L.jpg",
-    "link": "https://www.amazon.com/dp/B0D9PM84JD?tag=zoepicks00-20",
-    "now": "42.99",
-    "was": "69.99",
+    "rating": 4.4,
+    "t": 1796799110,
+    "img": "https://m.media-amazon.com/images/I/61U6zZQFgiL.jpg",
+    "link": "https://www.amazon.com/dp/B0GTCLN8JB?tag=zoepicks00-20",
+    "now": "34.98",
+    "was": "56.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0FLQ68XSW",
+    "name": "Tineco Corded 3-in-1 Wet Dry Vacuum Mop",
+    "pct": 40,
+    "rating": 4.2,
+    "t": 1796799238,
+    "img": "https://m.media-amazon.com/images/I/61YxVL4HTtL.jpg",
+    "link": "https://www.amazon.com/dp/B0FLQ68XSW?tag=zoepicks00-20",
+    "now": "299.00",
+    "was": "499.00",
     "cat": "home"
    },
    {
@@ -930,18 +918,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0F9WBM8H3",
-    "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
-    "pct": 36,
-    "rating": 4.5,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
-    "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
-    "now": "139.98",
-    "was": "219.99",
-    "cat": "home"
-   },
-   {
     "asin": "B01LX8I3R3",
     "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
     "pct": 36,
@@ -951,6 +927,18 @@
     "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
     "now": "44.95",
     "was": "69.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0F9WBM8H3",
+    "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
+    "pct": 36,
+    "rating": 4.5,
+    "t": 1796764626,
+    "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
+    "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
+    "now": "139.98",
+    "was": "219.99",
     "cat": "home"
    },
    {
@@ -975,6 +963,18 @@
     "link": "https://www.amazon.com/dp/B0GYNY8Y7F?tag=zoepicks00-20",
     "now": "24.98",
     "was": "39.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HHJC6RP8",
+    "name": "Hykolity 24\" Tower Space Heater",
+    "pct": 36,
+    "rating": 4.4,
+    "t": 1796799127,
+    "img": "https://m.media-amazon.com/images/I/61xy2I6x2VL.jpg",
+    "link": "https://www.amazon.com/dp/B0HHJC6RP8?tag=zoepicks00-20",
+    "now": "44.99",
+    "was": "69.99",
     "cat": "home"
    },
    {
@@ -1024,30 +1024,6 @@
     "now": "19.98",
     "was": "29.99",
     "cat": "home"
-   },
-   {
-    "asin": "B0HDBVVBNT",
-    "name": "BEICHEN Mini Fridge",
-    "pct": 33,
-    "rating": 4.4,
-    "t": 1796796544,
-    "img": "https://m.media-amazon.com/images/I/719mpzY-KcL.jpg",
-    "link": "https://www.amazon.com/dp/B0HDBVVBNT?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "89.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0GLFR6Y37",
-    "name": "Nespresso Vertuo Up Coffee & Espresso Maker by De'Longhi",
-    "pct": 35,
-    "rating": 4.1,
-    "t": 1796764626,
-    "img": "https://m.media-amazon.com/images/I/71nQPOxGqYL.jpg",
-    "link": "https://www.amazon.com/dp/B0GLFR6Y37?tag=zoepicks00-20",
-    "now": "148.96",
-    "was": "229.00",
-    "cat": "home"
    }
   ],
   "kids": [
@@ -1061,42 +1037,6 @@
     "link": "https://www.amazon.com/dp/B0CYCDTZ6G?tag=zoepicks00-20",
     "now": "56.98",
     "was": "109.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0GZ2MFZNH",
-    "name": "InnoTruth 29.6-39.1 in Wide Baby Gate",
-    "pct": 44,
-    "rating": 4.5,
-    "t": 1796765693,
-    "img": "https://m.media-amazon.com/images/I/81viV8Uy22L.jpg",
-    "link": "https://www.amazon.com/dp/B0GZ2MFZNH?tag=zoepicks00-20",
-    "now": "39.98",
-    "was": "70.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B09GM8JZM9",
-    "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
-    "pct": 40,
-    "rating": 4.5,
-    "t": 1796765693,
-    "img": "https://m.media-amazon.com/images/I/613RCWv-M1L.jpg",
-    "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "99.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B09ZKFN3SN",
-    "name": "Joovy Scooter X2 Side-By-Side Double Stroller Featuring…",
-    "pct": 29,
-    "rating": 4.6,
-    "t": 1796694880,
-    "img": "https://m.media-amazon.com/images/I/51mbL+xhjiL.jpg",
-    "link": "https://www.amazon.com/dp/B09ZKFN3SN?tag=zoepicks00-20",
-    "now": "177.99",
-    "was": "251.30",
     "cat": "kids"
    },
    {
@@ -1121,30 +1061,6 @@
     "link": "https://www.amazon.com/dp/B08323MMYC?tag=zoepicks00-20",
     "now": "299.94",
     "was": "399.95",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0DZXB6773",
-    "name": "INFANS Baby Stroller",
-    "pct": 23,
-    "rating": 4.7,
-    "t": 1796682895,
-    "img": "https://m.media-amazon.com/images/I/71u5q3alljL.jpg",
-    "link": "https://www.amazon.com/dp/B0DZXB6773?tag=zoepicks00-20",
-    "now": "122.49",
-    "was": "159.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0BKPDT7TS",
-    "name": "Babelio No Bottom Bar Baby Gate",
-    "pct": 25,
-    "rating": 4.2,
-    "t": 1796691520,
-    "img": "https://m.media-amazon.com/images/I/81Wc9QQbDhL.jpg",
-    "link": "https://www.amazon.com/dp/B0BKPDT7TS?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "79.99",
     "cat": "kids"
    },
    {
