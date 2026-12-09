@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-08T11:55:24.753356+00:00",
+ "generated_at": "2026-12-09T00:04:55.755497+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 67
+   "low": 71
   },
   "avg_guide_words": 957,
   "todo": [
@@ -51,14 +51,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 14,
+    "count": 18,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-fire-pit-2026/",
-     "/g/best-internal-ssd-2026/",
-     "/g/best-plush-toy-2026/"
+     "/g/best-macbook-vs-mac-mini-2026/",
+     "/g/best-eye-makeup-2026/",
+     "/g/best-mouse-pad-2026/"
     ],
-    "detail": "load 3.21s"
+    "detail": "load 3.11s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,33 +74,33 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-08T05:33:42.272618+00:00",
+    "t": "2026-12-08T18:00:17.742309+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-08T08:35:41.955251+00:00",
+    "t": "2026-12-08T21:02:32.293284+00:00",
     "indexnow": {
-     "submitted": 25,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-08T11:55:16.838229+00:00",
+    "t": "2026-12-09T00:04:49.351202+00:00",
     "indexnow": {
-     "submitted": 7,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    }
   ]
  },
  "traffic": {
-  "today_visitors": 0,
-  "today_views": 0,
-  "total_visitors": 151,
-  "total_views": 888,
+  "today_visitors": 1,
+  "today_views": 1,
+  "total_visitors": 152,
+  "total_views": 889,
   "since": "2026-10-16",
   "last7": [
    {
@@ -141,21 +141,21 @@
    },
    {
     "day": "2026-12-08",
-    "visitors": 0,
-    "views": 0,
+    "visitors": 1,
+    "views": 1,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 59,
-   "warn": 3,
+   "info": 112,
+   "warn": 7,
    "error": 1
   },
   "last7d": {
-   "info": 1154,
-   "warn": 51,
+   "info": 1207,
+   "warn": 55,
    "error": 1
   },
   "modules_with_errors_7d": [
@@ -167,17 +167,29 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 51
+    "warnings": 55
    }
   ],
   "collector": {
    "today": {
-    "total": 2,
+    "total": 4,
     "ok": 0,
-    "failed": 2,
+    "failed": 4,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 628,
+      "at": "2026-12-08T19:12:40Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48139335278"
+     },
+     {
+      "run": 627,
+      "at": "2026-12-08T13:11:56Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48067542464"
+     },
      {
       "run": 626,
       "at": "2026-12-08T07:11:22Z",
@@ -193,12 +205,24 @@
     ]
    },
    "last7d": {
-    "total": 43,
+    "total": 45,
     "ok": 40,
-    "failed": 3,
+    "failed": 5,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 628,
+      "at": "2026-12-08T19:12:40Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48139335278"
+     },
+     {
+      "run": 627,
+      "at": "2026-12-08T13:11:56Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48067542464"
+     },
      {
       "run": 626,
       "at": "2026-12-08T07:11:22Z",
@@ -222,10 +246,10 @@
   },
   "site_deploys": {
    "today": {
-    "total": 98,
-    "ok": 96,
+    "total": 124,
+    "ok": 121,
     "failed": 2,
-    "cancelled": 0,
+    "cancelled": 1,
     "running": 0,
     "failed_runs": [
      {
@@ -244,9 +268,9 @@
    },
    "last7d": {
     "total": 300,
-    "ok": 297,
+    "ok": 296,
     "failed": 2,
-    "cancelled": 1,
+    "cancelled": 2,
     "running": 0,
     "failed_runs": [
      {
@@ -273,32 +297,32 @@
    {
     "module": "ZOESEO",
     "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
     "msg": "SEO: 4 HIGH issue(s): fetch_failed, contact_email_placeholder"
    },
    {
     "module": "ZOEHOT",
     "level": "e",
     "msg": "zoe hot tick error: GitHub PUT contents/guides/hot.json -> 409: {\"message\":\"is at d6f8075b868f762d156036017da4fa9682fd6463 but expected cba58eab451cac2dee28c55a"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -316,7 +340,7 @@
   },
   "missing_new": {
    "today": 0,
-   "d7": 31,
+   "d7": 22,
    "d30": 157
   },
   "open_topics": []
