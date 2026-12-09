@@ -1,84 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-08T11:55:16.838229+00:00",
+ "generated_at": "2026-12-09T00:04:49.351202+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-07T14:21:53.741430+00:00",
-   "score": 94,
-   "pages": 377,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 76
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "title_lengthx27",
-    "desc_lengthx26",
-    "slow_pagex23"
-   ],
-   "avg_words": 959,
-   "why": "schedule",
-   "indexnow": 3
-  },
-  {
-   "t": "2026-12-07T17:24:20.152161+00:00",
-   "score": 94,
-   "pages": 377,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 89
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex36",
-    "title_lengthx27",
-    "desc_lengthx26"
-   ],
-   "avg_words": 959,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-07T20:26:26.377481+00:00",
-   "score": 94,
-   "pages": 377,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 62
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "title_lengthx27",
-    "desc_lengthx26",
-    "slow_pagex9"
-   ],
-   "avg_words": 959,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-07T23:28:30.842733+00:00",
-   "score": 94,
-   "pages": 377,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 60
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "title_lengthx27",
-    "desc_lengthx26",
-    "slow_pagex7"
-   ],
-   "avg_words": 959,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-08T02:31:25.460678+00:00",
    "score": 94,
@@ -155,6 +79,82 @@
    "avg_words": 957,
    "why": "schedule",
    "indexnow": 7
+  },
+  {
+   "t": "2026-12-08T14:57:55.548774+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 65
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex12"
+   ],
+   "avg_words": 957,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-08T18:00:17.742309+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 84
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "slow_pagex31",
+    "title_lengthx27",
+    "desc_lengthx26"
+   ],
+   "avg_words": 957,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-08T21:02:32.293284+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 66
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex13"
+   ],
+   "avg_words": 957,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-09T00:04:49.351202+00:00",
+   "score": 94,
+   "pages": 377,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 71
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "title_lengthx27",
+    "desc_lengthx26",
+    "slow_pagex18"
+   ],
+   "avg_words": 957,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -195,14 +195,14 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 14,
+   "count": 18,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-fire-pit-2026/",
-    "/g/best-internal-ssd-2026/",
-    "/g/best-plush-toy-2026/"
+    "/g/best-macbook-vs-mac-mini-2026/",
+    "/g/best-eye-makeup-2026/",
+    "/g/best-mouse-pad-2026/"
    ],
-   "detail": "load 3.21s"
+   "detail": "load 3.11s"
   }
  ],
  "adsense_checklist": {
@@ -217,21 +217,21 @@
  "issue_counts": {
   "high": 1,
   "med": 0,
-  "low": 67
+  "low": 71
  },
  "avg_guide_words": 957,
  "slowest": [
   {
-   "url": "/g/best-nintendo-switch-controller-2026/",
-   "secs": 3.91
+   "url": "/g/best-polo-shirt-2026/",
+   "secs": 4.71
   },
   {
-   "url": "/g/best-gaming-controllers-2026/",
-   "secs": 3.9
+   "url": "/g/best-running-shoes-2026/",
+   "secs": 4.59
   },
   {
-   "url": "/g/best-deodorants-2026/",
-   "secs": 3.69
+   "url": "/g/best-security-cameras-2026/",
+   "secs": 4.31
   }
  ],
  "broken_links": [],
@@ -295,7 +295,7 @@
    "s": 200,
    "t": 33,
    "d": 114,
-   "w": 759,
+   "w": 761,
    "i": 0,
    "h": "eaf0ca4259"
   },
@@ -431,7 +431,7 @@
    "t": 43,
    "d": 155,
    "w": 907,
-   "i": 0,
+   "i": 1,
    "h": "311c8ff820"
   },
   {
@@ -467,7 +467,7 @@
    "t": 32,
    "d": 84,
    "w": 770,
-   "i": 1,
+   "i": 0,
    "h": "965ce011f4"
   },
   {
@@ -899,7 +899,7 @@
    "t": 36,
    "d": 77,
    "w": 1143,
-   "i": 1,
+   "i": 0,
    "h": "abd96ca1c1"
   },
   {
@@ -917,7 +917,7 @@
    "t": 33,
    "d": 112,
    "w": 738,
-   "i": 1,
+   "i": 0,
    "h": "6f55c1bf2e"
   },
   {
@@ -935,7 +935,7 @@
    "t": 50,
    "d": 61,
    "w": 708,
-   "i": 2,
+   "i": 1,
    "h": "e0ee69f501"
   },
   {
@@ -944,7 +944,7 @@
    "t": 48,
    "d": 87,
    "w": 747,
-   "i": 1,
+   "i": 0,
    "h": "abdfdfd40d"
   },
   {
@@ -1078,7 +1078,7 @@
    "s": 200,
    "t": 37,
    "d": 93,
-   "w": 1001,
+   "w": 1006,
    "i": 0,
    "h": "8e1d60bbf1"
   },
@@ -1205,7 +1205,7 @@
    "t": 44,
    "d": 129,
    "w": 855,
-   "i": 1,
+   "i": 0,
    "h": "0e8c7de024"
   },
   {
@@ -1313,7 +1313,7 @@
    "t": 34,
    "d": 135,
    "w": 1049,
-   "i": 0,
+   "i": 1,
    "h": "97da5ee606"
   },
   {
@@ -1583,7 +1583,7 @@
    "t": 61,
    "d": 62,
    "w": 1033,
-   "i": 1,
+   "i": 2,
    "h": "5af964361c"
   },
   {
@@ -1592,7 +1592,7 @@
    "t": 63,
    "d": 152,
    "w": 1203,
-   "i": 0,
+   "i": 1,
    "h": "d3cdc269db"
   },
   {
@@ -1601,7 +1601,7 @@
    "t": 62,
    "d": 77,
    "w": 913,
-   "i": 0,
+   "i": 1,
    "h": "7312f0c7f5"
   },
   {
@@ -1610,7 +1610,7 @@
    "t": 49,
    "d": 128,
    "w": 6347,
-   "i": 0,
+   "i": 1,
    "h": "a4acfbc4ce"
   },
   {
@@ -1619,7 +1619,7 @@
    "t": 34,
    "d": 80,
    "w": 772,
-   "i": 0,
+   "i": 1,
    "h": "918ee83333"
   },
   {
@@ -1628,7 +1628,7 @@
    "t": 29,
    "d": 77,
    "w": 984,
-   "i": 0,
+   "i": 1,
    "h": "2349d80859"
   },
   {
@@ -1997,7 +1997,7 @@
    "t": 64,
    "d": 92,
    "w": 802,
-   "i": 0,
+   "i": 1,
    "h": "3575ac2c10"
   },
   {
@@ -2276,7 +2276,7 @@
    "t": 57,
    "d": 154,
    "w": 618,
-   "i": 1,
+   "i": 0,
    "h": "38f2331d8f"
   },
   {
@@ -2285,7 +2285,7 @@
    "t": 62,
    "d": 153,
    "w": 647,
-   "i": 1,
+   "i": 0,
    "h": "5270de7241"
   },
   {
@@ -2294,7 +2294,7 @@
    "t": 61,
    "d": 157,
    "w": 733,
-   "i": 1,
+   "i": 0,
    "h": "b9d7b532f9"
   },
   {
@@ -2303,7 +2303,7 @@
    "t": 60,
    "d": 144,
    "w": 562,
-   "i": 1,
+   "i": 0,
    "h": "1085f94c41"
   },
   {
@@ -2320,7 +2320,7 @@
    "s": 200,
    "t": 55,
    "d": 152,
-   "w": 717,
+   "w": 723,
    "i": 0,
    "h": "50856241f1"
   },
@@ -2510,7 +2510,7 @@
    "t": 53,
    "d": 155,
    "w": 1440,
-   "i": 0,
+   "i": 1,
    "h": "043d73de67"
   },
   {
@@ -2707,7 +2707,7 @@
    "s": 200,
    "t": 47,
    "d": 138,
-   "w": 570,
+   "w": 576,
    "i": 0,
    "h": "b6521d4b49"
   },
@@ -2734,7 +2734,7 @@
    "s": 200,
    "t": 68,
    "d": 153,
-   "w": 1429,
+   "w": 1432,
    "i": 1,
    "h": "a7bfcb1157"
   },
@@ -2798,7 +2798,7 @@
    "t": 53,
    "d": 122,
    "w": 538,
-   "i": 1,
+   "i": 0,
    "h": "3691d9c587"
   },
   {
@@ -2897,7 +2897,7 @@
    "t": 58,
    "d": 152,
    "w": 1701,
-   "i": 0,
+   "i": 1,
    "h": "306fa84534"
   },
   {
@@ -2906,7 +2906,7 @@
    "t": 70,
    "d": 156,
    "w": 1679,
-   "i": 1,
+   "i": 2,
    "h": "bb6ee9bff5"
   },
   {
@@ -2915,7 +2915,7 @@
    "t": 64,
    "d": 144,
    "w": 2087,
-   "i": 0,
+   "i": 1,
    "h": "1fd1bb4f00"
   },
   {
@@ -3311,7 +3311,7 @@
    "t": 58,
    "d": 106,
    "w": 750,
-   "i": 0,
+   "i": 1,
    "h": "cadd825244"
   },
   {
@@ -3356,7 +3356,7 @@
    "t": 72,
    "d": 151,
    "w": 758,
-   "i": 1,
+   "i": 2,
    "h": "c7425318de"
   },
   {
@@ -3445,7 +3445,7 @@
    "s": 200,
    "t": 76,
    "d": 147,
-   "w": 725,
+   "w": 728,
    "i": 1,
    "h": "20ae7e72ac"
   },
@@ -3632,34 +3632,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-07T07:59:16.648430+00:00",
-   "indexnow": {
-    "submitted": 20,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-07T11:19:08.545755+00:00",
-   "indexnow": {
-    "submitted": 6,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-07T14:21:53.741430+00:00",
-   "indexnow": {
-    "submitted": 3,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-07T17:24:20.152161+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-07T20:26:26.377481+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3699,6 +3671,34 @@
    "indexnow": {
     "submitted": 7,
     "http": 200
+   }
+  },
+  {
+   "t": "2026-12-08T14:57:55.548774+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-08T18:00:17.742309+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-08T21:02:32.293284+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-09T00:04:49.351202+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
    }
   }
  ]
