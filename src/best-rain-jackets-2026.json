@@ -41,11 +41,11 @@
    "image": "https://m.media-amazon.com/images/I/711-3q9B80L.jpg",
    "image_asin": "B0F97RPXKP",
    "amazon_price": "$160.00",
-   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "THE NORTH FACE Women's Alta Vista Rain Jacket | 3 Piece Hood With Adjustable Cinch-cord, W",
    "amazon_rating": "4.4",
-   "amazon_reviews": 80,
-   "amazon_rating_asof": "Dec 6, 2026"
+   "amazon_reviews": 82,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Outdoor Research Helium UL",
@@ -78,12 +78,12 @@
    "asin": "B0GJV5ZT5T",
    "image": "https://m.media-amazon.com/images/I/612zrPoI01L.jpg",
    "image_asin": "B0GJV5ZT5T",
-   "amazon_price": "$156.78",
-   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_price": "$156.93",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "Outdoor Research Men's Helium UL Jacket | Ultralight Packable Rain Shell, Waterproof & Win",
    "amazon_rating": "3.9",
    "amazon_reviews": 7,
-   "amazon_rating_asof": "Dec 6, 2026"
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Marmot PreCip Eco Rain Jacket",
@@ -116,11 +116,11 @@
    "benefit": "Picture a surprise shower on a hike: the taped seams and waterproof membrane keep rain out, and the jacket packs small. The listing rates it for mild weather. Compared with a heavier insulated coat, it is much lighter. The catch: it has no insulation.",
    "asin": "B0CMS33YXX",
    "amazon_price": "$135.00",
-   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "MARMOT Men's Precip Eco Waterproof Rain Jacket - 100% Recycled, Breathable, Lightweight, P",
    "amazon_rating": "4.5",
    "amazon_reviews": 3625,
-   "amazon_rating_asof": "Dec 6, 2026",
+   "amazon_rating_asof": "Dec 9, 2026",
    "image": "https://m.media-amazon.com/images/I/71k-QiQ1lOL.jpg",
    "image_asin": "B0CMS33YXX",
    "desc": "A lightweight, packable rain jacket with a hood. It is not insulated, so it is for mild weather."
@@ -228,9 +228,9 @@
    "tabs": [
     "fleece"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "Columbia Benton Springs Full-Zip Fleece",
@@ -264,9 +264,9 @@
    "tabs": [
     "fleece"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "REI Co-op Trailmade Fleece",
@@ -299,9 +299,9 @@
    "tabs": [
     "fleece"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "Patagonia Micro D Pullover",
@@ -334,9 +334,9 @@
    "tabs": [
     "fleece"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "The North Face Antora Triclimate",
@@ -363,9 +363,18 @@
    "tabs": [
     "north-face-puffer"
    ],
-   "fill_tries": 3,
+   "fill_tries": 0,
    "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_failed": false,
+   "asin": "B0CNBZX7M4",
+   "image": "https://m.media-amazon.com/images/I/61qHaxbksJL.jpg",
+   "image_asin": "B0CNBZX7M4",
+   "amazon_price": "$290.00",
+   "amazon_price_asof": "Dec 9, 2026",
+   "amazon_listing": "THE NORTH FACE Men's Antora Triclimate Jacket | Waterproof Shell, Warm Inner Fleece Layer,",
+   "amazon_rating": "4.3",
+   "amazon_reviews": 289,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "The North Face Free Thinker",
@@ -395,9 +404,9 @@
    "tabs": [
     "north-face-puffer"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "The North Face Sedition II",
@@ -422,9 +431,9 @@
    "tabs": [
     "north-face-puffer"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   },
   {
    "name": "The North Face Foil Thermal (Women’s)",
@@ -449,9 +458,9 @@
    "tabs": [
     "north-face-puffer"
    ],
-   "fill_tries": 3,
-   "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 9, 2026",
+   "fill_failed": true
   }
  ],
  "tabs": [
