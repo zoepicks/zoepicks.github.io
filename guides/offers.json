@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-10T12:15:44Z",
+ "updated": "2026-12-10T14:16:10Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -79,14 +79,16 @@
   ],
   "electronics": [
    {
-    "asin": "B0C1QWWZR4",
-    "name": "JBL Tune Buds - Noise Cancelling Earbuds",
-    "pct": 55,
-    "rating": 4.1,
-    "t": 1796883449,
-    "img": "https://m.media-amazon.com/images/I/51EZig0rEAL.jpg",
-    "link": "https://www.amazon.com/dp/B0C1QWWZR4?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0GHY4PR3N",
+    "name": "JBL Tune 530BT (2026)",
+    "pct": 50,
+    "rating": 4.5,
+    "t": 1796860937,
+    "img": "https://m.media-amazon.com/images/I/71bxgOa0vCL.jpg",
+    "link": "https://www.amazon.com/dp/B0GHY4PR3N?tag=zoepicks00-20",
+    "now": "29.95",
+    "was": "59.95",
+    "reviews": 536,
     "tier": "budget"
    },
    {
@@ -514,14 +516,16 @@
     "tier": "budget"
    },
    {
-    "asin": "B07NSB92RY",
-    "name": "Carhartt Shock Absorbing Dog Leash Carhartt Brown",
-    "pct": 38,
-    "rating": 4.4,
-    "t": 1796883079,
-    "img": "https://m.media-amazon.com/images/I/81YcN9D0kmL.jpg",
-    "link": "https://www.amazon.com/dp/B07NSB92RY?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0HGB4MRNH",
+    "name": "8.5L/2.25Gal Dog Water Fountain Stainless Steel",
+    "pct": 21,
+    "rating": 4.6,
+    "t": 1796796588,
+    "img": "https://m.media-amazon.com/images/I/71WfuUsdxtL.jpg",
+    "link": "https://www.amazon.com/dp/B0HGB4MRNH?tag=zoepicks00-20",
+    "now": "46.99",
+    "was": "59.84",
+    "reviews": 279,
     "tier": "mid"
    },
    {
@@ -747,51 +751,33 @@
     ]
    },
    {
-    "key": "apple-magic-mouse",
-    "label": "Apple Magic Mouse",
-    "items": [
-     {
-      "asin": "B0DL72PK1P",
-      "name": "Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​",
-      "pct": 37,
-      "rating": 4.4,
-      "t": 1796794126,
-      "img": "https://m.media-amazon.com/images/I/516a630bNQL.jpg",
-      "link": "https://www.amazon.com/dp/B0DL72PK1P?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "79.00",
-      "reviews": 4053
-     }
-    ]
-   },
-   {
     "key": "laptop-docking-station",
     "label": "Laptop Docking Station",
     "items": [
      {
-      "asin": "B0GKP61LKH",
-      "name": "Selore Laptop Docking Station 3 Monitors Triple 4K Display…",
-      "pct": 13,
-      "rating": 4.3,
+      "asin": "B0BXDQS4BD",
+      "name": "UGREEN USB C Docking Station Dual Monitor",
+      "pct": 33,
+      "rating": 4.4,
       "t": 1796862152,
-      "img": "https://m.media-amazon.com/images/I/61NJoNzBvKL.jpg",
-      "link": "https://www.amazon.com/dp/B0GKP61LKH?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "79.99",
-      "reviews": 13446,
+      "img": "https://m.media-amazon.com/images/I/61Io1N1PL6L.jpg",
+      "link": "https://www.amazon.com/dp/B0BXDQS4BD?tag=zoepicks00-20",
+      "now": "39.98",
+      "was": "59.99",
+      "reviews": 4283,
       "tier": "budget"
      },
      {
-      "asin": "B088F7SY6S",
-      "name": "Anker Laptop Docking Station",
-      "pct": 29,
-      "rating": 4.0,
-      "t": 1796887573,
-      "img": "https://m.media-amazon.com/images/I/714xg7P+LlL.jpg",
-      "link": "https://www.amazon.com/dp/B088F7SY6S?tag=zoepicks00-20",
-      "now": "142.99",
-      "was": "199.99",
-      "reviews": 2462,
+      "asin": "B0FCLC1RMM",
+      "name": "Anker Nano Laptop Docking Station",
+      "pct": 20,
+      "rating": 4.2,
+      "t": 1796862152,
+      "img": "https://m.media-amazon.com/images/I/717kW6pwEyL.jpg",
+      "link": "https://www.amazon.com/dp/B0FCLC1RMM?tag=zoepicks00-20",
+      "now": "119.99",
+      "was": "149.99",
+      "reviews": 480,
       "tier": "mid"
      },
      {
@@ -844,7 +830,7 @@
       "name": "UGREEN 2K@30Hz 1080P 60FPS Video Capture Card 4K Input HDMI…",
       "pct": 23,
       "rating": 4.3,
-      "t": 1796880225,
+      "t": 1796862131,
       "img": "https://m.media-amazon.com/images/I/61QvhQh1YGL.jpg",
       "link": "https://www.amazon.com/dp/B0DT9DY312?tag=zoepicks00-20",
       "now": "19.99",
@@ -889,6 +875,11 @@
       "reviews": 9289
      }
     ]
+   },
+   {
+    "key": "apple-magic-mouse",
+    "label": "Apple Magic Mouse",
+    "items": []
    },
    {
     "key": "keyboard-function-keys",
@@ -1186,18 +1177,6 @@
     "label": "Sleep Mask",
     "items": [
      {
-      "asin": "B0HG4SVQFM",
-      "name": "Smart Queen Weighted Blanket",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796799294,
-      "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "33.32",
-      "reviews": 948
-     },
-     {
       "asin": "B0FFH7NHSF",
       "name": "Kitsch Contour Satin Sleep Mask",
       "pct": 25,
@@ -1207,7 +1186,34 @@
       "link": "https://www.amazon.com/dp/B0FFH7NHSF?tag=zoepicks00-20",
       "now": "17.99",
       "was": "23.99",
-      "reviews": 734
+      "reviews": 734,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HG4SVQFM",
+      "name": "Smart Queen Weighted Blanket",
+      "pct": 40,
+      "rating": 4.6,
+      "t": 1796799294,
+      "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
+      "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
+      "now": "19.99",
+      "was": "33.32",
+      "reviews": 948,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HQZK3RN4",
+      "name": "Weighted Blanket for Adults",
+      "pct": 25,
+      "rating": 4.6,
+      "t": 1796799294,
+      "img": "https://m.media-amazon.com/images/I/911DcSQoRWL.jpg",
+      "link": "https://www.amazon.com/dp/B0HQZK3RN4?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "39.99",
+      "reviews": 4613,
+      "tier": "premium"
      }
     ]
    },
@@ -1865,16 +1871,17 @@
     "label": "Surround Sound System",
     "items": [
      {
-      "asin": "B0C548MYF3",
-      "name": "Bose Smart Ultra Dolby Atmos Soundbar",
-      "pct": 40,
-      "rating": 4.2,
+      "asin": "B0H2YSWPQB",
+      "name": "Maraawa Sound Bar with Subwoofer,120W Sound Bar Bluetooth…",
+      "pct": 30,
+      "rating": 4.3,
       "t": 1796860206,
-      "img": "https://m.media-amazon.com/images/I/51Kw3PC65qL.jpg",
-      "link": "https://www.amazon.com/dp/B0C548MYF3?tag=zoepicks00-20",
-      "now": "599.00",
-      "was": "999.00",
-      "reviews": 846
+      "img": "https://m.media-amazon.com/images/I/61VIHuMqf9L.jpg",
+      "link": "https://www.amazon.com/dp/B0H2YSWPQB?tag=zoepicks00-20",
+      "now": "69.99",
+      "was": "99.99",
+      "reviews": 244,
+      "tier": "budget"
      },
      {
       "asin": "B0FP5G4CYG",
@@ -1886,25 +1893,21 @@
       "link": "https://www.amazon.com/dp/B0FP5G4CYG?tag=zoepicks00-20",
       "now": "399.00",
       "was": "599.00",
-      "reviews": 331
-     }
-    ]
-   },
-   {
-    "key": "stereo-system",
-    "label": "Stereo System",
-    "items": [
+      "reviews": 331,
+      "tier": "mid"
+     },
      {
-      "asin": "B08PC83J4S",
-      "name": "Philips Bluetooth Stereo System",
-      "pct": 15,
+      "asin": "B0C548MYF3",
+      "name": "Bose Smart Ultra Dolby Atmos Soundbar",
+      "pct": 40,
       "rating": 4.2,
-      "t": 1796786680,
-      "img": "https://m.media-amazon.com/images/I/51dlsCumnBL.jpg",
-      "link": "https://www.amazon.com/dp/B08PC83J4S?tag=zoepicks00-20",
-      "now": "195.49",
-      "was": "229.99",
-      "reviews": 5612
+      "t": 1796860206,
+      "img": "https://m.media-amazon.com/images/I/51Kw3PC65qL.jpg",
+      "link": "https://www.amazon.com/dp/B0C548MYF3?tag=zoepicks00-20",
+      "now": "599.00",
+      "was": "999.00",
+      "reviews": 846,
+      "tier": "premium"
      }
     ]
    },
@@ -1951,6 +1954,11 @@
    {
     "key": "record-players",
     "label": "Record Players",
+    "items": []
+   },
+   {
+    "key": "stereo-system",
+    "label": "Stereo System",
     "items": []
    },
    {
@@ -2084,51 +2092,6 @@
     ]
    },
    {
-    "key": "sweatpants",
-    "label": "Sweatpants",
-    "items": [
-     {
-      "asin": "B0H5J4C8K9",
-      "name": "LOMON Wide Leg Sweatpants Women Fleece Fall Spring Sweat…",
-      "pct": 57,
-      "rating": 4.2,
-      "t": 1796814397,
-      "img": "https://m.media-amazon.com/images/I/61Lbmqmvi+L.jpg",
-      "link": "https://www.amazon.com/dp/B0H5J4C8K9?tag=zoepicks00-20",
-      "now": "12.99",
-      "was": "29.99",
-      "reviews": 121,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08LTB5CR3",
-      "name": "Ultra Performance Sweatpants",
-      "pct": 10,
-      "rating": 4.2,
-      "t": 1796861012,
-      "img": "https://m.media-amazon.com/images/I/81cuSaRamtL.jpg",
-      "link": "https://www.amazon.com/dp/B08LTB5CR3?tag=zoepicks00-20",
-      "now": "33.29",
-      "was": "36.99",
-      "reviews": 12552,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DX26HR3S",
-      "name": "Aelfric Eden Mens Wide Leg Sweatpants Solid Arc Sweat Pants…",
-      "pct": 37,
-      "rating": 4.4,
-      "t": 1796814382,
-      "img": "https://m.media-amazon.com/images/I/71PEy1ecvlL.jpg",
-      "link": "https://www.amazon.com/dp/B0DX26HR3S?tag=zoepicks00-20",
-      "now": "44.06",
-      "was": "69.95",
-      "reviews": 259,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "rain-jackets",
     "label": "Rain Jackets",
     "items": [
@@ -2186,36 +2149,6 @@
       "was": "24.99",
       "reviews": 2184,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "sports-bra",
-    "label": "Sports Bra",
-    "items": [
-     {
-      "asin": "B0FJXZGFP3",
-      "name": "Sports Bras for Women High Support Large Bust Racerback…",
-      "pct": 50,
-      "rating": 4.2,
-      "t": 1796782839,
-      "img": "https://m.media-amazon.com/images/I/611Cfsk2PoL.jpg",
-      "link": "https://www.amazon.com/dp/B0FJXZGFP3?tag=zoepicks00-20",
-      "now": "14.98",
-      "was": "29.99",
-      "reviews": 196
-     },
-     {
-      "asin": "B0CJR66VP5",
-      "name": "Aoxjox Women's Khloe High Impact Sports Bra",
-      "pct": 32,
-      "rating": 4.4,
-      "t": 1796782832,
-      "img": "https://m.media-amazon.com/images/I/81s0o5V5HlL.jpg",
-      "link": "https://www.amazon.com/dp/B0CJR66VP5?tag=zoepicks00-20",
-      "now": "19.70",
-      "was": "28.99",
-      "reviews": 678
      }
     ]
    },
@@ -2295,24 +2228,6 @@
     ]
    },
    {
-    "key": "walking-shoes",
-    "label": "Walking Shoes",
-    "items": [
-     {
-      "asin": "B0F93WFN14",
-      "name": "Womens Walking Shoes Comfortable Wide Diabetic Shoes…",
-      "pct": 41,
-      "rating": 4.2,
-      "t": 1796779348,
-      "img": "https://m.media-amazon.com/images/I/81fEWFLqtbL.jpg",
-      "link": "https://www.amazon.com/dp/B0F93WFN14?tag=zoepicks00-20",
-      "now": "21.72",
-      "was": "36.99",
-      "reviews": 4597
-     }
-    ]
-   },
-   {
     "key": "travel-backpacks",
     "label": "Travel Backpacks",
     "items": [
@@ -2380,6 +2295,19 @@
     "label": "Suitcase",
     "items": [
      {
+      "asin": "B0FCSH21Y8",
+      "name": "Sweetcrispy 20 Inch Carry On Luggage",
+      "pct": 23,
+      "rating": 4.5,
+      "t": 1796864537,
+      "img": "https://m.media-amazon.com/images/I/61QaKw3haHL.jpg",
+      "link": "https://www.amazon.com/dp/B0FCSH21Y8?tag=zoepicks00-20",
+      "now": "38.63",
+      "was": "49.99",
+      "reviews": 1865,
+      "tier": "budget"
+     },
+     {
       "asin": "B0DP2DSVG2",
       "name": "Cosbarn Luggage Sets Hardshell 5 Piece Durable Suitcases",
       "pct": 34,
@@ -2390,19 +2318,6 @@
       "now": "99.74",
       "was": "149.99",
       "reviews": 1298,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FMJZL62T",
-      "name": "CONCEPTEN Expandable Luggage Sets 5 Piece Suitcases",
-      "pct": 29,
-      "rating": 4.6,
-      "t": 1796861012,
-      "img": "https://m.media-amazon.com/images/I/81C-XMKUHAL.jpg",
-      "link": "https://www.amazon.com/dp/B0FMJZL62T?tag=zoepicks00-20",
-      "now": "99.98",
-      "was": "139.99",
-      "reviews": 538,
       "tier": "mid"
      },
      {
@@ -2429,57 +2344,42 @@
       "name": "BULLIANT Magnetic Slim Leather Pocket Wallet Money Clip For…",
       "pct": 35,
       "rating": 4.5,
-      "t": 1796779341,
+      "t": 1796861012,
       "img": "https://m.media-amazon.com/images/I/91svUFGIHLL.jpg",
       "link": "https://www.amazon.com/dp/B0CR6J28VH?tag=zoepicks00-20",
       "now": "12.99",
       "was": "19.99",
-      "reviews": 4321
+      "reviews": 4326
      }
     ]
    },
    {
-    "key": "running-shoes",
-    "label": "Running Shoes",
+    "key": "sweatpants",
+    "label": "Sweatpants",
     "items": [
      {
-      "asin": "B0DYJGLBTJ",
-      "name": "ALLSWIFIT Women's Slip On Walking Shoes Running Sneakers",
-      "pct": 20,
+      "asin": "B0GPWSSYG6",
+      "name": "Nike Women's Studio Fleece Mid-Rise Wide Leg Sweatpants",
+      "pct": 32,
       "rating": 4.4,
-      "t": 1796814376,
-      "img": "https://m.media-amazon.com/images/I/61+ZHhLxypL.jpg",
-      "link": "https://www.amazon.com/dp/B0DYJGLBTJ?tag=zoepicks00-20",
-      "now": "47.98",
-      "was": "59.99",
-      "reviews": 2053,
-      "tier": "budget"
+      "t": 1796861012,
+      "img": "https://m.media-amazon.com/images/I/61xb587vUOL.jpg",
+      "link": "https://www.amazon.com/dp/B0GPWSSYG6?tag=zoepicks00-20",
+      "now": "43.97",
+      "was": "65.00",
+      "reviews": 77
      },
      {
-      "asin": "B0DPHT9MWF",
-      "name": "Nike Men's Revolution 8 Road Running Shoes",
-      "pct": 27,
-      "rating": 4.4,
-      "t": 1796782853,
-      "img": "https://m.media-amazon.com/images/I/61qwCKhjPCL.jpg",
-      "link": "https://www.amazon.com/dp/B0DPHT9MWF?tag=zoepicks00-20",
-      "now": "54.47",
-      "was": "75.00",
-      "reviews": 6201,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0G2RLN91W",
-      "name": "Nike Men's Winflo 12 Road Running Shoes",
-      "pct": 33,
-      "rating": 4.6,
-      "t": 1796786669,
-      "img": "https://m.media-amazon.com/images/I/71jwiAfNt2L.jpg",
-      "link": "https://www.amazon.com/dp/B0G2RLN91W?tag=zoepicks00-20",
-      "now": "79.97",
-      "was": "120.00",
-      "reviews": 436,
-      "tier": "premium"
+      "asin": "B08LTB5CR3",
+      "name": "Ultra Performance Sweatpants",
+      "pct": 10,
+      "rating": 4.2,
+      "t": 1796861012,
+      "img": "https://m.media-amazon.com/images/I/81cuSaRamtL.jpg",
+      "link": "https://www.amazon.com/dp/B08LTB5CR3?tag=zoepicks00-20",
+      "now": "33.29",
+      "was": "36.99",
+      "reviews": 12552
      }
     ]
    },
@@ -2577,82 +2477,9 @@
     ]
    },
    {
-    "key": "polo-shirt",
-    "label": "Polo Shirt",
-    "items": [
-     {
-      "asin": "B01IXFPJEK",
-      "name": "Amazon Essentials Men's Regular-Fit Cotton Pique Polo Shirt",
-      "pct": 26,
-      "rating": 4.3,
-      "t": 1796786675,
-      "img": "https://m.media-amazon.com/images/I/81qozQm60uL.jpg",
-      "link": "https://www.amazon.com/dp/B01IXFPJEK?tag=zoepicks00-20",
-      "now": "10.50",
-      "was": "14.20",
-      "reviews": 53667
-     }
-    ]
-   },
-   {
-    "key": "sandals",
-    "label": "Sandals",
-    "items": [
-     {
-      "asin": "B0FMZTJFYV",
-      "name": "Nike Men's Marina Sandal",
-      "pct": 25,
-      "rating": 4.3,
-      "t": 1796790209,
-      "img": "https://m.media-amazon.com/images/I/51lWF2ZeI+L.jpg",
-      "link": "https://www.amazon.com/dp/B0FMZTJFYV?tag=zoepicks00-20",
-      "now": "24.00",
-      "was": "32.00",
-      "reviews": 479
-     },
-     {
-      "asin": "B0CTH14LD9",
-      "name": "KuaiLu Mens Hiking Sandals",
-      "pct": 21,
-      "rating": 4.5,
-      "t": 1796790204,
-      "img": "https://m.media-amazon.com/images/I/61pFEtLL-9L.jpg",
-      "link": "https://www.amazon.com/dp/B0CTH14LD9?tag=zoepicks00-20",
-      "now": "47.28",
-      "was": "59.99",
-      "reviews": 2749
-     }
-    ]
-   },
-   {
     "key": "crewneck-sweatshirt",
     "label": "Crewneck Sweatshirt",
-    "items": [
-     {
-      "asin": "B0H416ZF8G",
-      "name": "EFAN Men's Oversized Crewneck Sweatshirt Basic Fleece…",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1796779328,
-      "img": "https://m.media-amazon.com/images/I/71al+6hZ0gL.jpg",
-      "link": "https://www.amazon.com/dp/B0H416ZF8G?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "24.99",
-      "reviews": 91
-     },
-     {
-      "asin": "B075JW9CZ6",
-      "name": "Amazon Essentials Men's Crewneck Fleece Sweatshirt",
-      "pct": 15,
-      "rating": 4.5,
-      "t": 1796779334,
-      "img": "https://m.media-amazon.com/images/I/91KZaEWG2vL.jpg",
-      "link": "https://www.amazon.com/dp/B075JW9CZ6?tag=zoepicks00-20",
-      "now": "10.00",
-      "was": "11.80",
-      "reviews": 42978
-     }
-    ]
+    "items": []
    },
    {
     "key": "crossbody-bag",
@@ -2660,8 +2487,28 @@
     "items": []
    },
    {
+    "key": "polo-shirt",
+    "label": "Polo Shirt",
+    "items": []
+   },
+   {
+    "key": "running-shoes",
+    "label": "Running Shoes",
+    "items": []
+   },
+   {
     "key": "sneaker-sealant",
     "label": "Sneaker Sealant",
+    "items": []
+   },
+   {
+    "key": "sports-bra",
+    "label": "Sports Bra",
+    "items": []
+   },
+   {
+    "key": "walking-shoes",
+    "label": "Walking Shoes",
     "items": []
    },
    {
@@ -2672,6 +2519,11 @@
    {
     "key": "workout-clothes",
     "label": "Workout Clothes",
+    "items": []
+   },
+   {
+    "key": "sandals",
+    "label": "Sandals",
     "items": []
    }
   ],
@@ -2828,16 +2680,17 @@
       "tier": "mid"
      },
      {
-      "asin": "B0CFDW76BW",
-      "name": "HAPBEAR Extra Large Yoga Mat",
-      "pct": 23,
-      "rating": 4.5,
-      "t": 1796903886,
-      "img": "https://m.media-amazon.com/images/I/610FWuORCJL.jpg",
-      "link": "https://www.amazon.com/dp/B0CFDW76BW?tag=zoepicks00-20",
-      "now": "43.18",
-      "was": "55.99",
-      "reviews": 1510,
+      "asin": "B00CRU74MI",
+      "name": "SPRI Hanging Exercise Mats",
+      "pct": 24,
+      "rating": 4.4,
+      "t": 1796791037,
+      "img": "https://m.media-amazon.com/images/I/81Ot266S22L.jpg",
+      "link": "https://www.amazon.com/dp/B00CRU74MI?tag=zoepicks00-20",
+      "now": "41.85",
+      "was": "54.98",
+      "deal": "Limited time deal",
+      "reviews": 559,
       "tier": "premium"
      }
     ]
@@ -2945,11 +2798,12 @@
       "name": "MIULEE Velvet Blackout Curtains Olive Green 52 x 84 Inch…",
       "pct": 22,
       "rating": 4.6,
-      "t": 1796808877,
+      "t": 1796791050,
       "img": "https://m.media-amazon.com/images/I/71DQL3iLPeL.jpg",
       "link": "https://www.amazon.com/dp/B08NZ55C6C?tag=zoepicks00-20",
       "now": "22.37",
       "was": "28.74",
+      "deal": "Limited time deal",
       "reviews": 8072,
       "tier": "mid"
      },
@@ -3014,11 +2868,12 @@
       "name": "Wise Owl Outfitters Camping Hammock",
       "pct": 22,
       "rating": 4.7,
-      "t": 1796814368,
+      "t": 1796791073,
       "img": "https://m.media-amazon.com/images/I/817bGAGPXmL.jpg",
       "link": "https://www.amazon.com/dp/B01E3EHRVS?tag=zoepicks00-20",
       "now": "27.91",
       "was": "35.99",
+      "deal": "Limited time deal",
       "reviews": 21476,
       "tier": "mid"
      },
@@ -3027,11 +2882,12 @@
       "name": "SUNCREAT Hammocks Portable Double Hammock",
       "pct": 20,
       "rating": 4.5,
-      "t": 1796808847,
+      "t": 1796791073,
       "img": "https://m.media-amazon.com/images/I/71vZYAvz3-L.jpg",
       "link": "https://www.amazon.com/dp/B0FX2HGY8W?tag=zoepicks00-20",
       "now": "59.11",
       "was": "73.89",
+      "deal": "Limited time deal",
       "reviews": 302,
       "tier": "premium"
      }
@@ -3119,11 +2975,12 @@
       "name": "VIVO Electric Standing Desk",
       "pct": 20,
       "rating": 4.5,
-      "t": 1796808869,
+      "t": 1796791147,
       "img": "https://m.media-amazon.com/images/I/61u2kVQis8L.jpg",
       "link": "https://www.amazon.com/dp/B0CH1V1MVG?tag=zoepicks00-20",
       "now": "215.99",
       "was": "269.99",
+      "deal": "Limited time deal",
       "reviews": 6383,
       "tier": "premium"
      }
@@ -3163,11 +3020,12 @@
       "name": "Ferghana Velvet Fabric Gaming Chair",
       "pct": 46,
       "rating": 4.0,
-      "t": 1796807041,
+      "t": 1796791214,
       "img": "https://m.media-amazon.com/images/I/610H08kZt4L.jpg",
       "link": "https://www.amazon.com/dp/B0DF2CW7SS?tag=zoepicks00-20",
       "now": "81.22",
       "was": "149.99",
+      "deal": "Limited time deal",
       "reviews": 330,
       "tier": "budget"
      },
@@ -3210,12 +3068,12 @@
       "name": "Gvyugke 2.4GHz Wireless Gaming Headset",
       "pct": 46,
       "rating": 5.0,
-      "t": 1796786694,
+      "t": 1796859148,
       "img": "https://m.media-amazon.com/images/I/61AGdoEPxfL.jpg",
       "link": "https://www.amazon.com/dp/B0HSXP3G6Q?tag=zoepicks00-20",
       "now": "37.49",
       "was": "69.99",
-      "reviews": 57,
+      "reviews": 56,
       "tier": "budget"
      },
      {
@@ -3301,19 +3159,34 @@
       "link": "https://www.amazon.com/dp/B0GVXJFN8G?tag=zoepicks00-20",
       "now": "23.89",
       "was": "31.99",
-      "reviews": 1320
+      "reviews": 1320,
+      "tier": "budget"
      },
      {
-      "asin": "B0H5BYCKQ3",
-      "name": "VidPPluing 2 Pack Switch Controllers",
-      "pct": 10,
+      "asin": "B0HF43QV1X",
+      "name": "Dinosoo 2-Pack RGB Wireless Controller",
+      "pct": 33,
       "rating": 4.4,
       "t": 1796792898,
-      "img": "https://m.media-amazon.com/images/I/61iXVJAFk2L.jpg",
-      "link": "https://www.amazon.com/dp/B0H5BYCKQ3?tag=zoepicks00-20",
-      "now": "35.99",
+      "img": "https://m.media-amazon.com/images/I/81GlOp3--WL.jpg",
+      "link": "https://www.amazon.com/dp/B0HF43QV1X?tag=zoepicks00-20",
+      "now": "26.98",
       "was": "39.99",
-      "reviews": 33
+      "reviews": 63,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HPP774JW",
+      "name": "Nonbliep 2-Pack RGB Wireless Controller",
+      "pct": 19,
+      "rating": 4.5,
+      "t": 1796792898,
+      "img": "https://m.media-amazon.com/images/I/71KY48mGZxL.jpg",
+      "link": "https://www.amazon.com/dp/B0HPP774JW?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "36.99",
+      "reviews": 121,
+      "tier": "premium"
      }
     ]
    },
@@ -3780,7 +3653,7 @@
       "name": "Clarston Humidifiers",
       "pct": 30,
       "rating": 4.5,
-      "t": 1796801441,
+      "t": 1796796527,
       "img": "https://m.media-amazon.com/images/I/61pSmHVDmtL.jpg",
       "link": "https://www.amazon.com/dp/B0FW2SMY6R?tag=zoepicks00-20",
       "now": "22.29",
@@ -4057,7 +3930,7 @@
       "name": "Ganiza Smoothie Blender",
       "pct": 38,
       "rating": 4.4,
-      "t": 1796889398,
+      "t": 1796859381,
       "img": "https://m.media-amazon.com/images/I/81VoJ7+UmaL.jpg",
       "link": "https://www.amazon.com/dp/B0CCDG91CS?tag=zoepicks00-20",
       "now": "34.97",
@@ -4230,7 +4103,21 @@
       "link": "https://www.amazon.com/dp/B0GN8XHYV1?tag=zoepicks00-20",
       "now": "17.99",
       "was": "29.99",
-      "reviews": 969
+      "reviews": 969,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0DPNLCJMG",
+      "name": "ZULU Powerfill Pro 24oz Stainless Steel Sip or Chug Water…",
+      "pct": 16,
+      "rating": 4.3,
+      "t": 1796796409,
+      "img": "https://m.media-amazon.com/images/I/61i6UPY5UAL.jpg",
+      "link": "https://www.amazon.com/dp/B0DPNLCJMG?tag=zoepicks00-20",
+      "now": "17.99",
+      "was": "21.49",
+      "reviews": 1612,
+      "tier": "mid"
      },
      {
       "asin": "B0CGV7GLFL",
@@ -4242,7 +4129,8 @@
       "link": "https://www.amazon.com/dp/B0CGV7GLFL?tag=zoepicks00-20",
       "now": "46.71",
       "was": "54.99",
-      "reviews": 2773
+      "reviews": 2773,
+      "tier": "premium"
      }
     ]
    },
@@ -4268,7 +4156,7 @@
       "name": "RJOP Weighted Blanket 15lbs 60\"x80\" Queen Size",
       "pct": 28,
       "rating": 4.4,
-      "t": 1796807024,
+      "t": 1796799294,
       "img": "https://m.media-amazon.com/images/I/61Eui2SYNsL.jpg",
       "link": "https://www.amazon.com/dp/B0FMFDCWWS?tag=zoepicks00-20",
       "now": "24.99",
@@ -4456,7 +4344,7 @@
       "name": "STANLEY ALL Day Lunch Box",
       "pct": 25,
       "rating": 4.6,
-      "t": 1796807018,
+      "t": 1796799199,
       "img": "https://m.media-amazon.com/images/I/61DktkUCtNL.jpg",
       "link": "https://www.amazon.com/dp/B0H4NWZ8GX?tag=zoepicks00-20",
       "now": "33.75",
@@ -4480,6 +4368,24 @@
       "now": "20.99",
       "was": "27.99",
       "reviews": 48215
+     }
+    ]
+   },
+   {
+    "key": "crockpot",
+    "label": "Crockpot",
+    "items": [
+     {
+      "asin": "B0DGQVPNW9",
+      "name": "West Bend Slow Cooker 6-Quart Manual Crockery Style",
+      "pct": 25,
+      "rating": 4.6,
+      "t": 1796796454,
+      "img": "https://m.media-amazon.com/images/I/71+PsGhqE4L.jpg",
+      "link": "https://www.amazon.com/dp/B0DGQVPNW9?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "39.99",
+      "reviews": 800
      }
     ]
    },
@@ -4605,11 +4511,6 @@
    {
     "key": "white-refrigerator",
     "label": "White Refrigerator",
-    "items": []
-   },
-   {
-    "key": "crockpot",
-    "label": "Crockpot",
     "items": []
    }
   ],
@@ -4912,6 +4813,19 @@
     "label": "4K Monitors",
     "items": [
      {
+      "asin": "B0BXDQS4BD",
+      "name": "UGREEN USB C Docking Station Dual Monitor",
+      "pct": 33,
+      "rating": 4.4,
+      "t": 1796862152,
+      "img": "https://m.media-amazon.com/images/I/61Io1N1PL6L.jpg",
+      "link": "https://www.amazon.com/dp/B0BXDQS4BD?tag=zoepicks00-20",
+      "now": "39.98",
+      "was": "59.99",
+      "reviews": 4283,
+      "tier": "budget"
+     },
+     {
       "asin": "B0CW9249DK",
       "name": "Anker Prime Docking Station",
       "pct": 35,
@@ -4922,19 +4836,6 @@
       "now": "174.99",
       "was": "269.99",
       "reviews": 795,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HBWVHQG3",
-      "name": "SANSUI 27 Inch 4K 120Hz USB-C Monitor",
-      "pct": 33,
-      "rating": 4.4,
-      "t": 1796859787,
-      "img": "https://m.media-amazon.com/images/I/71M3HC76yVL.jpg",
-      "link": "https://www.amazon.com/dp/B0HBWVHQG3?tag=zoepicks00-20",
-      "now": "219.98",
-      "was": "329.99",
-      "reviews": 6345,
       "tier": "mid"
      },
      {
@@ -5016,7 +4917,7 @@
       "name": "Dell 32 Plus 4K QD-OLED Monitor S3225QC",
       "pct": 25,
       "rating": 4.2,
-      "t": 1796882213,
+      "t": 1796859787,
       "img": "https://m.media-amazon.com/images/I/71oY1X2vzSL.jpg",
       "link": "https://www.amazon.com/dp/B0FB46P6F6?tag=zoepicks00-20",
       "now": "599.99",
@@ -5043,29 +4944,29 @@
       "tier": "budget"
      },
      {
-      "asin": "B0B5GRGCX5",
-      "name": "Lenovo L15 Portable Monitor",
-      "pct": 37,
-      "rating": 4.2,
+      "asin": "B08T76SY2J",
+      "name": "cocopar Portable Monitor 15.6 Inch 1080P FHD 60Hz 85% sRGB…",
+      "pct": 35,
+      "rating": 4.8,
       "t": 1796859787,
-      "img": "https://m.media-amazon.com/images/I/61hULXak3-L.jpg",
-      "link": "https://www.amazon.com/dp/B0B5GRGCX5?tag=zoepicks00-20",
-      "now": "119.99",
-      "was": "189.99",
-      "reviews": 354,
+      "img": "https://m.media-amazon.com/images/I/71zrihb43DL.jpg",
+      "link": "https://www.amazon.com/dp/B08T76SY2J?tag=zoepicks00-20",
+      "now": "109.98",
+      "was": "169.99",
+      "reviews": 3183,
       "tier": "mid"
      },
      {
-      "asin": "B0H1NJ2B92",
-      "name": "HotYeah Large Portable Monitor",
-      "pct": 30,
-      "rating": 4.6,
+      "asin": "B0H4DCTPDL",
+      "name": "UPERFECT 4K Portable Monitor Touchscreen",
+      "pct": 28,
+      "rating": 4.4,
       "t": 1796859787,
-      "img": "https://m.media-amazon.com/images/I/713W2c-zAgL.jpg",
-      "link": "https://www.amazon.com/dp/B0H1NJ2B92?tag=zoepicks00-20",
-      "now": "139.98",
-      "was": "199.99",
-      "reviews": 617,
+      "img": "https://m.media-amazon.com/images/I/71UFSJoRegL.jpg",
+      "link": "https://www.amazon.com/dp/B0H4DCTPDL?tag=zoepicks00-20",
+      "now": "179.99",
+      "was": "249.99",
+      "reviews": 5432,
       "tier": "premium"
      }
     ]
@@ -5074,19 +4975,6 @@
     "key": "usb-c-monitors",
     "label": "USB C Monitors",
     "items": [
-     {
-      "asin": "B0BXDQS4BD",
-      "name": "UGREEN USB C Docking Station Dual Monitor",
-      "pct": 33,
-      "rating": 4.4,
-      "t": 1796880237,
-      "img": "https://m.media-amazon.com/images/I/61Io1N1PL6L.jpg",
-      "link": "https://www.amazon.com/dp/B0BXDQS4BD?tag=zoepicks00-20",
-      "now": "39.98",
-      "was": "59.99",
-      "reviews": 4283,
-      "tier": "budget"
-     },
      {
       "asin": "B09H2LHFV5",
       "name": "Upperizon Portable Monitor 15.6 inch FHD 85% sRGB 60Hz HDR…",
@@ -5098,6 +4986,19 @@
       "now": "79.98",
       "was": "129.99",
       "reviews": 1043,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0B5GRGCX5",
+      "name": "Lenovo L15 Portable Monitor",
+      "pct": 37,
+      "rating": 4.2,
+      "t": 1796859787,
+      "img": "https://m.media-amazon.com/images/I/61hULXak3-L.jpg",
+      "link": "https://www.amazon.com/dp/B0B5GRGCX5?tag=zoepicks00-20",
+      "now": "119.99",
+      "was": "189.99",
+      "reviews": 354,
       "tier": "mid"
      },
      {
@@ -5124,7 +5025,7 @@
       "name": "INNOCN 40 Inch 5K 5120 x 2160p Ultrawide Monitor",
       "pct": 33,
       "rating": 4.0,
-      "t": 1796882207,
+      "t": 1796859787,
       "img": "https://m.media-amazon.com/images/I/71SNK3dJY9L.jpg",
       "link": "https://www.amazon.com/dp/B0D7Q8N64F?tag=zoepicks00-20",
       "now": "534.99",
@@ -5296,16 +5197,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0H9RTL518",
-      "name": "Jelly Bra for Women Wireless Bra Push Up Bra",
-      "pct": 53,
-      "rating": 4.6,
+      "asin": "B0GGHZ8D7F",
+      "name": "Jelly Bras for Women No Underwire Seamless Pullover Bras…",
+      "pct": 36,
+      "rating": 4.1,
       "t": 1796862169,
-      "img": "https://m.media-amazon.com/images/I/71OOjVFd3cL.jpg",
-      "link": "https://www.amazon.com/dp/B0H9RTL518?tag=zoepicks00-20",
+      "img": "https://m.media-amazon.com/images/I/71SiMQu-iPL.jpg",
+      "link": "https://www.amazon.com/dp/B0GGHZ8D7F?tag=zoepicks00-20",
       "now": "14.99",
-      "was": "31.99",
-      "reviews": 118,
+      "was": "23.39",
+      "reviews": 1149,
       "tier": "mid"
      },
      {
@@ -5341,7 +5242,7 @@
       "name": "KAIWEETS Digital Multimeter",
       "pct": 23,
       "rating": 4.6,
-      "t": 1796874698,
+      "t": 1796864398,
       "img": "https://m.media-amazon.com/images/I/81THgD001tL.jpg",
       "link": "https://www.amazon.com/dp/B07SHLS639?tag=zoepicks00-20",
       "now": "32.29",
@@ -5354,7 +5255,7 @@
       "name": "GEARWRENCH Automotive Pro Digital Multimeter",
       "pct": 29,
       "rating": 4.7,
-      "t": 1796874690,
+      "t": 1796864398,
       "img": "https://m.media-amazon.com/images/I/713Sfg7su3L.jpg",
       "link": "https://www.amazon.com/dp/B0F1JR79N4?tag=zoepicks00-20",
       "now": "76.20",
@@ -5444,18 +5345,6 @@
     "label": "Portable Solar Generator",
     "items": [
      {
-      "asin": "B0GY4TQ2P8",
-      "name": "Anker SOLIX S2000 Portable Power Station",
-      "pct": 42,
-      "rating": 4.7,
-      "t": 1796864468,
-      "img": "https://m.media-amazon.com/images/I/71d9U6KPEVL.jpg",
-      "link": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=zoepicks00-20",
-      "now": "699.98",
-      "was": "1,199.00",
-      "reviews": 518
-     },
-     {
       "asin": "B08CXN4TZR",
       "name": "ALLWEI Portable Power Station 300W",
       "pct": 11,
@@ -5465,7 +5354,34 @@
       "link": "https://www.amazon.com/dp/B08CXN4TZR?tag=zoepicks00-20",
       "now": "158.99",
       "was": "179.00",
-      "reviews": 2484
+      "reviews": 2484,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FMHHZCVT",
+      "name": "BLUETTI Elite 30 V2 Portable Power Station 288Wh 600W LFP…",
+      "pct": 35,
+      "rating": 4.2,
+      "t": 1796864468,
+      "img": "https://m.media-amazon.com/images/I/61Pq4MGPHfL.jpg",
+      "link": "https://www.amazon.com/dp/B0FMHHZCVT?tag=zoepicks00-20",
+      "now": "289.98",
+      "was": "449.00",
+      "reviews": 68,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0GY4TQ2P8",
+      "name": "Anker SOLIX S2000 Portable Power Station",
+      "pct": 42,
+      "rating": 4.7,
+      "t": 1796864468,
+      "img": "https://m.media-amazon.com/images/I/71d9U6KPEVL.jpg",
+      "link": "https://www.amazon.com/dp/B0GY4TQ2P8?tag=zoepicks00-20",
+      "now": "699.98",
+      "was": "1,199.00",
+      "reviews": 518,
+      "tier": "premium"
      }
     ]
    },
@@ -5492,16 +5408,16 @@
     "label": "Cooking Pot",
     "items": [
      {
-      "asin": "B0F2937DQQ",
-      "name": "Astercook 21 Pcs Pots and Pans Set Non Stick",
-      "pct": 40,
-      "rating": 4.5,
-      "t": 1796859381,
-      "img": "https://m.media-amazon.com/images/I/71QGP9TL77L.jpg",
-      "link": "https://www.amazon.com/dp/B0F2937DQQ?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "99.98",
-      "reviews": 10291,
+      "asin": "B0FJX82JFC",
+      "name": "SENSARTE Ceramic Nonstick Sauce Pan",
+      "pct": 33,
+      "rating": 4.6,
+      "t": 1796861753,
+      "img": "https://m.media-amazon.com/images/I/6123dDukiKL.jpg",
+      "link": "https://www.amazon.com/dp/B0FJX82JFC?tag=zoepicks00-20",
+      "now": "19.98",
+      "was": "29.99",
+      "reviews": 1322,
       "tier": "budget"
      },
      {
@@ -5554,7 +5470,7 @@
       "name": "BOZYBO Rain Shower Head",
       "pct": 41,
       "rating": 4.4,
-      "t": 1796872966,
+      "t": 1796864586,
       "img": "https://m.media-amazon.com/images/I/81pv7wN8qyL.jpg",
       "link": "https://www.amazon.com/dp/B0DQHJR1YB?tag=zoepicks00-20",
       "now": "47.44",
@@ -5618,6 +5534,51 @@
       "now": "56.83",
       "was": "79.99",
       "reviews": 968,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "led-grow-light",
+    "label": "LED Grow Light",
+    "items": [
+     {
+      "asin": "B085CDPSMR",
+      "name": "GooingTop Grow Light,6000K Full Spectrum Indoor Plant…",
+      "pct": 31,
+      "rating": 4.5,
+      "t": 1796864269,
+      "img": "https://m.media-amazon.com/images/I/61pUrl7WK-L.jpg",
+      "link": "https://www.amazon.com/dp/B085CDPSMR?tag=zoepicks00-20",
+      "now": "18.38",
+      "was": "26.57",
+      "reviews": 22396,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0BKPF8D8G",
+      "name": "Barrina T5 Grow Lights",
+      "pct": 13,
+      "rating": 4.6,
+      "t": 1796864269,
+      "img": "https://m.media-amazon.com/images/I/61YUUd7yi-L.jpg",
+      "link": "https://www.amazon.com/dp/B0BKPF8D8G?tag=zoepicks00-20",
+      "now": "27.83",
+      "was": "31.99",
+      "reviews": 7298,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0H8DJDLGN",
+      "name": "40 Watt / 900 LEDs Full Spectrum LED Grow Lights",
+      "pct": 10,
+      "rating": 4.6,
+      "t": 1796864269,
+      "img": "https://m.media-amazon.com/images/I/71VcMJG5fpL.jpg",
+      "link": "https://www.amazon.com/dp/B0H8DJDLGN?tag=zoepicks00-20",
+      "now": "52.19",
+      "was": "57.99",
+      "reviews": 624,
       "tier": "premium"
      }
     ]
@@ -5728,16 +5689,16 @@
       "tier": "mid"
      },
      {
-      "asin": "B0DQX3KHV7",
-      "name": "LASFIT Floor Mats for Kia Sorento Gas 2027 2026 2025 2024…",
-      "pct": 14,
+      "asin": "B0FXGT95TH",
+      "name": "LASFIT for Honda CR-V 2023-2026 2027【Gas & Hybrid &…",
+      "pct": 15,
       "rating": 4.8,
       "t": 1796862032,
-      "img": "https://m.media-amazon.com/images/I/71T5j9YtTiL.jpg",
-      "link": "https://www.amazon.com/dp/B0DQX3KHV7?tag=zoepicks00-20",
-      "now": "188.99",
-      "was": "219.00",
-      "reviews": 1459,
+      "img": "https://m.media-amazon.com/images/I/71JG7t4v7ZL.jpg",
+      "link": "https://www.amazon.com/dp/B0FXGT95TH?tag=zoepicks00-20",
+      "now": "169.14",
+      "was": "199.00",
+      "reviews": 1239,
       "tier": "premium"
      }
     ]
@@ -5781,7 +5742,7 @@
       "name": "OutVue 36 Inch Fire Pit",
       "pct": 20,
       "rating": 4.3,
-      "t": 1796872945,
+      "t": 1796861994,
       "img": "https://m.media-amazon.com/images/I/818F1PzNENL.jpg",
       "link": "https://www.amazon.com/dp/B0C64VCSKN?tag=zoepicks00-20",
       "now": "103.99",
@@ -5807,13 +5768,32 @@
       "name": "Ninja Fireside360 Fire Pit/Heater",
       "pct": 20,
       "rating": 4.6,
-      "t": 1796872938,
+      "t": 1796861994,
       "img": "https://m.media-amazon.com/images/I/71T55riRIJL.jpg",
       "link": "https://www.amazon.com/dp/B0FJMTJZ74?tag=zoepicks00-20",
       "now": "399.99",
       "was": "499.99",
       "reviews": 466,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "rolling-carry-on-luggage",
+    "label": "Rolling Carry On Luggage",
+    "items": [
+     {
+      "asin": "B0FCSH21Y8",
+      "name": "Sweetcrispy 20 Inch Carry On Luggage",
+      "pct": 23,
+      "rating": 4.5,
+      "t": 1796864537,
+      "img": "https://m.media-amazon.com/images/I/61QaKw3haHL.jpg",
+      "link": "https://www.amazon.com/dp/B0FCSH21Y8?tag=zoepicks00-20",
+      "now": "38.63",
+      "was": "49.99",
+      "reviews": 1865,
+      "tier": "budget"
      }
     ]
    },
@@ -5880,15 +5860,15 @@
       "tier": "budget"
      },
      {
-      "asin": "B0FMXNZC6S",
-      "name": "Safe Box, Home Safe",
-      "pct": 13,
+      "asin": "B0FMX8HG8R",
+      "name": "Small Safe, Home Safe Security Box",
+      "pct": 18,
       "rating": 4.3,
       "t": 1796862014,
-      "img": "https://m.media-amazon.com/images/I/71CBiftF+iL.jpg",
-      "link": "https://www.amazon.com/dp/B0FMXNZC6S?tag=zoepicks00-20",
-      "now": "139.99",
-      "was": "159.99",
+      "img": "https://m.media-amazon.com/images/I/71SxmDbGSAL.jpg",
+      "link": "https://www.amazon.com/dp/B0FMX8HG8R?tag=zoepicks00-20",
+      "now": "89.98",
+      "was": "109.99",
       "reviews": 52,
       "tier": "mid"
      },
@@ -5948,51 +5928,6 @@
       "now": "254.99",
       "was": "299.00",
       "reviews": 234,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "led-grow-light",
-    "label": "LED Grow Light",
-    "items": [
-     {
-      "asin": "B0BVW5575P",
-      "name": "Kullsinss 16in Grow Light Strips",
-      "pct": 11,
-      "rating": 4.5,
-      "t": 1796864269,
-      "img": "https://m.media-amazon.com/images/I/81nY8wWAGrL.jpg",
-      "link": "https://www.amazon.com/dp/B0BVW5575P?tag=zoepicks00-20",
-      "now": "19.54",
-      "was": "21.99",
-      "reviews": 2760,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0BKPF8D8G",
-      "name": "Barrina T5 Grow Lights",
-      "pct": 13,
-      "rating": 4.6,
-      "t": 1796864269,
-      "img": "https://m.media-amazon.com/images/I/61YUUd7yi-L.jpg",
-      "link": "https://www.amazon.com/dp/B0BKPF8D8G?tag=zoepicks00-20",
-      "now": "27.83",
-      "was": "31.99",
-      "reviews": 7298,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0H8DJDLGN",
-      "name": "40 Watt / 900 LEDs Full Spectrum LED Grow Lights",
-      "pct": 10,
-      "rating": 4.6,
-      "t": 1796864269,
-      "img": "https://m.media-amazon.com/images/I/71VcMJG5fpL.jpg",
-      "link": "https://www.amazon.com/dp/B0H8DJDLGN?tag=zoepicks00-20",
-      "now": "52.19",
-      "was": "57.99",
-      "reviews": 624,
       "tier": "premium"
      }
     ]
@@ -6104,11 +6039,6 @@
    {
     "key": "le-creuset-pot-set",
     "label": "Le Creuset Pot Set",
-    "items": []
-   },
-   {
-    "key": "rolling-carry-on-luggage",
-    "label": "Rolling Carry On Luggage",
     "items": []
    },
    {
@@ -6285,8 +6215,7 @@
       "t": 1796883079,
       "img": "https://m.media-amazon.com/images/I/81YcN9D0kmL.jpg",
       "link": "https://www.amazon.com/dp/B07NSB92RY?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      },
      {
       "asin": "B07R56CBWX",
@@ -6330,7 +6259,7 @@
       "name": "Cat Water Fountain Stainless Steel: Pet Water Fountains",
       "pct": 20,
       "rating": 4.4,
-      "t": 1796799692,
+      "t": 1796796588,
       "img": "https://m.media-amazon.com/images/I/71ueDSRKusL.jpg",
       "link": "https://www.amazon.com/dp/B0GYD7BHH4?tag=zoepicks00-20",
       "now": "19.98",
@@ -6339,29 +6268,29 @@
       "tier": "budget"
      },
      {
-      "asin": "B0GDCZCXMY",
-      "name": "PETLIBRO Stainless Steel Cat Water Fountain",
-      "pct": 15,
-      "rating": 4.0,
+      "asin": "B0BF5CQMKX",
+      "name": "PETKIT Eversweet Solo SE Cat Water Fountain 65oz/1.85L…",
+      "pct": 20,
+      "rating": 4.2,
       "t": 1796796588,
-      "img": "https://m.media-amazon.com/images/I/71-YKbEWUPL.jpg",
-      "link": "https://www.amazon.com/dp/B0GDCZCXMY?tag=zoepicks00-20",
-      "now": "33.99",
-      "was": "39.99",
-      "reviews": 3225,
+      "img": "https://m.media-amazon.com/images/I/61ogYg1BT6L.jpg",
+      "link": "https://www.amazon.com/dp/B0BF5CQMKX?tag=zoepicks00-20",
+      "now": "24.00",
+      "was": "29.99",
+      "reviews": 13786,
       "tier": "mid"
      },
      {
-      "asin": "B0DQ7Y5958",
-      "name": "WOPET Dog Water Fountain",
-      "pct": 15,
-      "rating": 4.4,
+      "asin": "B0HGB4MRNH",
+      "name": "8.5L/2.25Gal Dog Water Fountain Stainless Steel",
+      "pct": 21,
+      "rating": 4.6,
       "t": 1796796588,
-      "img": "https://m.media-amazon.com/images/I/71OymjBqTYL.jpg",
-      "link": "https://www.amazon.com/dp/B0DQ7Y5958?tag=zoepicks00-20",
-      "now": "37.39",
-      "was": "43.99",
-      "reviews": 1532,
+      "img": "https://m.media-amazon.com/images/I/71WfuUsdxtL.jpg",
+      "link": "https://www.amazon.com/dp/B0HGB4MRNH?tag=zoepicks00-20",
+      "now": "46.99",
+      "was": "59.84",
+      "reviews": 279,
       "tier": "premium"
      }
     ]
