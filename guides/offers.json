@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-10T18:16:37Z",
+ "updated": "2026-12-10T20:16:55Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -325,16 +325,16 @@
     "tier": "mid"
    },
    {
-    "asin": "B0HC9ZZK9G",
-    "name": "Electric Space Heater",
-    "pct": 75,
-    "rating": 4.4,
-    "t": 1796799127,
-    "img": "https://m.media-amazon.com/images/I/71q+9nL+pHL.jpg",
-    "link": "https://www.amazon.com/dp/B0HC9ZZK9G?tag=zoepicks00-20",
-    "now": "69.99",
-    "was": "284.95",
-    "reviews": 199,
+    "asin": "B0HQJPDYLQ",
+    "name": "95KPa 10-in-1 Commercial Vacuum Sealer Double Heat Seal…",
+    "pct": 68,
+    "rating": 4.8,
+    "t": 1796859381,
+    "img": "https://m.media-amazon.com/images/I/71MaBwYfqCL.jpg",
+    "link": "https://www.amazon.com/dp/B0HQJPDYLQ?tag=zoepicks00-20",
+    "now": "79.99",
+    "was": "249.99",
+    "reviews": 29,
     "tier": "premium"
    }
   ],
@@ -519,14 +519,16 @@
     "tier": "budget"
    },
    {
-    "asin": "B07NSB92RY",
-    "name": "Carhartt Shock Absorbing Dog Leash Carhartt Brown",
-    "pct": 38,
-    "rating": 4.4,
-    "t": 1796883079,
-    "img": "https://m.media-amazon.com/images/I/81YcN9D0kmL.jpg",
-    "link": "https://www.amazon.com/dp/B07NSB92RY?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0F1D8R3D8",
+    "name": "TODEFULL Pet Stroller",
+    "pct": 19,
+    "rating": 4.7,
+    "t": 1796896945,
+    "img": "https://m.media-amazon.com/images/I/81y5VDv7xxL.jpg",
+    "link": "https://www.amazon.com/dp/B0F1D8R3D8?tag=zoepicks00-20",
+    "now": "104.99",
+    "was": "129.99",
+    "reviews": 93,
     "tier": "mid"
    },
    {
@@ -1161,39 +1163,23 @@
     ]
    },
    {
-    "key": "sleep-mask",
-    "label": "Sleep Mask",
-    "items": [
-     {
-      "asin": "B0HG4SVQFM",
-      "name": "Smart Queen Weighted Blanket",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796799294,
-      "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "33.32",
-      "reviews": 948
-     },
-     {
-      "asin": "B0FFH7NHSF",
-      "name": "Kitsch Contour Satin Sleep Mask",
-      "pct": 25,
-      "rating": 4.4,
-      "t": 1796860773,
-      "img": "https://m.media-amazon.com/images/I/91ILtA632CL.jpg",
-      "link": "https://www.amazon.com/dp/B0FFH7NHSF?tag=zoepicks00-20",
-      "now": "17.99",
-      "was": "23.99",
-      "reviews": 734
-     }
-    ]
-   },
-   {
     "key": "makeup-mirror-lights",
     "label": "Makeup Mirror Lights",
     "items": [
+     {
+      "asin": "B0GGHHBBNT",
+      "name": "MIYADIVA Travel Makeup Mirror",
+      "pct": 20,
+      "rating": 4.5,
+      "t": 1796899871,
+      "img": "https://m.media-amazon.com/images/I/51scsNezXVL.jpg",
+      "link": "https://www.amazon.com/dp/B0GGHHBBNT?tag=zoepicks00-20",
+      "now": "19.97",
+      "was": "24.99",
+      "deal": "Limited time deal",
+      "reviews": 1151,
+      "tier": "budget"
+     },
      {
       "asin": "B0CTM6P17S",
       "name": "LitBear Travel Makeup Mirror",
@@ -1206,20 +1192,6 @@
       "was": "29.99",
       "deal": "Limited time deal",
       "reviews": 3162,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HKHZJ3NS",
-      "name": "HIEEY Lighted Makeup Mirror",
-      "pct": 26,
-      "rating": 4.7,
-      "t": 1796899871,
-      "img": "https://m.media-amazon.com/images/I/613dROtEKsL.jpg",
-      "link": "https://www.amazon.com/dp/B0HKHZJ3NS?tag=zoepicks00-20",
-      "now": "36.99",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 1302,
       "tier": "mid"
      },
      {
@@ -1466,6 +1438,24 @@
       "now": "12.75",
       "was": "17.00",
       "reviews": 10792
+     }
+    ]
+   },
+   {
+    "key": "sleep-mask",
+    "label": "Sleep Mask",
+    "items": [
+     {
+      "asin": "B0FFH7NHSF",
+      "name": "Kitsch Contour Satin Sleep Mask",
+      "pct": 25,
+      "rating": 4.4,
+      "t": 1796860773,
+      "img": "https://m.media-amazon.com/images/I/91ILtA632CL.jpg",
+      "link": "https://www.amazon.com/dp/B0FFH7NHSF?tag=zoepicks00-20",
+      "now": "17.99",
+      "was": "23.99",
+      "reviews": 734
      }
     ]
    },
@@ -3208,51 +3198,6 @@
   ],
   "home_kitchen": [
    {
-    "key": "space-heaters",
-    "label": "Space Heaters",
-    "items": [
-     {
-      "asin": "B0895QVCYC",
-      "name": "Space Heater, 1500W Electric Heaters Indoor Portable",
-      "pct": 23,
-      "rating": 4.3,
-      "t": 1796799127,
-      "img": "https://m.media-amazon.com/images/I/61ybRiR3ukL.jpg",
-      "link": "https://www.amazon.com/dp/B0895QVCYC?tag=zoepicks00-20",
-      "now": "22.99",
-      "was": "29.99",
-      "reviews": 30285,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HHJC6RP8",
-      "name": "Hykolity 24\" Tower Space Heater",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1796799127,
-      "img": "https://m.media-amazon.com/images/I/61xy2I6x2VL.jpg",
-      "link": "https://www.amazon.com/dp/B0HHJC6RP8?tag=zoepicks00-20",
-      "now": "44.99",
-      "was": "69.99",
-      "reviews": 52,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HC9ZZK9G",
-      "name": "Electric Space Heater",
-      "pct": 75,
-      "rating": 4.4,
-      "t": 1796799127,
-      "img": "https://m.media-amazon.com/images/I/71q+9nL+pHL.jpg",
-      "link": "https://www.amazon.com/dp/B0HC9ZZK9G?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "284.95",
-      "reviews": 199,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "vacuums",
     "label": "Vacuums",
     "items": [
@@ -3270,14 +3215,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0HH8K8BYJ",
-      "name": "Compct Vacuum Sealer",
-      "pct": 55,
-      "rating": 4.7,
-      "t": 1796882754,
-      "img": "https://m.media-amazon.com/images/I/610FFi7gp-L.jpg",
-      "link": "https://www.amazon.com/dp/B0HH8K8BYJ?tag=zoepicks00-20",
-      "reviews": 0,
+      "asin": "B0FR3QM75P",
+      "name": "Plateful VacuFresh Vacuum Sealer",
+      "pct": 43,
+      "rating": 4.5,
+      "t": 1796859381,
+      "img": "https://m.media-amazon.com/images/I/71xtuDcKKjL.jpg",
+      "link": "https://www.amazon.com/dp/B0FR3QM75P?tag=zoepicks00-20",
+      "now": "39.99",
+      "was": "69.99",
+      "reviews": 1073,
       "tier": "mid"
      },
      {
@@ -3352,18 +3299,6 @@
       "link": "https://www.amazon.com/dp/B077Z2QCS5?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "mid"
-     },
-     {
-      "asin": "B0FW2SMY6R",
-      "name": "Clarston Humidifiers",
-      "pct": 30,
-      "rating": 4.5,
-      "t": 1796801441,
-      "img": "https://m.media-amazon.com/images/I/61pSmHVDmtL.jpg",
-      "link": "https://www.amazon.com/dp/B0FW2SMY6R?tag=zoepicks00-20",
-      "now": "22.29",
-      "was": "31.99",
-      "reviews": 2515
      }
     ]
    },
@@ -3543,34 +3478,7 @@
       "link": "https://www.amazon.com/dp/B08DXN4RR4?tag=zoepicks00-20",
       "now": "13.29",
       "was": "24.99",
-      "reviews": 14777,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GTCLN8JB",
-      "name": "CosBed Cervical Neck Pillow",
-      "pct": 39,
-      "rating": 4.4,
-      "t": 1796799110,
-      "img": "https://m.media-amazon.com/images/I/61U6zZQFgiL.jpg",
-      "link": "https://www.amazon.com/dp/B0GTCLN8JB?tag=zoepicks00-20",
-      "now": "34.98",
-      "was": "56.99",
-      "reviews": 237,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HJQJZRPS",
-      "name": "Missleep Cervical Neck Pillow",
-      "pct": 40,
-      "rating": 4.8,
-      "t": 1796799110,
-      "img": "https://m.media-amazon.com/images/I/61GXYdLRsjL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJQJZRPS?tag=zoepicks00-20",
-      "now": "35.99",
-      "was": "59.99",
-      "reviews": 394,
-      "tier": "premium"
+      "reviews": 14777
      }
     ]
    },
@@ -3711,96 +3619,6 @@
     ]
    },
    {
-    "key": "steam-mop",
-    "label": "Steam Mop",
-    "items": [
-     {
-      "asin": "B082YPRJV3",
-      "name": "BISSELL PowerSteamer Heavy Duty 3-in-1 Steam Mop",
-      "pct": 41,
-      "rating": 4.2,
-      "t": 1796799238,
-      "img": "https://m.media-amazon.com/images/I/81AAroYEuaL.jpg",
-      "link": "https://www.amazon.com/dp/B082YPRJV3?tag=zoepicks00-20",
-      "now": "114.99",
-      "was": "194.99",
-      "reviews": 9396,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DNG786P1",
-      "name": "Bissell CrossWave HydroSteam Deluxe 3-in-1 Steam Mop",
-      "pct": 34,
-      "rating": 4.0,
-      "t": 1796799238,
-      "img": "https://m.media-amazon.com/images/I/71U3O0HN1ZL.jpg",
-      "link": "https://www.amazon.com/dp/B0DNG786P1?tag=zoepicks00-20",
-      "now": "249.99",
-      "was": "379.99",
-      "reviews": 820,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0FLQ68XSW",
-      "name": "Tineco Corded 3-in-1 Wet Dry Vacuum Mop",
-      "pct": 40,
-      "rating": 4.2,
-      "t": 1796799238,
-      "img": "https://m.media-amazon.com/images/I/61YxVL4HTtL.jpg",
-      "link": "https://www.amazon.com/dp/B0FLQ68XSW?tag=zoepicks00-20",
-      "now": "299.00",
-      "was": "499.00",
-      "reviews": 172,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "weighted-blanket",
-    "label": "Weighted Blanket",
-    "items": [
-     {
-      "asin": "B0HG4SVQFM",
-      "name": "Smart Queen Weighted Blanket",
-      "pct": 40,
-      "rating": 4.6,
-      "t": 1796799294,
-      "img": "https://m.media-amazon.com/images/I/61uxTBEnQQL.jpg",
-      "link": "https://www.amazon.com/dp/B0HG4SVQFM?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "33.32",
-      "reviews": 948,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FMFDCWWS",
-      "name": "RJOP Weighted Blanket 15lbs 60\"x80\" Queen Size",
-      "pct": 28,
-      "rating": 4.4,
-      "t": 1796807024,
-      "img": "https://m.media-amazon.com/images/I/61Eui2SYNsL.jpg",
-      "link": "https://www.amazon.com/dp/B0FMFDCWWS?tag=zoepicks00-20",
-      "now": "24.99",
-      "was": "34.77",
-      "reviews": 348,
-      "tier": "mid"
-     },
-     {
-      "asin": "B087PJZX3V",
-      "name": "Wemore Sherpa Fleece Weighted Blanket",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1796799294,
-      "img": "https://m.media-amazon.com/images/I/81FAPiU2PiL.jpg",
-      "link": "https://www.amazon.com/dp/B087PJZX3V?tag=zoepicks00-20",
-      "now": "44.99",
-      "was": "59.98",
-      "reviews": 6752,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "espresso-machines",
     "label": "Espresso Machines",
     "items": [
@@ -3815,51 +3633,6 @@
       "now": "99.00",
       "was": "159.95",
       "reviews": 1938
-     }
-    ]
-   },
-   {
-    "key": "oscillating-heater",
-    "label": "Oscillating Heater",
-    "items": [
-     {
-      "asin": "B000TTV2QS",
-      "name": "Lasko Digital Space Heater",
-      "pct": 34,
-      "rating": 4.4,
-      "t": 1796799049,
-      "img": "https://m.media-amazon.com/images/I/614Yjb2kppL.jpg",
-      "link": "https://www.amazon.com/dp/B000TTV2QS?tag=zoepicks00-20",
-      "now": "52.49",
-      "was": "78.98",
-      "reviews": 33245,
-      "tier": "budget"
-     },
-     {
-      "asin": "B000TTSXNI",
-      "name": "Lasko Space Heater",
-      "pct": 32,
-      "rating": 4.5,
-      "t": 1796799049,
-      "img": "https://m.media-amazon.com/images/I/71Ul9ZUdnIL.jpg",
-      "link": "https://www.amazon.com/dp/B000TTSXNI?tag=zoepicks00-20",
-      "now": "54.49",
-      "was": "79.99",
-      "reviews": 41003,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0FN4B5KB7",
-      "name": "DREO Whole Room Heater",
-      "pct": 10,
-      "rating": 4.6,
-      "t": 1796799049,
-      "img": "https://m.media-amazon.com/images/I/71KWpKRfylL.jpg",
-      "link": "https://www.amazon.com/dp/B0FN4B5KB7?tag=zoepicks00-20",
-      "now": "89.94",
-      "was": "99.99",
-      "reviews": 1118,
-      "tier": "premium"
      }
     ]
    },
@@ -3890,6 +3663,36 @@
       "now": "157.49",
       "was": "209.99",
       "reviews": 18588
+     }
+    ]
+   },
+   {
+    "key": "weighted-blanket",
+    "label": "Weighted Blanket",
+    "items": [
+     {
+      "asin": "B0FMFDCWWS",
+      "name": "RJOP Weighted Blanket 15lbs 60\"x80\" Queen Size",
+      "pct": 28,
+      "rating": 4.4,
+      "t": 1796807024,
+      "img": "https://m.media-amazon.com/images/I/61Eui2SYNsL.jpg",
+      "link": "https://www.amazon.com/dp/B0FMFDCWWS?tag=zoepicks00-20",
+      "now": "24.99",
+      "was": "34.77",
+      "reviews": 348
+     },
+     {
+      "asin": "B0HQZK3RN4",
+      "name": "Weighted Blanket for Adults",
+      "pct": 25,
+      "rating": 4.6,
+      "t": 1796807029,
+      "img": "https://m.media-amazon.com/images/I/911DcSQoRWL.jpg",
+      "link": "https://www.amazon.com/dp/B0HQZK3RN4?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "39.99",
+      "reviews": 4613
      }
     ]
    },
@@ -4066,13 +3869,28 @@
     "items": []
    },
    {
+    "key": "oscillating-heater",
+    "label": "Oscillating Heater",
+    "items": []
+   },
+   {
     "key": "photo-prints",
     "label": "Photo Prints",
     "items": []
    },
    {
+    "key": "space-heaters",
+    "label": "Space Heaters",
+    "items": []
+   },
+   {
     "key": "stand-mixers",
     "label": "Stand Mixers",
+    "items": []
+   },
+   {
+    "key": "steam-mop",
+    "label": "Steam Mop",
     "items": []
    },
    {
@@ -5714,8 +5532,7 @@
       "t": 1796883079,
       "img": "https://m.media-amazon.com/images/I/81YcN9D0kmL.jpg",
       "link": "https://www.amazon.com/dp/B07NSB92RY?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      },
      {
       "asin": "B07R56CBWX",
@@ -5728,24 +5545,6 @@
       "now": "15.83",
       "was": "21.99",
       "reviews": 21403
-     }
-    ]
-   },
-   {
-    "key": "pet-water-fountains",
-    "label": "Pet Water Fountains",
-    "items": [
-     {
-      "asin": "B0GYD7BHH4",
-      "name": "Cat Water Fountain Stainless Steel: Pet Water Fountains",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796799692,
-      "img": "https://m.media-amazon.com/images/I/71ueDSRKusL.jpg",
-      "link": "https://www.amazon.com/dp/B0GYD7BHH4?tag=zoepicks00-20",
-      "now": "19.98",
-      "was": "24.99",
-      "reviews": 1042
      }
     ]
    },
@@ -5828,6 +5627,11 @@
    {
     "key": "self-cleaning-litter-boxes",
     "label": "Self Cleaning Litter Boxes",
+    "items": []
+   },
+   {
+    "key": "pet-water-fountains",
+    "label": "Pet Water Fountains",
     "items": []
    },
    {
