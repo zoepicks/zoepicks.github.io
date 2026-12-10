@@ -14441,9 +14441,24 @@
   },
   "pets:fish-tanks": {
    "label": "Fish Tanks",
-   "tries": 2,
-   "items": [],
-   "scanned": "2026-12-07T03:39:23.476781+00:00"
+   "tries": 3,
+   "items": [
+    {
+     "asin": "B0GZZR5XDN",
+     "name": "Aqueon Glass Aquarium Tank",
+     "pct": 35,
+     "rating": 4.5,
+     "t": 1796899566,
+     "img": "https://m.media-amazon.com/images/I/61CsoMI1c5L.jpg",
+     "link": "https://www.amazon.com/dp/B0GZZR5XDN?tag=zoepicks00-20",
+     "now": "64.99",
+     "was": "99.99",
+     "reviews": 108,
+     "_title": "Aqueon Glass Aquarium Tank, 20 Gallon High, Black Trim, Fish Tank | Clear Glass Construction, Taller Profile with Compact ...",
+     "_price": 64.99
+    }
+   ],
+   "scanned": "2026-12-10T10:46:06.190314+00:00"
   },
   "pets:self-cleaning-litter-boxes": {
    "label": "Self Cleaning Litter Boxes",
