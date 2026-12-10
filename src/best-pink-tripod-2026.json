@@ -37,11 +37,11 @@
    "image": "https://m.media-amazon.com/images/I/612+kj3SVIL.jpg",
    "image_asin": "B0G4NNGBZQ",
    "amazon_price": "$899.95",
-   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "Peak Design Pro Tripod, Compact Professional Photo and Video Camera Tripod, 40lb Capacity,",
    "amazon_rating": "4",
    "amazon_reviews": 1,
-   "amazon_rating_asof": "Dec 6, 2026"
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Peak Design Pro Lite Tripod",
@@ -68,9 +68,18 @@
    "best_for": "Vloggers",
    "skip_if": "Heavy camera setups",
    "link": "https://www.amazon.com/s?k=Peak+Design+Pro+Lite+Tripod&tag=zoepicks00-20",
-   "fill_tries": 1,
+   "fill_tries": 0,
    "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_failed": false,
+   "asin": "B0G4NLPKRW",
+   "image": "https://m.media-amazon.com/images/I/61zfDx9K4xL.jpg",
+   "image_asin": "B0G4NLPKRW",
+   "amazon_price": "$799.95",
+   "amazon_price_asof": "Dec 9, 2026",
+   "amazon_listing": "Peak Design Pro Lite Tripod, Compact Professional Photo and Video Camera Tripod, 35lb Capa",
+   "amazon_rating": "5",
+   "amazon_reviews": 1,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Peak Design Pro Tall Tripod",
@@ -102,11 +111,11 @@
    "image": "https://m.media-amazon.com/images/I/61c+tSlKovL.jpg",
    "image_asin": "B0G4NLPCKF",
    "amazon_price": "$999.95",
-   "amazon_price_asof": "Dec 6, 2026",
+   "amazon_price_asof": "Dec 9, 2026",
    "amazon_listing": "Peak Design Pro Tall Tripod, Compact Professional Photo and Video Camera Tripod, 40lb Capa",
    "amazon_rating": "4.3",
    "amazon_reviews": 3,
-   "amazon_rating_asof": "Dec 6, 2026"
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Peak Design Travel Tripod",
@@ -137,9 +146,18 @@
    "tabs": [
     "phone"
    ],
-   "fill_tries": 1,
+   "fill_tries": 0,
    "fill_last": "Dec 6, 2026",
-   "fill_failed": false
+   "fill_failed": false,
+   "asin": "B085BQTQMN",
+   "image": "https://m.media-amazon.com/images/I/818QVv6AzPL.jpg",
+   "image_asin": "B085BQTQMN",
+   "amazon_price": "$599.95",
+   "amazon_price_asof": "Dec 9, 2026",
+   "amazon_listing": "Peak Design Travel Tripod, Carbon Fiber, Compact Design, 20 lb Capacity | Quick Setup and ",
+   "amazon_rating": "4.6",
+   "amazon_reviews": 665,
+   "amazon_rating_asof": "Dec 9, 2026"
   },
   {
    "name": "Joby GripTight Pro Telepod",
@@ -171,8 +189,8 @@
    "tabs": [
     "phone"
    ],
-   "fill_tries": 1,
-   "fill_last": "Dec 6, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 9, 2026",
    "fill_failed": false
   },
   {
@@ -204,8 +222,8 @@
    "tabs": [
     "phone"
    ],
-   "fill_tries": 1,
-   "fill_last": "Dec 6, 2026",
+   "fill_tries": 2,
+   "fill_last": "Dec 9, 2026",
    "fill_failed": false
   }
  ],
