@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T11:37:29Z",
+ "updated": "2026-12-10T13:37:44Z",
  "cats": [
   {
    "key": "fashion",
@@ -30,7 +30,7 @@
     "name": "LOMON Wide Leg Sweatpants Women Fleece Fall Spring Sweat…",
     "pct": 57,
     "rating": 4.2,
-    "t": 1796883838,
+    "t": 1796814397,
     "img": "https://m.media-amazon.com/images/I/61Lbmqmvi+L.jpg",
     "link": "https://www.amazon.com/dp/B0H5J4C8K9?tag=zoepicks00-20",
     "now": "12.99",
@@ -62,6 +62,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0GCVWZ7L9",
+    "name": "ESVAN Diaper Tote Bag Totepack Backpack 2 in 1",
+    "pct": 50,
+    "rating": 4.3,
+    "t": 1796902348,
+    "img": "https://m.media-amazon.com/images/I/71iK3qlunRL.jpg",
+    "link": "https://www.amazon.com/dp/B0GCVWZ7L9?tag=zoepicks00-20",
+    "now": "17.99",
+    "was": "35.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0FJXZGFP3",
     "name": "Sports Bras for Women High Support Large Bust Racerback…",
     "pct": 50,
@@ -83,30 +95,6 @@
     "link": "https://www.amazon.com/dp/B09MQWWP87?tag=zoepicks00-20",
     "now": "18.99",
     "was": "29.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0F93WFN14",
-    "name": "Womens Walking Shoes Comfortable Wide Diabetic Shoes…",
-    "pct": 41,
-    "rating": 4.2,
-    "t": 1796779348,
-    "img": "https://m.media-amazon.com/images/I/81fEWFLqtbL.jpg",
-    "link": "https://www.amazon.com/dp/B0F93WFN14?tag=zoepicks00-20",
-    "now": "21.72",
-    "was": "36.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0CR6J28VH",
-    "name": "BULLIANT Magnetic Slim Leather Pocket Wallet Money Clip For…",
-    "pct": 35,
-    "rating": 4.5,
-    "t": 1796779341,
-    "img": "https://m.media-amazon.com/images/I/91svUFGIHLL.jpg",
-    "link": "https://www.amazon.com/dp/B0CR6J28VH?tag=zoepicks00-20",
-    "now": "12.99",
-    "was": "19.99",
     "cat": "fashion"
    },
    {
@@ -220,15 +208,27 @@
   ],
   "beauty": [
    {
-    "asin": "B07CF7HVPV",
-    "name": "Alfaparf Millano Semi di Lino Moisturizing Shampoo",
-    "pct": 50,
-    "rating": 4.7,
-    "t": 1796883841,
-    "img": "https://m.media-amazon.com/images/I/61Pq9wubSKL.jpg",
-    "link": "https://www.amazon.com/dp/B07CF7HVPV?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "60.00",
+    "asin": "B0DKJ347ZJ",
+    "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
+    "pct": 51,
+    "rating": 4.4,
+    "t": 1796902346,
+    "img": "https://m.media-amazon.com/images/I/41zYE0+Tq3L.jpg",
+    "link": "https://www.amazon.com/dp/B0DKJ347ZJ?tag=zoepicks00-20",
+    "now": "13.64",
+    "was": "28.00",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B004XGLDG2",
+    "name": "Sun Bum Original SPF 70 Broad Spectrum Sheer Sunscreen Body…",
+    "pct": 44,
+    "rating": 4.8,
+    "t": 1796902349,
+    "img": "https://m.media-amazon.com/images/I/61Qn64OlZ0L.jpg",
+    "link": "https://www.amazon.com/dp/B004XGLDG2?tag=zoepicks00-20",
+    "now": "10.40",
+    "was": "18.49",
     "cat": "beauty"
    },
    {
@@ -436,15 +436,15 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0FXH5LHN8",
-    "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
-    "pct": 22,
-    "rating": 4.5,
-    "t": 1796860773,
-    "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
-    "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
-    "now": "14.00",
-    "was": "17.89",
+    "asin": "B0BCPYMBNK",
+    "name": "DEIOVWXS Makeup Mirror",
+    "pct": 20,
+    "rating": 4.3,
+    "t": 1796909461,
+    "img": "https://m.media-amazon.com/images/I/51586phz9fL.jpg",
+    "link": "https://www.amazon.com/dp/B0BCPYMBNK?tag=zoepicks00-20",
+    "now": "31.95",
+    "was": "39.99",
     "cat": "beauty"
    }
   ],
@@ -502,7 +502,7 @@
     "name": "Kikcoin Extra Large Bamboo Cutting Board",
     "pct": 50,
     "rating": 4.5,
-    "t": 1796883840,
+    "t": 1796902354,
     "img": "https://m.media-amazon.com/images/I/81ej+-C5H2L.jpg",
     "link": "https://www.amazon.com/dp/B089W55YNJ?tag=zoepicks00-20",
     "now": "49.97",
@@ -603,18 +603,6 @@
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
     "was": "159.00",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HN5ZLP5K",
-    "name": "Ninja DualBrew Coffee Maker",
-    "pct": 40,
-    "rating": 4.6,
-    "t": 1796859381,
-    "img": "https://m.media-amazon.com/images/I/71Ih7HZfjaL.jpg",
-    "link": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=zoepicks00-20",
-    "now": "119.98",
-    "was": "199.99",
     "cat": "home"
    },
    {
@@ -809,6 +797,18 @@
     "now": "219.99",
     "was": "329.99",
     "cat": "home"
+   },
+   {
+    "asin": "B0GP8SDMNW",
+    "name": "YETI Rambler 16 oz Travel Bottle",
+    "pct": 35,
+    "rating": 4.5,
+    "t": 1796859381,
+    "img": "https://m.media-amazon.com/images/I/510LmAuFQyL.jpg",
+    "link": "https://www.amazon.com/dp/B0GP8SDMNW?tag=zoepicks00-20",
+    "now": "20.80",
+    "was": "32.00",
+    "cat": "home"
    }
   ],
   "kids": [
@@ -837,6 +837,18 @@
     "cat": "kids"
    },
    {
+    "asin": "B0G1YP1JDT",
+    "name": "Alepo 3 Pack Baby Beanie Hats",
+    "pct": 33,
+    "rating": 4.7,
+    "t": 1796899857,
+    "img": "https://m.media-amazon.com/images/I/81Gjm8Uhf9L.jpg",
+    "link": "https://www.amazon.com/dp/B0G1YP1JDT?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "29.99",
+    "cat": "kids"
+   },
+   {
     "asin": "B0H2VHPQY4",
     "name": "16\" LED Drawing Board",
     "pct": 25,
@@ -846,6 +858,18 @@
     "link": "https://www.amazon.com/dp/B0H2VHPQY4?tag=zoepicks00-20",
     "now": "29.98",
     "was": "39.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0FCYD7H86",
+    "name": "FURTALK Baby Winter Hat Pom Pom Beanie",
+    "pct": 24,
+    "rating": 4.7,
+    "t": 1796899857,
+    "img": "https://m.media-amazon.com/images/I/71HldQS5x-L.jpg",
+    "link": "https://www.amazon.com/dp/B0FCYD7H86?tag=zoepicks00-20",
+    "now": "14.44",
+    "was": "18.99",
     "cat": "kids"
    },
    {
