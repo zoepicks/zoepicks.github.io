@@ -1,16 +1,16 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-10T00:41:04.851561+00:00",
+ "generated_at": "2026-12-10T13:08:12.442455+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
   "score_24h_ago": 94,
   "score_change_24h": 0,
-  "pages": 377,
+  "pages": 373,
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 82
+   "low": 83
   },
   "avg_guide_words": 957,
   "todo": [
@@ -27,26 +27,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 29,
+    "count": 32,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-led-grow-light-2026/",
-     "/g/best-floor-mats-2026/",
-     "/g/best-phone-case-2026/"
+     "/g/best-collapsible-water-bottle-2026/",
+     "/g/best-vacuum-sealer-2026/",
+     "/g/best-crewneck-sweatshirt-2026/"
     ],
-    "detail": "load 4.21s"
-   },
-   {
-    "sev": "low",
-    "code": "title_length",
-    "count": 27,
-    "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
-    "example": [
-     "/g/best-hiking-backpacks-2026/",
-     "/g/best-lego-sets-for-adults-2026/",
-     "/g/best-self-cleaning-litter-boxes-2026/"
-    ],
-    "detail": "title 66 chars (best 25-65)"
+    "detail": "load 3.91s"
    },
    {
     "sev": "low",
@@ -59,6 +47,18 @@
      "/g/best-double-umbrella-stroller-2026/"
     ],
     "detail": "description 57 chars (best 70-170)"
+   },
+   {
+    "sev": "low",
+    "code": "title_length",
+    "count": 25,
+    "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
+    "example": [
+     "/g/best-hiking-backpacks-2026/",
+     "/g/best-lego-sets-for-adults-2026/",
+     "/g/best-self-cleaning-litter-boxes-2026/"
+    ],
+    "detail": "title 66 chars (best 25-65)"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -66,7 +66,7 @@
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
-   "guides_live": 371,
+   "guides_live": 367,
    "guides_enough_20plus": true,
    "thin_guides": 0,
    "own_domain": false,
@@ -74,41 +74,35 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-09T18:36:30.640093+00:00",
+    "t": "2026-12-10T06:46:03.938193+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 1,
+     "http": 200
     }
    },
    {
-    "t": "2026-12-09T21:38:40.941784+00:00",
+    "t": "2026-12-10T09:48:07.453482+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 6,
+     "http": 200
     }
    },
    {
-    "t": "2026-12-10T00:40:58.564641+00:00",
+    "t": "2026-12-10T13:08:04.286392+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 5,
+     "http": 200
     }
    }
   ]
  },
  "traffic": {
-  "today_visitors": 1,
-  "today_views": 2,
-  "total_visitors": 153,
-  "total_views": 891,
+  "today_visitors": 0,
+  "today_views": 0,
+  "total_visitors": 154,
+  "total_views": 892,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-12-03",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
-   },
    {
     "day": "2026-12-04",
     "visitors": 10,
@@ -141,21 +135,27 @@
    },
    {
     "day": "2026-12-09",
-    "visitors": 1,
-    "views": 2,
+    "visitors": 2,
+    "views": 3,
+    "clicks": 0
+   },
+   {
+    "day": "2026-12-10",
+    "visitors": 0,
+    "views": 0,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 100,
-   "warn": 7,
+   "info": 170,
+   "warn": 3,
    "error": 0
   },
   "last7d": {
-   "info": 1071,
-   "warn": 55,
+   "info": 1088,
+   "warn": 51,
    "error": 1
   },
   "modules_with_errors_7d": [
@@ -167,53 +167,29 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 55
+    "warnings": 51
    }
   ],
   "collector": {
    "today": {
-    "total": 5,
+    "total": 1,
     "ok": 0,
-    "failed": 5,
+    "failed": 1,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
      {
-      "run": 634,
-      "at": "2026-12-09T19:25:48Z",
+      "run": 637,
+      "at": "2026-12-10T07:32:15Z",
       "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48385781069"
-     },
-     {
-      "run": 633,
-      "at": "2026-12-09T13:25:07Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48312053992"
-     },
-     {
-      "run": 632,
-      "at": "2026-12-09T07:19:20Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48251006426"
-     },
-     {
-      "run": 631,
-      "at": "2026-12-09T05:30:40Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48236559693"
-     },
-     {
-      "run": 630,
-      "at": "2026-12-09T05:29:39Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48236417496"
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48496467395"
      }
     ]
    },
    "last7d": {
-    "total": 44,
-    "ok": 33,
-    "failed": 11,
+    "total": 37,
+    "ok": 23,
+    "failed": 14,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -282,44 +258,25 @@
   },
   "site_deploys": {
    "today": {
-    "total": 152,
-    "ok": 151,
-    "failed": 1,
+    "total": 145,
+    "ok": 144,
+    "failed": 0,
     "cancelled": 0,
-    "running": 0,
-    "failed_runs": [
-     {
-      "run": 6581,
-      "at": "2026-12-09T08:11:48Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48258589663"
-     }
-    ]
+    "running": 1,
+    "failed_runs": []
    },
    "last7d": {
     "total": 300,
-    "ok": 296,
-    "failed": 3,
-    "cancelled": 1,
-    "running": 0,
+    "ok": 298,
+    "failed": 1,
+    "cancelled": 0,
+    "running": 1,
     "failed_runs": [
      {
       "run": 6581,
       "at": "2026-12-09T08:11:48Z",
       "event": "push",
       "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48258589663"
-     },
-     {
-      "run": 6427,
-      "at": "2026-12-08T07:19:33Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48009645132"
-     },
-     {
-      "run": 6425,
-      "at": "2026-12-08T07:15:58Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/48009138201"
      }
     ]
    }
@@ -368,7 +325,7 @@
   ]
  },
  "content": {
-  "live_guides": 371,
+  "live_guides": 367,
   "missing_topics_by_status": {
    "built": 98,
    "covered": 32,
@@ -376,7 +333,7 @@
   },
   "missing_new": {
    "today": 0,
-   "d7": 15,
+   "d7": 11,
    "d30": 157
   },
   "open_topics": []
@@ -537,7 +494,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-09T09:11",
+   "last_submitted": "2026-12-10T09:48",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -601,13 +558,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-11-26",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 4
-   },
    {
     "d": "2026-11-27",
     "indexed": 1,
@@ -698,6 +648,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 3
+   },
+   {
+    "d": "2026-12-10",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 3
    }
   ],
   "sitemap_check": {
@@ -705,7 +662,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-09T09:11",
+    "last_submitted": "2026-12-10T09:48",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -716,9 +673,9 @@
    "live": {
     "http": 200,
     "valid_xml": true,
-    "urls": 377,
+    "urls": 373,
     "other_host_urls": 0,
-    "live_pages_crawled": 377
+    "live_pages_crawled": 373
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -734,7 +691,6 @@
   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
   "Bot errors (7 din): 1 - recent_problems dekho aur root cause fix karo.",
-  "Collector runs fail hue - GitHub Actions logs check karo.",
-  "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye."
+  "Collector runs fail hue - GitHub Actions logs check karo."
  ]
 }
