@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-10T01:36:35Z",
+ "updated": "2026-12-10T03:36:45Z",
  "cats": [
   {
    "key": "fashion",
@@ -508,18 +508,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B09K4X5CBM",
-    "name": "Mineral Fusion Eyeshadow Palette",
-    "pct": 26,
-    "rating": 4.5,
-    "t": 1796742692,
-    "img": "https://m.media-amazon.com/images/I/91a-6zdhJoL.jpg",
-    "link": "https://www.amazon.com/dp/B09K4X5CBM?tag=zoepicks00-20",
-    "now": "21.57",
-    "was": "28.99",
-    "cat": "beauty"
-   },
-   {
     "asin": "B0GRWVVGXS",
     "name": "Kitsch Hair Perfume",
     "pct": 27,
@@ -666,6 +654,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0F292PFNB",
+    "name": "Astercook 21 Pcs Pots and Pans Set Non Stick",
+    "pct": 50,
+    "rating": 4.5,
+    "t": 1796861753,
+    "img": "https://m.media-amazon.com/images/I/713VPpjOA4L.jpg",
+    "link": "https://www.amazon.com/dp/B0F292PFNB?tag=zoepicks00-20",
+    "now": "49.89",
+    "was": "99.98",
+    "cat": "home"
+   },
+   {
     "asin": "B0DB4W8FB1",
     "name": "HOSHANHO Butcher Knife Set",
     "pct": 47,
@@ -699,6 +699,18 @@
     "link": "https://www.amazon.com/dp/B0B7JRZ6LX?tag=zoepicks00-20",
     "now": "29.98",
     "was": "53.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0GYJBWK1C",
+    "name": "CAROTE 22pcs Ceramic Cookware Set",
+    "pct": 41,
+    "rating": 4.7,
+    "t": 1796861753,
+    "img": "https://m.media-amazon.com/images/I/81EwLUIKtTL.jpg",
+    "link": "https://www.amazon.com/dp/B0GYJBWK1C?tag=zoepicks00-20",
+    "now": "79.97",
+    "was": "135.99",
     "cat": "home"
    },
    {
@@ -941,33 +953,21 @@
     "now": "219.99",
     "was": "329.99",
     "cat": "home"
-   },
-   {
-    "asin": "B07NYR18X4",
-    "name": "Bedsure 7-Piece Queen Bedding Comforter Set & Sheet Set",
-    "pct": 34,
-    "rating": 4.5,
-    "t": 1796796431,
-    "img": "https://m.media-amazon.com/images/I/817TKtr-x5L.jpg",
-    "link": "https://www.amazon.com/dp/B07NYR18X4?tag=zoepicks00-20",
-    "now": "35.99",
-    "was": "54.49",
-    "cat": "home"
-   },
-   {
-    "asin": "B000TTV2QS",
-    "name": "Lasko Digital Space Heater",
-    "pct": 34,
-    "rating": 4.4,
-    "t": 1796799049,
-    "img": "https://m.media-amazon.com/images/I/614Yjb2kppL.jpg",
-    "link": "https://www.amazon.com/dp/B000TTV2QS?tag=zoepicks00-20",
-    "now": "52.49",
-    "was": "78.98",
-    "cat": "home"
    }
   ],
   "kids": [
+   {
+    "asin": "B0FRN92R1K",
+    "name": "Hip Baby Wrap Hip Sling Carrier",
+    "pct": 50,
+    "rating": 4.4,
+    "t": 1796862116,
+    "img": "https://m.media-amazon.com/images/I/71emuiVln+L.jpg",
+    "link": "https://www.amazon.com/dp/B0FRN92R1K?tag=zoepicks00-20",
+    "now": "12.48",
+    "was": "24.97",
+    "cat": "kids"
+   },
    {
     "asin": "B0CYCDTZ6G",
     "name": "HelloBaby 6'' No WiFi Video Baby Monitor",
@@ -981,6 +981,18 @@
     "cat": "kids"
    },
    {
+    "asin": "B0GL1STM25",
+    "name": "Grownsy Safety-Certified 3D Knit Baby Carrier Newborn to…",
+    "pct": 37,
+    "rating": 4.7,
+    "t": 1796862116,
+    "img": "https://m.media-amazon.com/images/I/71fr+wd16lL.jpg",
+    "link": "https://www.amazon.com/dp/B0GL1STM25?tag=zoepicks00-20",
+    "now": "37.97",
+    "was": "59.99",
+    "cat": "kids"
+   },
+   {
     "asin": "B0H2VHPQY4",
     "name": "16\" LED Drawing Board",
     "pct": 25,
@@ -990,6 +1002,18 @@
     "link": "https://www.amazon.com/dp/B0H2VHPQY4?tag=zoepicks00-20",
     "now": "29.98",
     "was": "39.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0FPX8YWXK",
+    "name": "Shiaon Baby Sling Carrier Newborn to Toddler",
+    "pct": 20,
+    "rating": 4.1,
+    "t": 1796862116,
+    "img": "https://m.media-amazon.com/images/I/71IK3DTNVtL.jpg",
+    "link": "https://www.amazon.com/dp/B0FPX8YWXK?tag=zoepicks00-20",
+    "now": "23.97",
+    "was": "29.99",
     "cat": "kids"
    }
   ]
