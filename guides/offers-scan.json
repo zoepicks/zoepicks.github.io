@@ -630,9 +630,52 @@
   },
   "electronics:mac-studio": {
    "label": "Mac Studio",
-   "tries": 3,
-   "items": [],
-   "scanned": "2026-12-07T23:57:32.933117+00:00",
+   "tries": 4,
+   "items": [
+    {
+     "asin": "B0CCW55QDL",
+     "name": "MAC Studio Fix Pro Set + Blur weightless Loose Powder Light",
+     "pct": 78,
+     "rating": 4.7,
+     "t": 1796957613,
+     "img": "https://m.media-amazon.com/images/I/61rX7TNufCL.jpg",
+     "link": "https://www.amazon.com/dp/B0CCW55QDL?tag=zoepicks00-20",
+     "now": "29.10",
+     "was": "132.27",
+     "reviews": 51,
+     "_title": "MAC Studio Fix Pro Set + Blur weightless Loose Powder Light",
+     "_price": 29.1
+    },
+    {
+     "asin": "B0DK7V2FJN",
+     "name": "MAC Studio Radiance 24HR Luminous Lift Concealer",
+     "pct": 70,
+     "rating": 4.4,
+     "t": 1796957613,
+     "img": "https://m.media-amazon.com/images/I/41nhCH3TKiL.jpg",
+     "link": "https://www.amazon.com/dp/B0DK7V2FJN?tag=zoepicks00-20",
+     "now": "22.32",
+     "was": "74.40",
+     "reviews": 35,
+     "_title": "MAC Studio Radiance 24HR Luminous Lift Concealer, NW25, 0.3 Ounces",
+     "_price": 22.32
+    },
+    {
+     "asin": "B0HGKSQMX6",
+     "name": "Apple 2026 Mac Studio desktop computer M5 Max chip",
+     "pct": 8,
+     "rating": 4.3,
+     "t": 1796957613,
+     "img": "https://m.media-amazon.com/images/I/61de7t9G6sL.jpg",
+     "link": "https://www.amazon.com/dp/B0HGKSQMX6?tag=zoepicks00-20",
+     "now": "2,299.00",
+     "was": "2,499.00",
+     "reviews": 21,
+     "_title": "Apple 2026 Mac Studio desktop computer M5 Max chip | A powerful platform for AI, with 18-core CPU, 32-core GPU, 36GB unifi...",
+     "_price": 2299.0
+    }
+   ],
+   "scanned": "2026-12-11T02:53:33.094463+00:00",
    "via": "sweep"
   },
   "electronics:noise-cancelling-headphones": {
