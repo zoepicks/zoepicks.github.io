@@ -5660,14 +5660,44 @@
   },
   "accessories:5g-router": {
    "label": "5g Router",
-   "tries": 3,
+   "tries": 4,
    "items": [
+    {
+     "asin": "B0C5RCQ8N5",
+     "name": "GL.iNet GL-X3000 (Spitz AX) Cellular Gateway 5G Router",
+     "pct": 15,
+     "rating": 4.2,
+     "t": 1796957665,
+     "img": "https://m.media-amazon.com/images/I/61Y5vGt8JXL.jpg",
+     "link": "https://www.amazon.com/dp/B0C5RCQ8N5?tag=zoepicks00-20",
+     "now": "322.99",
+     "was": "379.99",
+     "deal": "Limited time deal",
+     "reviews": 950,
+     "_title": "GL.iNet GL-X3000 (Spitz AX) Cellular Gateway 5G Router for House & RV, Wi-Fi 6, Detachable Antennas, Dual-SIM, T-Mobile & ...",
+     "_price": 322.99
+    },
+    {
+     "asin": "B0C6XVCM6L",
+     "name": "GL.iNet GL-XE3000 Puli AX 5G Router",
+     "pct": 15,
+     "rating": 4.1,
+     "t": 1796957665,
+     "img": "https://m.media-amazon.com/images/I/51obAKkKprL.jpg",
+     "link": "https://www.amazon.com/dp/B0C6XVCM6L?tag=zoepicks00-20",
+     "now": "348.49",
+     "was": "409.99",
+     "deal": "Limited time deal",
+     "reviews": 230,
+     "_title": "GL.iNet GL-XE3000 Puli AX 5G Router with Dual SIM and 6400mAh Battery | 5G NR, Wi-Fi 6, Battery, Dual-SIM, Multi-WAN, VPN,...",
+     "_price": 348.49
+    },
     {
      "asin": "B0F114274T",
      "name": "NETGEAR Nighthawk WiFi 7 Router RS140",
      "pct": 12,
      "rating": 4.3,
-     "t": 1796687927,
+     "t": 1796957665,
      "img": "https://m.media-amazon.com/images/I/61r1edev5pL.jpg",
      "link": "https://www.amazon.com/dp/B0F114274T?tag=zoepicks00-20",
      "now": "158.00",
@@ -5676,23 +5706,9 @@
      "reviews": 482,
      "_title": "NETGEAR Nighthawk WiFi 7 Router RS140, Up to 2,250 sq ft, 5 Gbps | Reliable Performance, Easy Set Up, 80 Devices, 1× 2.5G...",
      "_price": 158.0
-    },
-    {
-     "asin": "B0G4XP7JMR",
-     "name": "NETGEAR Nighthawk M7 5G Mobile Hotspot",
-     "pct": 11,
-     "rating": 4.0,
-     "t": 1796687927,
-     "img": "https://m.media-amazon.com/images/I/617XcGu5qDL.jpg",
-     "link": "https://www.amazon.com/dp/B0G4XP7JMR?tag=zoepicks00-20",
-     "now": "444.99",
-     "was": "499.99",
-     "reviews": 5124,
-     "_title": "NETGEAR Nighthawk M7 5G Mobile Hotspot with eSIM, WiFi 7, Up to 3.6 Gbps | Unlocked Portable Travel Router, 140 Countries,...",
-     "_price": 444.99
     }
    ],
-   "scanned": "2026-12-07T23:58:47.766650+00:00"
+   "scanned": "2026-12-11T02:54:25.506220+00:00"
   },
   "accessories:computer-mouse": {
    "label": "Computer Mouse",
