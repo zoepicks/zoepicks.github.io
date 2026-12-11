@@ -1,22 +1,9 @@
 {
  "v": 3,
- "updated": "2026-12-11T02:17:58Z",
+ "updated": "2026-12-11T04:18:08Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
-   {
-    "asin": "B0BT48897L",
-    "name": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse",
-    "pct": 28,
-    "rating": 4.5,
-    "t": 1796954672,
-    "img": "https://m.media-amazon.com/images/I/51IXak2vOAL.jpg",
-    "link": "https://www.amazon.com/dp/B0BT48897L?tag=zoepicks00-20",
-    "now": "17.99",
-    "was": "24.99",
-    "reviews": 3101,
-    "tier": "budget"
-   },
    {
     "asin": "B0FNBLG4SD",
     "name": "Razer Kiyo V2 X Webcam",
@@ -26,19 +13,31 @@
     "img": "https://m.media-amazon.com/images/I/71p2sEz+dvL.jpg",
     "link": "https://www.amazon.com/dp/B0FNBLG4SD?tag=zoepicks00-20",
     "reviews": 0,
+    "tier": "budget"
+   },
+   {
+    "asin": "B0FNRJNHW8",
+    "name": "YUNZII B87 TKL Wireless Mechanical Keyboard",
+    "pct": 50,
+    "rating": 4.7,
+    "t": 1796885325,
+    "img": "https://m.media-amazon.com/images/I/61c+if67yLL.jpg",
+    "link": "https://www.amazon.com/dp/B0FNRJNHW8?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "mid"
    },
    {
-    "asin": "B0CW9249DK",
-    "name": "Anker Prime Docking Station",
-    "pct": 35,
-    "rating": 4.4,
-    "t": 1796953369,
-    "img": "https://m.media-amazon.com/images/I/71K7oNT3fzL.jpg",
-    "link": "https://www.amazon.com/dp/B0CW9249DK?tag=zoepicks00-20",
-    "now": "174.99",
-    "was": "269.99",
-    "reviews": 797,
+    "asin": "B0CHGT1KFJ",
+    "name": "Samsung SSD 990 PRO 4TB",
+    "pct": 36,
+    "rating": 4.7,
+    "t": 1796957807,
+    "img": "https://m.media-amazon.com/images/I/81WuG6lQuDL.jpg",
+    "link": "https://www.amazon.com/dp/B0CHGT1KFJ?tag=zoepicks00-20",
+    "now": "699.99",
+    "was": "1,099.99",
+    "deal": "Limited time deal",
+    "reviews": 13736,
     "tier": "premium"
    }
   ],
@@ -81,38 +80,41 @@
   ],
   "electronics": [
    {
-    "asin": "B0GHY4PR3N",
-    "name": "JBL Tune 530BT (2026)",
-    "pct": 50,
-    "rating": 4.5,
-    "t": 1796954928,
-    "img": "https://m.media-amazon.com/images/I/71bxgOa0vCL.jpg",
-    "link": "https://www.amazon.com/dp/B0GHY4PR3N?tag=zoepicks00-20",
-    "now": "29.95",
-    "was": "59.95",
-    "reviews": 552,
+    "asin": "B0CCW55QDL",
+    "name": "MAC Studio Fix Pro Set + Blur weightless Loose Powder Light",
+    "pct": 78,
+    "rating": 4.7,
+    "t": 1796957613,
+    "img": "https://m.media-amazon.com/images/I/61rX7TNufCL.jpg",
+    "link": "https://www.amazon.com/dp/B0CCW55QDL?tag=zoepicks00-20",
+    "now": "29.10",
+    "was": "132.27",
+    "reviews": 51,
     "tier": "budget"
    },
    {
-    "asin": "B0C1QWWZR4",
-    "name": "JBL Tune Buds - Noise Cancelling Earbuds",
-    "pct": 55,
-    "rating": 4.1,
-    "t": 1796883449,
-    "img": "https://m.media-amazon.com/images/I/51EZig0rEAL.jpg",
-    "link": "https://www.amazon.com/dp/B0C1QWWZR4?tag=zoepicks00-20",
+    "asin": "B0HMVQ5QF1",
+    "name": "GNMN Active Noise Cancelling Ear Buds Wireless Earbuds…",
+    "pct": 56,
+    "rating": 4.3,
+    "t": 1796883389,
+    "img": "https://m.media-amazon.com/images/I/717VeiPNjDL.jpg",
+    "link": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "mid"
    },
    {
-    "asin": "B0H7RZ4PWF",
-    "name": "GPS Drone with 4K Camera",
-    "pct": 56,
-    "rating": 5.0,
-    "t": 1796883448,
-    "img": "https://m.media-amazon.com/images/I/71p4lKDhbyL.jpg",
-    "link": "https://www.amazon.com/dp/B0H7RZ4PWF?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0HCVSS689",
+    "name": "Drone with Camera for Adults 4K",
+    "pct": 63,
+    "rating": 4.7,
+    "t": 1796957597,
+    "img": "https://m.media-amazon.com/images/I/61eMRgiYPdL.jpg",
+    "link": "https://www.amazon.com/dp/B0HCVSS689?tag=zoepicks00-20",
+    "now": "109.99",
+    "was": "299.99",
+    "deal": "Limited time deal",
+    "reviews": 72,
     "tier": "premium"
    }
   ],
@@ -409,16 +411,16 @@
     "tier": "mid"
    },
    {
-    "asin": "B0HFMJFD6N",
-    "name": "Smart Watches for Men,1.85\" HD Smartwatch Fitness Trackers",
-    "pct": 50,
-    "rating": 4.3,
+    "asin": "B0HJBMQHNV",
+    "name": "SOUYIE Luxury Minimalist Smartwatch",
+    "pct": 47,
+    "rating": 4.7,
     "t": 1796953449,
-    "img": "https://m.media-amazon.com/images/I/71M38t-EQUL.jpg",
-    "link": "https://www.amazon.com/dp/B0HFMJFD6N?tag=zoepicks00-20",
-    "now": "49.99",
-    "was": "99.99",
-    "reviews": 406,
+    "img": "https://m.media-amazon.com/images/I/81L4WsWLIaL.jpg",
+    "link": "https://www.amazon.com/dp/B0HJBMQHNV?tag=zoepicks00-20",
+    "now": "79.99",
+    "was": "149.99",
+    "reviews": 41,
     "tier": "premium"
    }
   ],
@@ -679,6 +681,17 @@
     "label": "Webcams",
     "items": [
      {
+      "asin": "B0BXGCRRLW",
+      "name": "Logitech Brio 100 Full HD 1080p Webcam",
+      "pct": 41,
+      "rating": 4.4,
+      "t": 1796885379,
+      "img": "https://m.media-amazon.com/images/I/51YvZ8Sd4VL.jpg",
+      "link": "https://www.amazon.com/dp/B0BXGCRRLW?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "budget"
+     },
+     {
       "asin": "B0FNBLG4SD",
       "name": "Razer Kiyo V2 X Webcam",
       "pct": 57,
@@ -690,14 +703,17 @@
       "tier": "mid"
      },
      {
-      "asin": "B0BXGCRRLW",
-      "name": "Logitech Brio 100 Full HD 1080p Webcam",
-      "pct": 41,
+      "asin": "B0D9W7J9SK",
+      "name": "OBSBOT Meet 2-4K Webcam",
+      "pct": 23,
       "rating": 4.4,
-      "t": 1796885379,
-      "img": "https://m.media-amazon.com/images/I/51YvZ8Sd4VL.jpg",
-      "link": "https://www.amazon.com/dp/B0BXGCRRLW?tag=zoepicks00-20",
-      "reviews": 0
+      "t": 1796960430,
+      "img": "https://m.media-amazon.com/images/I/516VtD3smIL.jpg",
+      "link": "https://www.amazon.com/dp/B0D9W7J9SK?tag=zoepicks00-20",
+      "now": "99.00",
+      "was": "129.00",
+      "reviews": 2378,
+      "tier": "premium"
      }
     ]
    },
@@ -706,6 +722,19 @@
     "label": "Mechanical Keyboards",
     "items": [
      {
+      "asin": "B0H2DCB3V8",
+      "name": "Redragon K777 75% Wireless Gasket Mechanical Gaming Keyboard",
+      "pct": 45,
+      "rating": 4.2,
+      "t": 1796960202,
+      "img": "https://m.media-amazon.com/images/I/714uWxidQIL.jpg",
+      "link": "https://www.amazon.com/dp/B0H2DCB3V8?tag=zoepicks00-20",
+      "now": "29.98",
+      "was": "54.99",
+      "reviews": 32,
+      "tier": "budget"
+     },
+     {
       "asin": "B0FNRJNHW8",
       "name": "YUNZII B87 TKL Wireless Mechanical Keyboard",
       "pct": 50,
@@ -713,7 +742,21 @@
       "t": 1796885325,
       "img": "https://m.media-amazon.com/images/I/61c+if67yLL.jpg",
       "link": "https://www.amazon.com/dp/B0FNRJNHW8?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0FPWR96KY",
+      "name": "Keymatic WK98 Foundation Mechanical Keyboard",
+      "pct": 10,
+      "rating": 4.8,
+      "t": 1796960202,
+      "img": "https://m.media-amazon.com/images/I/710kr7xPo+L.jpg",
+      "link": "https://www.amazon.com/dp/B0FPWR96KY?tag=zoepicks00-20",
+      "now": "66.59",
+      "was": "73.99",
+      "reviews": 154,
+      "tier": "premium"
      }
     ]
    },
@@ -756,6 +799,54 @@
       "img": "https://m.media-amazon.com/images/I/510Ol3zhxBL.jpg",
       "link": "https://www.amazon.com/dp/B0DQTW5TKF?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "internal-ssd",
+    "label": "Internal Ssd",
+    "items": [
+     {
+      "asin": "B0B55SWRCY",
+      "name": "fanxiang S500 Pro 256GB NVMe SSD M.2 PCIe 3.0",
+      "pct": 12,
+      "rating": 4.5,
+      "t": 1796957807,
+      "img": "https://m.media-amazon.com/images/I/61zv9Ct-AEL.jpg",
+      "link": "https://www.amazon.com/dp/B0B55SWRCY?tag=zoepicks00-20",
+      "now": "52.50",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 6550,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0CM8RVVG1",
+      "name": "Fanxiang 1TB NVMe SSD PCIe Gen4 M.2 Internal Gaming SSD",
+      "pct": 19,
+      "rating": 4.4,
+      "t": 1796957807,
+      "img": "https://m.media-amazon.com/images/I/51uRiwMgHyL.jpg",
+      "link": "https://www.amazon.com/dp/B0CM8RVVG1?tag=zoepicks00-20",
+      "now": "151.19",
+      "was": "185.99",
+      "deal": "Limited time deal",
+      "reviews": 1602,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0CHGT1KFJ",
+      "name": "Samsung SSD 990 PRO 4TB",
+      "pct": 36,
+      "rating": 4.7,
+      "t": 1796957807,
+      "img": "https://m.media-amazon.com/images/I/81WuG6lQuDL.jpg",
+      "link": "https://www.amazon.com/dp/B0CHGT1KFJ?tag=zoepicks00-20",
+      "now": "699.99",
+      "was": "1,099.99",
+      "deal": "Limited time deal",
+      "reviews": 13736,
       "tier": "premium"
      }
     ]
@@ -806,6 +897,51 @@
     ]
    },
    {
+    "key": "keyboards-typing",
+    "label": "Keyboards Typing",
+    "items": [
+     {
+      "asin": "B0D94V544S",
+      "name": "Wireless Keyboard and Mouse Combo",
+      "pct": 30,
+      "rating": 4.1,
+      "t": 1796960083,
+      "img": "https://m.media-amazon.com/images/I/71wIK9wYO9L.jpg",
+      "link": "https://www.amazon.com/dp/B0D94V544S?tag=zoepicks00-20",
+      "now": "32.27",
+      "was": "45.99",
+      "reviews": 1295,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0BTNXW6W2",
+      "name": "Logitech Wave Keys MK670 Wireless Ergonomic Keyboard Mouse…",
+      "pct": 22,
+      "rating": 4.2,
+      "t": 1796960083,
+      "img": "https://m.media-amazon.com/images/I/71ONC-gQH5L.jpg",
+      "link": "https://www.amazon.com/dp/B0BTNXW6W2?tag=zoepicks00-20",
+      "now": "69.99",
+      "was": "89.99",
+      "reviews": 1186,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0C75QFJMP",
+      "name": "Logitech MK955 Signature Slim Wireless Keyboard Mouse Combo",
+      "pct": 17,
+      "rating": 4.5,
+      "t": 1796960083,
+      "img": "https://m.media-amazon.com/images/I/717fb4GN8CL.jpg",
+      "link": "https://www.amazon.com/dp/B0C75QFJMP?tag=zoepicks00-20",
+      "now": "99.99",
+      "was": "119.99",
+      "reviews": 989,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "capture-card",
     "label": "Capture Card",
     "items": [
@@ -851,6 +987,195 @@
     ]
    },
    {
+    "key": "flash-drive",
+    "label": "Flash Drive",
+    "items": [
+     {
+      "asin": "B07K84M4G9",
+      "name": "Micro Center SuperSpeed 1 Pack 128GB USB 3.0 Flash Drive…",
+      "pct": 15,
+      "rating": 4.6,
+      "t": 1796957736,
+      "img": "https://m.media-amazon.com/images/I/7169nTTo20L.jpg",
+      "link": "https://www.amazon.com/dp/B07K84M4G9?tag=zoepicks00-20",
+      "now": "18.69",
+      "was": "21.99",
+      "deal": "Limited time deal",
+      "reviews": 24943,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0DT31KYBR",
+      "name": "ThePhotoStick® Omni 32GB Photo Backup",
+      "pct": 22,
+      "rating": 4.1,
+      "t": 1796957736,
+      "img": "https://m.media-amazon.com/images/I/61DZ6LWGs3L.jpg",
+      "link": "https://www.amazon.com/dp/B0DT31KYBR?tag=zoepicks00-20",
+      "now": "34.99",
+      "was": "44.99",
+      "deal": "Limited time deal",
+      "reviews": 2365,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0BDT2N5XD",
+      "name": "ThePhotoStick® Omni 64GB Photo Backup",
+      "pct": 20,
+      "rating": 4.1,
+      "t": 1796957736,
+      "img": "https://m.media-amazon.com/images/I/61DZ6LWGs3L.jpg",
+      "link": "https://www.amazon.com/dp/B0BDT2N5XD?tag=zoepicks00-20",
+      "now": "47.99",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 1985,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "phone-gimbal",
+    "label": "Phone Gimbal",
+    "items": [
+     {
+      "asin": "B0G6K2DRM5",
+      "name": "Insta360 Flow 2 Pro Phone Gimbal Stabilizer",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1796960318,
+      "img": "https://m.media-amazon.com/images/I/61fXCzGYL+L.jpg",
+      "link": "https://www.amazon.com/dp/B0G6K2DRM5?tag=zoepicks00-20",
+      "now": "159.99",
+      "was": "199.99",
+      "reviews": 479
+     }
+    ]
+   },
+   {
+    "key": "5g-router",
+    "label": "5g Router",
+    "items": [
+     {
+      "asin": "B0F114274T",
+      "name": "NETGEAR Nighthawk WiFi 7 Router RS140",
+      "pct": 12,
+      "rating": 4.3,
+      "t": 1796957665,
+      "img": "https://m.media-amazon.com/images/I/61r1edev5pL.jpg",
+      "link": "https://www.amazon.com/dp/B0F114274T?tag=zoepicks00-20",
+      "now": "158.00",
+      "was": "179.00",
+      "deal": "Limited time deal",
+      "reviews": 482,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0C5RCQ8N5",
+      "name": "GL.iNet GL-X3000 (Spitz AX) Cellular Gateway 5G Router",
+      "pct": 15,
+      "rating": 4.2,
+      "t": 1796957665,
+      "img": "https://m.media-amazon.com/images/I/61Y5vGt8JXL.jpg",
+      "link": "https://www.amazon.com/dp/B0C5RCQ8N5?tag=zoepicks00-20",
+      "now": "322.99",
+      "was": "379.99",
+      "deal": "Limited time deal",
+      "reviews": 950,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0C6XVCM6L",
+      "name": "GL.iNet GL-XE3000 Puli AX 5G Router",
+      "pct": 15,
+      "rating": 4.1,
+      "t": 1796957665,
+      "img": "https://m.media-amazon.com/images/I/51obAKkKprL.jpg",
+      "link": "https://www.amazon.com/dp/B0C6XVCM6L?tag=zoepicks00-20",
+      "now": "348.49",
+      "was": "409.99",
+      "deal": "Limited time deal",
+      "reviews": 230,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "sd-card",
+    "label": "Sd Card",
+    "items": [
+     {
+      "asin": "B07K82GRDV",
+      "name": "INLAND 32GB SDHC Flash Memory Card Standard Full Size SD…",
+      "pct": 15,
+      "rating": 4.6,
+      "t": 1796960364,
+      "img": "https://m.media-amazon.com/images/I/81m9e5xvmAS.jpg",
+      "link": "https://www.amazon.com/dp/B07K82GRDV?tag=zoepicks00-20",
+      "now": "24.22",
+      "was": "28.49",
+      "reviews": 37686,
+      "tier": "budget"
+     },
+     {
+      "asin": "B09CKJMPZ8",
+      "name": "32GB Class 10 SDHC Flash Memory Card Full Size SD Card…",
+      "pct": 15,
+      "rating": 4.5,
+      "t": 1796960364,
+      "img": "https://m.media-amazon.com/images/I/81P82AN1v1L.jpg",
+      "link": "https://www.amazon.com/dp/B09CKJMPZ8?tag=zoepicks00-20",
+      "now": "44.40",
+      "was": "52.24",
+      "reviews": 517,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0DQL57D32",
+      "name": "DIGIERA 128GB LSU200 SDXC UHS-II Memory Card",
+      "pct": 10,
+      "rating": 4.1,
+      "t": 1796960364,
+      "img": "https://m.media-amazon.com/images/I/71paVpWcjEL.jpg",
+      "link": "https://www.amazon.com/dp/B0DQL57D32?tag=zoepicks00-20",
+      "now": "107.99",
+      "was": "119.99",
+      "reviews": 35,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "graphics-card",
+    "label": "Graphics Card",
+    "items": [
+     {
+      "asin": "B0CLF23DXB",
+      "name": "GIGABYTE GeForce RTX 3060 WINDFORCE OC 12G",
+      "pct": 13,
+      "rating": 4.7,
+      "t": 1796957754,
+      "img": "https://m.media-amazon.com/images/I/710VwPmljwL.jpg",
+      "link": "https://www.amazon.com/dp/B0CLF23DXB?tag=zoepicks00-20",
+      "now": "399.99",
+      "was": "459.99",
+      "reviews": 121
+     },
+     {
+      "asin": "B0985X2YR1",
+      "name": "ASUS Dual GeForce RTX 3060 V2 12GB GDDR6 OC Edition Gaming…",
+      "pct": 11,
+      "rating": 4.7,
+      "t": 1796957754,
+      "img": "https://m.media-amazon.com/images/I/81si2RRaWUS.jpg",
+      "link": "https://www.amazon.com/dp/B0985X2YR1?tag=zoepicks00-20",
+      "now": "446.19",
+      "was": "499.99",
+      "reviews": 1935
+     }
+    ]
+   },
+   {
     "key": "computer-mouse",
     "label": "Computer Mouse",
     "items": [
@@ -879,33 +1204,8 @@
     "items": []
    },
    {
-    "key": "5g-router",
-    "label": "5g Router",
-    "items": []
-   },
-   {
     "key": "drawing-stylus",
     "label": "Drawing Stylus",
-    "items": []
-   },
-   {
-    "key": "flash-drive",
-    "label": "Flash Drive",
-    "items": []
-   },
-   {
-    "key": "graphics-card",
-    "label": "Graphics Card",
-    "items": []
-   },
-   {
-    "key": "internal-ssd",
-    "label": "Internal Ssd",
-    "items": []
-   },
-   {
-    "key": "keyboards-typing",
-    "label": "Keyboards Typing",
     "items": []
    },
    {
@@ -931,16 +1231,6 @@
    {
     "key": "phone-case",
     "label": "Phone Case",
-    "items": []
-   },
-   {
-    "key": "phone-gimbal",
-    "label": "Phone Gimbal",
-    "items": []
-   },
-   {
-    "key": "sd-card",
-    "label": "Sd Card",
     "items": []
    },
    {
@@ -1610,6 +1900,96 @@
   ],
   "electronics": [
    {
+    "key": "mac-studio",
+    "label": "Mac Studio",
+    "items": [
+     {
+      "asin": "B0DK7V2FJN",
+      "name": "MAC Studio Radiance 24HR Luminous Lift Concealer",
+      "pct": 70,
+      "rating": 4.4,
+      "t": 1796957613,
+      "img": "https://m.media-amazon.com/images/I/41nhCH3TKiL.jpg",
+      "link": "https://www.amazon.com/dp/B0DK7V2FJN?tag=zoepicks00-20",
+      "now": "22.32",
+      "was": "74.40",
+      "reviews": 35,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0CCW55QDL",
+      "name": "MAC Studio Fix Pro Set + Blur weightless Loose Powder Light",
+      "pct": 78,
+      "rating": 4.7,
+      "t": 1796957613,
+      "img": "https://m.media-amazon.com/images/I/61rX7TNufCL.jpg",
+      "link": "https://www.amazon.com/dp/B0CCW55QDL?tag=zoepicks00-20",
+      "now": "29.10",
+      "was": "132.27",
+      "reviews": 51,
+      "tier": "mid"
+     },
+     {
+      "asin": "B01LY6Z2M6",
+      "name": "Logitech Creators Blue Yeti USB Microphone",
+      "pct": 50,
+      "rating": 4.6,
+      "t": 1796953068,
+      "img": "https://m.media-amazon.com/images/I/61weGBt8gaL.jpg",
+      "link": "https://www.amazon.com/dp/B01LY6Z2M6?tag=zoepicks00-20",
+      "now": "69.99",
+      "was": "139.99",
+      "reviews": 57324,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "drone",
+    "label": "Drone",
+    "items": [
+     {
+      "asin": "B0HCNCW39M",
+      "name": "4K UHD GPS Drone with Camera",
+      "pct": 55,
+      "rating": 4.4,
+      "t": 1796957597,
+      "img": "https://m.media-amazon.com/images/I/61Q3PyxvIlL.jpg",
+      "link": "https://www.amazon.com/dp/B0HCNCW39M?tag=zoepicks00-20",
+      "now": "98.97",
+      "was": "219.98",
+      "deal": "Limited time deal",
+      "reviews": 32,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HCVSS689",
+      "name": "Drone with Camera for Adults 4K",
+      "pct": 63,
+      "rating": 4.7,
+      "t": 1796957597,
+      "img": "https://m.media-amazon.com/images/I/61eMRgiYPdL.jpg",
+      "link": "https://www.amazon.com/dp/B0HCVSS689?tag=zoepicks00-20",
+      "now": "109.99",
+      "was": "299.99",
+      "deal": "Limited time deal",
+      "reviews": 72,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0H7RZ4PWF",
+      "name": "GPS Drone with 4K Camera",
+      "pct": 56,
+      "rating": 5.0,
+      "t": 1796883448,
+      "img": "https://m.media-amazon.com/images/I/71p4lKDhbyL.jpg",
+      "link": "https://www.amazon.com/dp/B0H7RZ4PWF?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "noise-cancelling-headphones",
     "label": "Noise Cancelling Headphones",
     "items": [
@@ -1645,23 +2025,6 @@
       "t": 1796883389,
       "img": "https://m.media-amazon.com/images/I/717VeiPNjDL.jpg",
       "link": "https://www.amazon.com/dp/B0HMVQ5QF1?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "drone",
-    "label": "Drone",
-    "items": [
-     {
-      "asin": "B0H7RZ4PWF",
-      "name": "GPS Drone with 4K Camera",
-      "pct": 56,
-      "rating": 5.0,
-      "t": 1796883448,
-      "img": "https://m.media-amazon.com/images/I/71p4lKDhbyL.jpg",
-      "link": "https://www.amazon.com/dp/B0H7RZ4PWF?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "premium"
      }
@@ -1708,25 +2071,6 @@
       "now": "167.00",
       "was": "359.00",
       "reviews": 23408,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "mac-studio",
-    "label": "Mac Studio",
-    "items": [
-     {
-      "asin": "B01LY6Z2M6",
-      "name": "Logitech Creators Blue Yeti USB Microphone",
-      "pct": 50,
-      "rating": 4.6,
-      "t": 1796953068,
-      "img": "https://m.media-amazon.com/images/I/61weGBt8gaL.jpg",
-      "link": "https://www.amazon.com/dp/B01LY6Z2M6?tag=zoepicks00-20",
-      "now": "69.99",
-      "was": "139.99",
-      "reviews": 57324,
       "tier": "premium"
      }
     ]
@@ -1858,6 +2202,150 @@
     ]
    },
    {
+    "key": "cameras-beginners",
+    "label": "Cameras Beginners",
+    "items": [
+     {
+      "asin": "B0HMD4QF7X",
+      "name": "ASFSFQ PRO Drone with Camera",
+      "pct": 29,
+      "rating": 4.8,
+      "t": 1796957597,
+      "img": "https://m.media-amazon.com/images/I/71xeGJztMbL.jpg",
+      "link": "https://www.amazon.com/dp/B0HMD4QF7X?tag=zoepicks00-20",
+      "now": "49.98",
+      "was": "69.99",
+      "deal": "Limited time deal",
+      "reviews": 60,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0H8PRLJJ8",
+      "name": "Drone with Camera & Screen on Controller",
+      "pct": 40,
+      "rating": 4.6,
+      "t": 1796957597,
+      "img": "https://m.media-amazon.com/images/I/71CpSEL7f9L.jpg",
+      "link": "https://www.amazon.com/dp/B0H8PRLJJ8?tag=zoepicks00-20",
+      "now": "53.98",
+      "was": "89.99",
+      "deal": "Limited time deal",
+      "reviews": 87,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HB4S65WR",
+      "name": "2K Drone with Camera",
+      "pct": 40,
+      "rating": 4.8,
+      "t": 1796957597,
+      "img": "https://m.media-amazon.com/images/I/71Q-knfuckL.jpg",
+      "link": "https://www.amazon.com/dp/B0HB4S65WR?tag=zoepicks00-20",
+      "now": "59.99",
+      "was": "99.99",
+      "deal": "Limited time deal",
+      "reviews": 87,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "record-players",
+    "label": "Record Players",
+    "items": [
+     {
+      "asin": "B0DGY3DFRL",
+      "name": "Victrola Eastwood II",
+      "pct": 21,
+      "rating": 4.1,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/613y1TxMqzL.jpg",
+      "link": "https://www.amazon.com/dp/B0DGY3DFRL?tag=zoepicks00-20",
+      "now": "117.99",
+      "was": "149.99",
+      "deal": "Limited time deal",
+      "reviews": 478,
+      "tier": "budget"
+     },
+     {
+      "asin": "B06XHVDF6R",
+      "name": "Victrola Quincy - 6-in-1 Bluetooth Record Player",
+      "pct": 39,
+      "rating": 4.5,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/61B26yufuML.jpg",
+      "link": "https://www.amazon.com/dp/B06XHVDF6R?tag=zoepicks00-20",
+      "now": "122.99",
+      "was": "199.99",
+      "deal": "Limited time deal",
+      "reviews": 27832,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0GL962QYX",
+      "name": "Victrola Empire - Wood 6-in-1 Bluetooth Record Player",
+      "pct": 34,
+      "rating": 4.3,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/71fSQRam+9L.jpg",
+      "link": "https://www.amazon.com/dp/B0GL962QYX?tag=zoepicks00-20",
+      "now": "189.99",
+      "was": "289.99",
+      "deal": "Limited time deal",
+      "reviews": 2543,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "bluetooth-turntable",
+    "label": "Bluetooth Turntable",
+    "items": [
+     {
+      "asin": "B0DFPZ7SXJ",
+      "name": "Vinyl Record Player Bluetooth Vintage Portable Suitcase…",
+      "pct": 29,
+      "rating": 4.4,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/71D3mvRIn+L.jpg",
+      "link": "https://www.amazon.com/dp/B0DFPZ7SXJ?tag=zoepicks00-20",
+      "now": "42.59",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 355,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HF6N6CPF",
+      "name": "Victrola Century Core",
+      "pct": 23,
+      "rating": 4.5,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/71S+74lEOdL.jpg",
+      "link": "https://www.amazon.com/dp/B0HF6N6CPF?tag=zoepicks00-20",
+      "now": "99.99",
+      "was": "129.99",
+      "deal": "Limited time deal",
+      "reviews": 73,
+      "tier": "mid"
+     },
+     {
+      "asin": "B07H8VG9BB",
+      "name": "1 BY ONE Bluetooth Turntable HiFi System",
+      "pct": 24,
+      "rating": 4.4,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/61oZbnatRCL.jpg",
+      "link": "https://www.amazon.com/dp/B07H8VG9BB?tag=zoepicks00-20",
+      "now": "189.98",
+      "was": "249.99",
+      "deal": "Limited time deal",
+      "reviews": 3549,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "noise-reducing-headphones",
     "label": "Noise Reducing Headphones",
     "items": []
@@ -1868,18 +2356,8 @@
     "items": []
    },
    {
-    "key": "bluetooth-turntable",
-    "label": "Bluetooth Turntable",
-    "items": []
-   },
-   {
     "key": "camera-tripod",
     "label": "Camera Tripod",
-    "items": []
-   },
-   {
-    "key": "cameras-beginners",
-    "label": "Cameras Beginners",
     "items": []
    },
    {
@@ -1895,11 +2373,6 @@
    {
     "key": "kobo-case",
     "label": "Kobo Case",
-    "items": []
-   },
-   {
-    "key": "record-players",
-    "label": "Record Players",
     "items": []
    },
    {
@@ -2243,6 +2716,20 @@
     "label": "Suitcase",
     "items": [
      {
+      "asin": "B0DFPZ7SXJ",
+      "name": "Vinyl Record Player Bluetooth Vintage Portable Suitcase…",
+      "pct": 29,
+      "rating": 4.4,
+      "t": 1796957645,
+      "img": "https://m.media-amazon.com/images/I/71D3mvRIn+L.jpg",
+      "link": "https://www.amazon.com/dp/B0DFPZ7SXJ?tag=zoepicks00-20",
+      "now": "42.59",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 355,
+      "tier": "budget"
+     },
+     {
       "asin": "B0DP2DSVG2",
       "name": "Cosbarn Luggage Sets Hardshell 5 Piece Durable Suitcases",
       "pct": 34,
@@ -2253,19 +2740,6 @@
       "now": "99.74",
       "was": "149.99",
       "reviews": 1298,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FMJZL62T",
-      "name": "CONCEPTEN Expandable Luggage Sets 5 Piece Suitcases",
-      "pct": 29,
-      "rating": 4.6,
-      "t": 1796955007,
-      "img": "https://m.media-amazon.com/images/I/81C-XMKUHAL.jpg",
-      "link": "https://www.amazon.com/dp/B0FMJZL62T?tag=zoepicks00-20",
-      "now": "99.98",
-      "was": "139.99",
-      "reviews": 542,
       "tier": "mid"
      },
      {
@@ -2552,7 +3026,8 @@
       "t": 1796885570,
       "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
       "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "budget"
      },
      {
       "asin": "B0H3VTHV65",
@@ -2564,7 +3039,22 @@
       "link": "https://www.amazon.com/dp/B0H3VTHV65?tag=zoepicks00-20",
       "now": "159.98",
       "was": "229.99",
-      "reviews": 2293
+      "reviews": 2293,
+      "tier": "mid"
+     },
+     {
+      "asin": "B09ZKFN3SN",
+      "name": "Joovy Scooter X2 Side-By-Side Double Stroller Featuring…",
+      "pct": 29,
+      "rating": 4.6,
+      "t": 1796957485,
+      "img": "https://m.media-amazon.com/images/I/51mbL+xhjiL.jpg",
+      "link": "https://www.amazon.com/dp/B09ZKFN3SN?tag=zoepicks00-20",
+      "now": "177.99",
+      "was": "251.30",
+      "deal": "Limited time deal",
+      "reviews": 450,
+      "tier": "premium"
      }
     ]
    },
@@ -2590,7 +3080,7 @@
       "name": "NORTIV 8 Men's Ankle High Waterproof Hiking Boots",
       "pct": 22,
       "rating": 4.4,
-      "t": 1796955386,
+      "t": 1796962637,
       "img": "https://m.media-amazon.com/images/I/71p2KL9ZXTL.jpg",
       "link": "https://www.amazon.com/dp/B07L5KC9Z4?tag=zoepicks00-20",
       "now": "46.65",
@@ -2603,7 +3093,7 @@
       "name": "Columbia Men's Burnsider Omni-heat Infinity Hiking Boots",
       "pct": 35,
       "rating": 4.4,
-      "t": 1796955386,
+      "t": 1796962632,
       "img": "https://m.media-amazon.com/images/I/7162owZi8XL.jpg",
       "link": "https://www.amazon.com/dp/B0FX6Y8XH7?tag=zoepicks00-20",
       "now": "84.50",
@@ -3787,16 +4277,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0GMY6N6QC",
-      "name": "Burt's Bees Baby Organic Cotton Fitted Crib Sheet",
-      "pct": 15,
+      "asin": "B0G48K2JHW",
+      "name": "Brandream French Country Toile Crib Bedding Set",
+      "pct": 10,
       "rating": 4.8,
       "t": 1796955408,
-      "img": "https://m.media-amazon.com/images/I/71DVUwIE2hL.jpg",
-      "link": "https://www.amazon.com/dp/B0GMY6N6QC?tag=zoepicks00-20",
-      "now": "33.95",
-      "was": "39.95",
-      "reviews": 19127,
+      "img": "https://m.media-amazon.com/images/I/81s-kboiuiL.jpg",
+      "link": "https://www.amazon.com/dp/B0G48K2JHW?tag=zoepicks00-20",
+      "now": "116.91",
+      "was": "129.90",
+      "reviews": 40,
       "tier": "mid"
      },
      {
@@ -4087,16 +4577,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0H4T9F3CH",
-      "name": "Smart Watch for Women Men",
-      "pct": 54,
+      "asin": "B0HJ48GJKJ",
+      "name": "Smart Watch for Women",
+      "pct": 36,
       "rating": 4.4,
       "t": 1796953449,
-      "img": "https://m.media-amazon.com/images/I/711D7rgqUbL.jpg",
-      "link": "https://www.amazon.com/dp/B0H4T9F3CH?tag=zoepicks00-20",
-      "now": "30.09",
-      "was": "65.99",
-      "reviews": 252,
+      "img": "https://m.media-amazon.com/images/I/71LWBQDdTOL.jpg",
+      "link": "https://www.amazon.com/dp/B0HJ48GJKJ?tag=zoepicks00-20",
+      "now": "44.98",
+      "was": "69.99",
+      "reviews": 325,
       "tier": "mid"
      },
      {
@@ -4132,19 +4622,6 @@
       "tier": "budget"
      },
      {
-      "asin": "B0HPB396C8",
-      "name": "Acer Wireless Gaming Headset",
-      "pct": 31,
-      "rating": 4.7,
-      "t": 1796952997,
-      "img": "https://m.media-amazon.com/images/I/71eVAjq6yML.jpg",
-      "link": "https://www.amazon.com/dp/B0HPB396C8?tag=zoepicks00-20",
-      "now": "54.99",
-      "was": "79.99",
-      "reviews": 20,
-      "tier": "mid"
-     },
-     {
       "asin": "B0F4QHQ83J",
       "name": "Tracfone Samsung Galaxy A16 5G SmartPhone",
       "pct": 25,
@@ -4155,6 +4632,19 @@
       "now": "59.99",
       "was": "79.99",
       "reviews": 312,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0G6K2DRM5",
+      "name": "Insta360 Flow 2 Pro Phone Gimbal Stabilizer",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1796960318,
+      "img": "https://m.media-amazon.com/images/I/61fXCzGYL+L.jpg",
+      "link": "https://www.amazon.com/dp/B0G6K2DRM5?tag=zoepicks00-20",
+      "now": "159.99",
+      "was": "199.99",
+      "reviews": 479,
       "tier": "premium"
      }
     ]
@@ -4269,7 +4759,7 @@
       "name": "Upperizon Portable Monitor 15.6 inch 4K UHD 3840X2160 144%…",
       "pct": 30,
       "rating": 4.8,
-      "t": 1796953616,
+      "t": 1796960705,
       "img": "https://m.media-amazon.com/images/I/610wIKKWoIL.jpg",
       "link": "https://www.amazon.com/dp/B0F294G3JX?tag=zoepicks00-20",
       "now": "189.99",
@@ -4358,6 +4848,19 @@
     "label": "USB C Monitors",
     "items": [
      {
+      "asin": "B0BXDQS4BD",
+      "name": "UGREEN USB C Docking Station Dual Monitor",
+      "pct": 33,
+      "rating": 4.4,
+      "t": 1796880237,
+      "img": "https://m.media-amazon.com/images/I/61Io1N1PL6L.jpg",
+      "link": "https://www.amazon.com/dp/B0BXDQS4BD?tag=zoepicks00-20",
+      "now": "39.98",
+      "was": "59.99",
+      "reviews": 4283,
+      "tier": "budget"
+     },
+     {
       "asin": "B09H2LHFV5",
       "name": "Upperizon Portable Monitor 15.6 inch FHD 85% sRGB 60Hz HDR…",
       "pct": 38,
@@ -4368,19 +4871,6 @@
       "now": "79.98",
       "was": "129.99",
       "reviews": 1043,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HMVKN3VS",
-      "name": "Laptop Screen Extender 15.6\"",
-      "pct": 38,
-      "rating": 4.4,
-      "t": 1796953616,
-      "img": "https://m.media-amazon.com/images/I/81HOaGSrQYL.jpg",
-      "link": "https://www.amazon.com/dp/B0HMVKN3VS?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "159.99",
-      "reviews": 229,
       "tier": "mid"
      },
      {
@@ -5752,7 +6242,7 @@
       "name": "[12000 Bright & Fully Sealed Engine]Outdoor 4K Projector Now",
       "pct": 50,
       "rating": 5.0,
-      "t": 1796954025,
+      "t": 1796960690,
       "img": "https://m.media-amazon.com/images/I/71q3+PyMBNL.jpg",
       "link": "https://www.amazon.com/dp/B0HNK75S68?tag=zoepicks00-20",
       "now": "149.99",
@@ -5860,16 +6350,16 @@
       "tier": "budget"
      },
      {
-      "asin": "B0DJXRGJ66",
-      "name": "Official Licensed Google TV",
-      "pct": 20,
+      "asin": "B0DF44RTTP",
+      "name": "Roku Ultra, Ultimate Streaming Player",
+      "pct": 41,
       "rating": 4.4,
-      "t": 1796954025,
-      "img": "https://m.media-amazon.com/images/I/71Nb0U2NE0L.jpg",
-      "link": "https://www.amazon.com/dp/B0DJXRGJ66?tag=zoepicks00-20",
-      "now": "199.99",
-      "was": "249.99",
-      "reviews": 894,
+      "t": 1796954928,
+      "img": "https://m.media-amazon.com/images/I/71+N77h+qZL.jpg",
+      "link": "https://www.amazon.com/dp/B0DF44RTTP?tag=zoepicks00-20",
+      "now": "88.50",
+      "was": "149.99",
+      "reviews": 9256,
       "tier": "mid"
      },
      {
@@ -5884,24 +6374,6 @@
       "was": "599.99",
       "reviews": 59,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "streaming-devices",
-    "label": "Streaming Devices",
-    "items": [
-     {
-      "asin": "B0DF44RTTP",
-      "name": "Roku Ultra, Ultimate Streaming Player",
-      "pct": 41,
-      "rating": 4.4,
-      "t": 1796954928,
-      "img": "https://m.media-amazon.com/images/I/71+N77h+qZL.jpg",
-      "link": "https://www.amazon.com/dp/B0DF44RTTP?tag=zoepicks00-20",
-      "now": "88.50",
-      "was": "149.99",
-      "reviews": 9256
      }
     ]
    },
@@ -5998,6 +6470,11 @@
    {
     "key": "mesh-wi-fi-systems",
     "label": "Mesh Wi Fi Systems",
+    "items": []
+   },
+   {
+    "key": "streaming-devices",
+    "label": "Streaming Devices",
     "items": []
    }
   ],
@@ -6145,7 +6622,7 @@
       "name": "70mai 4K Dash Cam Front and Rear Inside",
       "pct": 30,
       "rating": 4.4,
-      "t": 1796954186,
+      "t": 1796960675,
       "img": "https://m.media-amazon.com/images/I/717rAK0bL8L.jpg",
       "link": "https://www.amazon.com/dp/B0FP514FN6?tag=zoepicks00-20",
       "now": "98.69",
@@ -6177,6 +6654,51 @@
       "now": "129.98",
       "was": "216.00",
       "reviews": 130,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "step-stool",
+    "label": "Step Stool",
+    "items": [
+     {
+      "asin": "B0HK2Q8ZMG",
+      "name": "TENGYI Step Stool for Adults",
+      "pct": 40,
+      "rating": 4.6,
+      "t": 1796955492,
+      "img": "https://m.media-amazon.com/images/I/71K2VnUXLXL.jpg",
+      "link": "https://www.amazon.com/dp/B0HK2Q8ZMG?tag=zoepicks00-20",
+      "now": "29.98",
+      "was": "49.99",
+      "reviews": 239,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0HSTD9X46",
+      "name": "HBTower Step Ladder",
+      "pct": 25,
+      "rating": 4.7,
+      "t": 1796955492,
+      "img": "https://m.media-amazon.com/images/I/71prXHYBIJL.jpg",
+      "link": "https://www.amazon.com/dp/B0HSTD9X46?tag=zoepicks00-20",
+      "now": "29.99",
+      "was": "39.99",
+      "reviews": 1084,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0F4WNYZSB",
+      "name": "Loyoda Work Platform",
+      "pct": 34,
+      "rating": 4.6,
+      "t": 1796955492,
+      "img": "https://m.media-amazon.com/images/I/61VamBZO1kL.jpg",
+      "link": "https://www.amazon.com/dp/B0F4WNYZSB?tag=zoepicks00-20",
+      "now": "59.49",
+      "was": "89.99",
+      "reviews": 679,
       "tier": "premium"
      }
     ]
@@ -6322,11 +6844,6 @@
    {
     "key": "steering-wheel-cover",
     "label": "Steering Wheel Cover",
-    "items": []
-   },
-   {
-    "key": "step-stool",
-    "label": "Step Stool",
     "items": []
    }
   ],
@@ -6539,19 +7056,6 @@
     "label": "Strollers",
     "items": [
      {
-      "asin": "B0H5W6TJKQ",
-      "name": "Pawccoli Dog Stroller",
-      "pct": 20,
-      "rating": 4.7,
-      "t": 1796896945,
-      "img": "https://m.media-amazon.com/images/I/71CMBVvxLCL.jpg",
-      "link": "https://www.amazon.com/dp/B0H5W6TJKQ?tag=zoepicks00-20",
-      "now": "119.99",
-      "was": "149.99",
-      "reviews": 45,
-      "tier": "budget"
-     },
-     {
       "asin": "B0CQL1J2T7",
       "name": "EVER ADVANCED Side-Unzip Wagon Stroller",
       "pct": 40,
@@ -6560,19 +7064,78 @@
       "img": "https://m.media-amazon.com/images/I/91xWKByofSL.jpg",
       "link": "https://www.amazon.com/dp/B0CQL1J2T7?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FR3R68RP",
+      "name": "Dog Cat Stroller for Small/Medium Pets",
+      "pct": 20,
+      "rating": 4.5,
+      "t": 1796896945,
+      "img": "https://m.media-amazon.com/images/I/81nXrusiGpL.jpg",
+      "link": "https://www.amazon.com/dp/B0FR3R68RP?tag=zoepicks00-20",
+      "now": "127.85",
+      "was": "159.99",
+      "reviews": 195,
       "tier": "mid"
      },
      {
-      "asin": "B0F6LGYXQ9",
-      "name": "Zoosky Large Dog Stroller",
-      "pct": 17,
-      "rating": 4.5,
-      "t": 1796896945,
-      "img": "https://m.media-amazon.com/images/I/81JbKZgEmiL.jpg",
-      "link": "https://www.amazon.com/dp/B0F6LGYXQ9?tag=zoepicks00-20",
-      "now": "199.93",
-      "was": "239.99",
-      "reviews": 238,
+      "asin": "B09ZKFN3SN",
+      "name": "Joovy Scooter X2 Side-By-Side Double Stroller Featuring…",
+      "pct": 29,
+      "rating": 4.6,
+      "t": 1796957485,
+      "img": "https://m.media-amazon.com/images/I/51mbL+xhjiL.jpg",
+      "link": "https://www.amazon.com/dp/B09ZKFN3SN?tag=zoepicks00-20",
+      "now": "177.99",
+      "was": "251.30",
+      "deal": "Limited time deal",
+      "reviews": 450,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "lego-sets-adults",
+    "label": "Lego Sets Adults",
+    "items": [
+     {
+      "asin": "B0DJ19VGDD",
+      "name": "LEGO Botanicals Mini Orchid 10343",
+      "pct": 20,
+      "rating": 4.8,
+      "t": 1796955652,
+      "img": "https://m.media-amazon.com/images/I/71NV9KyLMPL.jpg",
+      "link": "https://www.amazon.com/dp/B0DJ19VGDD?tag=zoepicks00-20",
+      "now": "23.95",
+      "was": "29.99",
+      "reviews": 5911,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0CV2KSL3V",
+      "name": "LEGO Botanicals Chrysanthemum Building Set",
+      "pct": 20,
+      "rating": 4.9,
+      "t": 1796955652,
+      "img": "https://m.media-amazon.com/images/I/71CQditw8GL.jpg",
+      "link": "https://www.amazon.com/dp/B0CV2KSL3V?tag=zoepicks00-20",
+      "now": "23.96",
+      "was": "29.99",
+      "reviews": 4685,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0G2T2471K",
+      "name": "LEGO Shrek: Shrek, Donkey & Puss in Boots 72423",
+      "pct": 20,
+      "rating": 4.9,
+      "t": 1796955652,
+      "img": "https://m.media-amazon.com/images/I/81GSJzA4laL.jpg",
+      "link": "https://www.amazon.com/dp/B0G2T2471K?tag=zoepicks00-20",
+      "now": "103.99",
+      "was": "129.99",
+      "reviews": 116,
       "tier": "premium"
      }
     ]
@@ -6590,11 +7153,6 @@
    {
     "key": "lego-advent-calendar",
     "label": "Lego Advent Calendar",
-    "items": []
-   },
-   {
-    "key": "lego-sets-adults",
-    "label": "Lego Sets Adults",
     "items": []
    },
    {
