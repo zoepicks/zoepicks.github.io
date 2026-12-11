@@ -5842,24 +5842,24 @@
   },
   "accessories:computer-mouse": {
    "label": "Computer Mouse",
-   "tries": 4,
+   "tries": 5,
    "items": [
     {
-     "asin": "B0G3TJKSMN",
-     "name": "MOFII Wireless Keyboard and Mouse Combo",
+     "asin": "B08BS4MTQN",
+     "name": "HP Wired RGB Gaming Mouse High Performance Mouse",
      "pct": 10,
-     "rating": 4.2,
-     "t": 1796860700,
-     "img": "https://m.media-amazon.com/images/I/71Hazo8cgmL.jpg",
-     "link": "https://www.amazon.com/dp/B0G3TJKSMN?tag=zoepicks00-20",
-     "now": "33.29",
-     "was": "36.99",
-     "reviews": 9289,
-     "_title": "MOFII Wireless Keyboard and Mouse Combo, Full Size 2.4G Plug and Play Typewriter Retro Round Computer Keyboard and Mouse S...",
-     "_price": 33.29
+     "rating": 4.6,
+     "t": 1796954672,
+     "img": "https://m.media-amazon.com/images/I/61SSM1G7IWL.jpg",
+     "link": "https://www.amazon.com/dp/B08BS4MTQN?tag=zoepicks00-20",
+     "now": "10.79",
+     "was": "11.99",
+     "reviews": 2121,
+     "_title": "HP Wired RGB Gaming Mouse High Performance Mouse with Optical Sensor, 3 Buttons, 7 Color LED for Computer Notebook Laptop ...",
+     "_price": 10.79
     }
    ],
-   "scanned": "2026-12-09T23:58:20.071641+00:00",
+   "scanned": "2026-12-11T02:04:32.589232+00:00",
    "via": "sweep"
   },
   "accessories:drawing-stylus": {
@@ -6479,19 +6479,19 @@
   },
   "accessories:wireless-mouse": {
    "label": "Wireless Mouse",
-   "tries": 11,
+   "tries": 12,
    "items": [
     {
      "asin": "B0BT48897L",
      "name": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse",
      "pct": 28,
      "rating": 4.5,
-     "t": 1796860700,
+     "t": 1796954672,
      "img": "https://m.media-amazon.com/images/I/51IXak2vOAL.jpg",
      "link": "https://www.amazon.com/dp/B0BT48897L?tag=zoepicks00-20",
      "now": "17.99",
      "was": "24.99",
-     "reviews": 3100,
+     "reviews": 3101,
      "_title": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse - Tonal White | Slim Bluetooth, Portable, Lightweight, Customizable Butto...",
      "_price": 17.99
     },
@@ -6500,31 +6500,17 @@
      "name": "Wireless Keyboard and Mouse Combo",
      "pct": 12,
      "rating": 4.4,
-     "t": 1796860700,
+     "t": 1796954672,
      "img": "https://m.media-amazon.com/images/I/71d0y6ATCZL.jpg",
      "link": "https://www.amazon.com/dp/B0GJ3JKKDB?tag=zoepicks00-20",
      "now": "29.98",
      "was": "33.99",
-     "reviews": 1150,
+     "reviews": 1152,
      "_title": "Wireless Keyboard and Mouse Combo, Typewriter Keyboard, Magnetic Wrist Rest | Full-Size, Cute Round Keycaps, Smart Sleep M...",
      "_price": 29.98
-    },
-    {
-     "asin": "B0G3TJKSMN",
-     "name": "MOFII Wireless Keyboard and Mouse Combo",
-     "pct": 10,
-     "rating": 4.2,
-     "t": 1796860700,
-     "img": "https://m.media-amazon.com/images/I/71Hazo8cgmL.jpg",
-     "link": "https://www.amazon.com/dp/B0G3TJKSMN?tag=zoepicks00-20",
-     "now": "33.29",
-     "was": "36.99",
-     "reviews": 9289,
-     "_title": "MOFII Wireless Keyboard and Mouse Combo, Full Size 2.4G Plug and Play Typewriter Retro Round Computer Keyboard and Mouse S...",
-     "_price": 33.29
     }
    ],
-   "scanned": "2026-12-09T23:58:20.071641+00:00",
+   "scanned": "2026-12-11T02:04:32.589232+00:00",
    "via": "sweep"
   },
   "beauty_health:electric-toothbrushes": {
@@ -7786,9 +7772,25 @@
   },
   "accessories:laptop-mouse": {
    "label": "Laptop Mouse",
-   "tries": 3,
-   "items": [],
-   "scanned": "2026-12-08T07:48:52.394470+00:00"
+   "tries": 4,
+   "items": [
+    {
+     "asin": "B08BS4MTQN",
+     "name": "HP Wired RGB Gaming Mouse High Performance Mouse",
+     "pct": 10,
+     "rating": 4.6,
+     "t": 1796954672,
+     "img": "https://m.media-amazon.com/images/I/61SSM1G7IWL.jpg",
+     "link": "https://www.amazon.com/dp/B08BS4MTQN?tag=zoepicks00-20",
+     "now": "10.79",
+     "was": "11.99",
+     "reviews": 2121,
+     "_title": "HP Wired RGB Gaming Mouse High Performance Mouse with Optical Sensor, 3 Buttons, 7 Color LED for Computer Notebook Laptop ...",
+     "_price": 10.79
+    }
+   ],
+   "scanned": "2026-12-11T02:04:32.589232+00:00",
+   "via": "sweep"
   },
   "beauty_health:sleep-mask": {
    "label": "Sleep Mask",
@@ -28048,11 +28050,11 @@
  },
  "sweeps": {
   "accessories": {
-   "at": "2026-12-09T23:58:20.071641+00:00",
+   "at": "2026-12-11T02:04:32.589232+00:00",
    "pages": 5,
-   "cards": 120,
-   "offer_cards": 119,
-   "types_hit": 2,
+   "cards": 119,
+   "offer_cards": 118,
+   "types_hit": 3,
    "types": 22
   },
   "beauty_health": {
