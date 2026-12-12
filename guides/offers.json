@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-12T20:24:15Z",
+ "updated": "2026-12-12T22:24:28Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -1133,20 +1133,6 @@
     "label": "Sunscreen",
     "items": [
      {
-      "asin": "B0GZW9JT41",
-      "name": "Sunscreen 3PCS 3 in 1 Color Correcting Serum",
-      "pct": 10,
-      "rating": 4.4,
-      "t": 1796983593,
-      "img": "https://m.media-amazon.com/images/I/71QgRR3YpSL.jpg",
-      "link": "https://www.amazon.com/dp/B0GZW9JT41?tag=zoepicks00-20",
-      "now": "12.59",
-      "was": "13.99",
-      "deal": "Limited time deal",
-      "reviews": 1173,
-      "tier": "budget"
-     },
-     {
       "asin": "B0DKJ347ZJ",
       "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
       "pct": 51,
@@ -1157,6 +1143,20 @@
       "now": "13.64",
       "was": "28.00",
       "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FXH5LHN8",
+      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
+      "pct": 22,
+      "rating": 4.5,
+      "t": 1797040888,
+      "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
+      "now": "14.00",
+      "was": "17.89",
+      "deal": "Limited time deal",
+      "reviews": 3512,
       "tier": "mid"
      },
      {
@@ -1541,145 +1541,6 @@
     ]
    },
    {
-    "key": "epilators",
-    "label": "Epilators",
-    "items": [
-     {
-      "asin": "B0F13G2F1S",
-      "name": "Philips Epilator Series 2000",
-      "pct": 18,
-      "rating": 4.2,
-      "t": 1796983322,
-      "img": "https://m.media-amazon.com/images/I/61QPcLGwcTL.jpg",
-      "link": "https://www.amazon.com/dp/B0F13G2F1S?tag=zoepicks00-20",
-      "now": "32.99",
-      "was": "39.99",
-      "reviews": 1399,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0CWVN3BW7",
-      "name": "Panasonic Epilators Hair Removal",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1796983322,
-      "img": "https://m.media-amazon.com/images/I/71p9ii3u0FL.jpg",
-      "link": "https://www.amazon.com/dp/B0CWVN3BW7?tag=zoepicks00-20",
-      "now": "79.99",
-      "was": "99.99",
-      "deal": "Limited time deal",
-      "reviews": 347,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CWJ94SYK",
-      "name": "Braun Epilator Silk-épil 9",
-      "pct": 33,
-      "rating": 4.1,
-      "t": 1796983322,
-      "img": "https://m.media-amazon.com/images/I/81YhlKrTV8L.jpg",
-      "link": "https://www.amazon.com/dp/B0CWJ94SYK?tag=zoepicks00-20",
-      "now": "119.99",
-      "was": "179.99",
-      "reviews": 784,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "makeup-primers",
-    "label": "Makeup Primers",
-    "items": [
-     {
-      "asin": "B073XTWVM6",
-      "name": "Elizabeth Mott Thank Me Later Pore Minimizer Face Primer",
-      "pct": 21,
-      "rating": 4.3,
-      "t": 1796983593,
-      "img": "https://m.media-amazon.com/images/I/71YAiDUR8dL.jpg",
-      "link": "https://www.amazon.com/dp/B073XTWVM6?tag=zoepicks00-20",
-      "now": "14.29",
-      "was": "17.99",
-      "reviews": 22977,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0F4MHMT2N",
-      "name": "ELEMIS Superfood Glow Hydrating Primer",
-      "pct": 32,
-      "rating": 4.5,
-      "t": 1796983593,
-      "img": "https://m.media-amazon.com/images/I/71xo8LCrPTL.jpg",
-      "link": "https://www.amazon.com/dp/B0F4MHMT2N?tag=zoepicks00-20",
-      "now": "21.00",
-      "was": "30.88",
-      "deal": "Limited time deal",
-      "reviews": 2361,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07T5X644K",
-      "name": "Lancôme UV Expert Defense SPF 50+ Primer & Moisturizer",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1796983593,
-      "img": "https://m.media-amazon.com/images/I/51WHwXbDKJL.jpg",
-      "link": "https://www.amazon.com/dp/B07T5X644K?tag=zoepicks00-20",
-      "now": "31.50",
-      "was": "45.00",
-      "deal": "Limited time deal",
-      "reviews": 1470,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "makeup-setting-spray",
-    "label": "Makeup Setting Spray",
-    "items": [
-     {
-      "asin": "B0HMHPH2CR",
-      "name": "Maybelline CryoBlur Setting Spray",
-      "pct": 23,
-      "rating": 4.4,
-      "t": 1796983606,
-      "img": "https://m.media-amazon.com/images/I/61aVZanSA7L.jpg",
-      "link": "https://www.amazon.com/dp/B0HMHPH2CR?tag=zoepicks00-20",
-      "now": "13.99",
-      "was": "18.19",
-      "reviews": 47,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FRV2SGGL",
-      "name": "L'Oreal Paris Infallible XL 3-Second Setting Spray Mist",
-      "pct": 25,
-      "rating": 4.5,
-      "t": 1796983606,
-      "img": "https://m.media-amazon.com/images/I/71gKVMfPsnL.jpg",
-      "link": "https://www.amazon.com/dp/B0FRV2SGGL?tag=zoepicks00-20",
-      "now": "14.97",
-      "was": "19.99",
-      "reviews": 16546,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0GQJX6Y1N",
-      "name": "Lancôme Idôle Makeup Setting Spray",
-      "pct": 30,
-      "rating": 4.4,
-      "t": 1796983606,
-      "img": "https://m.media-amazon.com/images/I/61erEMiIe5L.jpg",
-      "link": "https://www.amazon.com/dp/B0GQJX6Y1N?tag=zoepicks00-20",
-      "now": "26.60",
-      "was": "38.00",
-      "deal": "Limited time deal",
-      "reviews": 90,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "deodorants",
     "label": "Deodorants",
     "items": [
@@ -1760,52 +1621,6 @@
     ]
    },
    {
-    "key": "hair-styling-brush",
-    "label": "Hair Styling Brush",
-    "items": [
-     {
-      "asin": "B09B2Q7KRB",
-      "name": "REVLON One-Step Root Booster Round Brush Hair Dryer and…",
-      "pct": 27,
-      "rating": 4.2,
-      "t": 1796983448,
-      "img": "https://m.media-amazon.com/images/I/61BBeoP1+wL.jpg",
-      "link": "https://www.amazon.com/dp/B09B2Q7KRB?tag=zoepicks00-20",
-      "now": "39.97",
-      "was": "54.99",
-      "reviews": 12516,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DWSK5JYM",
-      "name": "Wavytalk 3 in 1 Curling Wand Set",
-      "pct": 20,
-      "rating": 4.3,
-      "t": 1796983448,
-      "img": "https://m.media-amazon.com/images/I/61KDXKh-h6L.jpg",
-      "link": "https://www.amazon.com/dp/B0DWSK5JYM?tag=zoepicks00-20",
-      "now": "39.98",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 2094,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0B3G2BY21",
-      "name": "L'ANGE HAIR Le Volume 2-in-1 Titanium Blow Dryer Brush",
-      "pct": 28,
-      "rating": 4.3,
-      "t": 1796983448,
-      "img": "https://m.media-amazon.com/images/I/71Z014JGqAL.jpg",
-      "link": "https://www.amazon.com/dp/B0B3G2BY21?tag=zoepicks00-20",
-      "now": "49.49",
-      "was": "69.00",
-      "reviews": 11332,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "protein-powder",
     "label": "Protein Powder",
     "items": [
@@ -1872,54 +1687,6 @@
     ]
    },
    {
-    "key": "makeup-brush-set",
-    "label": "Makeup Brush Set",
-    "items": [
-     {
-      "asin": "B0CJXY1QZ6",
-      "name": "Makeup Brush Set, 17PCs Makeup Brushes",
-      "pct": 15,
-      "rating": 4.7,
-      "t": 1796983551,
-      "img": "https://m.media-amazon.com/images/I/71FNlHjteEL.jpg",
-      "link": "https://www.amazon.com/dp/B0CJXY1QZ6?tag=zoepicks00-20",
-      "now": "16.97",
-      "was": "19.99",
-      "deal": "Limited time deal",
-      "reviews": 1671,
-      "tier": "budget"
-     },
-     {
-      "asin": "B07VYWZMRL",
-      "name": "Jessup Eyeshadow Brush Set",
-      "pct": 17,
-      "rating": 4.6,
-      "t": 1796983551,
-      "img": "https://m.media-amazon.com/images/I/71h4z4V9xkS.jpg",
-      "link": "https://www.amazon.com/dp/B07VYWZMRL?tag=zoepicks00-20",
-      "now": "17.58",
-      "was": "21.22",
-      "deal": "Limited time deal",
-      "reviews": 3505,
-      "tier": "mid"
-     },
-     {
-      "asin": "B09W9983D8",
-      "name": "DUcare 27Pcs Makeup Brushes Professional Makeup Brush Set",
-      "pct": 26,
-      "rating": 4.7,
-      "t": 1796983551,
-      "img": "https://m.media-amazon.com/images/I/71ViP0G8ZkL.jpg",
-      "link": "https://www.amazon.com/dp/B09W9983D8?tag=zoepicks00-20",
-      "now": "25.99",
-      "was": "34.99",
-      "deal": "Limited time deal",
-      "reviews": 9093,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "facial-serum",
     "label": "Facial Serum",
     "items": [
@@ -1977,126 +1744,23 @@
     ]
    },
    {
-    "key": "makeup-palette",
-    "label": "Makeup Palette",
-    "items": [
-     {
-      "asin": "B0BDZG7YVD",
-      "name": "UCANBE Eyeshadow Palette",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1796983572,
-      "img": "https://m.media-amazon.com/images/I/710YFHUujBL.jpg",
-      "link": "https://www.amazon.com/dp/B0BDZG7YVD?tag=zoepicks00-20",
-      "now": "17.09",
-      "was": "19.99",
-      "deal": "Limited time deal",
-      "reviews": 1945,
-      "tier": "budget"
-     },
-     {
-      "asin": "B08GP3CFLC",
-      "name": "UCANBE Professional 86 Colors Eyeshadow Palette",
-      "pct": 10,
-      "rating": 4.7,
-      "t": 1796983572,
-      "img": "https://m.media-amazon.com/images/I/815DYZZ3CoL.jpg",
-      "link": "https://www.amazon.com/dp/B08GP3CFLC?tag=zoepicks00-20",
-      "now": "17.09",
-      "was": "18.99",
-      "deal": "Limited time deal",
-      "reviews": 6598,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0H847RN1K",
-      "name": "LAURA GELLER RSVP Ready Royal Invite Full Face All-in-One…",
-      "pct": 22,
-      "rating": 4.5,
-      "t": 1796983572,
-      "img": "https://m.media-amazon.com/images/I/61sVuOXmUBL.jpg",
-      "link": "https://www.amazon.com/dp/B0H847RN1K?tag=zoepicks00-20",
-      "now": "29.50",
-      "was": "38.00",
-      "deal": "Limited time deal",
-      "reviews": 72,
-      "tier": "premium"
-     }
-    ]
+    "key": "hair-raising-headband",
+    "label": "Hair Raising Headband",
+    "items": []
    },
    {
-    "key": "electric-toothbrushes",
-    "label": "Electric Toothbrushes",
-    "items": [
-     {
-      "asin": "B07HFG93GK",
-      "name": "Aquasonic Duo - Dual Handle Ultra Whitening 40,000 VPM…",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1796983275,
-      "img": "https://m.media-amazon.com/images/I/71IZPwr5csL.jpg",
-      "link": "https://www.amazon.com/dp/B07HFG93GK?tag=zoepicks00-20",
-      "now": "47.95",
-      "was": "59.95",
-      "deal": "Limited time deal",
-      "reviews": 29083
-     }
-    ]
+    "key": "hair-styling-brush",
+    "label": "Hair Styling Brush",
+    "items": []
    },
    {
     "key": "hot-water-bottle",
     "label": "Hot Water Bottle",
-    "items": [
-     {
-      "asin": "B0GGB9FM4B",
-      "name": "Kerilyn Insulated Half Gallon Jug",
-      "pct": 10,
-      "rating": 4.6,
-      "t": 1796983530,
-      "img": "https://m.media-amazon.com/images/I/71w00M-KLaL.jpg",
-      "link": "https://www.amazon.com/dp/B0GGB9FM4B?tag=zoepicks00-20",
-      "now": "29.69",
-      "was": "32.99",
-      "deal": "Limited time deal",
-      "reviews": 1435
-     },
-     {
-      "asin": "B0DDK4XMQ5",
-      "name": "BJPKPK 17 oz Insulated Thermal Metal Water Bottle",
-      "pct": 10,
-      "rating": 4.5,
-      "t": 1796983530,
-      "img": "https://m.media-amazon.com/images/I/61z4UdM-q0L.jpg",
-      "link": "https://www.amazon.com/dp/B0DDK4XMQ5?tag=zoepicks00-20",
-      "now": "10.79",
-      "was": "11.99",
-      "deal": "Limited time deal",
-      "reviews": 4453
-     }
-    ]
+    "items": []
    },
    {
-    "key": "eye-makeup",
-    "label": "Eye Makeup",
-    "items": [
-     {
-      "asin": "B07VWTMWZG",
-      "name": "Jessup Makeup Brushes Set Professional",
-      "pct": 10,
-      "rating": 4.6,
-      "t": 1796983551,
-      "img": "https://m.media-amazon.com/images/I/7189MxfLNgL.jpg",
-      "link": "https://www.amazon.com/dp/B07VWTMWZG?tag=zoepicks00-20",
-      "now": "28.78",
-      "was": "31.98",
-      "deal": "Limited time deal",
-      "reviews": 3505
-     }
-    ]
-   },
-   {
-    "key": "hair-raising-headband",
-    "label": "Hair Raising Headband",
+    "key": "makeup-brush-set",
+    "label": "Makeup Brush Set",
     "items": []
    },
    {
@@ -2105,8 +1769,23 @@
     "items": []
    },
    {
+    "key": "makeup-setting-spray",
+    "label": "Makeup Setting Spray",
+    "items": []
+   },
+   {
     "key": "makeup-vanity-bag",
     "label": "Makeup Vanity Bag",
+    "items": []
+   },
+   {
+    "key": "electric-toothbrushes",
+    "label": "Electric Toothbrushes",
+    "items": []
+   },
+   {
+    "key": "eye-makeup",
+    "label": "Eye Makeup",
     "items": []
    },
    {
@@ -2120,8 +1799,23 @@
     "items": []
    },
    {
+    "key": "makeup-palette",
+    "label": "Makeup Palette",
+    "items": []
+   },
+   {
+    "key": "makeup-primers",
+    "label": "Makeup Primers",
+    "items": []
+   },
+   {
     "key": "razor-blades",
     "label": "Razor Blades",
+    "items": []
+   },
+   {
+    "key": "epilators",
+    "label": "Epilators",
     "items": []
    }
   ],
@@ -3930,6 +3624,20 @@
       "tier": "budget"
      },
      {
+      "asin": "B09ZKSJ59Q",
+      "name": "BJPKPK 64oz Insulated Water Bottle",
+      "pct": 10,
+      "rating": 4.5,
+      "t": 1797043684,
+      "img": "https://m.media-amazon.com/images/I/71Ly9W7DZcL.jpg",
+      "link": "https://www.amazon.com/dp/B09ZKSJ59Q?tag=zoepicks00-20",
+      "now": "19.94",
+      "was": "22.16",
+      "deal": "Limited time deal",
+      "reviews": 12020,
+      "tier": "mid"
+     },
+     {
       "asin": "B0DLCG65B5",
       "name": "DYSANKY Insulated Water Bottle",
       "pct": 18,
@@ -3939,20 +3647,6 @@
       "link": "https://www.amazon.com/dp/B0DLCG65B5?tag=zoepicks00-20",
       "now": "22.21",
       "was": "26.99",
-      "deal": "Limited time deal",
-      "reviews": 5063,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0GTM5FJKT",
-      "name": "DYSANKY 1 Gallon Insulated Water Bottle",
-      "pct": 15,
-      "rating": 4.6,
-      "t": 1797043684,
-      "img": "https://m.media-amazon.com/images/I/71bP259+0nL.jpg",
-      "link": "https://www.amazon.com/dp/B0GTM5FJKT?tag=zoepicks00-20",
-      "now": "28.89",
-      "was": "33.99",
       "deal": "Limited time deal",
       "reviews": 5063,
       "tier": "premium"
