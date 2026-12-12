@@ -11307,9 +11307,25 @@
   },
   "gaming:gaming-gpu": {
    "label": "Gaming Gpu",
-   "tries": 3,
-   "items": [],
-   "scanned": "2026-12-09T05:06:38.298114+00:00"
+   "tries": 4,
+   "items": [
+    {
+     "asin": "B0GT8RMQ9S",
+     "name": "iBUYPOWER Element SE Gaming PC Desktop Computer AMD Ryzen 5…",
+     "pct": 29,
+     "rating": 4.0,
+     "t": 1797046096,
+     "img": "https://m.media-amazon.com/images/I/81fVzmv0zYL.jpg",
+     "link": "https://www.amazon.com/dp/B0GT8RMQ9S?tag=zoepicks00-20",
+     "now": "999.99",
+     "was": "1,399.99",
+     "deal": "Limited time deal",
+     "reviews": 332,
+     "_title": "iBUYPOWER Element SE Gaming PC Desktop Computer AMD Ryzen 5 8400F CPU, NVIDIA GeForce RTX 3050 6GB GPU, 16GB DDR5 RAM, 1TB...",
+     "_price": 999.99
+    }
+   ],
+   "scanned": "2026-12-12T03:28:16.621489+00:00"
   },
   "gaming:handheld-gaming-pcs": {
    "label": "Handheld Gaming PCs",
