@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T05:00:30Z",
+ "updated": "2026-12-12T07:42:45Z",
  "cats": [
   {
    "key": "fashion",
@@ -50,6 +50,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0DPMCH6GB",
+    "name": "OOW Cozy House Slippers",
+    "pct": 52,
+    "rating": 4.6,
+    "t": 1797041146,
+    "img": "https://m.media-amazon.com/images/I/61J3g8pdz7L.jpg",
+    "link": "https://www.amazon.com/dp/B0DPMCH6GB?tag=zoepicks00-20",
+    "now": "12.98",
+    "was": "26.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B09JP2TRK4",
     "name": "EverFoams Women’s Soft Curly Slippers Memory Foam…",
     "pct": 53,
@@ -62,15 +74,15 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0GCVWZ7L9",
-    "name": "ESVAN Diaper Tote Bag Totepack Backpack 2 in 1",
-    "pct": 50,
-    "rating": 4.3,
-    "t": 1796988680,
-    "img": "https://m.media-amazon.com/images/I/71iK3qlunRL.jpg",
-    "link": "https://www.amazon.com/dp/B0GCVWZ7L9?tag=zoepicks00-20",
-    "now": "17.99",
-    "was": "35.99",
+    "asin": "B07VWT4XRG",
+    "name": "FITRELL 3 Pairs Compression Socks",
+    "pct": 52,
+    "rating": 4.4,
+    "t": 1797041146,
+    "img": "https://m.media-amazon.com/images/I/71CUmyhYe2L.jpg",
+    "link": "https://www.amazon.com/dp/B07VWT4XRG?tag=zoepicks00-20",
+    "now": "12.99",
+    "was": "26.99",
     "cat": "fashion"
    },
    {
@@ -102,7 +114,7 @@
     "name": "Nike Women's Swoosh Sports Bra",
     "pct": 40,
     "rating": 4.5,
-    "t": 1797041549,
+    "t": 1797049452,
     "img": "https://m.media-amazon.com/images/I/71gvH-28qPL.jpg",
     "link": "https://www.amazon.com/dp/B0C4B35G9J?tag=zoepicks00-20",
     "now": "25.20",
@@ -234,7 +246,7 @@
     "name": "Nike Women's Revolution 8 Road Running Shoes",
     "pct": 30,
     "rating": 4.3,
-    "t": 1797041521,
+    "t": 1797049429,
     "img": "https://m.media-amazon.com/images/I/61i2iYowP2L.jpg",
     "link": "https://www.amazon.com/dp/B0DPHRNKK3?tag=zoepicks00-20",
     "now": "52.50",
@@ -258,7 +270,7 @@
     "name": "MOAILAOZI Women's Dressy Flat Sandals",
     "pct": 29,
     "rating": 4.4,
-    "t": 1797041536,
+    "t": 1797049444,
     "img": "https://m.media-amazon.com/images/I/61kWHIxAOYL.jpg",
     "link": "https://www.amazon.com/dp/B0GV4HGLFN?tag=zoepicks00-20",
     "now": "19.98",
@@ -275,6 +287,18 @@
     "link": "https://www.amazon.com/dp/B0CS2X23RY?tag=zoepicks00-20",
     "now": "21.77",
     "was": "29.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0GVHCZDWB",
+    "name": "Yoever Smart Watches",
+    "pct": 27,
+    "rating": 4.4,
+    "t": 1797039706,
+    "img": "https://m.media-amazon.com/images/I/71nOmJWJuaL.jpg",
+    "link": "https://www.amazon.com/dp/B0GVHCZDWB?tag=zoepicks00-20",
+    "now": "42.47",
+    "was": "58.45",
     "cat": "fashion"
    },
    {
@@ -315,6 +339,30 @@
    }
   ],
   "beauty": [
+   {
+    "asin": "B018ZXEO50",
+    "name": "Lancôme Cils Booster XL Enhancing Lash & Mascara Primer",
+    "pct": 83,
+    "rating": 4.6,
+    "t": 1797040888,
+    "img": "https://m.media-amazon.com/images/I/51GrLVY7scL.jpg",
+    "link": "https://www.amazon.com/dp/B018ZXEO50?tag=zoepicks00-20",
+    "now": "21.00",
+    "was": "123.53",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B000UB23YK",
+    "name": "Lancôme Définicils High Definition Mascara",
+    "pct": 78,
+    "rating": 4.4,
+    "t": 1797040888,
+    "img": "https://m.media-amazon.com/images/I/61heX3h1RJL.jpg",
+    "link": "https://www.amazon.com/dp/B000UB23YK?tag=zoepicks00-20",
+    "now": "23.80",
+    "was": "108.18",
+    "cat": "beauty"
+   },
    {
     "asin": "B08TPCHYLW",
     "name": "Lancôme Lash Idôle Mascara",
@@ -484,18 +532,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0HKHZJ3NS",
-    "name": "HIEEY Lighted Makeup Mirror",
-    "pct": 26,
-    "rating": 4.7,
-    "t": 1796931518,
-    "img": "https://m.media-amazon.com/images/I/613dROtEKsL.jpg",
-    "link": "https://www.amazon.com/dp/B0HKHZJ3NS?tag=zoepicks00-20",
-    "now": "36.99",
-    "was": "49.99",
-    "cat": "beauty"
-   },
-   {
     "asin": "B09W9983D8",
     "name": "DUcare 27Pcs Makeup Brushes Professional Makeup Brush Set",
     "pct": 26,
@@ -652,27 +688,15 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0H847RN1K",
-    "name": "LAURA GELLER RSVP Ready Royal Invite Full Face All-in-One…",
+    "asin": "B0FXH5LHN8",
+    "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
     "pct": 22,
     "rating": 4.5,
-    "t": 1796983572,
-    "img": "https://m.media-amazon.com/images/I/61sVuOXmUBL.jpg",
-    "link": "https://www.amazon.com/dp/B0H847RN1K?tag=zoepicks00-20",
-    "now": "29.50",
-    "was": "38.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B073XTWVM6",
-    "name": "Elizabeth Mott Thank Me Later Pore Minimizer Face Primer",
-    "pct": 21,
-    "rating": 4.3,
-    "t": 1796983593,
-    "img": "https://m.media-amazon.com/images/I/71YAiDUR8dL.jpg",
-    "link": "https://www.amazon.com/dp/B073XTWVM6?tag=zoepicks00-20",
-    "now": "14.29",
-    "was": "17.99",
+    "t": 1797040888,
+    "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
+    "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
+    "now": "14.00",
+    "was": "17.89",
     "cat": "beauty"
    }
   ],
@@ -690,6 +714,18 @@
     "cat": "home"
    },
    {
+    "asin": "B09G6QX21B",
+    "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
+    "pct": 58,
+    "rating": 4.6,
+    "t": 1797039475,
+    "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
+    "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
+    "now": "52.59",
+    "was": "125.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0C648SZYL",
     "name": "NICETOWN Natural Thick Linen Curtains 108 inches Long",
     "pct": 56,
@@ -702,15 +738,27 @@
     "cat": "home"
    },
    {
-    "asin": "B01FHUJ1FC",
-    "name": "Seventh Generation Dishwasher Detergent Packs",
-    "pct": 49,
+    "asin": "B08R6KMBQT",
+    "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
+    "pct": 54,
+    "rating": 4.5,
+    "t": 1797039475,
+    "img": "https://m.media-amazon.com/images/I/71XyGxT1ITL.jpg",
+    "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=zoepicks00-20",
+    "now": "59.99",
+    "was": "129.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0GVSCR49B",
+    "name": "JISEN 3 Piece Crib Bedding Set",
+    "pct": 50,
     "rating": 4.6,
-    "t": 1796988681,
-    "img": "https://m.media-amazon.com/images/I/81bqIDRtPKL.jpg",
-    "link": "https://www.amazon.com/dp/B01FHUJ1FC?tag=zoepicks00-20",
-    "now": "15.19",
-    "was": "29.74",
+    "t": 1796955408,
+    "img": "https://m.media-amazon.com/images/I/81LuKrvlDhL.jpg",
+    "link": "https://www.amazon.com/dp/B0GVSCR49B?tag=zoepicks00-20",
+    "now": "14.99",
+    "was": "29.99",
     "cat": "home"
    },
    {
@@ -858,6 +906,18 @@
     "cat": "home"
    },
    {
+    "asin": "B01LX8I3R3",
+    "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
+    "pct": 36,
+    "rating": 4.5,
+    "t": 1797039475,
+    "img": "https://m.media-amazon.com/images/I/71b821iOFfL.jpg",
+    "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
+    "now": "44.95",
+    "was": "69.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0D9B96TBX",
     "name": "Astercook Knife Set",
     "pct": 33,
@@ -918,15 +978,15 @@
     "cat": "home"
    },
    {
-    "asin": "B0GVNC9QQT",
-    "name": "SUNCREAT Hammocks Rope Hammock",
+    "asin": "B08Z36X6B4",
+    "name": "SUNMORY Floor Lamp",
     "pct": 30,
-    "rating": 4.6,
-    "t": 1797043791,
-    "img": "https://m.media-amazon.com/images/I/91N0AOObZ9L.jpg",
-    "link": "https://www.amazon.com/dp/B0GVNC9QQT?tag=zoepicks00-20",
-    "now": "62.22",
-    "was": "88.89",
+    "rating": 4.7,
+    "t": 1797041317,
+    "img": "https://m.media-amazon.com/images/I/71YNhyHG-IL.jpg",
+    "link": "https://www.amazon.com/dp/B08Z36X6B4?tag=zoepicks00-20",
+    "now": "31.98",
+    "was": "45.99",
     "cat": "home"
    },
    {
@@ -942,15 +1002,27 @@
     "cat": "home"
    },
    {
-    "asin": "B0DC11YH4J",
-    "name": "CHEFMAN 2 Qt Mini Air Fryer",
+    "asin": "B0GVNC9QQT",
+    "name": "SUNCREAT Hammocks Rope Hammock",
     "pct": 30,
-    "rating": 4.4,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/71rj5PBTfZL.jpg",
-    "link": "https://www.amazon.com/dp/B0DC11YH4J?tag=zoepicks00-20",
-    "now": "41.99",
-    "was": "59.99",
+    "rating": 4.6,
+    "t": 1797043791,
+    "img": "https://m.media-amazon.com/images/I/91N0AOObZ9L.jpg",
+    "link": "https://www.amazon.com/dp/B0GVNC9QQT?tag=zoepicks00-20",
+    "now": "62.22",
+    "was": "88.89",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HB4XYF3P",
+    "name": "Xisynaptix Queen Size Mattresses",
+    "pct": 33,
+    "rating": 4.1,
+    "t": 1797041317,
+    "img": "https://m.media-amazon.com/images/I/71pkzukD-YL.jpg",
+    "link": "https://www.amazon.com/dp/B0HB4XYF3P?tag=zoepicks00-20",
+    "now": "159.99",
+    "was": "239.99",
     "cat": "home"
    },
    {
@@ -966,6 +1038,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0DC11YH4J",
+    "name": "CHEFMAN 2 Qt Mini Air Fryer",
+    "pct": 30,
+    "rating": 4.4,
+    "t": 1797039475,
+    "img": "https://m.media-amazon.com/images/I/71rj5PBTfZL.jpg",
+    "link": "https://www.amazon.com/dp/B0DC11YH4J?tag=zoepicks00-20",
+    "now": "41.99",
+    "was": "59.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0D7D3CZ1S",
     "name": "Nuwave Bravo XL Pro Air Fryer Toaster Oven w/Grill Combo",
     "pct": 30,
@@ -975,66 +1059,6 @@
     "link": "https://www.amazon.com/dp/B0D7D3CZ1S?tag=zoepicks00-20",
     "now": "160.99",
     "was": "229.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0GVN3Z4FG",
-    "name": "CARULLI Crib Bedding Set",
-    "pct": 27,
-    "rating": 4.8,
-    "t": 1796955408,
-    "img": "https://m.media-amazon.com/images/I/71GDVhAT8IL.jpg",
-    "link": "https://www.amazon.com/dp/B0GVN3Z4FG?tag=zoepicks00-20",
-    "now": "28.97",
-    "was": "39.55",
-    "cat": "home"
-   },
-   {
-    "asin": "B08PDTSY7D",
-    "name": "HOMCOM Foldable Desk Wall Mounted Convertible Table",
-    "pct": 29,
-    "rating": 4.3,
-    "t": 1797041317,
-    "img": "https://m.media-amazon.com/images/I/71pnRcHq2bL.jpg",
-    "link": "https://www.amazon.com/dp/B08PDTSY7D?tag=zoepicks00-20",
-    "now": "113.98",
-    "was": "159.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0DQG2VHKJ",
-    "name": "Titanium Cutting Board",
-    "pct": 28,
-    "rating": 4.4,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/71C1ePIroyL.jpg",
-    "link": "https://www.amazon.com/dp/B0DQG2VHKJ?tag=zoepicks00-20",
-    "now": "27.98",
-    "was": "38.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0D96DKGL4",
-    "name": "KOIOS Food Processor",
-    "pct": 25,
-    "rating": 4.6,
-    "t": 1796994875,
-    "img": "https://m.media-amazon.com/images/I/71QutKU0IPL.jpg",
-    "link": "https://www.amazon.com/dp/B0D96DKGL4?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "39.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0DGQVPNW9",
-    "name": "West Bend Slow Cooker 6-Quart Manual Crockery Style",
-    "pct": 25,
-    "rating": 4.6,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/71+PsGhqE4L.jpg",
-    "link": "https://www.amazon.com/dp/B0DGQVPNW9?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "39.99",
     "cat": "home"
    }
   ],
@@ -1064,6 +1088,18 @@
     "cat": "kids"
    },
    {
+    "asin": "B0GZ2MFZNH",
+    "name": "InnoTruth 29.6-39.1 in Wide Baby Gate",
+    "pct": 44,
+    "rating": 4.5,
+    "t": 1796954352,
+    "img": "https://m.media-amazon.com/images/I/81viV8Uy22L.jpg",
+    "link": "https://www.amazon.com/dp/B0GZ2MFZNH?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "70.99",
+    "cat": "kids"
+   },
+   {
     "asin": "B09GM8JZM9",
     "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
     "pct": 40,
@@ -1076,6 +1112,18 @@
     "cat": "kids"
    },
    {
+    "asin": "B0F1Z2YW1X",
+    "name": "Baby Delight Lightweight Swerve Stroller",
+    "pct": 40,
+    "rating": 4.1,
+    "t": 1796957485,
+    "img": "https://m.media-amazon.com/images/I/71+7-U+wC+L.jpg",
+    "link": "https://www.amazon.com/dp/B0F1Z2YW1X?tag=zoepicks00-20",
+    "now": "59.79",
+    "was": "99.90",
+    "cat": "kids"
+   },
+   {
     "asin": "B09ZKFN3SN",
     "name": "Joovy Scooter X2 Side-By-Side Double Stroller Featuring…",
     "pct": 29,
@@ -1085,6 +1133,18 @@
     "link": "https://www.amazon.com/dp/B09ZKFN3SN?tag=zoepicks00-20",
     "now": "177.99",
     "was": "251.30",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0H2VHPQY4",
+    "name": "16\" LED Drawing Board",
+    "pct": 25,
+    "rating": 4.5,
+    "t": 1797039307,
+    "img": "https://m.media-amazon.com/images/I/81uMkh2zXgL.jpg",
+    "link": "https://www.amazon.com/dp/B0H2VHPQY4?tag=zoepicks00-20",
+    "now": "29.98",
+    "was": "39.99",
     "cat": "kids"
    },
    {
