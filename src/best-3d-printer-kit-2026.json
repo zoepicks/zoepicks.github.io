@@ -32,9 +32,15 @@
    "best_for": "Beginners who value quality and ease of use",
    "skip_if": "You need the lowest possible price",
    "link": "https://www.amazon.com/s?k=Prusa+Mini%2B+3D+printer&tag=zoepicks00-20",
-   "fill_tries": 8,
+   "fill_tries": 0,
    "fill_last": "Dec 5, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B0HNJ9DZV7",
+   "image": "https://m.media-amazon.com/images/X/dawp/M/rdawphR1MdxT3HK.jpg",
+   "image_asin": "B0HNJ9DZV7",
+   "amazon_price": "$589.00",
+   "amazon_price_asof": "Dec 12, 2026",
+   "amazon_listing": "Original Prusa MINI+ Semi-assembled 3D Printer - Enclosure Bundle"
   },
   {
    "name": "Creality Sparkx i7",
@@ -71,11 +77,11 @@
    "image": "https://m.media-amazon.com/images/I/71fE3CXwr0L.jpg",
    "image_asin": "B0HB4357K1",
    "amazon_price": "$269.00",
-   "amazon_price_asof": "Dec 11, 2026",
+   "amazon_price_asof": "Dec 12, 2026",
    "amazon_listing": "Creality SPARKX i7 Nano Combo 3D Printer, Multi Color with CFS Nano High Speed & Precision",
    "amazon_rating": "4.1",
-   "amazon_reviews": 103,
-   "amazon_rating_asof": "Dec 11, 2026"
+   "amazon_reviews": 104,
+   "amazon_rating_asof": "Dec 12, 2026"
   },
   {
    "name": "Creality Ender-3 Series",
@@ -101,8 +107,8 @@
    "best_for": "Value‑seeking hobbyists",
    "skip_if": "You prefer plug‑and‑play convenience",
    "link": "https://www.amazon.com/s?k=Creality+Ender-3+Series&tag=zoepicks00-20",
-   "fill_tries": 8,
-   "fill_last": "Dec 5, 2026",
+   "fill_tries": 9,
+   "fill_last": "Dec 12, 2026",
    "fill_failed": true
   }
  ],
