@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-12T23:26:21.992564+00:00",
+ "updated": "2026-12-13T02:28:46.653362+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,23 +14,17 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1797117981.1508539,
- "last_report_ts": 1797085196.09123,
+ "last_run_ts": 1797128897.836562,
+ "last_report_ts": 1797128925.8816707,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
   "high": 1,
   "med": 0,
-  "low": 82
+  "low": 61
  },
  "recent_runs": [
-  {
-   "t": "2026-12-11T19:49:21",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-11T22:51:23",
    "score": 94,
@@ -84,47 +78,53 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-13T02:28:15",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
   {
-   "t": "2026-12-12T14:19:26",
-   "what": "IndexNow: 4 URL Bing ko bheje",
+   "t": "2026-12-12T17:21:56",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
    "ok": true
   },
   {
-   "t": "2026-12-12T14:19:56",
+   "t": "2026-12-12T20:24:09",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-12T20:24:09",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-12T23:26:21",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-12T23:26:21",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T02:28:17",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-13T02:28:17",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-13T02:28:45",
    "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
-   "t": "2026-12-12T17:21:56",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-12T17:21:56",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-12T20:24:09",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-12T20:24:09",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-12T23:26:21",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-12T23:26:21",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
    "ok": true
   }
  ]
