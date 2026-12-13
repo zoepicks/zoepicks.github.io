@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-12T23:44:30Z",
+ "updated": "2026-12-13T01:44:43Z",
  "cats": [
   {
    "key": "fashion",
@@ -25,6 +25,18 @@
  ],
  "items": {
   "fashion": [
+   {
+    "asin": "B0HRFBSK1F",
+    "name": "Smart Watches for Women Android iOS",
+    "pct": 78,
+    "rating": 5.0,
+    "t": 1797121090,
+    "img": "https://m.media-amazon.com/images/I/71xBERjgcHL.jpg",
+    "link": "https://www.amazon.com/dp/B0HRFBSK1F?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "89.99",
+    "cat": "fashion"
+   },
    {
     "asin": "B0BYNYWKC7",
     "name": "EverFoams Women's Fuzzy Slippers Warm Cozy Memory Foam…",
@@ -98,6 +110,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B06XZTZ7GB",
+    "name": "MATEIN Travel Laptop Backpack",
+    "pct": 45,
+    "rating": 4.7,
+    "t": 1797121015,
+    "img": "https://m.media-amazon.com/images/I/71ocYTnmgeL.jpg",
+    "link": "https://www.amazon.com/dp/B06XZTZ7GB?tag=zoepicks00-20",
+    "now": "18.68",
+    "was": "33.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0FJXZGFP3",
     "name": "Sports Bras for Women High Support Large Bust Racerback…",
     "pct": 50,
@@ -126,7 +150,7 @@
     "name": "Taygeer Travel Backpack",
     "pct": 37,
     "rating": 4.7,
-    "t": 1797039635,
+    "t": 1797121015,
     "img": "https://m.media-amazon.com/images/I/71K30PIVQmL.jpg",
     "link": "https://www.amazon.com/dp/B09MQWWP87?tag=zoepicks00-20",
     "now": "18.99",
@@ -582,18 +606,6 @@
   ],
   "home": [
    {
-    "asin": "B0HQJPDYLQ",
-    "name": "95KPa 10-in-1 Commercial Vacuum Sealer Double Heat Seal…",
-    "pct": 68,
-    "rating": 4.8,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/71MaBwYfqCL.jpg",
-    "link": "https://www.amazon.com/dp/B0HQJPDYLQ?tag=zoepicks00-20",
-    "now": "79.99",
-    "was": "249.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0HDP2GHC7",
     "name": "Humidifier Large Room",
     "pct": 55,
@@ -610,11 +622,23 @@
     "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
     "pct": 58,
     "rating": 4.6,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
     "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
     "now": "52.59",
     "was": "125.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0CNY1YVDD",
+    "name": "Chefman Air Fryer – 6 QT Compact Airfryer",
+    "pct": 50,
+    "rating": 4.6,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/71WCBoDBHsL.jpg",
+    "link": "https://www.amazon.com/dp/B0CNY1YVDD?tag=zoepicks00-20",
+    "now": "59.99",
+    "was": "119.99",
     "cat": "home"
    },
    {
@@ -634,7 +658,7 @@
     "name": "Ninja UltraCrush Pro Kitchen System",
     "pct": 45,
     "rating": 4.7,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/81MdinDfX3L.jpg",
     "link": "https://www.amazon.com/dp/B0G86TCCQS?tag=zoepicks00-20",
     "now": "119.99",
@@ -682,7 +706,7 @@
     "name": "Henckels Forged Accent 2 pc Paring Knife Set",
     "pct": 44,
     "rating": 4.5,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/51LIHZCM60L.jpg",
     "link": "https://www.amazon.com/dp/B09RTFBBQM?tag=zoepicks00-20",
     "now": "22.26",
@@ -702,27 +726,27 @@
     "cat": "home"
    },
    {
-    "asin": "B0HN5ZLP5K",
-    "name": "Ninja DualBrew Coffee Maker",
-    "pct": 40,
-    "rating": 4.7,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/71Ih7HZfjaL.jpg",
-    "link": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=zoepicks00-20",
-    "now": "119.98",
-    "was": "199.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0H9DC6DD8",
     "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
     "pct": 44,
     "rating": 4.2,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/61eOwCeEEKL.jpg",
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
     "was": "159.00",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HN5ZLP5K",
+    "name": "Ninja DualBrew Coffee Maker",
+    "pct": 40,
+    "rating": 4.6,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/71Ih7HZfjaL.jpg",
+    "link": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=zoepicks00-20",
+    "now": "119.98",
+    "was": "199.99",
     "cat": "home"
    },
    {
@@ -766,11 +790,23 @@
     "name": "Smoothie Blender Grinder Combo",
     "pct": 40,
     "rating": 4.4,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/711DikwDGHL.jpg",
     "link": "https://www.amazon.com/dp/B0HCNRZGS2?tag=zoepicks00-20",
     "now": "29.98",
     "was": "49.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0FR7HYFNP",
+    "name": "Chefman Crispinator Air Fryer 7-in-1",
+    "pct": 38,
+    "rating": 4.6,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/717+91CG5oL.jpg",
+    "link": "https://www.amazon.com/dp/B0FR7HYFNP?tag=zoepicks00-20",
+    "now": "99.99",
+    "was": "159.99",
     "cat": "home"
    },
    {
@@ -802,7 +838,7 @@
     "name": "Ganiza Immersion Blender 5 in 1 Hand Blender Max 1000W…",
     "pct": 38,
     "rating": 4.5,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/71lu4jmuo5L.jpg",
     "link": "https://www.amazon.com/dp/B0BVD58786?tag=zoepicks00-20",
     "now": "32.98",
@@ -823,18 +859,6 @@
     "cat": "home"
    },
    {
-    "asin": "B08DL8WH9V",
-    "name": "CHEFMAN Multifunctional Digital Air Fryer+ Rotisserie",
-    "pct": 39,
-    "rating": 4.3,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/711yiK2g06L.jpg",
-    "link": "https://www.amazon.com/dp/B08DL8WH9V?tag=zoepicks00-20",
-    "now": "84.94",
-    "was": "139.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0C5398TC4",
     "name": "CozyLux Queen Comforter Set",
     "pct": 38,
@@ -851,7 +875,7 @@
     "name": "Nespresso Vertuo Pop+ Coffee & Espresso Maker by Breville",
     "pct": 38,
     "rating": 4.3,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/71pAox7LzJL.jpg",
     "link": "https://www.amazon.com/dp/B0D712DKKD?tag=zoepicks00-20",
     "now": "99.00",
@@ -875,7 +899,7 @@
     "name": "CAROTE 26pcs Pots and Pans Set Non Stick Cookware Sets",
     "pct": 36,
     "rating": 4.5,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/818LlGeUuzL.jpg",
     "link": "https://www.amazon.com/dp/B0F9WBM8H3?tag=zoepicks00-20",
     "now": "139.98",
@@ -887,23 +911,11 @@
     "name": "Astercook Knife Set",
     "pct": 33,
     "rating": 4.8,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/714bnp4jQrL.jpg",
     "link": "https://www.amazon.com/dp/B0D9B96TBX?tag=zoepicks00-20",
     "now": "19.98",
     "was": "29.98",
-    "cat": "home"
-   },
-   {
-    "asin": "B0GP8SDMNW",
-    "name": "YETI Rambler 16 oz Travel Bottle",
-    "pct": 35,
-    "rating": 4.5,
-    "t": 1797039475,
-    "img": "https://m.media-amazon.com/images/I/510LmAuFQyL.jpg",
-    "link": "https://www.amazon.com/dp/B0GP8SDMNW?tag=zoepicks00-20",
-    "now": "20.80",
-    "was": "32.00",
     "cat": "home"
    },
    {
@@ -935,11 +947,23 @@
     "name": "Hamilton Beach 2-Way Programmable Coffee Maker & Single…",
     "pct": 33,
     "rating": 4.5,
-    "t": 1797039475,
+    "t": 1797120858,
     "img": "https://m.media-amazon.com/images/I/71N2-+T50pL.jpg",
     "link": "https://www.amazon.com/dp/B00EI7DPPI?tag=zoepicks00-20",
     "now": "59.95",
     "was": "88.95",
+    "cat": "home"
+   },
+   {
+    "asin": "B000TTSXNI",
+    "name": "Lasko Space Heater",
+    "pct": 32,
+    "rating": 4.5,
+    "t": 1797072516,
+    "img": "https://m.media-amazon.com/images/I/71Ul9ZUdnIL.jpg",
+    "link": "https://www.amazon.com/dp/B000TTSXNI?tag=zoepicks00-20",
+    "now": "54.49",
+    "was": "79.99",
     "cat": "home"
    }
   ],
@@ -985,7 +1009,7 @@
     "name": "16\" LED Drawing Board",
     "pct": 25,
     "rating": 4.5,
-    "t": 1797039307,
+    "t": 1797120691,
     "img": "https://m.media-amazon.com/images/I/81uMkh2zXgL.jpg",
     "link": "https://www.amazon.com/dp/B0H2VHPQY4?tag=zoepicks00-20",
     "now": "29.98",
