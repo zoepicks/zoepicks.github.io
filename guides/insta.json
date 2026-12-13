@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-13T05:01:08Z",
+ "updated": "2026-12-13T07:45:20Z",
  "cats": [
   {
    "key": "fashion",
@@ -38,6 +38,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0HQ71DHH6",
+    "name": "taopodo Smart Watches",
+    "pct": 67,
+    "rating": 4.9,
+    "t": 1797121090,
+    "img": "https://m.media-amazon.com/images/I/71W9g5+owLL.jpg",
+    "link": "https://www.amazon.com/dp/B0HQ71DHH6?tag=zoepicks00-20",
+    "now": "49.99",
+    "was": "149.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0DPMCH6GB",
     "name": "OOW Cozy House Slippers",
     "pct": 52,
@@ -70,18 +82,6 @@
     "img": "https://m.media-amazon.com/images/I/81k9ktNNgcL.jpg",
     "link": "https://www.amazon.com/dp/B0BYNXZ7QH?tag=zoepicks00-20",
     "now": "17.96",
-    "was": "35.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0GCVWZ7L9",
-    "name": "ESVAN Diaper Tote Bag Totepack Backpack 2 in 1",
-    "pct": 50,
-    "rating": 4.3,
-    "t": 1797075105,
-    "img": "https://m.media-amazon.com/images/I/71iK3qlunRL.jpg",
-    "link": "https://www.amazon.com/dp/B0GCVWZ7L9?tag=zoepicks00-20",
-    "now": "17.99",
     "was": "35.99",
     "cat": "fashion"
    },
@@ -328,6 +328,30 @@
   ],
   "beauty": [
    {
+    "asin": "B018ZXEO50",
+    "name": "Lancôme Cils Booster XL Enhancing Lash & Mascara Primer",
+    "pct": 83,
+    "rating": 4.6,
+    "t": 1797122443,
+    "img": "https://m.media-amazon.com/images/I/51GrLVY7scL.jpg",
+    "link": "https://www.amazon.com/dp/B018ZXEO50?tag=zoepicks00-20",
+    "now": "21.00",
+    "was": "123.53",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B08TPCHYLW",
+    "name": "Lancôme Lash Idôle Mascara",
+    "pct": 73,
+    "rating": 4.4,
+    "t": 1797122443,
+    "img": "https://m.media-amazon.com/images/I/51Nj0hcoopL.jpg",
+    "link": "https://www.amazon.com/dp/B08TPCHYLW?tag=zoepicks00-20",
+    "now": "15.00",
+    "was": "55.56",
+    "cat": "beauty"
+   },
+   {
     "asin": "B01AKTZFZU",
     "name": "IT Cosmetics Superhero Elastic Stretch Volumizing +…",
     "pct": 70,
@@ -340,6 +364,18 @@
     "cat": "beauty"
    },
    {
+    "asin": "B09SZ5JX2Y",
+    "name": "d'alba Piedmont White Truffle Double Serum All-in-one Multi…",
+    "pct": 65,
+    "rating": 4.4,
+    "t": 1797122443,
+    "img": "https://m.media-amazon.com/images/I/51PiPB7KKcL.jpg",
+    "link": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=zoepicks00-20",
+    "now": "14.99",
+    "was": "42.83",
+    "cat": "beauty"
+   },
+   {
     "asin": "B0D6ZVJ3K2",
     "name": "Sol de Janeiro Cheirosa Hair & Body Perfume Mist",
     "pct": 50,
@@ -349,30 +385,6 @@
     "link": "https://www.amazon.com/dp/B0D6ZVJ3K2?tag=zoepicks00-20",
     "now": "12.99",
     "was": "26.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0DKJ347ZJ",
-    "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
-    "pct": 51,
-    "rating": 4.4,
-    "t": 1797075103,
-    "img": "https://m.media-amazon.com/images/I/41zYE0+Tq3L.jpg",
-    "link": "https://www.amazon.com/dp/B0DKJ347ZJ?tag=zoepicks00-20",
-    "now": "13.64",
-    "was": "28.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B08D5XN8R4",
-    "name": "KUNDAL Honey & Macadamia Shampoo & Conditioner Set",
-    "pct": 45,
-    "rating": 4.4,
-    "t": 1797075106,
-    "img": "https://m.media-amazon.com/images/I/719RIvTNd1L.jpg",
-    "link": "https://www.amazon.com/dp/B08D5XN8R4?tag=zoepicks00-20",
-    "now": "20.34",
-    "was": "36.99",
     "cat": "beauty"
    },
    {
@@ -630,6 +642,54 @@
     "cat": "home"
    },
    {
+    "asin": "B0CMTT1WPV",
+    "name": "Bedsure Queen Size Comforter Set",
+    "pct": 57,
+    "rating": 4.5,
+    "t": 1797071516,
+    "img": "https://m.media-amazon.com/images/I/81iS4ERGmcL.jpg",
+    "link": "https://www.amazon.com/dp/B0CMTT1WPV?tag=zoepicks00-20",
+    "now": "29.99",
+    "was": "69.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0C648SZYL",
+    "name": "NICETOWN Natural Thick Linen Curtains 108 inches Long",
+    "pct": 56,
+    "rating": 4.5,
+    "t": 1797043773,
+    "img": "https://m.media-amazon.com/images/I/61VuzwEybAL.jpg",
+    "link": "https://www.amazon.com/dp/B0C648SZYL?tag=zoepicks00-20",
+    "now": "24.96",
+    "was": "56.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B08R6KMBQT",
+    "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
+    "pct": 54,
+    "rating": 4.5,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/71XyGxT1ITL.jpg",
+    "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=zoepicks00-20",
+    "now": "59.99",
+    "was": "129.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HH8K8BYJ",
+    "name": "Compct Vacuum Sealer",
+    "pct": 55,
+    "rating": 4.4,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/71ESkUWMMGL.jpg",
+    "link": "https://www.amazon.com/dp/B0HH8K8BYJ?tag=zoepicks00-20",
+    "now": "49.99",
+    "was": "109.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0CNY1YVDD",
     "name": "Chefman Air Fryer – 6 QT Compact Airfryer",
     "pct": 50,
@@ -663,18 +723,6 @@
     "link": "https://www.amazon.com/dp/B0G86TCCQS?tag=zoepicks00-20",
     "now": "119.99",
     "was": "219.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0B7JRZ6LX",
-    "name": "BEDELITE Fleece Queen Comforter Set",
-    "pct": 44,
-    "rating": 4.6,
-    "t": 1797071516,
-    "img": "https://m.media-amazon.com/images/I/71pudUiBJeL.jpg",
-    "link": "https://www.amazon.com/dp/B0B7JRZ6LX?tag=zoepicks00-20",
-    "now": "29.98",
-    "was": "53.99",
     "cat": "home"
    },
    {
@@ -847,6 +895,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0D9PM84JD",
+    "name": "Everlasting Comfort 6L Large Humidifier",
+    "pct": 39,
+    "rating": 4.3,
+    "t": 1797071573,
+    "img": "https://m.media-amazon.com/images/I/71BWstSUX6L.jpg",
+    "link": "https://www.amazon.com/dp/B0D9PM84JD?tag=zoepicks00-20",
+    "now": "42.99",
+    "was": "69.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0C5398TC4",
     "name": "CozyLux Queen Comforter Set",
     "pct": 38,
@@ -895,6 +955,18 @@
     "cat": "home"
    },
    {
+    "asin": "B01LX8I3R3",
+    "name": "KitchenAid 3.5 Cup Food Chopper KFC3516CU",
+    "pct": 36,
+    "rating": 4.5,
+    "t": 1797120858,
+    "img": "https://m.media-amazon.com/images/I/71b821iOFfL.jpg",
+    "link": "https://www.amazon.com/dp/B01LX8I3R3?tag=zoepicks00-20",
+    "now": "44.95",
+    "was": "69.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0D9B96TBX",
     "name": "Astercook Knife Set",
     "pct": 33,
@@ -905,69 +977,21 @@
     "now": "19.98",
     "was": "29.98",
     "cat": "home"
-   },
-   {
-    "asin": "B0HS6BDL38",
-    "name": "BedStory King Mattress 14 Inch",
-    "pct": 33,
-    "rating": 4.8,
-    "t": 1797122871,
-    "img": "https://m.media-amazon.com/images/I/81ARyY3o56L.jpg",
-    "link": "https://www.amazon.com/dp/B0HS6BDL38?tag=zoepicks00-20",
-    "now": "399.99",
-    "was": "599.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HGMYQH27",
-    "name": "Keurig K-Express Compact Single Serve Coffee Maker",
-    "pct": 36,
-    "rating": 4.3,
-    "t": 1797120858,
-    "img": "https://m.media-amazon.com/images/I/71zpb36F+5L.jpg",
-    "link": "https://www.amazon.com/dp/B0HGMYQH27?tag=zoepicks00-20",
-    "now": "69.99",
-    "was": "109.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B000TTV2QS",
-    "name": "Lasko Digital Space Heater",
-    "pct": 34,
-    "rating": 4.4,
-    "t": 1797072516,
-    "img": "https://m.media-amazon.com/images/I/614Yjb2kppL.jpg",
-    "link": "https://www.amazon.com/dp/B000TTV2QS?tag=zoepicks00-20",
-    "now": "52.49",
-    "was": "78.98",
-    "cat": "home"
-   },
-   {
-    "asin": "B000TTSXNI",
-    "name": "Lasko Space Heater",
-    "pct": 32,
-    "rating": 4.5,
-    "t": 1797072516,
-    "img": "https://m.media-amazon.com/images/I/71Ul9ZUdnIL.jpg",
-    "link": "https://www.amazon.com/dp/B000TTSXNI?tag=zoepicks00-20",
-    "now": "54.49",
-    "was": "79.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0G67239QQ",
-    "name": "YETI Rambler 20 oz Stainless Steel Vacuum Insulated Tumbler…",
-    "pct": 30,
-    "rating": 4.8,
-    "t": 1797120858,
-    "img": "https://m.media-amazon.com/images/I/51WV8pNBmIL.jpg",
-    "link": "https://www.amazon.com/dp/B0G67239QQ?tag=zoepicks00-20",
-    "now": "24.50",
-    "was": "35.00",
-    "cat": "home"
    }
   ],
   "kids": [
+   {
+    "asin": "B0CYCDTZ6G",
+    "name": "HelloBaby 6'' No WiFi Video Baby Monitor",
+    "pct": 48,
+    "rating": 4.4,
+    "t": 1797040617,
+    "img": "https://m.media-amazon.com/images/I/71+Z6E4Z6UL.jpg",
+    "link": "https://www.amazon.com/dp/B0CYCDTZ6G?tag=zoepicks00-20",
+    "now": "56.98",
+    "was": "109.99",
+    "cat": "kids"
+   },
    {
     "asin": "B09GM8JZM9",
     "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
@@ -1050,6 +1074,18 @@
     "link": "https://www.amazon.com/dp/B005SP2LWW?tag=zoepicks00-20",
     "now": "33.99",
     "was": "44.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0H5W6TJKQ",
+    "name": "Pawccoli Dog Stroller",
+    "pct": 20,
+    "rating": 4.7,
+    "t": 1797125606,
+    "img": "https://m.media-amazon.com/images/I/71CMBVvxLCL.jpg",
+    "link": "https://www.amazon.com/dp/B0H5W6TJKQ?tag=zoepicks00-20",
+    "now": "119.99",
+    "was": "149.99",
     "cat": "kids"
    },
    {
