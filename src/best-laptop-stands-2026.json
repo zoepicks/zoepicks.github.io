@@ -119,9 +119,15 @@
    "best_for": "People who dock at the same desk every day with an external keyboard and mouse.",
    "skip_if": "Your height needs change or you travel, because it is a fixed, solid piece",
    "link": "https://www.amazon.com/s?k=Rain+Design+mStand&tag=zoepicks00-20",
-   "fill_tries": 10,
+   "fill_tries": 0,
    "fill_last": "Dec 6, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B0HVFYFQJQ",
+   "image": "https://m.media-amazon.com/images/X/dawp/M/SdawpBTWpfw353f.jpg",
+   "image_asin": "B0HVFYFQJQ",
+   "amazon_price": "$6.00",
+   "amazon_price_asof": "Dec 13, 2026",
+   "amazon_listing": "Rain Design mStand"
   },
   {
    "name": "Nexstand K2",
@@ -152,8 +158,8 @@
    "best_for": "People who want Roost-style adjustability without Roost pricing, or a spare stand for the office.",
    "skip_if": "You fold and carry it every week, because the detents wear and may need replacing after about 18 months",
    "link": "https://www.amazon.com/s?k=Nexstand+K2&tag=zoepicks00-20",
-   "fill_tries": 10,
-   "fill_last": "Dec 6, 2026",
+   "fill_tries": 11,
+   "fill_last": "Dec 13, 2026",
    "fill_failed": true
   },
   {
@@ -187,8 +193,8 @@
    "best_for": "People who switch between sitting and standing, or present from a laptop.",
    "skip_if": "You want fast adjustment, because the tray is stiff",
    "link": "https://www.amazon.com/s?k=obVus+minder+Laptop+Tower+II&tag=zoepicks00-20",
-   "fill_tries": 10,
-   "fill_last": "Dec 6, 2026",
+   "fill_tries": 11,
+   "fill_last": "Dec 13, 2026",
    "fill_failed": true
   }
  ],
