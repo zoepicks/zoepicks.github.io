@@ -1,9 +1,8 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-14T18:31:06.284530+00:00",
- "boots_total": 64,
+ "updated": "2026-12-14T21:33:58.364455+00:00",
+ "boots_total": 65,
  "recent_boots_utc": [
-  "2026-11-07T07:55:02",
   "2026-11-13T05:00:02",
   "2026-11-15T20:08:26",
   "2026-11-15T20:46:04",
@@ -12,9 +11,10 @@
   "2026-11-19T13:22:31",
   "2026-11-20T10:47:45",
   "2026-11-20T11:59:46",
-  "2026-11-21T11:08:16"
+  "2026-11-21T11:08:16",
+  "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1797273065.5129404,
+ "last_run_ts": 1797284036.9592402,
  "last_report_ts": 1797262148.5854092,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
@@ -22,15 +22,9 @@
  "issues": {
   "high": 1,
   "med": 0,
-  "low": 60
+  "low": 51
  },
  "recent_runs": [
-  {
-   "t": "2026-12-13T14:54:01",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 3
-  },
   {
    "t": "2026-12-13T17:56:25",
    "score": 94,
@@ -84,19 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-14T21:33:55",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-14T12:26:46",
-   "what": "Search Console: 1/150 pages Google me indexed, 28d clicks 0, sitemap pending",
-   "ok": true
-  },
-  {
-   "t": "2026-12-14T12:26:46",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-14T12:26:46",
    "what": "IndexNow: 2 URL Bing ko bheje",
@@ -124,6 +114,16 @@
   },
   {
    "t": "2026-12-14T18:31:05",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-14T21:33:56",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-14T21:33:56",
    "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
    "ok": true
   }
