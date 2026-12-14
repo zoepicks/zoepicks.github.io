@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-13T14:54:08.692585+00:00",
+ "generated_at": "2026-12-14T03:02:34.447778+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 66
+   "low": 54
   },
   "avg_guide_words": 950,
   "todo": [
@@ -51,14 +51,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 17,
+    "count": 5,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-crib-bedding-2026/",
-     "/g/best-facial-serum-2026/",
-     "/g/best-sneaker-sealant-2026/"
+     "/g/best-cooking-pot-2026/",
+     "/g/best-gaming-controllers-2026/",
+     "/g/best-hammocks-2026/"
     ],
-    "detail": "load 4.21s"
+    "detail": "load 3.2s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,24 +74,24 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-13T08:32:32.462974+00:00",
+    "t": "2026-12-13T20:58:24.139726+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-13T11:34:27.351209+00:00",
+    "t": "2026-12-14T00:00:31.583979+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-13T14:54:01.752179+00:00",
+    "t": "2026-12-14T03:02:28.160958+00:00",
     "indexnow": {
-     "submitted": 3,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    }
   ]
@@ -149,13 +149,13 @@
  },
  "bots": {
   "today": {
-   "info": 91,
-   "warn": 5,
+   "info": 118,
+   "warn": 9,
    "error": 0
   },
   "last7d": {
-   "info": 977,
-   "warn": 52,
+   "info": 1004,
+   "warn": 56,
    "error": 5
   },
   "modules_with_errors_7d": [
@@ -172,17 +172,29 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 52
+    "warnings": 56
    }
   ],
   "collector": {
    "today": {
-    "total": 3,
+    "total": 5,
     "ok": 0,
-    "failed": 3,
+    "failed": 5,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 655,
+      "at": "2026-12-14T01:59:24Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49195331566"
+     },
+     {
+      "run": 654,
+      "at": "2026-12-13T19:58:07Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49156526152"
+     },
      {
       "run": 653,
       "at": "2026-12-13T13:57:34Z",
@@ -204,9 +216,9 @@
     ]
    },
    "last7d": {
-    "total": 33,
+    "total": 35,
     "ok": 3,
-    "failed": 30,
+    "failed": 32,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -275,8 +287,8 @@
   },
   "site_deploys": {
    "today": {
-    "total": 143,
-    "ok": 139,
+    "total": 144,
+    "ok": 140,
     "failed": 4,
     "cancelled": 0,
     "running": 0,
@@ -373,27 +385,27 @@
    {
     "module": "ZOESEO",
     "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
     "msg": "SEO heartbeat write failed: GitHub PUT contents/plan/seo-heartbeat.json -> 409: {\"message\":\"is at e92c83c9d227e2b4d17dd491a8e5aad4fc89f3fc but expected f697b99d"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -412,7 +424,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 157
+   "d30": 153
   },
   "open_topics": []
  },
