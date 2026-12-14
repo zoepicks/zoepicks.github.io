@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-14T16:30:15Z",
+ "updated": "2026-12-14T18:30:49Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -220,17 +220,17 @@
     "tier": "mid"
    },
    {
-    "asin": "B0HP1VZRLG",
-    "name": "VISCOFLEX Firm Queen Mattress 12 Inch Hybrid Queen Size…",
+    "asin": "B0HS6BDL38",
+    "name": "BedStory King Mattress 14 Inch",
     "pct": 33,
-    "rating": 4.7,
+    "rating": 4.8,
     "t": 1797208075,
-    "img": "https://m.media-amazon.com/images/I/916DZy5DxrL.jpg",
-    "link": "https://www.amazon.com/dp/B0HP1VZRLG?tag=zoepicks00-20",
-    "now": "219.99",
-    "was": "329.99",
+    "img": "https://m.media-amazon.com/images/I/81ARyY3o56L.jpg",
+    "link": "https://www.amazon.com/dp/B0HS6BDL38?tag=zoepicks00-20",
+    "now": "399.99",
+    "was": "599.99",
     "deal": "Limited time deal",
-    "reviews": 102,
+    "reviews": 53,
     "tier": "premium"
    }
   ],
@@ -4308,20 +4308,6 @@
     "label": "Mattresses",
     "items": [
      {
-      "asin": "B08CR4HZL5",
-      "name": "CozyLux King Comforter Set 102\"x90\" Dark Grey",
-      "pct": 24,
-      "rating": 4.5,
-      "t": 1797241466,
-      "img": "https://m.media-amazon.com/images/I/81h5lBDrl2L.jpg",
-      "link": "https://www.amazon.com/dp/B08CR4HZL5?tag=zoepicks00-20",
-      "now": "37.98",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 31002,
-      "tier": "budget"
-     },
-     {
       "asin": "B0HB4XYF3P",
       "name": "Xisynaptix Queen Size Mattresses",
       "pct": 33,
@@ -4330,7 +4316,7 @@
       "img": "https://m.media-amazon.com/images/I/71pkzukD-YL.jpg",
       "link": "https://www.amazon.com/dp/B0HB4XYF3P?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
+      "tier": "budget"
      },
      {
       "asin": "B0HP1VZRLG",
@@ -4344,6 +4330,20 @@
       "was": "329.99",
       "deal": "Limited time deal",
       "reviews": 102,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HS6BDL38",
+      "name": "BedStory King Mattress 14 Inch",
+      "pct": 33,
+      "rating": 4.8,
+      "t": 1797208075,
+      "img": "https://m.media-amazon.com/images/I/81ARyY3o56L.jpg",
+      "link": "https://www.amazon.com/dp/B0HS6BDL38?tag=zoepicks00-20",
+      "now": "399.99",
+      "was": "599.99",
+      "deal": "Limited time deal",
+      "reviews": 53,
       "tier": "premium"
      }
     ]
@@ -5742,24 +5742,6 @@
     ]
    },
    {
-    "key": "french-press",
-    "label": "French Press",
-    "items": [
-     {
-      "asin": "B0FXZXQYXD",
-      "name": "WORBIC 600ML French Press Coffee Maker 21OZ Camping Coffee…",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1797139680,
-      "img": "https://m.media-amazon.com/images/I/71w42OcNZPL.jpg",
-      "link": "https://www.amazon.com/dp/B0FXZXQYXD?tag=zoepicks00-20",
-      "now": "17.49",
-      "was": "24.99",
-      "reviews": 606
-     }
-    ]
-   },
-   {
     "key": "toaster-ovens",
     "label": "Toaster Ovens",
     "items": [
@@ -6025,6 +6007,11 @@
    {
     "key": "espresso-machines",
     "label": "Espresso Machines",
+    "items": []
+   },
+   {
+    "key": "french-press",
+    "label": "French Press",
     "items": []
    },
    {
@@ -6774,18 +6761,6 @@
       "img": "https://m.media-amazon.com/images/I/71rKAqvFNKL.jpg",
       "link": "https://www.amazon.com/dp/B09BKMNYQG?tag=zoepicks00-20",
       "reviews": 0
-     },
-     {
-      "asin": "B0DB23PPHL",
-      "name": "AstroAI Digital Clamp Meter Multimeter 2000 Counts Amp…",
-      "pct": 19,
-      "rating": 4.6,
-      "t": 1797139654,
-      "img": "https://m.media-amazon.com/images/I/81vM330h9wL.jpg",
-      "link": "https://www.amazon.com/dp/B0DB23PPHL?tag=zoepicks00-20",
-      "now": "23.58",
-      "was": "28.99",
-      "reviews": 9789
      }
     ]
    },
