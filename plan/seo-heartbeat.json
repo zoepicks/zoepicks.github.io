@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-14T09:06:46.410019+00:00",
+ "updated": "2026-12-14T12:26:48.106535+00:00",
  "boots_total": 64,
  "recent_boots_utc": [
   "2026-11-07T07:55:02",
@@ -14,7 +14,7 @@
   "2026-11-20T11:59:46",
   "2026-11-21T11:08:16"
  ],
- "last_run_ts": 1797239205.6278238,
+ "last_run_ts": 1797251206.5452323,
  "last_report_ts": 1797217379.3767312,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
@@ -22,15 +22,9 @@
  "issues": {
   "high": 1,
   "med": 0,
-  "low": 53
+  "low": 77
  },
  "recent_runs": [
-  {
-   "t": "2026-12-13T05:30:36",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-13T08:32:32",
    "score": 94,
@@ -84,30 +78,16 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-14T12:09:06",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 2
   }
  ],
  "recent_tasks": [
   {
-   "t": "2026-12-14T00:00:35",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-14T03:02:29",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-14T03:02:29",
-   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-14T03:02:59",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
    "t": "2026-12-14T06:04:52",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
    "ok": false
@@ -125,6 +105,26 @@
   {
    "t": "2026-12-14T09:06:45",
    "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-14T12:09:14",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-14T12:26:46",
+   "what": "Search Console: 1/150 pages Google me indexed, 28d clicks 0, sitemap pending",
+   "ok": true
+  },
+  {
+   "t": "2026-12-14T12:26:46",
+   "what": "SEO check: score 94 (+0), 370 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-14T12:26:46",
+   "what": "IndexNow: 2 URL Bing ko bheje",
    "ok": true
   }
  ]
