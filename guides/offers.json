@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-14T21:49:11Z",
+ "updated": "2026-12-14T23:49:20Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -3503,24 +3503,6 @@
     ]
    },
    {
-    "key": "hiking-boots",
-    "label": "Hiking Boots",
-    "items": [
-     {
-      "asin": "B0GD1B231X",
-      "name": "NORTIV 8 Waterproof Women's Hiking Boots Armadillo FieldLite",
-      "pct": 20,
-      "rating": 4.6,
-      "t": 1797161786,
-      "img": "https://m.media-amazon.com/images/I/71dZCUNVbDL.jpg",
-      "link": "https://www.amazon.com/dp/B0GD1B231X?tag=zoepicks00-20",
-      "now": "59.99",
-      "was": "74.99",
-      "reviews": 429
-     }
-    ]
-   },
-   {
     "key": "large-water-bottle",
     "label": "Large Water Bottle",
     "items": [
@@ -3567,6 +3549,11 @@
       "tier": "premium"
      }
     ]
+   },
+   {
+    "key": "hiking-boots",
+    "label": "Hiking Boots",
+    "items": []
    },
    {
     "key": "walking-pads",
@@ -7170,24 +7157,6 @@
     ]
    },
    {
-    "key": "step-stool",
-    "label": "Step Stool",
-    "items": [
-     {
-      "asin": "B09QCF79RT",
-      "name": "Foldable Plastic Step Stool",
-      "pct": 25,
-      "rating": 4.7,
-      "t": 1797161780,
-      "img": "https://m.media-amazon.com/images/I/719XVIz1OFL.jpg",
-      "link": "https://www.amazon.com/dp/B09QCF79RT?tag=zoepicks00-20",
-      "now": "14.99",
-      "was": "19.99",
-      "reviews": 30964
-     }
-    ]
-   },
-   {
     "key": "steering-wheel-cover",
     "label": "Steering Wheel Cover",
     "items": []
@@ -7200,6 +7169,11 @@
    {
     "key": "pressure-washers",
     "label": "Pressure Washers",
+    "items": []
+   },
+   {
+    "key": "step-stool",
+    "label": "Step Stool",
     "items": []
    }
   ],
@@ -7271,21 +7245,7 @@
       "link": "https://www.amazon.com/dp/B0GZ2XB8HM?tag=zoepicks00-20",
       "now": "42.99",
       "was": "66.99",
-      "reviews": 5760,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BYMYSH4Y",
-      "name": "Babelio No Bottom Bar Baby Gate",
-      "pct": 25,
-      "rating": 4.2,
-      "t": 1797161759,
-      "img": "https://m.media-amazon.com/images/I/81LYx0ay+fL.jpg",
-      "link": "https://www.amazon.com/dp/B0BYMYSH4Y?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "79.99",
-      "reviews": 6185,
-      "tier": "premium"
+      "reviews": 5760
      }
     ]
    },
