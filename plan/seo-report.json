@@ -1,84 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-14T03:02:28.160958+00:00",
+ "generated_at": "2026-12-14T15:28:39.640416+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-13T05:30:36.152303+00:00",
-   "score": 94,
-   "pages": 370,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 61
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex12"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-13T08:32:32.462974+00:00",
-   "score": 94,
-   "pages": 370,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 58
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex9"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-13T11:34:27.351209+00:00",
-   "score": 94,
-   "pages": 370,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 59
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex10"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-13T14:54:01.752179+00:00",
-   "score": 94,
-   "pages": 370,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 66
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex17"
-   ],
-   "avg_words": 950,
-   "why": "schedule",
-   "indexnow": 3
-  },
   {
    "t": "2026-12-13T17:56:25.347545+00:00",
    "score": 94,
@@ -154,6 +78,82 @@
    "avg_words": 950,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-14T06:04:51.054871+00:00",
+   "score": 94,
+   "pages": 370,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 58
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex9"
+   ],
+   "avg_words": 950,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-14T09:06:43.564018+00:00",
+   "score": 94,
+   "pages": 370,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 53
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex4"
+   ],
+   "avg_words": 950,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-14T12:09:06.548312+00:00",
+   "score": 94,
+   "pages": 370,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 77
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "slow_pagex28",
+    "desc_lengthx26",
+    "title_lengthx23"
+   ],
+   "avg_words": 950,
+   "why": "schedule",
+   "indexnow": 2
+  },
+  {
+   "t": "2026-12-14T15:28:39.640416+00:00",
+   "score": 94,
+   "pages": 370,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 56
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex7"
+   ],
+   "avg_words": 950,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -194,14 +194,14 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 5,
+   "count": 7,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-cooking-pot-2026/",
-    "/g/best-gaming-controllers-2026/",
-    "/g/best-hammocks-2026/"
+    "/g/best-wireless-charging-mouse-2026/",
+    "/g/best-le-creuset-pot-set-2026/",
+    "/g/best-shower-head-2026/"
    ],
-   "detail": "load 3.2s"
+   "detail": "load 3.19s"
   }
  ],
  "adsense_checklist": {
@@ -216,21 +216,21 @@
  "issue_counts": {
   "high": 1,
   "med": 0,
-  "low": 54
+  "low": 56
  },
  "avg_guide_words": 950,
  "slowest": [
   {
-   "url": "/g/best-gaming-laptops-under-1500-2026/budget/",
-   "secs": 3.26
+   "url": "/g/best-wireless-mouse-2026/",
+   "secs": 3.71
   },
   {
-   "url": "/g/best-cooking-pot-2026/",
-   "secs": 3.2
+   "url": "/g/best-coffee-makers-2026/",
+   "secs": 3.21
   },
   {
-   "url": "/g/best-hammocks-2026/",
-   "secs": 3.1
+   "url": "/g/best-wireless-charging-mouse-2026/",
+   "secs": 3.19
   }
  ],
  "broken_links": [],
@@ -393,7 +393,7 @@
    "s": 200,
    "t": 46,
    "d": 145,
-   "w": 810,
+   "w": 816,
    "i": 0,
    "h": "27dc5bfb89"
   },
@@ -519,7 +519,7 @@
    "s": 200,
    "t": 36,
    "d": 105,
-   "w": 729,
+   "w": 735,
    "i": 0,
    "h": "bae63a73b1"
   },
@@ -582,7 +582,7 @@
    "s": 200,
    "t": 44,
    "d": 54,
-   "w": 996,
+   "w": 994,
    "i": 1,
    "h": "5472abcdbf"
   },
@@ -717,7 +717,7 @@
    "s": 200,
    "t": 43,
    "d": 108,
-   "w": 917,
+   "w": 916,
    "i": 0,
    "h": "f2600faf3e"
   },
@@ -781,7 +781,7 @@
    "t": 35,
    "d": 50,
    "w": 821,
-   "i": 2,
+   "i": 1,
    "h": "d628e52db6"
   },
   {
@@ -790,7 +790,7 @@
    "t": 47,
    "d": 116,
    "w": 774,
-   "i": 0,
+   "i": 1,
    "h": "cc776584e8"
   },
   {
@@ -817,7 +817,7 @@
    "t": 42,
    "d": 95,
    "w": 687,
-   "i": 0,
+   "i": 1,
    "h": "24f89dec54"
   },
   {
@@ -826,7 +826,7 @@
    "t": 35,
    "d": 64,
    "w": 686,
-   "i": 1,
+   "i": 2,
    "h": "4c6d913e29"
   },
   {
@@ -861,7 +861,7 @@
    "s": 200,
    "t": 38,
    "d": 42,
-   "w": 720,
+   "w": 718,
    "i": 1,
    "h": "4eadc7f744"
   },
@@ -978,7 +978,7 @@
    "s": 200,
    "t": 34,
    "d": 89,
-   "w": 947,
+   "w": 948,
    "i": 0,
    "h": "ba75963772"
   },
@@ -1077,7 +1077,7 @@
    "s": 200,
    "t": 37,
    "d": 93,
-   "w": 1003,
+   "w": 1006,
    "i": 0,
    "h": "8e1d60bbf1"
   },
@@ -1167,7 +1167,7 @@
    "s": 200,
    "t": 33,
    "d": 118,
-   "w": 773,
+   "w": 780,
    "i": 0,
    "h": "2d2c79a96f"
   },
@@ -1176,7 +1176,7 @@
    "s": 200,
    "t": 36,
    "d": 114,
-   "w": 1353,
+   "w": 1352,
    "i": 0,
    "h": "a2e49628c6"
   },
@@ -1464,9 +1464,9 @@
    "s": 200,
    "t": 33,
    "d": 97,
-   "w": 947,
+   "w": 951,
    "i": 0,
-   "h": "0f08ee4f15"
+   "h": "6fec647abf"
   },
   {
    "u": "/g/best-leggings-2026/",
@@ -1527,7 +1527,7 @@
    "s": 200,
    "t": 55,
    "d": 74,
-   "w": 685,
+   "w": 691,
    "i": 0,
    "h": "77aa914659"
   },
@@ -1563,7 +1563,7 @@
    "s": 200,
    "t": 35,
    "d": 119,
-   "w": 938,
+   "w": 936,
    "i": 0,
    "h": "8475111e66"
   },
@@ -1662,7 +1662,7 @@
    "s": 200,
    "t": 55,
    "d": 132,
-   "w": 1491,
+   "w": 1498,
    "i": 0,
    "h": "1dde357660"
   },
@@ -2257,7 +2257,7 @@
    "t": 38,
    "d": 109,
    "w": 607,
-   "i": 0,
+   "i": 1,
    "h": "e42b59b66c"
   },
   {
@@ -2266,7 +2266,7 @@
    "t": 59,
    "d": 148,
    "w": 1725,
-   "i": 0,
+   "i": 1,
    "h": "940fcf6440"
   },
   {
@@ -2275,7 +2275,7 @@
    "t": 57,
    "d": 154,
    "w": 618,
-   "i": 1,
+   "i": 0,
    "h": "38f2331d8f"
   },
   {
@@ -2310,8 +2310,8 @@
    "s": 200,
    "t": 54,
    "d": 104,
-   "w": 604,
-   "i": 1,
+   "w": 606,
+   "i": 0,
    "h": "2b2617c447"
   },
   {
@@ -2329,7 +2329,7 @@
    "t": 49,
    "d": 153,
    "w": 899,
-   "i": 1,
+   "i": 0,
    "h": "d021494b2d"
   },
   {
@@ -2382,9 +2382,9 @@
    "s": 200,
    "t": 38,
    "d": 153,
-   "w": 1794,
+   "w": 1809,
    "i": 0,
-   "h": "e48f6084c3"
+   "h": "9a701c44a7"
   },
   {
    "u": "/g/best-fireproof-safes-2026/",
@@ -2445,7 +2445,7 @@
    "s": 200,
    "t": 58,
    "d": 150,
-   "w": 582,
+   "w": 588,
    "i": 0,
    "h": "7f9e5ea11c"
   },
@@ -2670,7 +2670,7 @@
    "s": 200,
    "t": 58,
    "d": 152,
-   "w": 2137,
+   "w": 2139,
    "i": 0,
    "h": "a1d413c796"
   },
@@ -2733,7 +2733,7 @@
    "s": 200,
    "t": 68,
    "d": 153,
-   "w": 1429,
+   "w": 1431,
    "i": 1,
    "h": "a7bfcb1157"
   },
@@ -2914,7 +2914,7 @@
    "t": 64,
    "d": 144,
    "w": 1946,
-   "i": 0,
+   "i": 1,
    "h": "e70c537612"
   },
   {
@@ -2923,7 +2923,7 @@
    "t": 51,
    "d": 119,
    "w": 1012,
-   "i": 0,
+   "i": 1,
    "h": "e25bcdeb4d"
   },
   {
@@ -3003,7 +3003,7 @@
    "s": 200,
    "t": 47,
    "d": 137,
-   "w": 747,
+   "w": 744,
    "i": 0,
    "h": "bd8a4ef60c"
   },
@@ -3138,7 +3138,7 @@
    "s": 200,
    "t": 42,
    "d": 146,
-   "w": 778,
+   "w": 777,
    "i": 0,
    "h": "76cab8ebe0"
   },
@@ -3156,7 +3156,7 @@
    "s": 200,
    "t": 38,
    "d": 128,
-   "w": 802,
+   "w": 806,
    "i": 0,
    "h": "899cb87608"
   },
@@ -3165,7 +3165,7 @@
    "s": 200,
    "t": 50,
    "d": 151,
-   "w": 796,
+   "w": 794,
    "i": 0,
    "h": "d007356ed0"
   },
@@ -3327,7 +3327,7 @@
    "s": 200,
    "t": 48,
    "d": 154,
-   "w": 718,
+   "w": 727,
    "i": 0,
    "h": "9c6d4cd737"
   },
@@ -3372,7 +3372,7 @@
    "s": 200,
    "t": 65,
    "d": 149,
-   "w": 1043,
+   "w": 1045,
    "i": 0,
    "h": "61a8a71721"
   },
@@ -3517,7 +3517,7 @@
    "t": 45,
    "d": 146,
    "w": 1460,
-   "i": 1,
+   "i": 0,
    "h": "fe577dcea4"
   },
   {
@@ -3568,34 +3568,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-12T23:26:18.744458+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-13T02:28:15.654035+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-13T05:30:36.152303+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-13T08:32:32.462974+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-13T11:34:27.351209+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3632,6 +3604,34 @@
   },
   {
    "t": "2026-12-14T03:02:28.160958+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-14T06:04:51.054871+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-14T09:06:43.564018+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-14T12:09:06.548312+00:00",
+   "indexnow": {
+    "submitted": 2,
+    "http": 200
+   }
+  },
+  {
+   "t": "2026-12-14T15:28:39.640416+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
