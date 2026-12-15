@@ -34,9 +34,9 @@
    "best_for": "Families and photographers who prioritize print quality",
    "skip_if": "You need the lowest possible price",
    "link": "https://www.amazon.com/s?k=Mpix+Online+Photo+Printing+Service&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Dec 9, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 15, 2026",
+   "fill_failed": true
   },
   {
    "name": "CVS Photo",
@@ -102,9 +102,9 @@
    "best_for": "Budget‑focused consumers",
    "skip_if": "You need top‑tier print quality",
    "link": "https://www.amazon.com/s?k=Walmart+Photo&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Dec 9, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 15, 2026",
+   "fill_failed": true
   },
   {
    "name": "Shutterfly",
@@ -170,9 +170,9 @@
    "best_for": "Prime members looking for simple printing",
    "skip_if": "You want extensive product variety",
    "link": "https://www.amazon.com/s?k=Amazon+Photo&tag=zoepicks00-20",
-   "fill_tries": 3,
-   "fill_last": "Dec 9, 2026",
-   "fill_failed": false
+   "fill_tries": 4,
+   "fill_last": "Dec 15, 2026",
+   "fill_failed": true
   }
  ],
  "verdict": {
