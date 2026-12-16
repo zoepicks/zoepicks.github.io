@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-16T01:11:56.219108+00:00",
+ "updated": "2026-12-16T04:14:20.912499+00:00",
  "boots_total": 65,
  "recent_boots_utc": [
   "2026-11-13T05:00:02",
@@ -14,8 +14,8 @@
   "2026-11-21T11:08:16",
   "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1797383515.457116,
- "last_report_ts": 1797350733.4655507,
+ "last_run_ts": 1797394433.948286,
+ "last_report_ts": 1797394460.1390686,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
@@ -25,12 +25,6 @@
   "low": 53
  },
  "recent_runs": [
-  {
-   "t": "2026-12-14T21:33:55",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-15T00:36:01",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-16T04:13:51",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-15T16:05:08",
-   "what": "SEO check: score 94 (+0), 371 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-15T16:05:33",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
-   "t": "2026-12-15T19:07:50",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
   {
    "t": "2026-12-15T19:07:50",
    "what": "SEO check: score 94 (+0), 371 pages, 1 high issue",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-16T01:11:55",
    "what": "SEO check: score 94 (+0), 371 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-16T04:13:53",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-16T04:13:53",
+   "what": "SEO check: score 94 (+0), 371 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-16T04:14:20",
+   "what": "Report + Claude brief repo me likhe",
    "ok": true
   }
  ]
