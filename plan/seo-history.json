@@ -1,81 +1,5 @@
 [
  {
-  "t": "2026-12-08T14:57:55.548774+00:00",
-  "score": 94,
-  "pages": 377,
-  "issues": {
-   "high": 1,
-   "med": 0,
-   "low": 65
-  },
-  "top": [
-   "contact_email_placeholderx1",
-   "title_lengthx27",
-   "desc_lengthx26",
-   "slow_pagex12"
-  ],
-  "avg_words": 957,
-  "why": "schedule",
-  "indexnow": 0
- },
- {
-  "t": "2026-12-08T18:00:17.742309+00:00",
-  "score": 94,
-  "pages": 377,
-  "issues": {
-   "high": 1,
-   "med": 0,
-   "low": 84
-  },
-  "top": [
-   "contact_email_placeholderx1",
-   "slow_pagex31",
-   "title_lengthx27",
-   "desc_lengthx26"
-  ],
-  "avg_words": 957,
-  "why": "schedule",
-  "indexnow": 0
- },
- {
-  "t": "2026-12-08T21:02:32.293284+00:00",
-  "score": 94,
-  "pages": 377,
-  "issues": {
-   "high": 1,
-   "med": 0,
-   "low": 66
-  },
-  "top": [
-   "contact_email_placeholderx1",
-   "title_lengthx27",
-   "desc_lengthx26",
-   "slow_pagex13"
-  ],
-  "avg_words": 957,
-  "why": "schedule",
-  "indexnow": 0
- },
- {
-  "t": "2026-12-09T00:04:49.351202+00:00",
-  "score": 94,
-  "pages": 377,
-  "issues": {
-   "high": 1,
-   "med": 0,
-   "low": 71
-  },
-  "top": [
-   "contact_email_placeholderx1",
-   "title_lengthx27",
-   "desc_lengthx26",
-   "slow_pagex18"
-  ],
-  "avg_words": 957,
-  "why": "schedule",
-  "indexnow": 0
- },
- {
   "t": "2026-12-09T03:07:28.680222+00:00",
   "score": 94,
   "pages": 377,
@@ -1139,6 +1063,84 @@
    "slow_pagex4"
   ],
   "avg_words": 951,
+  "why": "schedule",
+  "indexnow": 0
+ },
+ {
+  "t": "2026-12-16T07:16:14.969179+00:00",
+  "score": 94,
+  "pages": 371,
+  "issues": {
+   "high": 1,
+   "med": 0,
+   "low": 56
+  },
+  "top": [
+   "contact_email_placeholderx1",
+   "desc_lengthx26",
+   "title_lengthx23",
+   "slow_pagex7"
+  ],
+  "avg_words": 951,
+  "why": "schedule",
+  "indexnow": 3
+ },
+ {
+  "t": "2026-12-16T10:18:14.756626+00:00",
+  "score": 94,
+  "pages": 371,
+  "issues": {
+   "high": 2,
+   "med": 0,
+   "low": 59
+  },
+  "top": [
+   "http_errorx1",
+   "contact_email_placeholderx1",
+   "desc_lengthx26",
+   "title_lengthx23",
+   "slow_pagex10"
+  ],
+  "avg_words": 950,
+  "why": "schedule",
+  "indexnow": 1
+ },
+ {
+  "t": "2026-12-16T13:20:19.347661+00:00",
+  "score": 94,
+  "pages": 371,
+  "issues": {
+   "high": 1,
+   "med": 0,
+   "low": 57
+  },
+  "top": [
+   "contact_email_placeholderx1",
+   "desc_lengthx26",
+   "title_lengthx23",
+   "slow_pagex8"
+  ],
+  "avg_words": 952,
+  "why": "schedule",
+  "indexnow": 1
+ },
+ {
+  "t": "2026-12-16T16:40:13.557981+00:00",
+  "score": 94,
+  "pages": 371,
+  "issues": {
+   "high": 2,
+   "med": 0,
+   "low": 90
+  },
+  "top": [
+   "http_errorx1",
+   "contact_email_placeholderx1",
+   "slow_pagex41",
+   "desc_lengthx26",
+   "title_lengthx23"
+  ],
+  "avg_words": 949,
   "why": "schedule",
   "indexnow": 0
  }
