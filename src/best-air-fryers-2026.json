@@ -39,11 +39,11 @@
    "image": "https://m.media-amazon.com/images/I/71jfzcXideL.jpg",
    "image_asin": "B0CSZ7WBYW",
    "amazon_price": "$89.99",
-   "amazon_price_asof": "Dec 15, 2026",
+   "amazon_price_asof": "Dec 16, 2026",
    "amazon_listing": "Ninja Air Fryer Pro, 5 Qt, 4-in-1, Grey, AF141 | Air fry, roast, reheat, dehydrate, 1750W,",
    "amazon_rating": "4.7",
-   "amazon_reviews": 11390,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_reviews": 11405,
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "COSORI TurboBlaze Air Fryer",
@@ -74,11 +74,11 @@
    "image": "https://m.media-amazon.com/images/I/81R9sA3IyBL.jpg",
    "image_asin": "B0C33CHG99",
    "amazon_price": "$89.98",
-   "amazon_price_asof": "Dec 15, 2026",
+   "amazon_price_asof": "Dec 16, 2026",
    "amazon_listing": "Cosori TurboBlaze Air Fryer, 9-in-1, 6 Qt, PFAS-Free Ceramic Coating | 90°-450°F, 5 Fan Sp",
    "amazon_rating": "4.8",
-   "amazon_reviews": 22074,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_reviews": 22093,
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "Philips 3000 Series Dual Basket Air Fryer",
@@ -112,11 +112,11 @@
    "image": "https://m.media-amazon.com/images/I/51IkTA86BPL.jpg",
    "image_asin": "B0FJSDQRR8",
    "amazon_price": "$169.95",
-   "amazon_price_asof": "Dec 15, 2026",
+   "amazon_price_asof": "Dec 16, 2026",
    "amazon_listing": "Philips 3000 Series Dual Basket Air Fryer, 8 Ways to Cook, 9.5 Qt, Black | Auto-Sync finis",
    "amazon_rating": "4.3",
    "amazon_reviews": 30,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "Dreo ChefMaker Combi Fryer",
@@ -153,7 +153,7 @@
    "amazon_listing": "Dreo ChefMaker Combi Fryer, Cook like a pro with just the press of a button, Smart Air Fry",
    "amazon_rating": "4.2",
    "amazon_reviews": 759,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "Ninja Crispi",
@@ -186,11 +186,11 @@
    "image": "https://m.media-amazon.com/images/I/81ZQ2IX+XtL.jpg",
    "image_asin": "B0HBF7NS25",
    "amazon_price": "$249.99",
-   "amazon_price_asof": "Dec 15, 2026",
+   "amazon_price_asof": "Dec 16, 2026",
    "amazon_listing": "Ninja Crispi Pro Glass Air Fryer, 6-in-1, Amazon Exclusive Bone & Champagne | Max crisp, a",
    "amazon_rating": "4.6",
-   "amazon_reviews": 1836,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_reviews": 1846,
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "COSORI Iconic Air Fryer",
@@ -224,11 +224,11 @@
    "image": "https://m.media-amazon.com/images/I/71bScBr5vcL.jpg",
    "image_asin": "B0FJYK886N",
    "amazon_price": "$249.00",
-   "amazon_price_asof": "Dec 15, 2026",
+   "amazon_price_asof": "Dec 16, 2026",
    "amazon_listing": "Cosori Iconic Stainless Steel Air Fryer, 6.5Qt, PFAS Free Ceramic Coating | No BPA, No PFA",
    "amazon_rating": "4.8",
-   "amazon_reviews": 620,
-   "amazon_rating_asof": "Dec 15, 2026"
+   "amazon_reviews": 636,
+   "amazon_rating_asof": "Dec 16, 2026"
   },
   {
    "name": "Ninja Double Stack XL Air Fryer",
@@ -264,8 +264,8 @@
    "tabs": [
     "double-sided"
    ],
-   "fill_tries": 9,
-   "fill_last": "Dec 9, 2026",
+   "fill_tries": 10,
+   "fill_last": "Dec 16, 2026",
    "fill_failed": true
   },
   {
@@ -302,9 +302,15 @@
    "tabs": [
     "double-sided"
    ],
-   "fill_tries": 9,
+   "fill_tries": 0,
    "fill_last": "Dec 9, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B0HN4561WM",
+   "image": "https://m.media-amazon.com/images/X/dawp/M/VdawphK3m1TR3gX.png",
+   "image_asin": "B0HN4561WM",
+   "amazon_price": "$179.99",
+   "amazon_price_asof": "Dec 16, 2026",
+   "amazon_listing": "Cosori 9.0-Quart Dual Basket Air Fryer"
   },
   {
    "name": "Philips 5000 Series Dual‑Basket Air Fryer with Steam",
@@ -334,8 +340,8 @@
    "tabs": [
     "double-sided"
    ],
-   "fill_tries": 9,
-   "fill_last": "Dec 9, 2026",
+   "fill_tries": 10,
+   "fill_last": "Dec 16, 2026",
    "fill_failed": true
   }
  ],
