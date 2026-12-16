@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-15T21:53:13Z",
+ "updated": "2026-12-16T01:53:55Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -3393,19 +3393,6 @@
     "label": "Coolers",
     "items": [
      {
-      "asin": "B0HJB2BMZB",
-      "name": "Stanley All Day Julienne Soft Cooler Bag and Lunch Box",
-      "pct": 40,
-      "rating": 4.7,
-      "t": 1797249255,
-      "img": "https://m.media-amazon.com/images/I/7145T8MnpXL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJB2BMZB?tag=zoepicks00-20",
-      "now": "60.00",
-      "was": "100.00",
-      "reviews": 3664,
-      "tier": "budget"
-     },
-     {
       "asin": "B0B4WZB3TN",
       "name": "Igloo BMX Cooler | Insulated Hard Shell Ice Chest",
       "pct": 47,
@@ -3426,8 +3413,7 @@
       "link": "https://www.amazon.com/dp/B0H3CFQ6WY?tag=zoepicks00-20",
       "now": "211.25",
       "was": "325.00",
-      "reviews": 4968,
-      "tier": "premium"
+      "reviews": 4968
      }
     ]
    },
@@ -3648,18 +3634,6 @@
       "img": "https://m.media-amazon.com/images/I/81rwZ-MfUiL.jpg",
       "link": "https://www.amazon.com/dp/B0C64N8HQJ?tag=zoepicks00-20",
       "reviews": 0
-     },
-     {
-      "asin": "B08F5CB1YD",
-      "name": "Y- STOP Hammock Chair Hanging Rope Swing Chair",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1797249270,
-      "img": "https://m.media-amazon.com/images/I/71i9WRSCAVL.jpg",
-      "link": "https://www.amazon.com/dp/B08F5CB1YD?tag=zoepicks00-20",
-      "now": "39.97",
-      "was": "49.99",
-      "reviews": 13212
      }
     ]
    },
@@ -4173,18 +4147,6 @@
       "link": "https://www.amazon.com/dp/B0CMTT1WPV?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0D4996R9V",
-      "name": "Bedsure Cloud Comforter Set Queen Size",
-      "pct": 31,
-      "rating": 4.6,
-      "t": 1797249262,
-      "img": "https://m.media-amazon.com/images/I/91fH8w5boBL.jpg",
-      "link": "https://www.amazon.com/dp/B0D4996R9V?tag=zoepicks00-20",
-      "now": "49.98",
-      "was": "71.99",
-      "reviews": 3515
      }
     ]
    },
@@ -4445,25 +4407,6 @@
     ]
    },
    {
-    "key": "stanley-lunch-box",
-    "label": "Stanley Lunch Box",
-    "items": [
-     {
-      "asin": "B0HJB2BMZB",
-      "name": "Stanley All Day Julienne Soft Cooler Bag and Lunch Box",
-      "pct": 40,
-      "rating": 4.7,
-      "t": 1797249255,
-      "img": "https://m.media-amazon.com/images/I/7145T8MnpXL.jpg",
-      "link": "https://www.amazon.com/dp/B0HJB2BMZB?tag=zoepicks00-20",
-      "now": "60.00",
-      "was": "100.00",
-      "reviews": 3664,
-      "tier": "budget"
-     }
-    ]
-   },
-   {
     "key": "toaster-ovens",
     "label": "Toaster Ovens",
     "items": [
@@ -4563,24 +4506,6 @@
     ]
    },
    {
-    "key": "space-heaters",
-    "label": "Space Heaters",
-    "items": [
-     {
-      "asin": "B0CB65YF3J",
-      "name": "BEYOND HEAT 1500W Milkhouse Space Heater",
-      "pct": 16,
-      "rating": 4.3,
-      "t": 1797249249,
-      "img": "https://m.media-amazon.com/images/I/61UX95E3WrL.jpg",
-      "link": "https://www.amazon.com/dp/B0CB65YF3J?tag=zoepicks00-20",
-      "now": "35.99",
-      "was": "42.99",
-      "reviews": 1089
-     }
-    ]
-   },
-   {
     "key": "juicers",
     "label": "Juicers",
     "items": [
@@ -4615,6 +4540,11 @@
    {
     "key": "black-water-bottle",
     "label": "Black Water Bottle",
+    "items": []
+   },
+   {
+    "key": "stanley-lunch-box",
+    "label": "Stanley Lunch Box",
     "items": []
    },
    {
@@ -4670,6 +4600,11 @@
    {
     "key": "slim-toaster",
     "label": "Slim Toaster",
+    "items": []
+   },
+   {
+    "key": "space-heaters",
+    "label": "Space Heaters",
     "items": []
    },
    {
