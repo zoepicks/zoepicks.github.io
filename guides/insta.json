@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16T05:55:34Z",
+ "updated": "2026-12-16T07:55:51Z",
  "cats": [
   {
    "key": "fashion",
@@ -38,6 +38,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0DPMCH6GB",
+    "name": "OOW Cozy House Slippers",
+    "pct": 52,
+    "rating": 4.6,
+    "t": 1797393332,
+    "img": "https://m.media-amazon.com/images/I/61J3g8pdz7L.jpg",
+    "link": "https://www.amazon.com/dp/B0DPMCH6GB?tag=zoepicks00-20",
+    "now": "12.98",
+    "was": "26.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0C8QXYZJM",
     "name": "KEEN Women's Hyperport H2 Closed Toe Breathable Easy On…",
     "pct": 54,
@@ -50,11 +62,23 @@
     "cat": "fashion"
    },
    {
+    "asin": "B07VWT4XRG",
+    "name": "FITRELL 3 Pairs Compression Socks",
+    "pct": 52,
+    "rating": 4.4,
+    "t": 1797393332,
+    "img": "https://m.media-amazon.com/images/I/71CUmyhYe2L.jpg",
+    "link": "https://www.amazon.com/dp/B07VWT4XRG?tag=zoepicks00-20",
+    "now": "12.99",
+    "was": "26.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B0CLR6BB2F",
     "name": "Columbia Youth Glennaker Rain Jacket",
     "pct": 46,
     "rating": 4.6,
-    "t": 1797395579,
+    "t": 1797405911,
     "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
     "link": "https://www.amazon.com/dp/B0CLR6BB2F?tag=zoepicks00-20",
     "now": "27.00",
@@ -71,18 +95,6 @@
     "link": "https://www.amazon.com/dp/B0CSMN1X4W?tag=zoepicks00-20",
     "now": "17.99",
     "was": "33.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0BJZGD8SD",
-    "name": "EverFoams Women's Bootie Slippers Warm Soft House Shoes",
-    "pct": 44,
-    "rating": 4.6,
-    "t": 1797393332,
-    "img": "https://m.media-amazon.com/images/I/81bVmFu1lKL.jpg",
-    "link": "https://www.amazon.com/dp/B0BJZGD8SD?tag=zoepicks00-20",
-    "now": "19.99",
-    "was": "35.99",
     "cat": "fashion"
    },
    {
@@ -158,18 +170,6 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0FFJWRBP5",
-    "name": "Amazon Essentials x Sofia Grainge Women's Boxy Drop…",
-    "pct": 33,
-    "rating": 4.5,
-    "t": 1797395480,
-    "img": "https://m.media-amazon.com/images/I/81LzINnxOsL.jpg",
-    "link": "https://www.amazon.com/dp/B0FFJWRBP5?tag=zoepicks00-20",
-    "now": "12.73",
-    "was": "19.00",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0HGPVZRHS",
     "name": "JIZ Translucent Fleece Lined Tights Women",
     "pct": 32,
@@ -186,7 +186,7 @@
     "name": "Aoxjox Metamorph Sienna Twist Sports Bra",
     "pct": 33,
     "rating": 4.4,
-    "t": 1797395732,
+    "t": 1797405890,
     "img": "https://m.media-amazon.com/images/I/71YwOCw8RzL.jpg",
     "link": "https://www.amazon.com/dp/B0B11VVZM2?tag=zoepicks00-20",
     "now": "19.97",
@@ -278,6 +278,18 @@
     "cat": "fashion"
    },
    {
+    "asin": "B0D3F8H8SH",
+    "name": "Nike Women's Indy Light-Support Padded Adjustable Sports Bra",
+    "pct": 25,
+    "rating": 4.6,
+    "t": 1797395732,
+    "img": "https://m.media-amazon.com/images/I/71mMBVAj7zL.jpg",
+    "link": "https://www.amazon.com/dp/B0D3F8H8SH?tag=zoepicks00-20",
+    "now": "30.00",
+    "was": "40.00",
+    "cat": "fashion"
+   },
+   {
     "asin": "B09XK595PB",
     "name": "SKYSPER Small Hiking Backpack",
     "pct": 24,
@@ -301,18 +313,6 @@
     "link": "https://www.amazon.com/dp/B01AKTZFZU?tag=zoepicks00-20",
     "now": "19.60",
     "was": "65.33",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B09SZ5JX2Y",
-    "name": "d'alba Piedmont White Truffle Double Serum All-in-one Multi…",
-    "pct": 65,
-    "rating": 4.5,
-    "t": 1797393121,
-    "img": "https://m.media-amazon.com/images/I/51PiPB7KKcL.jpg",
-    "link": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=zoepicks00-20",
-    "now": "14.99",
-    "was": "42.83",
     "cat": "beauty"
    },
    {
@@ -650,31 +650,43 @@
     "now": "79.99",
     "was": "99.99",
     "cat": "beauty"
+   },
+   {
+    "asin": "B0DWSK5JYM",
+    "name": "Wavytalk 3 in 1 Curling Wand Set",
+    "pct": 20,
+    "rating": 4.3,
+    "t": 1797349220,
+    "img": "https://m.media-amazon.com/images/I/61KDXKh-h6L.jpg",
+    "link": "https://www.amazon.com/dp/B0DWSK5JYM?tag=zoepicks00-20",
+    "now": "39.98",
+    "was": "49.99",
+    "cat": "beauty"
    }
   ],
   "home": [
    {
-    "asin": "B08R6KMBQT",
-    "name": "Instant Pot Vortex Plus Mini 4 Qt 6-in-1 Air Fryer",
-    "pct": 54,
-    "rating": 4.5,
+    "asin": "B09G6QX21B",
+    "name": "McCook Knife Set Kitchen Steel Knife Block Set w Built-in…",
+    "pct": 58,
+    "rating": 4.6,
     "t": 1797393863,
-    "img": "https://m.media-amazon.com/images/I/71XyGxT1ITL.jpg",
-    "link": "https://www.amazon.com/dp/B08R6KMBQT?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "129.99",
+    "img": "https://m.media-amazon.com/images/I/81jVSsMr9HL.jpg",
+    "link": "https://www.amazon.com/dp/B09G6QX21B?tag=zoepicks00-20",
+    "now": "52.59",
+    "was": "125.99",
     "cat": "home"
    },
    {
-    "asin": "B0CNY1YVDD",
-    "name": "Chefman Air Fryer – 6 QT Compact Airfryer",
-    "pct": 50,
-    "rating": 4.6,
-    "t": 1797393863,
-    "img": "https://m.media-amazon.com/images/I/71WCBoDBHsL.jpg",
-    "link": "https://www.amazon.com/dp/B0CNY1YVDD?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "119.99",
+    "asin": "B0CMTT1WPV",
+    "name": "Bedsure Sage Green Comforter Set Queen Size",
+    "pct": 57,
+    "rating": 4.5,
+    "t": 1797403750,
+    "img": "https://m.media-amazon.com/images/I/91N1er5M6QL.jpg",
+    "link": "https://www.amazon.com/dp/B0CMTT1WPV?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "69.99",
     "cat": "home"
    },
    {
@@ -714,18 +726,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0GYJBWK1C",
-    "name": "CAROTE 22pcs Ceramic Cookware Set",
-    "pct": 41,
-    "rating": 4.7,
-    "t": 1797393863,
-    "img": "https://m.media-amazon.com/images/I/81EwLUIKtTL.jpg",
-    "link": "https://www.amazon.com/dp/B0GYJBWK1C?tag=zoepicks00-20",
-    "now": "79.97",
-    "was": "135.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0H9DC6DD8",
     "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
     "pct": 44,
@@ -735,18 +735,6 @@
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
     "was": "159.00",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HN5ZLP5K",
-    "name": "Ninja DualBrew Coffee Maker",
-    "pct": 40,
-    "rating": 4.6,
-    "t": 1797393863,
-    "img": "https://m.media-amazon.com/images/I/71Ih7HZfjaL.jpg",
-    "link": "https://www.amazon.com/dp/B0HN5ZLP5K?tag=zoepicks00-20",
-    "now": "119.97",
-    "was": "199.99",
     "cat": "home"
    },
    {
@@ -894,18 +882,6 @@
     "cat": "home"
    },
    {
-    "asin": "B08PDSH538",
-    "name": "HOMCOM Foldable Desk Wall Mounted Convertible Table",
-    "pct": 31,
-    "rating": 4.3,
-    "t": 1797393484,
-    "img": "https://m.media-amazon.com/images/I/71fGoMNWZsL.jpg",
-    "link": "https://www.amazon.com/dp/B08PDSH538?tag=zoepicks00-20",
-    "now": "116.99",
-    "was": "169.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0DC11YH4J",
     "name": "CHEFMAN 2 Qt Mini Air Fryer",
     "pct": 30,
@@ -982,7 +958,7 @@
     "name": "Wise Owl Outfitters Camping Hammock",
     "pct": 25,
     "rating": 4.8,
-    "t": 1797396564,
+    "t": 1797405460,
     "img": "https://m.media-amazon.com/images/I/81qvOMSivWL.jpg",
     "link": "https://www.amazon.com/dp/B0BSB8JMWY?tag=zoepicks00-20",
     "now": "35.91",
@@ -1002,6 +978,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0BR3STN87",
+    "name": "Linen Total Blackout Curtains",
+    "pct": 26,
+    "rating": 4.5,
+    "t": 1797396550,
+    "img": "https://m.media-amazon.com/images/I/7121kw+gfyL.jpg",
+    "link": "https://www.amazon.com/dp/B0BR3STN87?tag=zoepicks00-20",
+    "now": "29.63",
+    "was": "39.99",
+    "cat": "home"
+   },
+   {
     "asin": "B09B7SB46R",
     "name": "Emeril Lagasse 26QT French Door Multi-Function Air Fryer…",
     "pct": 25,
@@ -1012,33 +1000,33 @@
     "now": "157.49",
     "was": "209.99",
     "cat": "home"
+   },
+   {
+    "asin": "B0FBRQKXJX",
+    "name": "OffiGo 55\" L Shaped Electric Standing Desk",
+    "pct": 23,
+    "rating": 4.4,
+    "t": 1797396640,
+    "img": "https://m.media-amazon.com/images/I/71KRORnABcL.jpg",
+    "link": "https://www.amazon.com/dp/B0FBRQKXJX?tag=zoepicks00-20",
+    "now": "229.99",
+    "was": "299.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0BYSNXPR5",
+    "name": "Joydeco Blackout Patio Sliding Door Curtains",
+    "pct": 20,
+    "rating": 4.7,
+    "t": 1797396550,
+    "img": "https://m.media-amazon.com/images/I/71xEbsv8TWL.jpg",
+    "link": "https://www.amazon.com/dp/B0BYSNXPR5?tag=zoepicks00-20",
+    "now": "20.78",
+    "was": "25.99",
+    "cat": "home"
    }
   ],
   "kids": [
-   {
-    "asin": "B0H6M46TLF",
-    "name": "Loowoko LED Drawing Board",
-    "pct": 50,
-    "rating": 4.6,
-    "t": 1797393712,
-    "img": "https://m.media-amazon.com/images/I/81HgC47EshL.jpg",
-    "link": "https://www.amazon.com/dp/B0H6M46TLF?tag=zoepicks00-20",
-    "now": "17.99",
-    "was": "35.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B09GM8JZM9",
-    "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
-    "pct": 40,
-    "rating": 4.5,
-    "t": 1797395087,
-    "img": "https://m.media-amazon.com/images/I/613RCWv-M1L.jpg",
-    "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "99.99",
-    "cat": "kids"
-   },
    {
     "asin": "B0FLB3D1M9",
     "name": "Amazon Kids Tablet 8",
@@ -1049,6 +1037,18 @@
     "link": "https://www.amazon.com/dp/B0FLB3D1M9?tag=zoepicks00-20",
     "now": "129.99",
     "was": "229.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0F5FH77TT",
+    "name": "Amazon Kids Tablet 11",
+    "pct": 39,
+    "rating": 4.0,
+    "t": 1797393259,
+    "img": "https://m.media-amazon.com/images/I/61ptSfUZ2TL.jpg",
+    "link": "https://www.amazon.com/dp/B0F5FH77TT?tag=zoepicks00-20",
+    "now": "199.99",
+    "was": "329.99",
     "cat": "kids"
    },
    {
