@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-15T16:05:12.660521+00:00",
+ "generated_at": "2026-12-16T04:13:57.169415+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 73
+   "low": 53
   },
   "avg_guide_words": 951,
   "todo": [
@@ -38,18 +38,6 @@
    },
    {
     "sev": "low",
-    "code": "slow_page",
-    "count": 24,
-    "fix": "Slow pages ki images/HTML size kam karo.",
-    "example": [
-     "/g/best-apple-magic-mouse-2026/",
-     "/g/best-large-water-bottle-2026/",
-     "/g/best-workout-clothes-2026/"
-    ],
-    "detail": "load 3.21s"
-   },
-   {
-    "sev": "low",
     "code": "title_length",
     "count": 23,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
@@ -59,6 +47,18 @@
      "/g/best-self-cleaning-litter-boxes-2026/"
     ],
     "detail": "title 66 chars (best 25-65)"
+   },
+   {
+    "sev": "low",
+    "code": "slow_page",
+    "count": 4,
+    "fix": "Slow pages ki images/HTML size kam karo.",
+    "example": [
+     "/g/best-mac-mini-vs-imac-2026/",
+     "/g/best-running-shoes-2026/",
+     "/g/best-gaming-monitors-2026/"
+    ],
+    "detail": "load 3.4s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-15T09:42:22.032633+00:00",
+    "t": "2026-12-15T22:09:48.945317+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-15T12:44:30.313915+00:00",
+    "t": "2026-12-16T01:11:53.666862+00:00",
     "indexnow": {
-     "submitted": 1,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-15T16:05:06.858526+00:00",
+    "t": "2026-12-16T04:13:51.051263+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -149,13 +149,13 @@
  },
  "bots": {
   "today": {
-   "info": 102,
-   "warn": 6,
+   "info": 126,
+   "warn": 10,
    "error": 1
   },
   "last7d": {
-   "info": 834,
-   "warn": 50,
+   "info": 858,
+   "warn": 54,
    "error": 5
   },
   "modules_with_errors_7d": [
@@ -177,17 +177,29 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 48
+    "warnings": 52
    }
   ],
   "collector": {
    "today": {
-    "total": 4,
+    "total": 6,
     "ok": 0,
-    "failed": 4,
+    "failed": 6,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 666,
+      "at": "2026-12-16T02:28:20Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49701805643"
+     },
+     {
+      "run": 665,
+      "at": "2026-12-15T20:27:36Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49639680915"
+     },
      {
       "run": 664,
       "at": "2026-12-15T14:26:56Z",
@@ -215,9 +227,9 @@
     ]
    },
    "last7d": {
-    "total": 35,
+    "total": 37,
     "ok": 0,
-    "failed": 35,
+    "failed": 37,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -286,8 +298,8 @@
   },
   "site_deploys": {
    "today": {
-    "total": 136,
-    "ok": 132,
+    "total": 137,
+    "ok": 133,
     "failed": 3,
     "cancelled": 1,
     "running": 0,
@@ -376,29 +388,29 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 4 HIGH issue(s): fetch_failed, contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
     "module": "ZOEIMG",
     "level": "e",
     "msg": "zoe image run failed: GitHub PUT contents/src/best-juicers-2026.json -> 500: "
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOEDEALSCAN",
-    "level": "w",
-    "msg": "zoe deal scan: could not read guides/offers-scan.json: Expecting value: line 1 column 1 (char 0)"
-   },
-   {
-    "module": "ZOEHOT",
-    "level": "w",
-    "msg": "zoe hot: CI essentials rows unavailable: Expecting value: line 1 column 1 (char 0)"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -417,7 +429,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 151
+   "d30": 150
   },
   "open_topics": []
  },
