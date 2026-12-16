@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-16T01:53:55Z",
+ "updated": "2026-12-16T03:54:03Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -158,15 +158,29 @@
   ],
   "fitness_outdoor": [
    {
-    "asin": "B0GN8XHYV1",
-    "name": "HydroJug Ease2o 24oz Insulated Water Bottle",
-    "pct": 40,
+    "asin": "B0H4T5VQZF",
+    "name": "TOURIT 12oz Small Insulated Water Bottle Travel Flask Mug",
+    "pct": 10,
     "rating": 4.4,
-    "t": 1797317358,
-    "img": "https://m.media-amazon.com/images/I/51e76gZwHbL.jpg",
-    "link": "https://www.amazon.com/dp/B0GN8XHYV1?tag=zoepicks00-20",
-    "reviews": 0,
+    "t": 1797349331,
+    "img": "https://m.media-amazon.com/images/I/61FVVUOrOsL.jpg",
+    "link": "https://www.amazon.com/dp/B0H4T5VQZF?tag=zoepicks00-20",
+    "now": "13.49",
+    "was": "14.99",
+    "deal": "Limited time deal",
+    "reviews": 107,
     "tier": "budget"
+   },
+   {
+    "asin": "B08ZCM11J6",
+    "name": "Jetson Jupiter Kids 2-Wheel Light-Up Kick Scooter",
+    "pct": 42,
+    "rating": 4.5,
+    "t": 1797317339,
+    "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
+    "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "mid"
    },
    {
     "asin": "B0B4WZB3TN",
@@ -176,17 +190,6 @@
     "t": 1797317297,
     "img": "https://m.media-amazon.com/images/I/71X60LTt4ZL.jpg",
     "link": "https://www.amazon.com/dp/B0B4WZB3TN?tag=zoepicks00-20",
-    "reviews": 0,
-    "tier": "mid"
-   },
-   {
-    "asin": "B0CCHS2SRT",
-    "name": "YOSUDA Folding Exercise Bike",
-    "pct": 42,
-    "rating": 4.4,
-    "t": 1797317357,
-    "img": "https://m.media-amazon.com/images/I/710vrUaFxZL.jpg",
-    "link": "https://www.amazon.com/dp/B0CCHS2SRT?tag=zoepicks00-20",
     "reviews": 0,
     "tier": "premium"
    }
@@ -769,33 +772,6 @@
     "label": "Wireless Mouse",
     "items": [
      {
-      "asin": "B0BT48897L",
-      "name": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse",
-      "pct": 28,
-      "rating": 4.5,
-      "t": 1797321349,
-      "img": "https://m.media-amazon.com/images/I/51IXak2vOAL.jpg",
-      "link": "https://www.amazon.com/dp/B0BT48897L?tag=zoepicks00-20",
-      "now": "17.99",
-      "was": "24.99",
-      "deal": "Limited time deal",
-      "reviews": 3119,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GJ3JKKDB",
-      "name": "Wireless Keyboard and Mouse Combo",
-      "pct": 12,
-      "rating": 4.4,
-      "t": 1797321349,
-      "img": "https://m.media-amazon.com/images/I/71d0y6ATCZL.jpg",
-      "link": "https://www.amazon.com/dp/B0GJ3JKKDB?tag=zoepicks00-20",
-      "now": "29.98",
-      "was": "33.99",
-      "reviews": 1164,
-      "tier": "mid"
-     },
-     {
       "asin": "B0DQTW5TKF",
       "name": "RK ROYAL KLUDGE M3 Wireless Gaming Mouse",
       "pct": 50,
@@ -804,7 +780,20 @@
       "img": "https://m.media-amazon.com/images/I/510Ol3zhxBL.jpg",
       "link": "https://www.amazon.com/dp/B0DQTW5TKF?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "premium"
+      "tier": "budget"
+     },
+     {
+      "asin": "B0BT48897L",
+      "name": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse",
+      "pct": 28,
+      "rating": 4.5,
+      "t": 1797393036,
+      "img": "https://m.media-amazon.com/images/I/51IXak2vOAL.jpg",
+      "link": "https://www.amazon.com/dp/B0BT48897L?tag=zoepicks00-20",
+      "now": "17.99",
+      "was": "24.99",
+      "deal": "Limited time deal",
+      "reviews": 3120
      }
     ]
    },
@@ -1009,7 +998,7 @@
       "name": "Hearvo USB 3.0 HDMI KVM Switch",
       "pct": 30,
       "rating": 4.8,
-      "t": 1797321349,
+      "t": 1797393036,
       "img": "https://m.media-amazon.com/images/I/71mZ1LjRkdL.jpg",
       "link": "https://www.amazon.com/dp/B0HSRGC9X8?tag=zoepicks00-20",
       "now": "29.99",
@@ -2340,7 +2329,8 @@
       "now": "13.49",
       "was": "14.99",
       "deal": "Limited time deal",
-      "reviews": 107
+      "reviews": 107,
+      "tier": "budget"
      },
      {
       "asin": "B079DVW685",
@@ -3401,7 +3391,7 @@
       "img": "https://m.media-amazon.com/images/I/71X60LTt4ZL.jpg",
       "link": "https://www.amazon.com/dp/B0B4WZB3TN?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "mid"
+      "tier": "premium"
      },
      {
       "asin": "B0H3CFQ6WY",
@@ -3429,20 +3419,7 @@
       "t": 1797317357,
       "img": "https://m.media-amazon.com/images/I/710vrUaFxZL.jpg",
       "link": "https://www.amazon.com/dp/B0CCHS2SRT?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
-     },
-     {
-      "asin": "B0DCYYNM75",
-      "name": "PLENY Folding Exercise Bike",
-      "pct": 23,
-      "rating": 4.4,
-      "t": 1797256623,
-      "img": "https://m.media-amazon.com/images/I/71Zi5xglQsL.jpg",
-      "link": "https://www.amazon.com/dp/B0DCYYNM75?tag=zoepicks00-20",
-      "now": "99.99",
-      "was": "129.99",
-      "reviews": 1435
+      "reviews": 0
      }
     ]
    },
@@ -3458,7 +3435,8 @@
       "t": 1797317339,
       "img": "https://m.media-amazon.com/images/I/61HAjqBx0yL.jpg",
       "link": "https://www.amazon.com/dp/B08ZCM11J6?tag=zoepicks00-20",
-      "reviews": 0
+      "reviews": 0,
+      "tier": "mid"
      }
     ]
    },
@@ -3508,24 +3486,6 @@
     ]
    },
    {
-    "key": "camping-tents",
-    "label": "Camping Tents",
-    "items": [
-     {
-      "asin": "B0D7QG9H85",
-      "name": "Coleman Skydome 2/4/6/8 Person Camping Tent",
-      "pct": 32,
-      "rating": 4.3,
-      "t": 1797256610,
-      "img": "https://m.media-amazon.com/images/I/6138DA1X7uL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7QG9H85?tag=zoepicks00-20",
-      "now": "94.99",
-      "was": "139.99",
-      "reviews": 503
-     }
-    ]
-   },
-   {
     "key": "large-water-bottle",
     "label": "Large Water Bottle",
     "items": [
@@ -3551,6 +3511,11 @@
    {
     "key": "adjustable-dumbbells",
     "label": "Adjustable Dumbbells",
+    "items": []
+   },
+   {
+    "key": "camping-tents",
+    "label": "Camping Tents",
     "items": []
    },
    {
