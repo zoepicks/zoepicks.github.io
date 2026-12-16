@@ -3,14 +3,14 @@
  "types": {
   "accessories:computer-mouse": {
    "label": "Computer Mouse",
-   "tries": 1,
+   "tries": 2,
    "items": [
     {
      "asin": "B0HSRGC9X8",
      "name": "Hearvo USB 3.0 HDMI KVM Switch",
      "pct": 30,
      "rating": 4.8,
-     "t": 1797321349,
+     "t": 1797393036,
      "img": "https://m.media-amazon.com/images/I/71mZ1LjRkdL.jpg",
      "link": "https://www.amazon.com/dp/B0HSRGC9X8?tag=zoepicks00-20",
      "now": "29.99",
@@ -21,44 +21,30 @@
      "_price": 29.99
     }
    ],
-   "scanned": "2026-12-15T07:55:49.714649+00:00",
+   "scanned": "2026-12-16T03:50:36.575248+00:00",
    "via": "sweep"
   },
   "accessories:wireless-mouse": {
    "label": "Wireless Mouse",
-   "tries": 1,
+   "tries": 2,
    "items": [
     {
      "asin": "B0BT48897L",
      "name": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse",
      "pct": 28,
      "rating": 4.5,
-     "t": 1797321349,
+     "t": 1797393036,
      "img": "https://m.media-amazon.com/images/I/51IXak2vOAL.jpg",
      "link": "https://www.amazon.com/dp/B0BT48897L?tag=zoepicks00-20",
      "now": "17.99",
      "was": "24.99",
      "deal": "Limited time deal",
-     "reviews": 3119,
+     "reviews": 3120,
      "_title": "Logitech M350s Pebble 2 Bluetooth Wireless Mouse - Tonal White | Slim Bluetooth, Portable, Lightweight, Customizable Butto...",
      "_price": 17.99
-    },
-    {
-     "asin": "B0GJ3JKKDB",
-     "name": "Wireless Keyboard and Mouse Combo",
-     "pct": 12,
-     "rating": 4.4,
-     "t": 1797321349,
-     "img": "https://m.media-amazon.com/images/I/71d0y6ATCZL.jpg",
-     "link": "https://www.amazon.com/dp/B0GJ3JKKDB?tag=zoepicks00-20",
-     "now": "29.98",
-     "was": "33.99",
-     "reviews": 1164,
-     "_title": "Wireless Keyboard and Mouse Combo, Typewriter Keyboard, Magnetic Wrist Rest | Full-Size, Cute Round Keycaps, Smart Sleep M...",
-     "_price": 29.98
     }
    ],
-   "scanned": "2026-12-15T07:55:49.714649+00:00",
+   "scanned": "2026-12-16T03:50:36.575248+00:00",
    "via": "sweep"
   },
   "beauty_health:deodorants": {
@@ -18984,10 +18970,10 @@
  },
  "sweeps": {
   "accessories": {
-   "at": "2026-12-15T07:55:49.714649+00:00",
+   "at": "2026-12-16T03:50:36.575248+00:00",
    "pages": 5,
-   "cards": 118,
-   "offer_cards": 118,
+   "cards": 120,
+   "offer_cards": 120,
    "types_hit": 2,
    "types": 22
   },
