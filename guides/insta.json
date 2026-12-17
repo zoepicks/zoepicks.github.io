@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-16T22:02:31Z",
+ "updated": "2026-12-17T02:02:57Z",
  "cats": [
   {
    "key": "fashion",
@@ -215,6 +215,18 @@
     "link": "https://www.amazon.com/dp/B0B11VVZM2?tag=zoepicks00-20",
     "now": "19.97",
     "was": "29.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0FJ2ZFQ6H",
+    "name": "ENCOOL Leakproof Insulated Water Bottle",
+    "pct": 32,
+    "rating": 4.5,
+    "t": 1797471867,
+    "img": "https://m.media-amazon.com/images/I/61ns5g9YSdL.jpg",
+    "link": "https://www.amazon.com/dp/B0FJ2ZFQ6H?tag=zoepicks00-20",
+    "now": "16.98",
+    "was": "24.99",
     "cat": "fashion"
    },
    {
@@ -702,6 +714,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0G8LSRXDT",
+    "name": "bubba Dualsip Insulated Stainless Steel Water Bottle",
+    "pct": 50,
+    "rating": 4.4,
+    "t": 1797471867,
+    "img": "https://m.media-amazon.com/images/I/61wNnJY6aXL.jpg",
+    "link": "https://www.amazon.com/dp/B0G8LSRXDT?tag=zoepicks00-20",
+    "now": "14.99",
+    "was": "29.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0G86TCCQS",
     "name": "Ninja UltraCrush Pro Kitchen System",
     "pct": 45,
@@ -1024,21 +1048,21 @@
     "now": "25.99",
     "was": "39.99",
     "cat": "home"
-   },
-   {
-    "asin": "B073429DV2",
-    "name": "YnM 15lbs Weighted Blanket",
-    "pct": 34,
-    "rating": 4.6,
-    "t": 1797414171,
-    "img": "https://m.media-amazon.com/images/I/81QeulNCBOL.jpg",
-    "link": "https://www.amazon.com/dp/B073429DV2?tag=zoepicks00-20",
-    "now": "23.89",
-    "was": "35.99",
-    "cat": "home"
    }
   ],
   "kids": [
+   {
+    "asin": "B0GZ2XB8HM",
+    "name": "InnoTruth 27-36.6 in Wide Baby Gate",
+    "pct": 40,
+    "rating": 4.5,
+    "t": 1797471480,
+    "img": "https://m.media-amazon.com/images/I/71ACJnzDOfL.jpg",
+    "link": "https://www.amazon.com/dp/B0GZ2XB8HM?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "66.99",
+    "cat": "kids"
+   },
    {
     "asin": "B0FLB3D1M9",
     "name": "Amazon Kids Tablet 8",
@@ -1076,15 +1100,87 @@
     "cat": "kids"
    },
    {
-    "asin": "B0FR3R68RP",
-    "name": "Dog Cat Stroller for Small/Medium Pets",
+    "asin": "B0CX999YMH",
+    "name": "Mamazing Ultra Air Lightweight Baby Travel Stroller",
+    "pct": 24,
+    "rating": 4.6,
+    "t": 1797471798,
+    "img": "https://m.media-amazon.com/images/I/71aWyYdDT8L.jpg",
+    "link": "https://www.amazon.com/dp/B0CX999YMH?tag=zoepicks00-20",
+    "now": "189.99",
+    "was": "249.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0BYMYSH4Y",
+    "name": "Babelio No Bottom Bar Baby Gate",
+    "pct": 25,
+    "rating": 4.2,
+    "t": 1797471480,
+    "img": "https://m.media-amazon.com/images/I/81LYx0ay+fL.jpg",
+    "link": "https://www.amazon.com/dp/B0BYMYSH4Y?tag=zoepicks00-20",
+    "now": "59.98",
+    "was": "79.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0DJ18ZWYQ",
+    "name": "LEGO Botanicals Lucky Bamboo Building Set",
     "pct": 20,
+    "rating": 4.9,
+    "t": 1797471677,
+    "img": "https://m.media-amazon.com/images/I/71uY4UvQEfL.jpg",
+    "link": "https://www.amazon.com/dp/B0DJ18ZWYQ?tag=zoepicks00-20",
+    "now": "23.99",
+    "was": "29.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0CDCL6Y5T",
+    "name": "LEGO Icons Tiny Plants 10329",
+    "pct": 20,
+    "rating": 4.9,
+    "t": 1797471677,
+    "img": "https://m.media-amazon.com/images/I/81SEw3QMkkL.jpg",
+    "link": "https://www.amazon.com/dp/B0CDCL6Y5T?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "49.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0G2T2471K",
+    "name": "LEGO Shrek: Shrek, Donkey & Puss in Boots 72423",
+    "pct": 20,
+    "rating": 4.9,
+    "t": 1797471677,
+    "img": "https://m.media-amazon.com/images/I/81GSJzA4laL.jpg",
+    "link": "https://www.amazon.com/dp/B0G2T2471K?tag=zoepicks00-20",
+    "now": "103.95",
+    "was": "129.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0D5M79THH",
+    "name": "Konssy 6 Pack Baby Beanie Hats",
+    "pct": 21,
     "rating": 4.5,
-    "t": 1797451371,
-    "img": "https://m.media-amazon.com/images/I/81nXrusiGpL.jpg",
-    "link": "https://www.amazon.com/dp/B0FR3R68RP?tag=zoepicks00-20",
-    "now": "127.85",
-    "was": "159.99",
+    "t": 1797471499,
+    "img": "https://m.media-amazon.com/images/I/710avj3AJOL.jpg",
+    "link": "https://www.amazon.com/dp/B0D5M79THH?tag=zoepicks00-20",
+    "now": "14.98",
+    "was": "18.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0G5QHSJBB",
+    "name": "LEGO Disney Princess Advent Calendar 2026 43298",
+    "pct": 20,
+    "rating": 4.6,
+    "t": 1797471627,
+    "img": "https://m.media-amazon.com/images/I/81kedRkq0EL.jpg",
+    "link": "https://www.amazon.com/dp/B0G5QHSJBB?tag=zoepicks00-20",
+    "now": "35.99",
+    "was": "44.99",
     "cat": "kids"
    }
   ]
