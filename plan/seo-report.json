@@ -1,85 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-16T16:40:13.557981+00:00",
+ "generated_at": "2026-12-17T04:49:09.860914+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-15T19:07:49.150468+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 82
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex33",
-    "desc_lengthx26",
-    "title_lengthx23"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-15T22:09:48.945317+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 4,
-    "med": 0,
-    "low": 56
-   },
-   "top": [
-    "fetch_failedx3",
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex7"
-   ],
-   "avg_words": 938,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-16T01:11:53.666862+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 53
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex4"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-16T04:13:51.051263+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 53
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex4"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-16T07:16:14.969179+00:00",
    "score": 94,
@@ -157,19 +80,85 @@
    "avg_words": 949,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-16T19:43:00.540777+00:00",
+   "score": 94,
+   "pages": 371,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 71
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex22"
+   ],
+   "avg_words": 952,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-16T22:45:13.251377+00:00",
+   "score": 94,
+   "pages": 371,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 70
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex21"
+   ],
+   "avg_words": 952,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-17T01:47:07.636945+00:00",
+   "score": 94,
+   "pages": 371,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 58
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex9"
+   ],
+   "avg_words": 952,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-17T04:49:09.860914+00:00",
+   "score": 94,
+   "pages": 371,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 61
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx23",
+    "slow_pagex12"
+   ],
+   "avg_words": 952,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
-  {
-   "sev": "high",
-   "code": "http_error",
-   "count": 1,
-   "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-   "example": [
-    "/g/best-photo-prints-2026/"
-   ],
-   "detail": "HTTP 503"
-  },
   {
    "sev": "high",
    "code": "contact_email_placeholder",
@@ -179,18 +168,6 @@
     "(site)"
    ],
    "detail": "contact/privacy page pe asli email nahi laga (placeholder dikh raha hai) - AdSense se pehle lagao"
-  },
-  {
-   "sev": "low",
-   "code": "slow_page",
-   "count": 41,
-   "fix": "Slow pages ki images/HTML size kam karo.",
-   "example": [
-    "/g/best-wireless-charging-mouse-2026/",
-    "/g/best-le-creuset-pot-set-2026/",
-    "/g/best-5g-router-2026/"
-   ],
-   "detail": "load 3.1s"
   },
   {
    "sev": "low",
@@ -215,6 +192,18 @@
     "/g/best-self-cleaning-litter-boxes-2026/"
    ],
    "detail": "title 66 chars (best 25-65)"
+  },
+  {
+   "sev": "low",
+   "code": "slow_page",
+   "count": 12,
+   "fix": "Slow pages ki images/HTML size kam karo.",
+   "example": [
+    "/g/best-pc-controllers-2026/",
+    "/g/best-projectors-2026/",
+    "/g/best-e-readers-2026/"
+   ],
+   "detail": "load 3.2s"
   }
  ],
  "adsense_checklist": {
@@ -222,28 +211,28 @@
   "contact_email_set": false,
   "guides_live": 365,
   "guides_enough_20plus": true,
-  "thin_guides": 1,
+  "thin_guides": 0,
   "own_domain": false,
   "no_broken_links": true
  },
  "issue_counts": {
-  "high": 2,
+  "high": 1,
   "med": 0,
-  "low": 90
+  "low": 61
  },
- "avg_guide_words": 949,
+ "avg_guide_words": 952,
  "slowest": [
   {
-   "url": "/g/best-le-creuset-pot-set-2026/",
-   "secs": 7.21
+   "url": "/g/best-camping-tents-2026/",
+   "secs": 5.79
   },
   {
-   "url": "/g/best-strollers-2026/colorful-baby/",
-   "secs": 6.3
+   "url": "/g/best-usb-microphones-2026/",
+   "secs": 5.7
   },
   {
-   "url": "/g/best-bluetooth-speakers-2026/small/",
-   "secs": 5.0
+   "url": "/g/best-playstation-5-2026/accessories/",
+   "secs": 5.5
   }
  ],
  "broken_links": [],
@@ -511,12 +500,12 @@
   },
   {
    "u": "/g/best-photo-prints-2026/",
-   "s": 503,
-   "t": 0,
-   "d": 0,
-   "w": 0,
-   "i": 1,
-   "h": "86bab4e514"
+   "s": 200,
+   "t": 36,
+   "d": 132,
+   "w": 988,
+   "i": 0,
+   "h": "3b2250a1d0"
   },
   {
    "u": "/g/best-lego-advent-calendar-2026/",
@@ -803,7 +792,7 @@
    "t": 47,
    "d": 116,
    "w": 774,
-   "i": 1,
+   "i": 0,
    "h": "cc776584e8"
   },
   {
@@ -830,7 +819,7 @@
    "t": 42,
    "d": 95,
    "w": 687,
-   "i": 1,
+   "i": 0,
    "h": "24f89dec54"
   },
   {
@@ -1019,7 +1008,7 @@
    "t": 33,
    "d": 118,
    "w": 1137,
-   "i": 1,
+   "i": 0,
    "h": "2de0ef47ba"
   },
   {
@@ -1028,7 +1017,7 @@
    "t": 42,
    "d": 102,
    "w": 883,
-   "i": 1,
+   "i": 0,
    "h": "02c4b3f4aa"
   },
   {
@@ -1037,7 +1026,7 @@
    "t": 31,
    "d": 150,
    "w": 842,
-   "i": 1,
+   "i": 0,
    "h": "3f3e198d89"
   },
   {
@@ -1046,7 +1035,7 @@
    "t": 52,
    "d": 124,
    "w": 741,
-   "i": 1,
+   "i": 0,
    "h": "902ac0fca1"
   },
   {
@@ -1055,7 +1044,7 @@
    "t": 34,
    "d": 63,
    "w": 763,
-   "i": 2,
+   "i": 1,
    "h": "3dc68fe205"
   },
   {
@@ -1064,7 +1053,7 @@
    "t": 35,
    "d": 156,
    "w": 1224,
-   "i": 1,
+   "i": 0,
    "h": "3470f3fbce"
   },
   {
@@ -2171,7 +2160,7 @@
    "t": 48,
    "d": 154,
    "w": 663,
-   "i": 0,
+   "i": 1,
    "h": "36048c43d3"
   },
   {
@@ -2180,7 +2169,7 @@
    "t": 59,
    "d": 88,
    "w": 884,
-   "i": 0,
+   "i": 1,
    "h": "37bb282e41"
   },
   {
@@ -2387,7 +2376,7 @@
    "t": 57,
    "d": 154,
    "w": 1234,
-   "i": 1,
+   "i": 0,
    "h": "fcbcfe5a66"
   },
   {
@@ -2405,7 +2394,7 @@
    "t": 52,
    "d": 156,
    "w": 613,
-   "i": 1,
+   "i": 0,
    "h": "aa5e5b4903"
   },
   {
@@ -2423,7 +2412,7 @@
    "t": 62,
    "d": 122,
    "w": 576,
-   "i": 1,
+   "i": 0,
    "h": "4ecef5a874"
   },
   {
@@ -2432,7 +2421,7 @@
    "t": 52,
    "d": 155,
    "w": 875,
-   "i": 1,
+   "i": 0,
    "h": "b359c1c345"
   },
   {
@@ -2441,7 +2430,7 @@
    "t": 57,
    "d": 155,
    "w": 700,
-   "i": 1,
+   "i": 0,
    "h": "d03a5390f2"
   },
   {
@@ -2666,7 +2655,7 @@
    "t": 50,
    "d": 145,
    "w": 1092,
-   "i": 1,
+   "i": 0,
    "h": "73bbdf2921"
   },
   {
@@ -2675,7 +2664,7 @@
    "t": 55,
    "d": 154,
    "w": 1468,
-   "i": 1,
+   "i": 0,
    "h": "04c2d79c4f"
   },
   {
@@ -2801,7 +2790,7 @@
    "t": 58,
    "d": 142,
    "w": 935,
-   "i": 0,
+   "i": 1,
    "h": "e676789cb9"
   },
   {
@@ -2846,7 +2835,7 @@
    "t": 54,
    "d": 153,
    "w": 1234,
-   "i": 0,
+   "i": 1,
    "h": "ecefaf0460"
   },
   {
@@ -2873,7 +2862,7 @@
    "t": 53,
    "d": 148,
    "w": 1385,
-   "i": 0,
+   "i": 1,
    "h": "8e815f4aab"
   },
   {
@@ -2891,7 +2880,7 @@
    "t": 54,
    "d": 150,
    "w": 1711,
-   "i": 0,
+   "i": 1,
    "h": "8f7c534b5e"
   },
   {
@@ -2900,7 +2889,7 @@
    "t": 63,
    "d": 130,
    "w": 2325,
-   "i": 0,
+   "i": 1,
    "h": "dd2d7c5e2e"
   },
   {
@@ -2909,7 +2898,7 @@
    "t": 58,
    "d": 152,
    "w": 1700,
-   "i": 0,
+   "i": 1,
    "h": "306fa84534"
   },
   {
@@ -2918,7 +2907,7 @@
    "t": 70,
    "d": 156,
    "w": 1679,
-   "i": 1,
+   "i": 2,
    "h": "bb6ee9bff5"
   },
   {
@@ -2927,7 +2916,7 @@
    "t": 64,
    "d": 144,
    "w": 1946,
-   "i": 0,
+   "i": 1,
    "h": "e70c537612"
   },
   {
@@ -2936,7 +2925,7 @@
    "t": 51,
    "d": 119,
    "w": 1012,
-   "i": 1,
+   "i": 0,
    "h": "e25bcdeb4d"
   },
   {
@@ -2981,7 +2970,7 @@
    "t": 60,
    "d": 152,
    "w": 1857,
-   "i": 1,
+   "i": 0,
    "h": "fa89ac7af7"
   },
   {
@@ -2990,7 +2979,7 @@
    "t": 47,
    "d": 155,
    "w": 1489,
-   "i": 0,
+   "i": 1,
    "h": "8dc819f42a"
   },
   {
@@ -3188,7 +3177,7 @@
    "t": 50,
    "d": 151,
    "w": 794,
-   "i": 1,
+   "i": 0,
    "h": "d007356ed0"
   },
   {
@@ -3206,7 +3195,7 @@
    "t": 59,
    "d": 155,
    "w": 875,
-   "i": 1,
+   "i": 0,
    "h": "ce8374769c"
   },
   {
@@ -3215,7 +3204,7 @@
    "t": 55,
    "d": 151,
    "w": 780,
-   "i": 1,
+   "i": 0,
    "h": "6c6d7ca86c"
   },
   {
@@ -3224,7 +3213,7 @@
    "t": 58,
    "d": 154,
    "w": 1002,
-   "i": 1,
+   "i": 0,
    "h": "8607d8ef25"
   },
   {
@@ -3233,7 +3222,7 @@
    "t": 61,
    "d": 157,
    "w": 777,
-   "i": 1,
+   "i": 0,
    "h": "0d61fe5d6c"
   },
   {
@@ -3251,7 +3240,7 @@
    "t": 55,
    "d": 151,
    "w": 765,
-   "i": 1,
+   "i": 0,
    "h": "1102e21ab0"
   },
   {
@@ -3296,7 +3285,7 @@
    "t": 36,
    "d": 110,
    "w": 829,
-   "i": 1,
+   "i": 0,
    "h": "37abea2b12"
   },
   {
@@ -3305,7 +3294,7 @@
    "t": 54,
    "d": 157,
    "w": 1082,
-   "i": 1,
+   "i": 0,
    "h": "ea56a2ad2c"
   },
   {
@@ -3314,7 +3303,7 @@
    "t": 39,
    "d": 153,
    "w": 753,
-   "i": 1,
+   "i": 0,
    "h": "4ff45f3cfa"
   },
   {
@@ -3323,7 +3312,7 @@
    "t": 49,
    "d": 156,
    "w": 726,
-   "i": 1,
+   "i": 0,
    "h": "0f911147ce"
   },
   {
@@ -3332,7 +3321,7 @@
    "t": 50,
    "d": 157,
    "w": 630,
-   "i": 1,
+   "i": 0,
    "h": "c8d3ad17fa"
   },
   {
@@ -3341,7 +3330,7 @@
    "t": 64,
    "d": 154,
    "w": 724,
-   "i": 1,
+   "i": 0,
    "h": "b50d84de58"
   },
   {
@@ -3350,7 +3339,7 @@
    "t": 48,
    "d": 154,
    "w": 719,
-   "i": 1,
+   "i": 0,
    "h": "9c6d4cd737"
   },
   {
@@ -3359,7 +3348,7 @@
    "t": 72,
    "d": 151,
    "w": 758,
-   "i": 2,
+   "i": 1,
    "h": "c7425318de"
   },
   {
@@ -3368,7 +3357,7 @@
    "t": 63,
    "d": 144,
    "w": 874,
-   "i": 1,
+   "i": 0,
    "h": "9d004739eb"
   },
   {
@@ -3377,7 +3366,7 @@
    "t": 67,
    "d": 107,
    "w": 1007,
-   "i": 2,
+   "i": 1,
    "h": "a047ab7555"
   },
   {
@@ -3386,7 +3375,7 @@
    "t": 57,
    "d": 154,
    "w": 682,
-   "i": 1,
+   "i": 0,
    "h": "bd2cff509e"
   },
   {
@@ -3395,7 +3384,7 @@
    "t": 65,
    "d": 149,
    "w": 1045,
-   "i": 1,
+   "i": 0,
    "h": "61a8a71721"
   },
   {
@@ -3422,7 +3411,7 @@
    "t": 83,
    "d": 151,
    "w": 537,
-   "i": 1,
+   "i": 2,
    "h": "5628892d30"
   },
   {
@@ -3431,7 +3420,7 @@
    "t": 76,
    "d": 147,
    "w": 728,
-   "i": 2,
+   "i": 1,
    "h": "20ae7e72ac"
   },
   {
@@ -3440,7 +3429,7 @@
    "t": 65,
    "d": 148,
    "w": 1201,
-   "i": 1,
+   "i": 0,
    "h": "3d1a46b29e"
   },
   {
@@ -3449,7 +3438,7 @@
    "t": 40,
    "d": 150,
    "w": 723,
-   "i": 1,
+   "i": 0,
    "h": "05f394a5dd"
   },
   {
@@ -3458,7 +3447,7 @@
    "t": 32,
    "d": 156,
    "w": 1103,
-   "i": 1,
+   "i": 0,
    "h": "747160199d"
   },
   {
@@ -3467,7 +3456,7 @@
    "t": 81,
    "d": 155,
    "w": 932,
-   "i": 2,
+   "i": 1,
    "h": "d622d82a27"
   },
   {
@@ -3476,7 +3465,7 @@
    "t": 80,
    "d": 154,
    "w": 1000,
-   "i": 2,
+   "i": 1,
    "h": "739f13e8e0"
   },
   {
@@ -3590,34 +3579,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-15T12:44:30.313915+00:00",
-   "indexnow": {
-    "submitted": 1,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-15T16:05:06.858526+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-15T19:07:49.150468+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-15T22:09:48.945317+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-16T01:11:53.666862+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3654,6 +3615,34 @@
   },
   {
    "t": "2026-12-16T16:40:13.557981+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-16T19:43:00.540777+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-16T22:45:13.251377+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-17T01:47:07.636945+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-17T04:49:09.860914+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
