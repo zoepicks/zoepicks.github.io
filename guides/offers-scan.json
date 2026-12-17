@@ -1,6 +1,68 @@
 {
  "v": 1,
- "types": {},
+ "types": {
+  "accessories:computer-mouse": {
+   "label": "Computer Mouse",
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0HSRGC9X8",
+     "name": "Hearvo USB 3.0 HDMI KVM Switch",
+     "pct": 30,
+     "rating": 4.8,
+     "t": 1797522813,
+     "img": "https://m.media-amazon.com/images/I/71mZ1LjRkdL.jpg",
+     "link": "https://www.amazon.com/dp/B0HSRGC9X8?tag=zoepicks00-20",
+     "now": "29.99",
+     "was": "42.99",
+     "deal": "Limited time deal",
+     "reviews": 68,
+     "_title": "Hearvo USB 3.0 HDMI KVM Switch for 2 Computers 1 Monitor, 4K@60Hz, S7232H | Share Keyboard, Mouse, Hard Drives and Printe...",
+     "_price": 29.99
+    },
+    {
+     "asin": "B0DCVP49FN",
+     "name": "Uineer Wireless Mouse",
+     "pct": 10,
+     "rating": 4.5,
+     "t": 1797522813,
+     "img": "https://m.media-amazon.com/images/I/61c7KwAT++L.jpg",
+     "link": "https://www.amazon.com/dp/B0DCVP49FN?tag=zoepicks00-20",
+     "now": "12.14",
+     "was": "13.49",
+     "deal": "Limited time deal",
+     "reviews": 10056,
+     "_title": "Uineer Wireless Mouse, 2.4GHz Rechargeable Computer Mouse, Battery Display | Stable 2.4GHz USB-A Connection, Rechargeable ...",
+     "_price": 12.14
+    }
+   ],
+   "scanned": "2026-12-17T15:53:33.276474+00:00",
+   "via": "sweep"
+  },
+  "accessories:wireless-mouse": {
+   "label": "Wireless Mouse",
+   "tries": 1,
+   "items": [
+    {
+     "asin": "B0DCVP49FN",
+     "name": "Uineer Wireless Mouse",
+     "pct": 10,
+     "rating": 4.5,
+     "t": 1797522813,
+     "img": "https://m.media-amazon.com/images/I/61c7KwAT++L.jpg",
+     "link": "https://www.amazon.com/dp/B0DCVP49FN?tag=zoepicks00-20",
+     "now": "12.14",
+     "was": "13.49",
+     "deal": "Limited time deal",
+     "reviews": 10056,
+     "_title": "Uineer Wireless Mouse, 2.4GHz Rechargeable Computer Mouse, Battery Display | Stable 2.4GHz USB-A Connection, Rechargeable ...",
+     "_price": 12.14
+    }
+   ],
+   "scanned": "2026-12-17T15:53:33.276474+00:00",
+   "via": "sweep"
+  }
+ },
  "essentials": {
   "q": {
    "toilet paper": "2026-12-17T15:40:02.291378+00:00",
@@ -9097,6 +9159,16 @@
     "deal_text": "Limited time deal",
     "deal_checked_at": "2026-12-17T15:40:02.291378+00:00"
    }
+  }
+ },
+ "sweeps": {
+  "accessories": {
+   "at": "2026-12-17T15:53:33.276474+00:00",
+   "pages": 5,
+   "cards": 120,
+   "offer_cards": 119,
+   "types_hit": 2,
+   "types": 22
   }
  }
 }
