@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-17T09:58:09Z",
+ "updated": "2026-12-17T11:58:20Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -1680,53 +1680,6 @@
     ]
    },
    {
-    "key": "wireless-earbuds",
-    "label": "Wireless Earbuds",
-    "items": [
-     {
-      "asin": "B0GHY652MM",
-      "name": "JBL Tune 530BT (2026)",
-      "pct": 50,
-      "rating": 4.6,
-      "t": 1797447889,
-      "img": "https://m.media-amazon.com/images/I/71IzQEfDYyL.jpg",
-      "link": "https://www.amazon.com/dp/B0GHY652MM?tag=zoepicks00-20",
-      "now": "29.95",
-      "was": "59.95",
-      "deal": "Limited time deal",
-      "reviews": 644,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0C1QQYP53",
-      "name": "JBL Tune Flex - True Wireless Noise Cancelling Earbuds",
-      "pct": 55,
-      "rating": 4.1,
-      "t": 1797488738,
-      "img": "https://m.media-amazon.com/images/I/61PPlQVg8xL.jpg",
-      "link": "https://www.amazon.com/dp/B0C1QQYP53?tag=zoepicks00-20",
-      "now": "44.95",
-      "was": "99.95",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HT3R4RCT",
-      "name": "Acer Wireless Gaming Headset",
-      "pct": 41,
-      "rating": 4.3,
-      "t": 1797448260,
-      "img": "https://m.media-amazon.com/images/I/71vITAIgSJL.jpg",
-      "link": "https://www.amazon.com/dp/B0HT3R4RCT?tag=zoepicks00-20",
-      "now": "52.98",
-      "was": "89.99",
-      "deal": "Limited time deal",
-      "reviews": 79,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "bluetooth-speakers",
     "label": "Bluetooth Speakers",
     "items": [
@@ -1766,6 +1719,53 @@
       "img": "https://m.media-amazon.com/images/I/815nga8GBqL.jpg",
       "link": "https://www.amazon.com/dp/B0BC27MM5Z?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "wireless-earbuds",
+    "label": "Wireless Earbuds",
+    "items": [
+     {
+      "asin": "B0GHY652MM",
+      "name": "JBL Tune 530BT (2026)",
+      "pct": 50,
+      "rating": 4.6,
+      "t": 1797447889,
+      "img": "https://m.media-amazon.com/images/I/71IzQEfDYyL.jpg",
+      "link": "https://www.amazon.com/dp/B0GHY652MM?tag=zoepicks00-20",
+      "now": "29.95",
+      "was": "59.95",
+      "deal": "Limited time deal",
+      "reviews": 644,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0GMTNSFR3",
+      "name": "JBL Tune 730BT (2026): Wireless Over-Ear Headphones…",
+      "pct": 50,
+      "rating": 4.5,
+      "t": 1797447889,
+      "img": "https://m.media-amazon.com/images/I/719cE5C0vML.jpg",
+      "link": "https://www.amazon.com/dp/B0GMTNSFR3?tag=zoepicks00-20",
+      "now": "44.95",
+      "was": "89.95",
+      "reviews": 522,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HT3R4RCT",
+      "name": "Acer Wireless Gaming Headset",
+      "pct": 41,
+      "rating": 4.3,
+      "t": 1797448260,
+      "img": "https://m.media-amazon.com/images/I/71vITAIgSJL.jpg",
+      "link": "https://www.amazon.com/dp/B0HT3R4RCT?tag=zoepicks00-20",
+      "now": "52.98",
+      "was": "89.99",
+      "deal": "Limited time deal",
+      "reviews": 79,
       "tier": "premium"
      }
     ]
@@ -2254,30 +2254,15 @@
     "label": "Hoodies",
     "items": [
      {
-      "asin": "B0BKPX2JST",
-      "name": "MAGCOMSEN Men's Active Hoodies Fleece Lined Sweatshirts…",
-      "pct": 64,
-      "rating": 4.5,
-      "t": 1797488737,
-      "img": "https://m.media-amazon.com/images/I/81L5izku57L.jpg",
-      "link": "https://www.amazon.com/dp/B0BKPX2JST?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "54.99",
+      "asin": "B09ZNSQRRT",
+      "name": "V VALANCH Men's Zip Up Hoodie Fleece Winter Jacket Warm…",
+      "pct": 57,
+      "rating": 4.4,
+      "t": 1797488777,
+      "img": "https://m.media-amazon.com/images/I/61128vHpeRL.jpg",
+      "link": "https://www.amazon.com/dp/B09ZNSQRRT?tag=zoepicks00-20",
       "reviews": 0,
       "tier": "budget"
-     },
-     {
-      "asin": "B0FVB5755S",
-      "name": "GAP Men's Heritage Logo Pullover Hoodie",
-      "pct": 58,
-      "rating": 4.7,
-      "t": 1797488738,
-      "img": "https://m.media-amazon.com/images/I/61ehzvbm0XL.jpg",
-      "link": "https://www.amazon.com/dp/B0FVB5755S?tag=zoepicks00-20",
-      "now": "21.03",
-      "was": "49.99",
-      "reviews": 0,
-      "tier": "mid"
      },
      {
       "asin": "B091JYX54W",
@@ -2288,6 +2273,19 @@
       "img": "https://m.media-amazon.com/images/I/6158NLrE41L.jpg",
       "link": "https://www.amazon.com/dp/B091JYX54W?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "mid"
+     },
+     {
+      "asin": "B09YPRWH1T",
+      "name": "SCODI Men's Flannel Shirt Jacket Fleece Sherpa Lined Plaid…",
+      "pct": 50,
+      "rating": 4.5,
+      "t": 1797447969,
+      "img": "https://m.media-amazon.com/images/I/61nqHKST+bL.jpg",
+      "link": "https://www.amazon.com/dp/B09YPRWH1T?tag=zoepicks00-20",
+      "now": "39.98",
+      "was": "79.99",
+      "reviews": 2607,
       "tier": "premium"
      }
     ]
