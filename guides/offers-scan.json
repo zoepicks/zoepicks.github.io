@@ -6645,9 +6645,25 @@
   },
   "beauty_health:electric-toothbrushes": {
    "label": "Electric Toothbrushes",
-   "tries": 1,
-   "items": [],
-   "scanned": "2026-12-15T15:17:27.422330+00:00"
+   "tries": 2,
+   "items": [
+    {
+     "asin": "B07HFG93GK",
+     "name": "Aquasonic Duo - Dual Handle Ultra Whitening 40,000 VPM…",
+     "pct": 20,
+     "rating": 4.6,
+     "t": 1797475121,
+     "img": "https://m.media-amazon.com/images/I/71IZPwr5csL.jpg",
+     "link": "https://www.amazon.com/dp/B07HFG93GK?tag=zoepicks00-20",
+     "now": "47.95",
+     "was": "59.95",
+     "deal": "Limited time deal",
+     "reviews": 29095,
+     "_title": "Aquasonic Duo - Dual Handle Ultra Whitening 40,000 VPM Wireless Charging Electric ToothBrushes - 3 Modes with Smart Timers...",
+     "_price": 47.95
+    }
+   ],
+   "scanned": "2026-12-17T02:38:41.566093+00:00"
   },
   "beauty_health:epilators": {
    "label": "Epilators",
