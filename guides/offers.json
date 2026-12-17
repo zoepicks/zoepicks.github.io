@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2026-12-17T19:59:22Z",
+ "updated": "2026-12-17T21:59:30Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -494,14 +494,17 @@
     "tier": "budget"
    },
    {
-    "asin": "B0FWBH9ZF9",
-    "name": "Wavytalk Power Wave Hair Crimper",
-    "pct": 43,
-    "rating": 4.3,
-    "t": 1797488800,
-    "img": "https://m.media-amazon.com/images/I/61E+OHPYiUL.jpg",
-    "link": "https://www.amazon.com/dp/B0FWBH9ZF9?tag=zoepicks00-20",
-    "reviews": 0,
+    "asin": "B0F2937DQQ",
+    "name": "Astercook 21 Pcs Pots and Pans Set Non Stick",
+    "pct": 40,
+    "rating": 4.5,
+    "t": 1797523690,
+    "img": "https://m.media-amazon.com/images/I/71QGP9TL77L.jpg",
+    "link": "https://www.amazon.com/dp/B0F2937DQQ?tag=zoepicks00-20",
+    "now": "59.98",
+    "was": "99.98",
+    "deal": "Limited time deal",
+    "reviews": 10402,
     "tier": "mid"
    },
    {
@@ -2683,24 +2686,6 @@
     ]
    },
    {
-    "key": "sports-bra",
-    "label": "Sports Bra",
-    "items": [
-     {
-      "asin": "B0D3F8H8SH",
-      "name": "Nike Women's Indy Light-Support Padded Adjustable Sports Bra",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1797409591,
-      "img": "https://m.media-amazon.com/images/I/71mMBVAj7zL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3F8H8SH?tag=zoepicks00-20",
-      "now": "30.00",
-      "was": "40.00",
-      "reviews": 307
-     }
-    ]
-   },
-   {
     "key": "sweatpants",
     "label": "Sweatpants",
     "items": [
@@ -2737,6 +2722,11 @@
    {
     "key": "sneaker-sealant",
     "label": "Sneaker Sealant",
+    "items": []
+   },
+   {
+    "key": "sports-bra",
+    "label": "Sports Bra",
     "items": []
    },
    {
@@ -3314,6 +3304,17 @@
     "label": "Dishwasher",
     "items": [
      {
+      "asin": "B00J9FFP98",
+      "name": "Rachael Ray Cucina Dishwasher-Safe Hard-Anodized Pots and…",
+      "pct": 60,
+      "rating": 4.6,
+      "t": 1797487545,
+      "img": "https://m.media-amazon.com/images/I/71yDjqc9QRL.jpg",
+      "link": "https://www.amazon.com/dp/B00J9FFP98?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "premium"
+     },
+     {
       "asin": "B0DC11YH4J",
       "name": "CHEFMAN 2 Qt Mini Air Fryer",
       "pct": 30,
@@ -3324,33 +3325,7 @@
       "now": "41.99",
       "was": "59.99",
       "deal": "Limited time deal",
-      "reviews": 5809,
-      "tier": "budget"
-     },
-     {
-      "asin": "B01LZIHVTC",
-      "name": "KitchenAid 3.5 Cup Food Chopper",
-      "pct": 36,
-      "rating": 4.5,
-      "t": 1797523690,
-      "img": "https://m.media-amazon.com/images/I/71eGKL4EeaL.jpg",
-      "link": "https://www.amazon.com/dp/B01LZIHVTC?tag=zoepicks00-20",
-      "now": "44.99",
-      "was": "69.99",
-      "deal": "Limited time deal",
-      "reviews": 31452,
-      "tier": "mid"
-     },
-     {
-      "asin": "B00J9FFP98",
-      "name": "Rachael Ray Cucina Dishwasher-Safe Hard-Anodized Pots and…",
-      "pct": 60,
-      "rating": 4.6,
-      "t": 1797487545,
-      "img": "https://m.media-amazon.com/images/I/71yDjqc9QRL.jpg",
-      "link": "https://www.amazon.com/dp/B00J9FFP98?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
+      "reviews": 5809
      }
     ]
    },
@@ -3570,12 +3545,11 @@
       "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
       "pct": 44,
       "rating": 4.3,
-      "t": 1797523690,
+      "t": 1797538979,
       "img": "https://m.media-amazon.com/images/I/71CLJEYdY9L.jpg",
       "link": "https://www.amazon.com/dp/B0HB7BTPPF?tag=zoepicks00-20",
       "now": "89.00",
       "was": "159.95",
-      "deal": "Limited time deal",
       "reviews": 1950,
       "tier": "mid"
      },
@@ -3655,7 +3629,8 @@
       "now": "59.98",
       "was": "99.98",
       "deal": "Limited time deal",
-      "reviews": 10402
+      "reviews": 10402,
+      "tier": "mid"
      },
      {
       "asin": "B0F9WBM8H3",
@@ -4637,21 +4612,7 @@
       "link": "https://www.amazon.com/dp/B0GHN3NYV6?tag=zoepicks00-20",
       "now": "14.98",
       "was": "18.99",
-      "reviews": 624,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0D3F8H8SH",
-      "name": "Nike Women's Indy Light-Support Padded Adjustable Sports Bra",
-      "pct": 25,
-      "rating": 4.6,
-      "t": 1797409591,
-      "img": "https://m.media-amazon.com/images/I/71mMBVAj7zL.jpg",
-      "link": "https://www.amazon.com/dp/B0D3F8H8SH?tag=zoepicks00-20",
-      "now": "30.00",
-      "was": "40.00",
-      "reviews": 307,
-      "tier": "premium"
+      "reviews": 624
      }
     ]
    },
@@ -4728,8 +4689,7 @@
       "t": 1797488800,
       "img": "https://m.media-amazon.com/images/I/61E+OHPYiUL.jpg",
       "link": "https://www.amazon.com/dp/B0FWBH9ZF9?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "mid"
+      "reviews": 0
      }
     ]
    },
@@ -4748,7 +4708,8 @@
       "now": "59.98",
       "was": "99.98",
       "deal": "Limited time deal",
-      "reviews": 10402
+      "reviews": 10402,
+      "tier": "mid"
      },
      {
       "asin": "B0F9WBM8H3",
