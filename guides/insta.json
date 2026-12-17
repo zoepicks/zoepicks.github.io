@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2026-12-17T18:09:46Z",
+ "updated": "2026-12-17T20:09:56Z",
  "cats": [
   {
    "key": "fashion",
@@ -74,18 +74,6 @@
     "cat": "fashion"
    },
    {
-    "asin": "B0CLR6BB2F",
-    "name": "Columbia Youth Glennaker Rain Jacket",
-    "pct": 46,
-    "rating": 4.6,
-    "t": 1797405911,
-    "img": "https://m.media-amazon.com/images/I/61RnE2hje3L.jpg",
-    "link": "https://www.amazon.com/dp/B0CLR6BB2F?tag=zoepicks00-20",
-    "now": "27.00",
-    "was": "50.00",
-    "cat": "fashion"
-   },
-   {
     "asin": "B0B8RCTK45",
     "name": "CAMPSNAIL Fleece Lined Leggings Women",
     "pct": 40,
@@ -143,18 +131,6 @@
     "link": "https://www.amazon.com/dp/B0DD6TJ8RM?tag=zoepicks00-20",
     "now": "12.99",
     "was": "19.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0B11VVZM2",
-    "name": "Aoxjox Metamorph Sienna Twist Sports Bra",
-    "pct": 33,
-    "rating": 4.4,
-    "t": 1797405890,
-    "img": "https://m.media-amazon.com/images/I/71YwOCw8RzL.jpg",
-    "link": "https://www.amazon.com/dp/B0B11VVZM2?tag=zoepicks00-20",
-    "now": "19.97",
-    "was": "29.99",
     "cat": "fashion"
    },
    {
@@ -486,18 +462,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0HJ376HB9",
-    "name": "Queen Mattress, 12 Inch Mattress Queen Size in a Box",
-    "pct": 50,
-    "rating": 4.4,
-    "t": 1797523318,
-    "img": "https://m.media-amazon.com/images/I/81fiBXJP7YL.jpg",
-    "link": "https://www.amazon.com/dp/B0HJ376HB9?tag=zoepicks00-20",
-    "now": "169.99",
-    "was": "339.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0FF4RVG8K",
     "name": "BREEZOME 5L Humidifier",
     "pct": 50,
@@ -510,6 +474,18 @@
     "cat": "home"
    },
    {
+    "asin": "B0DVCZB8VS",
+    "name": "Nespresso Vertuo Pop+ Coffee Machine",
+    "pct": 44,
+    "rating": 4.5,
+    "t": 1797532142,
+    "img": "https://m.media-amazon.com/images/I/51Wk5-JLrbL.jpg",
+    "link": "https://www.amazon.com/dp/B0DVCZB8VS?tag=zoepicks00-20",
+    "now": "99.99",
+    "was": "179.00",
+    "cat": "home"
+   },
+   {
     "asin": "B09RTFBBQM",
     "name": "Henckels Forged Accent 2 pc Paring Knife Set",
     "pct": 44,
@@ -519,18 +495,6 @@
     "link": "https://www.amazon.com/dp/B09RTFBBQM?tag=zoepicks00-20",
     "now": "22.26",
     "was": "39.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0DVCZB8VS",
-    "name": "Nespresso Vertuo Pop+ Coffee Machine",
-    "pct": 44,
-    "rating": 4.5,
-    "t": 1797523690,
-    "img": "https://m.media-amazon.com/images/I/51Wk5-JLrbL.jpg",
-    "link": "https://www.amazon.com/dp/B0DVCZB8VS?tag=zoepicks00-20",
-    "now": "99.99",
-    "was": "179.00",
     "cat": "home"
    },
    {
@@ -555,6 +519,18 @@
     "link": "https://www.amazon.com/dp/B0FR3QM75P?tag=zoepicks00-20",
     "now": "39.99",
     "was": "69.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HB7BTPPF",
+    "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
+    "pct": 44,
+    "rating": 4.3,
+    "t": 1797523690,
+    "img": "https://m.media-amazon.com/images/I/71CLJEYdY9L.jpg",
+    "link": "https://www.amazon.com/dp/B0HB7BTPPF?tag=zoepicks00-20",
+    "now": "89.00",
+    "was": "159.95",
     "cat": "home"
    },
    {
@@ -658,7 +634,7 @@
     "name": "Ninja Foodi Power Blender & Processor System",
     "pct": 35,
     "rating": 4.7,
-    "t": 1797523690,
+    "t": 1797532135,
     "img": "https://m.media-amazon.com/images/I/71Jg6VdIoPL.jpg",
     "link": "https://www.amazon.com/dp/B098RCQVRB?tag=zoepicks00-20",
     "now": "169.98",
@@ -670,11 +646,23 @@
     "name": "Mr. Coffee 12 Cup Programmable Coffee Maker",
     "pct": 39,
     "rating": 4.2,
-    "t": 1797523690,
+    "t": 1797532149,
     "img": "https://m.media-amazon.com/images/I/51uzC1WS5iL.jpg",
     "link": "https://www.amazon.com/dp/B0HB931Z5S?tag=zoepicks00-20",
     "now": "27.99",
     "was": "45.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B01LZIHVTC",
+    "name": "KitchenAid 3.5 Cup Food Chopper",
+    "pct": 36,
+    "rating": 4.5,
+    "t": 1797523690,
+    "img": "https://m.media-amazon.com/images/I/71eGKL4EeaL.jpg",
+    "link": "https://www.amazon.com/dp/B01LZIHVTC?tag=zoepicks00-20",
+    "now": "44.99",
+    "was": "69.99",
     "cat": "home"
    },
    {
@@ -783,18 +771,6 @@
     "link": "https://www.amazon.com/dp/B0DQG2VHKJ?tag=zoepicks00-20",
     "now": "27.98",
     "was": "38.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0BSB8JMWY",
-    "name": "Wise Owl Outfitters Camping Hammock",
-    "pct": 25,
-    "rating": 4.8,
-    "t": 1797405460,
-    "img": "https://m.media-amazon.com/images/I/81qvOMSivWL.jpg",
-    "link": "https://www.amazon.com/dp/B0BSB8JMWY?tag=zoepicks00-20",
-    "now": "35.91",
-    "was": "47.99",
     "cat": "home"
    },
    {
