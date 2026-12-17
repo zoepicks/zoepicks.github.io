@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-16T16:40:21.392906+00:00",
+ "generated_at": "2026-12-17T04:49:15.257176+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -8,22 +8,12 @@
   "score_change_24h": 0,
   "pages": 371,
   "issue_counts": {
-   "high": 2,
+   "high": 1,
    "med": 0,
-   "low": 90
+   "low": 61
   },
-  "avg_guide_words": 949,
+  "avg_guide_words": 952,
   "todo": [
-   {
-    "sev": "high",
-    "code": "http_error",
-    "count": 1,
-    "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-    "example": [
-     "/g/best-photo-prints-2026/"
-    ],
-    "detail": "HTTP 503"
-   },
    {
     "sev": "high",
     "code": "contact_email_placeholder",
@@ -33,18 +23,6 @@
      "(site)"
     ],
     "detail": "contact/privacy page pe asli email nahi laga (placeholder dikh raha hai) - AdSense se pehle lagao"
-   },
-   {
-    "sev": "low",
-    "code": "slow_page",
-    "count": 41,
-    "fix": "Slow pages ki images/HTML size kam karo.",
-    "example": [
-     "/g/best-wireless-charging-mouse-2026/",
-     "/g/best-le-creuset-pot-set-2026/",
-     "/g/best-5g-router-2026/"
-    ],
-    "detail": "load 3.1s"
    },
    {
     "sev": "low",
@@ -69,38 +47,50 @@
      "/g/best-self-cleaning-litter-boxes-2026/"
     ],
     "detail": "title 66 chars (best 25-65)"
+   },
+   {
+    "sev": "low",
+    "code": "slow_page",
+    "count": 12,
+    "fix": "Slow pages ki images/HTML size kam karo.",
+    "example": [
+     "/g/best-pc-controllers-2026/",
+     "/g/best-projectors-2026/",
+     "/g/best-e-readers-2026/"
+    ],
+    "detail": "load 3.2s"
    }
   ],
-  "new_issue_types_since_last_brief": [
+  "new_issue_types_since_last_brief": [],
+  "fixed_issue_types_since_last_brief": [
    "http_error"
   ],
-  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
    "guides_live": 365,
    "guides_enough_20plus": true,
-   "thin_guides": 1,
+   "thin_guides": 0,
    "own_domain": false,
    "no_broken_links": true
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-16T10:18:14.756626+00:00",
+    "t": "2026-12-16T22:45:13.251377+00:00",
     "indexnow": {
-     "submitted": 1,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-16T13:20:19.347661+00:00",
+    "t": "2026-12-17T01:47:07.636945+00:00",
     "indexnow": {
-     "submitted": 1,
-     "http": 200
+     "submitted": 0,
+     "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-16T16:40:13.557981+00:00",
+    "t": "2026-12-17T04:49:09.860914+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -161,13 +151,13 @@
  },
  "bots": {
   "today": {
-   "info": 121,
-   "warn": 4,
+   "info": 149,
+   "warn": 8,
    "error": 0
   },
   "last7d": {
-   "info": 858,
-   "warn": 50,
+   "info": 886,
+   "warn": 54,
    "error": 5
   },
   "modules_with_errors_7d": [
@@ -189,17 +179,29 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 48
+    "warnings": 52
    }
   ],
   "collector": {
    "today": {
-    "total": 3,
+    "total": 5,
     "ok": 0,
-    "failed": 3,
+    "failed": 5,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
+     {
+      "run": 671,
+      "at": "2026-12-17T02:31:03Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49959937995"
+     },
+     {
+      "run": 670,
+      "at": "2026-12-16T20:30:24Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49897661885"
+     },
      {
       "run": 669,
       "at": "2026-12-16T14:29:47Z",
@@ -221,9 +223,9 @@
     ]
    },
    "last7d": {
-    "total": 33,
+    "total": 35,
     "ok": 0,
-    "failed": 33,
+    "failed": 35,
     "cancelled": 0,
     "running": 0,
     "failed_runs": [
@@ -392,7 +394,17 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -412,17 +424,7 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 4 HIGH issue(s): fetch_failed, contact_email_placeholder"
+    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -441,7 +443,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 150
+   "d30": 149
   },
   "open_topics": []
  },
@@ -782,7 +784,7 @@
     "valid_xml": true,
     "urls": 371,
     "other_host_urls": 0,
-    "live_pages_crawled": 370
+    "live_pages_crawled": 371
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -797,7 +799,6 @@
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "HIGH SEO: Jin pages pe HTTP error hai unhe fix ya sitemap se hatao. (1 page)",
   "Bot errors (7 din): 5 - recent_problems dekho aur root cause fix karo.",
   "Collector runs fail hue - GitHub Actions logs check karo.",
   "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye."
