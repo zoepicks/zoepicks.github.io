@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-18T02:22:07.609256+00:00",
+ "updated": "2026-12-18T05:24:23.141689+00:00",
  "boots_total": 65,
  "recent_boots_utc": [
   "2026-11-13T05:00:02",
@@ -14,23 +14,17 @@
   "2026-11-21T11:08:16",
   "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1797560525.850652,
- "last_report_ts": 1797527760.2060459,
+ "last_run_ts": 1797571434.7534401,
+ "last_report_ts": 1797571462.1260045,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 2,
+  "high": 4,
   "med": 0,
-  "low": 53
+  "low": 48
  },
  "recent_runs": [
-  {
-   "t": "2026-12-16T22:45:13",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-17T01:47:07",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-18T05:23:53",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-17T17:15:32",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-17T17:16:00",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
-   "t": "2026-12-17T20:18:05",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
   {
    "t": "2026-12-17T20:18:05",
    "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-18T02:22:05",
    "what": "SEO check: score 94 (+0), 369 pages, 2 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-18T05:23:54",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-18T05:23:54",
+   "what": "SEO check: score 94 (+0), 369 pages, 4 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-18T05:24:22",
+   "what": "Report + Claude brief repo me likhe",
    "ok": true
   }
  ]
