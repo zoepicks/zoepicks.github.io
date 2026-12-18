@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-18T05:23:58.756931+00:00",
+ "generated_at": "2026-12-18T17:48:58.437099+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -8,33 +8,12 @@
   "score_change_24h": 0,
   "pages": 369,
   "issue_counts": {
-   "high": 4,
+   "high": 1,
    "med": 0,
-   "low": 48
+   "low": 49
   },
-  "avg_guide_words": 944,
+  "avg_guide_words": 951,
   "todo": [
-   {
-    "sev": "high",
-    "code": "fetch_failed",
-    "count": 2,
-    "fix": "Page fetch nahi hua - site down to nahi?",
-    "example": [
-     "/g/best-suitcase-set-2026/",
-     "/g/best-gaming-gpu-2026/"
-    ],
-    "detail": "page khul nahi raha: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-   },
-   {
-    "sev": "high",
-    "code": "http_error",
-    "count": 1,
-    "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-    "example": [
-     "/g/best-running-shoes-2026/trail/"
-    ],
-    "detail": "HTTP 503"
-   },
    {
     "sev": "high",
     "code": "contact_email_placeholder",
@@ -60,7 +39,7 @@
    {
     "sev": "low",
     "code": "title_length",
-    "count": 21,
+    "count": 22,
     "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
     "example": [
      "/g/best-hiking-backpacks-2026/",
@@ -75,42 +54,42 @@
     "count": 1,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-gaming-monitors-2026/"
+     "/g/best-wallets-2026/"
     ],
-    "detail": "load 3.09s"
+    "detail": "load 3.31s"
    }
   ],
-  "new_issue_types_since_last_brief": [
+  "new_issue_types_since_last_brief": [],
+  "fixed_issue_types_since_last_brief": [
    "fetch_failed",
    "http_error"
   ],
-  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
    "guides_live": 363,
    "guides_enough_20plus": true,
-   "thin_guides": 3,
+   "thin_guides": 0,
    "own_domain": false,
    "no_broken_links": true
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-17T23:20:01.940964+00:00",
+    "t": "2026-12-18T11:27:55.173688+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-18T02:22:03.852782+00:00",
+    "t": "2026-12-18T14:29:44.353464+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-18T05:23:53.180680+00:00",
+    "t": "2026-12-18T17:48:52.846400+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -171,13 +150,13 @@
  },
  "bots": {
   "today": {
-   "info": 1,
-   "warn": 1,
+   "info": 6,
+   "warn": 5,
    "error": 0
   },
   "last7d": {
-   "info": 667,
-   "warn": 45,
+   "info": 672,
+   "warn": 49,
    "error": 2
   },
   "modules_with_errors_7d": [
@@ -194,7 +173,7 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 43
+    "warnings": 47
    }
   ],
   "collector": {
@@ -278,8 +257,8 @@
   },
   "site_deploys": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 1,
+    "ok": 1,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
@@ -353,6 +332,26 @@
    {
     "module": "ZOESEO",
     "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 3 HIGH issue(s): http_error, contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
     "msg": "SEO: 4 HIGH issue(s): fetch_failed, http_error, contact_email_placeholder"
    },
    {
@@ -369,26 +368,6 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOEDEALS",
-    "level": "e",
-    "msg": "zoe deals tick error: GitHub PUT contents/guides/offers.json -> 500: "
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
    }
   ]
  },
@@ -402,7 +381,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 130
+   "d30": 124
   },
   "open_topics": []
  },
@@ -562,7 +541,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-17T13:55",
+   "last_submitted": "2026-12-18T14:29",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -575,11 +554,6 @@
    "clicks_28d": 0,
    "impressions_28d": 5,
    "last_days": [
-    {
-     "d": "2026-12-09",
-     "clicks": 0,
-     "impr": 0
-    },
     {
      "d": "2026-12-10",
      "clicks": 0,
@@ -609,6 +583,11 @@
      "d": "2026-12-15",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-12-16",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
@@ -626,13 +605,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-12-04",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-12-05",
     "indexed": 1,
@@ -723,6 +695,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 5
+   },
+   {
+    "d": "2026-12-18",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 5
    }
   ],
   "sitemap_check": {
@@ -730,7 +709,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-17T13:55",
+    "last_submitted": "2026-12-18T14:29",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -743,7 +722,7 @@
     "valid_xml": true,
     "urls": 369,
     "other_host_urls": 0,
-    "live_pages_crawled": 366
+    "live_pages_crawled": 369
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -758,9 +737,8 @@
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "HIGH SEO: Page fetch nahi hua - site down to nahi? (2 page)",
-  "HIGH SEO: Jin pages pe HTTP error hai unhe fix ya sitemap se hatao. (1 page)",
   "Bot errors (7 din): 3 - recent_problems dekho aur root cause fix karo.",
-  "Collector runs fail hue - GitHub Actions logs check karo."
+  "Collector runs fail hue - GitHub Actions logs check karo.",
+  "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye."
  ]
 }
