@@ -1,85 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-18T05:23:53.180680+00:00",
+ "generated_at": "2026-12-18T17:48:52.846400+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-17T07:51:31.951453+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 58
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex9"
-   ],
-   "avg_words": 952,
-   "why": "schedule",
-   "indexnow": 2
-  },
-  {
-   "t": "2026-12-17T10:53:29.748844+00:00",
-   "score": 94,
-   "pages": 371,
-   "issues": {
-    "high": 2,
-    "med": 0,
-    "low": 56
-   },
-   "top": [
-    "http_errorx1",
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx23",
-    "slow_pagex7"
-   ],
-   "avg_words": 950,
-   "why": "schedule",
-   "indexnow": 1
-  },
-  {
-   "t": "2026-12-17T13:55:37.650449+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 73
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "slow_pagex25",
-    "title_lengthx22"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 3
-  },
-  {
-   "t": "2026-12-17T17:15:30.544767+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 88
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "slow_pagex40",
-    "desc_lengthx26",
-    "title_lengthx22"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-17T20:18:03.342394+00:00",
    "score": 94,
@@ -157,30 +80,87 @@
    "avg_words": 944,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-18T08:26:07.761656+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 951,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-18T11:27:55.173688+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 2,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "http_errorx1",
+    "contact_email_placeholderx1",
+    "desc_lengthx25",
+    "title_lengthx22",
+    "slow_pagex4"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-18T14:29:44.353464+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 3,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "http_errorx2",
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 947,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-18T17:48:52.846400+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 49
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex1"
+   ],
+   "avg_words": 951,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
-  {
-   "sev": "high",
-   "code": "fetch_failed",
-   "count": 2,
-   "fix": "Page fetch nahi hua - site down to nahi?",
-   "example": [
-    "/g/best-suitcase-set-2026/",
-    "/g/best-gaming-gpu-2026/"
-   ],
-   "detail": "page khul nahi raha: ('Connection aborted.', ConnectionResetError(104, 'Connection reset by peer'))"
-  },
-  {
-   "sev": "high",
-   "code": "http_error",
-   "count": 1,
-   "fix": "Jin pages pe HTTP error hai unhe fix ya sitemap se hatao.",
-   "example": [
-    "/g/best-running-shoes-2026/trail/"
-   ],
-   "detail": "HTTP 503"
-  },
   {
    "sev": "high",
    "code": "contact_email_placeholder",
@@ -206,7 +186,7 @@
   {
    "sev": "low",
    "code": "title_length",
-   "count": 21,
+   "count": 22,
    "fix": "Titles 25-65 chars ke andar rakho (Google truncate karta hai).",
    "example": [
     "/g/best-hiking-backpacks-2026/",
@@ -221,9 +201,9 @@
    "count": 1,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-gaming-monitors-2026/"
+    "/g/best-wallets-2026/"
    ],
-   "detail": "load 3.09s"
+   "detail": "load 3.31s"
   }
  ],
  "adsense_checklist": {
@@ -231,28 +211,28 @@
   "contact_email_set": false,
   "guides_live": 363,
   "guides_enough_20plus": true,
-  "thin_guides": 3,
+  "thin_guides": 0,
   "own_domain": false,
   "no_broken_links": true
  },
  "issue_counts": {
-  "high": 4,
+  "high": 1,
   "med": 0,
-  "low": 48
+  "low": 49
  },
- "avg_guide_words": 944,
+ "avg_guide_words": 951,
  "slowest": [
   {
-   "url": "/g/best-gaming-monitors-2026/",
-   "secs": 3.09
+   "url": "/g/best-wallets-2026/",
+   "secs": 3.31
   },
   {
-   "url": "/g/best-drone-2026/",
-   "secs": 2.99
+   "url": "/g/best-mouse-pad-2026/",
+   "secs": 2.9
   },
   {
-   "url": "/g/best-perfumes-2026/",
-   "secs": 2.81
+   "url": "/g/best-security-cameras-2026/",
+   "secs": 2.9
   }
  ],
  "broken_links": [],
@@ -532,7 +512,7 @@
    "s": 200,
    "t": 44,
    "d": 111,
-   "w": 1005,
+   "w": 1003,
    "i": 0,
    "h": "5713b2cf5c"
   },
@@ -559,7 +539,7 @@
    "s": 200,
    "t": 48,
    "d": 110,
-   "w": 734,
+   "w": 732,
    "i": 0,
    "h": "cdcc1db6ae"
   },
@@ -604,7 +584,7 @@
    "s": 200,
    "t": 44,
    "d": 54,
-   "w": 996,
+   "w": 994,
    "i": 1,
    "h": "5472abcdbf"
   },
@@ -925,12 +905,12 @@
   },
   {
    "u": "/g/best-suitcase-set-2026/",
-   "s": 0,
-   "t": 0,
-   "d": 0,
-   "w": 0,
-   "i": 1,
-   "h": "86bab4e514"
+   "s": 200,
+   "t": 36,
+   "d": 150,
+   "w": 830,
+   "i": 0,
+   "h": "b5c952708f"
   },
   {
    "u": "/g/best-plush-toy-2026/",
@@ -997,12 +977,12 @@
   },
   {
    "u": "/g/best-gaming-gpu-2026/",
-   "s": 0,
-   "t": 0,
-   "d": 0,
-   "w": 0,
-   "i": 1,
-   "h": "86bab4e514"
+   "s": 200,
+   "t": 34,
+   "d": 89,
+   "w": 948,
+   "i": 0,
+   "h": "ba75963772"
   },
   {
    "u": "/g/best-mac-mini-vs-imac-2026/",
@@ -1577,7 +1557,7 @@
    "t": 52,
    "d": 135,
    "w": 932,
-   "i": 0,
+   "i": 1,
    "h": "fa0aa16629"
   },
   {
@@ -1657,7 +1637,7 @@
    "s": 200,
    "t": 39,
    "d": 120,
-   "w": 1327,
+   "w": 1325,
    "i": 0,
    "h": "d1aad1d032"
   },
@@ -1667,7 +1647,7 @@
    "t": 51,
    "d": 155,
    "w": 1040,
-   "i": 1,
+   "i": 0,
    "h": "4ab9056530"
   },
   {
@@ -2251,7 +2231,7 @@
    "s": 200,
    "t": 58,
    "d": 107,
-   "w": 591,
+   "w": 589,
    "i": 0,
    "h": "8d3fa18e92"
   },
@@ -3025,7 +3005,7 @@
    "s": 200,
    "t": 47,
    "d": 137,
-   "w": 747,
+   "w": 744,
    "i": 0,
    "h": "bd8a4ef60c"
   },
@@ -3193,12 +3173,12 @@
   },
   {
    "u": "/g/best-running-shoes-2026/trail/",
-   "s": 503,
-   "t": 0,
-   "d": 0,
-   "w": 0,
+   "s": 200,
+   "t": 70,
+   "d": 152,
+   "w": 914,
    "i": 1,
-   "h": "86bab4e514"
+   "h": "564b72c2da"
   },
   {
    "u": "/g/best-street-photography-camera-2026/vlogging/",
@@ -3581,34 +3561,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-17T01:47:07.636945+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-17T04:49:09.860914+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-17T07:51:31.951453+00:00",
-   "indexnow": {
-    "submitted": 2,
-    "http": 200
-   }
-  },
-  {
-   "t": "2026-12-17T10:53:29.748844+00:00",
-   "indexnow": {
-    "submitted": 1,
-    "http": 200
-   }
-  },
-  {
    "t": "2026-12-17T13:55:37.650449+00:00",
    "indexnow": {
     "submitted": 3,
@@ -3645,6 +3597,34 @@
   },
   {
    "t": "2026-12-18T05:23:53.180680+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-18T08:26:07.761656+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-18T11:27:55.173688+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-18T14:29:44.353464+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-18T17:48:52.846400+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
