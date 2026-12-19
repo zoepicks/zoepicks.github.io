@@ -3,14 +3,14 @@
  "types": {
   "accessories:computer-mouse": {
    "label": "Computer Mouse",
-   "tries": 2,
+   "tries": 3,
    "items": [
     {
      "asin": "B0HSRGC9X8",
      "name": "Hearvo USB 3.0 HDMI KVM Switch",
      "pct": 30,
      "rating": 4.8,
-     "t": 1797606286,
+     "t": 1797692286,
      "img": "https://m.media-amazon.com/images/I/71mZ1LjRkdL.jpg",
      "link": "https://www.amazon.com/dp/B0HSRGC9X8?tag=zoepicks00-20",
      "now": "29.99",
@@ -21,7 +21,7 @@
      "_price": 29.99
     }
    ],
-   "scanned": "2026-12-18T15:04:46.203548+00:00",
+   "scanned": "2026-12-19T14:58:06.131091+00:00",
    "via": "sweep"
   },
   "accessories:wireless-mouse": {
@@ -26345,10 +26345,10 @@
  },
  "sweeps": {
   "accessories": {
-   "at": "2026-12-18T15:04:46.203548+00:00",
+   "at": "2026-12-19T14:58:06.131091+00:00",
    "pages": 5,
-   "cards": 119,
-   "offer_cards": 119,
+   "cards": 120,
+   "offer_cards": 120,
    "types_hit": 1,
    "types": 22
   },
