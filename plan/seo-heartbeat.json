@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-19T08:58:46.587888+00:00",
+ "updated": "2026-12-19T12:00:44.982419+00:00",
  "boots_total": 65,
  "recent_boots_utc": [
   "2026-11-13T05:00:02",
@@ -14,23 +14,17 @@
   "2026-11-21T11:08:16",
   "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1797670725.1484165,
+ "last_run_ts": 1797681643.4438508,
  "last_report_ts": 1797659817.0514655,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 1,
+  "high": 3,
   "med": 0,
-  "low": 50
+  "low": 58
  },
  "recent_runs": [
-  {
-   "t": "2026-12-18T05:23:53",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-18T08:26:07",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-19T12:00:40",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 14
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-18T23:52:52",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-19T02:54:43",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-19T02:54:43",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-19T05:56:33",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-19T08:58:45",
    "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-19T12:00:43",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-19T12:00:43",
+   "what": "SEO check: score 94 (+0), 369 pages, 3 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-19T12:00:43",
+   "what": "IndexNow: 14 URL Bing ko bheje",
    "ok": true
   }
  ]
