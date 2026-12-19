@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-19T05:56:37.082973+00:00",
+ "generated_at": "2026-12-19T18:21:38.661124+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,9 +10,9 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 54
+   "low": 52
   },
-  "avg_guide_words": 951,
+  "avg_guide_words": 949,
   "todo": [
    {
     "sev": "high",
@@ -51,14 +51,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 6,
+    "count": 4,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-knife-set-2026/",
-     "/g/best-polo-shirt-2026/",
-     "/g/best-facial-skincare-2026/"
+     "/g/best-facial-skincare-2026/",
+     "/g/best-gaming-monitors-2026/",
+     "/g/best-laptop-stands-2026/"
     ],
-    "detail": "load 3.41s"
+    "detail": "load 3.1s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-18T23:52:50.859096+00:00",
+    "t": "2026-12-19T12:00:40.645610+00:00",
+    "indexnow": {
+     "submitted": 14,
+     "http": 200
+    }
+   },
+   {
+    "t": "2026-12-19T15:02:29.839547+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-19T02:54:41.549071+00:00",
-    "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
-    }
-   },
-   {
-    "t": "2026-12-19T05:56:31.950057+00:00",
+    "t": "2026-12-19T18:21:34.043048+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -97,10 +97,10 @@
   ]
  },
  "traffic": {
-  "today_visitors": 0,
-  "today_views": 0,
-  "total_visitors": 158,
-  "total_views": 897,
+  "today_visitors": 1,
+  "today_views": 2,
+  "total_visitors": 159,
+  "total_views": 899,
   "since": "2026-10-16",
   "last7": [
    {
@@ -141,21 +141,21 @@
    },
    {
     "day": "2026-12-19",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
+    "visitors": 1,
+    "views": 2,
+    "clicks": 1
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 1,
-   "warn": 1,
+   "info": 7,
+   "warn": 5,
    "error": 0
   },
   "last7d": {
-   "info": 555,
-   "warn": 46,
+   "info": 561,
+   "warn": 50,
    "error": 2
   },
   "modules_with_errors_7d": [
@@ -172,7 +172,7 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 44
+    "warnings": 48
    }
   ],
   "collector": {
@@ -256,8 +256,8 @@
   },
   "site_deploys": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 1,
+    "ok": 1,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
@@ -336,7 +336,12 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+    "msg": "SEO: 3 HIGH issue(s): http_error, fetch_failed, contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 3 HIGH issue(s): http_error, fetch_failed, contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -356,12 +361,7 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 3 HIGH issue(s): http_error, contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -380,7 +380,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 124
+   "d30": 122
   },
   "open_topics": []
  },
@@ -540,7 +540,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-18T14:29",
+   "last_submitted": "2026-12-19T15:02",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -553,11 +553,6 @@
    "clicks_28d": 0,
    "impressions_28d": 5,
    "last_days": [
-    {
-     "d": "2026-12-10",
-     "clicks": 0,
-     "impr": 1
-    },
     {
      "d": "2026-12-11",
      "clicks": 0,
@@ -587,6 +582,11 @@
      "d": "2026-12-16",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-12-17",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
@@ -604,13 +604,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-12-05",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-12-06",
     "indexed": 1,
@@ -701,6 +694,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 5
+   },
+   {
+    "d": "2026-12-19",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 5
    }
   ],
   "sitemap_check": {
@@ -708,7 +708,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-18T14:29",
+    "last_submitted": "2026-12-19T15:02",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
