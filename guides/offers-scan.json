@@ -5945,9 +5945,24 @@
   },
   "accessories:apple-magic-mouse": {
    "label": "Apple Magic Mouse",
-   "tries": 1,
-   "items": [],
-   "scanned": "2026-12-17T16:31:02.374290+00:00"
+   "tries": 2,
+   "items": [
+    {
+     "asin": "B0DL72PK1P",
+     "name": "Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​",
+     "pct": 24,
+     "rating": 4.5,
+     "t": 1797723302,
+     "img": "https://m.media-amazon.com/images/I/516a630bNQL.jpg",
+     "link": "https://www.amazon.com/dp/B0DL72PK1P?tag=zoepicks00-20",
+     "now": "59.99",
+     "was": "79.00",
+     "reviews": 4189,
+     "_title": "Apple Magic Mouse - White Multi-Touch Surface ​​​​​​​",
+     "_price": 59.99
+    }
+   ],
+   "scanned": "2026-12-19T23:35:02.182539+00:00"
   },
   "accessories:capture-card": {
    "label": "Capture Card",
