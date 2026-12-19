@@ -6208,14 +6208,14 @@
   },
   "accessories:graphics-card": {
    "label": "Graphics Card",
-   "tries": 1,
+   "tries": 2,
    "items": [
     {
      "asin": "B0CLF23DXB",
      "name": "GIGABYTE GeForce RTX 3060 WINDFORCE OC 12G",
      "pct": 13,
      "rating": 4.7,
-     "t": 1797525181,
+     "t": 1797723424,
      "img": "https://m.media-amazon.com/images/I/710VwPmljwL.jpg",
      "link": "https://www.amazon.com/dp/B0CLF23DXB?tag=zoepicks00-20",
      "now": "399.99",
@@ -6229,17 +6229,31 @@
      "name": "PNY NVIDIA GeForce RTX™ 5080 OC Triple-Fan Graphics Card",
      "pct": 11,
      "rating": 4.4,
-     "t": 1797525181,
+     "t": 1797723424,
      "img": "https://m.media-amazon.com/images/I/613IEh58-nL.jpg",
      "link": "https://www.amazon.com/dp/B0DTJFZ4YS?tag=zoepicks00-20",
-     "now": "2,099.99",
+     "now": "2,082.60",
      "was": "2,349.99",
      "reviews": 213,
      "_title": "PNY NVIDIA GeForce RTX™ 5080 OC Triple-Fan Graphics Card | 16GB GDDR7, 256-bit, Boost Speed: 2730 MHz, PCIe® 5.0, HDMI®/DP...",
-     "_price": 2099.99
+     "_price": 2082.6
+    },
+    {
+     "asin": "B0FLHBFFX4",
+     "name": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Gaming Graphics Card",
+     "pct": 9,
+     "rating": 4.7,
+     "t": 1797723424,
+     "img": "https://m.media-amazon.com/images/I/71WTt-GxSpL.jpg",
+     "link": "https://www.amazon.com/dp/B0FLHBFFX4?tag=zoepicks00-20",
+     "now": "719.00",
+     "was": "789.99",
+     "reviews": 468,
+     "_title": "ASUS Dual Radeon RX 9060 XT 16GB GDDR6 Gaming Graphics Card | PCIe 5.0, HDMI 2.1b, DisplayPort 2.1a, 2.5-slot design, Axia...",
+     "_price": 719.0
     }
    ],
-   "scanned": "2026-12-17T16:33:01.238653+00:00"
+   "scanned": "2026-12-19T23:37:04.752777+00:00"
   },
   "accessories:internal-ssd": {
    "label": "Internal Ssd",
