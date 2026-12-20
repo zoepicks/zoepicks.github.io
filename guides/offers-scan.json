@@ -11020,24 +11020,39 @@
   },
   "gaming:nintendo-switch-lite": {
    "label": "Nintendo Switch Lite",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B0DQNNFKRG",
+     "name": "AceGamer Wireless Pro Controller",
+     "pct": 13,
+     "rating": 4.5,
+     "t": 1797810924,
+     "img": "https://m.media-amazon.com/images/I/71419lXmY2L.jpg",
+     "link": "https://www.amazon.com/dp/B0DQNNFKRG?tag=zoepicks00-20",
+     "now": "22.49",
+     "was": "25.99",
+     "deal": "Limited time deal",
+     "reviews": 1441,
+     "_title": "AceGamer Wireless Pro Controller for Nintendo Switch/Lite/OLED/Switch 2/PC, 2 pack, Hall Effect Joystick for Switch 2 Pro ...",
+     "_price": 22.49
+    },
     {
      "asin": "B084Y3VVNG",
      "name": "Nintendo Switch Lite",
      "pct": 7,
      "rating": 4.8,
-     "t": 1797609498,
+     "t": 1797810924,
      "img": "https://m.media-amazon.com/images/I/51a34cWPBhL.jpg",
      "link": "https://www.amazon.com/dp/B084Y3VVNG?tag=zoepicks00-20",
      "now": "229.99",
      "was": "247.99",
-     "reviews": 59652,
+     "reviews": 59653,
      "_title": "Nintendo Switch Lite - Coral - Switch",
      "_price": 229.99
     }
    ],
-   "scanned": "2026-12-18T15:58:18.277189+00:00"
+   "scanned": "2026-12-20T23:55:24.793503+00:00"
   },
   "gaming:nintendo-switch-skin": {
    "label": "Nintendo Switch Skin",
