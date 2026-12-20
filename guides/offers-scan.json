@@ -274,25 +274,54 @@
   },
   "beauty_health:facial-serum": {
    "label": "Facial Serum",
-   "tries": 2,
+   "tries": 3,
    "items": [
+    {
+     "asin": "B01HV898EM",
+     "name": "Kiehl's - Age Defender Face Serum",
+     "pct": 30,
+     "rating": 4.6,
+     "t": 1797808143,
+     "img": "https://m.media-amazon.com/images/I/61Nqv5SMAjL.jpg",
+     "link": "https://www.amazon.com/dp/B01HV898EM?tag=zoepicks00-20",
+     "now": "43.40",
+     "was": "62.00",
+     "deal": "Limited time deal",
+     "reviews": 296,
+     "_title": "Kiehl's - Age Defender Face Serum - Anti-Aging Firming - 2.5 fl oz | Men's Facial Serum for Fine Lines - With Cypress Extr...",
+     "_price": 43.4
+    },
     {
      "asin": "B09DLFCB69",
      "name": "Beauty of Joseon Glow Deep Serum Rice Alpha-Arbutin…",
      "pct": 30,
      "rating": 4.5,
-     "t": 1797606353,
+     "t": 1797808143,
      "img": "https://m.media-amazon.com/images/I/51quefrKvJL.jpg",
      "link": "https://www.amazon.com/dp/B09DLFCB69?tag=zoepicks00-20",
      "now": "11.98",
      "was": "17.00",
      "deal": "Limited time deal",
-     "reviews": 10903,
+     "reviews": 10922,
      "_title": "Beauty of Joseon Glow Deep Serum Rice Alpha-Arbutin Niacinamide | Facial Serum with Rice Extract for Dullness, Dark Spots,...",
      "_price": 11.98
+    },
+    {
+     "asin": "B0CLLV2T1P",
+     "name": "ANUA Niacinamide 10 + TXA 4 Serum,1.01 fl.oz",
+     "pct": 15,
+     "rating": 4.5,
+     "t": 1797808143,
+     "img": "https://m.media-amazon.com/images/I/61-PwDPNjyL.jpg",
+     "link": "https://www.amazon.com/dp/B0CLLV2T1P?tag=zoepicks00-20",
+     "now": "18.60",
+     "was": "21.85",
+     "reviews": 18638,
+     "_title": "ANUA Niacinamide 10 + TXA 4 Serum,1.01 fl.oz | Hyaluronic Acid, Tranexamic acid, Facial Serum For GlassSkin, Glow Back Ser...",
+     "_price": 18.6
     }
    ],
-   "scanned": "2026-12-18T15:05:53.618119+00:00",
+   "scanned": "2026-12-20T23:09:03.158120+00:00",
    "via": "sweep"
   },
   "beauty_health:hair-dryers": {
