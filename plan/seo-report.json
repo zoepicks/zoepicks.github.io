@@ -1,84 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-19T18:21:34.043048+00:00",
+ "generated_at": "2026-12-20T06:29:04.782520+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-18T20:51:02.295159+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 51
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex3"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-18T23:52:50.859096+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 51
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex3"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-19T02:54:41.549071+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-19T05:56:31.950057+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 54
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex6"
-   ],
-   "avg_words": 951,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-19T08:58:43.557117+00:00",
    "score": 94,
@@ -156,6 +80,83 @@
    "avg_words": 949,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-19T21:23:45.842384+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 5,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "fetch_failedx4",
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 939,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-20T00:25:34.355729+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-20T03:27:17.975894+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-20T06:29:04.782520+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 52
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex4"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -199,9 +200,9 @@
    "count": 4,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-facial-skincare-2026/",
-    "/g/best-gaming-monitors-2026/",
-    "/g/best-laptop-stands-2026/"
+    "/g/best-facial-serum-2026/",
+    "/g/best-running-shoes-2026/",
+    "/g/best-facial-skincare-2026/"
    ],
    "detail": "load 3.1s"
   }
@@ -223,16 +224,16 @@
  "avg_guide_words": 949,
  "slowest": [
   {
-   "url": "/g/best-winter-coats-2026/",
-   "secs": 3.2
+   "url": "/g/best-running-shoes-2026/",
+   "secs": 3.5
+  },
+  {
+   "url": "/g/best-facial-skincare-2026/",
+   "secs": 3.11
   },
   {
    "url": "/g/best-gaming-monitors-2026/",
    "secs": 3.11
-  },
-  {
-   "url": "/g/best-facial-skincare-2026/",
-   "secs": 3.1
   }
  ],
  "broken_links": [],
@@ -324,7 +325,7 @@
    "t": 36,
    "d": 57,
    "w": 718,
-   "i": 1,
+   "i": 2,
    "h": "024fdfdb1d"
   },
   {
@@ -1593,7 +1594,7 @@
    "t": 63,
    "d": 152,
    "w": 1203,
-   "i": 0,
+   "i": 1,
    "h": "d3cdc269db"
   },
   {
@@ -1665,7 +1666,7 @@
    "t": 55,
    "d": 132,
    "w": 1492,
-   "i": 1,
+   "i": 0,
    "h": "1dde357660"
   },
   {
@@ -2331,7 +2332,7 @@
    "t": 49,
    "d": 153,
    "w": 899,
-   "i": 1,
+   "i": 0,
    "h": "d021494b2d"
   },
   {
@@ -3561,34 +3562,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-18T14:29:44.353464+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-18T17:48:52.846400+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-18T20:51:02.295159+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-18T23:52:50.859096+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-19T02:54:41.549071+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3625,6 +3598,34 @@
   },
   {
    "t": "2026-12-19T18:21:34.043048+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-19T21:23:45.842384+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-20T00:25:34.355729+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-20T03:27:17.975894+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-20T06:29:04.782520+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
