@@ -12670,19 +12670,34 @@
   },
   "laptops:macbooks": {
    "label": "MacBooks",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B0D7Q7R4PP",
+     "name": "INNOCN 27\" 4K Everyday USB-C Monitor",
+     "pct": 27,
+     "rating": 4.6,
+     "t": 1797878127,
+     "img": "https://m.media-amazon.com/images/I/71LHitAMRPL.jpg",
+     "link": "https://www.amazon.com/dp/B0D7Q7R4PP?tag=zoepicks00-20",
+     "now": "179.98",
+     "was": "244.99",
+     "deal": "Limited time deal",
+     "reviews": 70,
+     "_title": "INNOCN 27\" 4K Everyday USB-C Monitor for Laptop MacBook/Mac mini, Eye Care | 65W Power Delivery, Work with USB C Laptop/Ma...",
+     "_price": 179.98
+    },
     {
      "asin": "B0GR1JTFP8",
      "name": "Apple 2026 MacBook Air 13-inch Laptop",
      "pct": 23,
      "rating": 4.7,
-     "t": 1797638106,
+     "t": 1797878127,
      "img": "https://m.media-amazon.com/images/I/71pkfQGcMKL.jpg",
      "link": "https://www.amazon.com/dp/B0GR1JTFP8?tag=zoepicks00-20",
      "now": "999.00",
      "was": "1,299.00",
-     "reviews": 1612,
+     "reviews": 1616,
      "_title": "Apple 2026 MacBook Air 13-inch Laptop with M5 chip; Midnight | 16GB Unified Memory, 512GB SSD, 13.6-inch Liquid Retina Dis...",
      "_price": 999.0
     },
@@ -12691,7 +12706,7 @@
      "name": "Apple 2026 MacBook Air 15-inch Laptop",
      "pct": 20,
      "rating": 4.7,
-     "t": 1797638106,
+     "t": 1797878127,
      "img": "https://m.media-amazon.com/images/I/71N5EbSaQqL.jpg",
      "link": "https://www.amazon.com/dp/B0GR114BV7?tag=zoepicks00-20",
      "now": "1,199.00",
@@ -12701,35 +12716,22 @@
      "_price": 1199.0
     },
     {
-     "asin": "B0GR1JK9W3",
-     "name": "Apple 2026 MacBook Pro 14-inch Laptop",
-     "pct": 10,
-     "rating": 4.7,
-     "t": 1797638106,
-     "img": "https://m.media-amazon.com/images/I/61yFkQA+HFL.jpg",
-     "link": "https://www.amazon.com/dp/B0GR1JK9W3?tag=zoepicks00-20",
-     "now": "2,249.00",
-     "was": "2,499.00",
-     "reviews": 298,
-     "_title": "Apple 2026 MacBook Pro 14-inch Laptop with Apple M5 Pro chip; Space Black | 15-core CPU and 16-core GPU, 24GB Unified Memo...",
-     "_price": 2249.0
-    },
-    {
-     "asin": "B0HPGLLVR8",
-     "name": "Apple 2026 MacBook Pro Laptop",
-     "pct": 7,
-     "rating": 4.7,
-     "t": 1797638106,
-     "img": "https://m.media-amazon.com/images/I/61ufeEMWgfL.jpg",
-     "link": "https://www.amazon.com/dp/B0HPGLLVR8?tag=zoepicks00-20",
-     "now": "2,049.00",
-     "was": "2,199.00",
-     "reviews": 27,
-     "_title": "Apple 2026 MacBook Pro Laptop with M6 chip; Space Black | 12-core CPU & 12-core GPU. A Powerful Platform for AI, 14.2-inch...",
-     "_price": 2049.0
+     "asin": "B08PP8HYR9",
+     "name": "iVANKY 12-in-2 FusionDock 1",
+     "pct": 19,
+     "rating": 4.3,
+     "t": 1797878127,
+     "img": "https://m.media-amazon.com/images/I/51+KlTxhslL.jpg",
+     "link": "https://www.amazon.com/dp/B08PP8HYR9?tag=zoepicks00-20",
+     "now": "113.96",
+     "was": "139.99",
+     "deal": "Limited time deal",
+     "reviews": 1100,
+     "_title": "iVANKY 12-in-2 FusionDock 1 for M6/M5 MacBook Pro Docking Station | Dual 4K@120Hz Monitor for M6/M5/M4/M3/M2/M1 Pro/Max Ma...",
+     "_price": 113.96
     }
    ],
-   "scanned": "2026-12-18T23:55:06.093804+00:00"
+   "scanned": "2026-12-21T18:35:27.108813+00:00"
   },
   "mobiles:oppo-reno": {
    "label": "Oppo Reno",
