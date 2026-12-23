@@ -1,16 +1,16 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-23T08:06:14.245235+00:00",
+ "generated_at": "2026-12-23T20:31:00.291903+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
-  "score": 88,
+  "score": 94,
   "score_24h_ago": 94,
-  "score_change_24h": -6,
+  "score_change_24h": 0,
   "pages": 369,
   "issue_counts": {
-   "high": 2,
+   "high": 1,
    "med": 0,
-   "low": 49
+   "low": 51
   },
   "avg_guide_words": 949,
   "todo": [
@@ -23,16 +23,6 @@
      "(site)"
     ],
     "detail": "contact/privacy page pe asli email nahi laga (placeholder dikh raha hai) - AdSense se pehle lagao"
-   },
-   {
-    "sev": "high",
-    "code": "broken_link",
-    "count": 1,
-    "fix": "Broken internal links theek karo (template ya guide JSON me).",
-    "example": [
-     "(site)"
-    ],
-    "detail": "/category.html?c=furniture_decor -> HTTP 0"
    },
    {
     "sev": "low",
@@ -61,18 +51,20 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 1,
+    "count": 3,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-polo-shirt-2026/"
+     "/g/best-polo-shirt-2026/",
+     "/g/best-travel-adapters-2026/",
+     "/g/best-board-games-for-families-2026/"
     ],
-    "detail": "load 3.19s"
+    "detail": "load 3.3s"
    }
   ],
-  "new_issue_types_since_last_brief": [
+  "new_issue_types_since_last_brief": [],
+  "fixed_issue_types_since_last_brief": [
    "broken_link"
   ],
-  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
@@ -80,25 +72,25 @@
    "guides_enough_20plus": true,
    "thin_guides": 0,
    "own_domain": false,
-   "no_broken_links": false
+   "no_broken_links": true
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-23T02:02:39.230871+00:00",
+    "t": "2026-12-23T14:09:59.347621+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-23T05:04:26.601211+00:00",
+    "t": "2026-12-23T17:11:48.258573+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-23T08:06:08.665978+00:00",
+    "t": "2026-12-23T20:30:53.979934+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -107,10 +99,10 @@
   ]
  },
  "traffic": {
-  "today_visitors": 1,
-  "today_views": 1,
-  "total_visitors": 183,
-  "total_views": 923,
+  "today_visitors": 52,
+  "today_views": 52,
+  "total_visitors": 234,
+  "total_views": 974,
   "since": "2026-10-16",
   "last7": [
    {
@@ -151,21 +143,21 @@
    },
    {
     "day": "2026-12-23",
-    "visitors": 1,
-    "views": 1,
+    "visitors": 52,
+    "views": 52,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 2,
-   "warn": 2,
+   "info": 7,
+   "warn": 6,
    "error": 0
   },
   "last7d": {
-   "info": 163,
-   "warn": 48,
+   "info": 168,
+   "warn": 52,
    "error": 1
   },
   "modules_with_errors_7d": [
@@ -177,7 +169,7 @@
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 48
+    "warnings": 52
    }
   ],
   "collector": {
@@ -225,16 +217,16 @@
   },
   "site_deploys": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 1,
+    "ok": 1,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 150,
-    "ok": 146,
+    "total": 151,
+    "ok": 147,
     "failed": 3,
     "cancelled": 1,
     "running": 0,
@@ -264,27 +256,27 @@
    {
     "module": "ZOESEO",
     "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOESEO",
+    "level": "w",
     "msg": "SEO: 2 HIGH issue(s): contact_email_placeholder, broken_link"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -313,7 +305,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 105
+   "d30": 97
   },
   "open_topics": []
  },
@@ -324,19 +316,13 @@
   "inspected": 150,
   "states": {
    "Submitted and indexed": 1,
-   "URL is unknown to Google": 148,
-   "ERROR": 1
+   "URL is unknown to Google": 149
   },
   "diagnosis": [
    {
     "state": "URL is unknown to Google",
-    "pages": 148,
+    "pages": 149,
     "fix": "Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta)."
-   },
-   {
-    "state": "ERROR",
-    "pages": 1,
-    "fix": "Google ka reason dekho: ERROR"
    }
   ],
   "not_indexed": [
@@ -479,7 +465,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-22T16:39",
+   "last_submitted": "2026-12-23T17:11",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -492,11 +478,6 @@
    "clicks_28d": 0,
    "impressions_28d": 4,
    "last_days": [
-    {
-     "d": "2026-12-14",
-     "clicks": 0,
-     "impr": 0
-    },
     {
      "d": "2026-12-15",
      "clicks": 0,
@@ -526,6 +507,11 @@
      "d": "2026-12-20",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-12-21",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
@@ -543,13 +529,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-12-09",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-12-10",
     "indexed": 1,
@@ -640,6 +619,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 4
+   },
+   {
+    "d": "2026-12-23",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 4
    }
   ],
   "sitemap_check": {
@@ -647,7 +633,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-22T16:39",
+    "last_submitted": "2026-12-23T17:11",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
@@ -673,10 +659,8 @@
  "suggested_focus": [
   "Sitemap Google me OK nahi (pending): Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
-  "Google reason 'URL is unknown to Google' (148 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
-  "Google reason 'ERROR' (1 pages): Google ka reason dekho: ERROR",
+  "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "HIGH SEO: Broken internal links theek karo (template ya guide JSON me). (1 page)",
   "Bot errors (7 din): 1 - recent_problems dekho aur root cause fix karo.",
   "Collector runs fail hue - GitHub Actions logs check karo."
  ]
