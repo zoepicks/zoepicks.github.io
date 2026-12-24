@@ -1,85 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-23T20:30:53.979934+00:00",
+ "generated_at": "2026-12-24T08:38:26.747431+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-22T23:00:53.740319+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-23T02:02:39.230871+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 50
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex2"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-23T05:04:26.601211+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 53
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex5"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-23T08:06:08.665978+00:00",
-   "score": 88,
-   "pages": 369,
-   "issues": {
-    "high": 2,
-    "med": 0,
-    "low": 49
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "broken_linkx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex1"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-23T11:08:15.305119+00:00",
    "score": 94,
@@ -155,6 +78,82 @@
    "avg_words": 949,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-23T23:33:03.115898+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 50
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex2"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-24T02:34:47.549400+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex3"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-24T05:36:34.253626+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex3"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-24T08:38:26.747431+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 52
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex4"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -195,14 +194,14 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 3,
+   "count": 4,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
     "/g/best-polo-shirt-2026/",
-    "/g/best-travel-adapters-2026/",
-    "/g/best-board-games-for-families-2026/"
+    "/g/best-drone-2026/",
+    "/g/best-facial-skincare-2026/"
    ],
-   "detail": "load 3.3s"
+   "detail": "load 3.11s"
   }
  ],
  "adsense_checklist": {
@@ -217,21 +216,21 @@
  "issue_counts": {
   "high": 1,
   "med": 0,
-  "low": 51
+  "low": 52
  },
  "avg_guide_words": 949,
  "slowest": [
   {
-   "url": "/g/best-polo-shirt-2026/",
-   "secs": 3.3
+   "url": "/g/best-facial-skincare-2026/",
+   "secs": 4.0
   },
   {
-   "url": "/g/best-board-games-for-families-2026/",
-   "secs": 3.28
+   "url": "/g/best-gaming-monitors-2026/",
+   "secs": 3.5
   },
   {
-   "url": "/g/best-travel-adapters-2026/",
-   "secs": 3.2
+   "url": "/g/best-drone-2026/",
+   "secs": 3.19
   }
  ],
  "broken_links": [],
@@ -1628,7 +1627,7 @@
    "t": 29,
    "d": 77,
    "w": 979,
-   "i": 0,
+   "i": 1,
    "h": "2349d80859"
   },
   {
@@ -1637,7 +1636,7 @@
    "t": 39,
    "d": 120,
    "w": 1321,
-   "i": 0,
+   "i": 1,
    "h": "d1aad1d032"
   },
   {
@@ -1646,7 +1645,7 @@
    "t": 51,
    "d": 155,
    "w": 1038,
-   "i": 0,
+   "i": 1,
    "h": "4ab9056530"
   },
   {
@@ -2411,7 +2410,7 @@
    "t": 62,
    "d": 122,
    "w": 576,
-   "i": 1,
+   "i": 0,
    "h": "4ecef5a874"
   },
   {
@@ -2456,7 +2455,7 @@
    "t": 56,
    "d": 143,
    "w": 469,
-   "i": 1,
+   "i": 0,
    "h": "58287b1337"
   },
   {
@@ -3560,34 +3559,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-22T16:39:38.513556+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-22T19:58:41.912349+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-22T23:00:53.740319+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-23T02:02:39.230871+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-23T05:04:26.601211+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3624,6 +3595,34 @@
   },
   {
    "t": "2026-12-23T20:30:53.979934+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-23T23:33:03.115898+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-24T02:34:47.549400+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-24T05:36:34.253626+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-24T08:38:26.747431+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
