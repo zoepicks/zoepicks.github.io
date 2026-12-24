@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-23T20:31:00.291903+00:00",
+ "generated_at": "2026-12-24T08:38:32.829170+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 51
+   "low": 52
   },
   "avg_guide_words": 949,
   "todo": [
@@ -51,20 +51,18 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 3,
+    "count": 4,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
      "/g/best-polo-shirt-2026/",
-     "/g/best-travel-adapters-2026/",
-     "/g/best-board-games-for-families-2026/"
+     "/g/best-drone-2026/",
+     "/g/best-facial-skincare-2026/"
     ],
-    "detail": "load 3.3s"
+    "detail": "load 3.11s"
    }
   ],
   "new_issue_types_since_last_brief": [],
-  "fixed_issue_types_since_last_brief": [
-   "broken_link"
-  ],
+  "fixed_issue_types_since_last_brief": [],
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
@@ -76,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-23T14:09:59.347621+00:00",
+    "t": "2026-12-24T02:34:47.549400+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-23T17:11:48.258573+00:00",
+    "t": "2026-12-24T05:36:34.253626+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-23T20:30:53.979934+00:00",
+    "t": "2026-12-24T08:38:26.747431+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -99,18 +97,12 @@
   ]
  },
  "traffic": {
-  "today_visitors": 52,
-  "today_views": 52,
-  "total_visitors": 234,
-  "total_views": 974,
+  "today_visitors": 35,
+  "today_views": 35,
+  "total_visitors": 345,
+  "total_views": 1085,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-12-17",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
-   },
    {
     "day": "2026-12-18",
     "visitors": 0,
@@ -143,33 +135,34 @@
    },
    {
     "day": "2026-12-23",
-    "visitors": 52,
-    "views": 52,
+    "visitors": 128,
+    "views": 128,
+    "clicks": 0
+   },
+   {
+    "day": "2026-12-24",
+    "visitors": 35,
+    "views": 35,
     "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 7,
-   "warn": 6,
+   "info": 2,
+   "warn": 2,
    "error": 0
   },
   "last7d": {
-   "info": 168,
-   "warn": 52,
-   "error": 1
+   "info": 62,
+   "warn": 49,
+   "error": 0
   },
   "modules_with_errors_7d": [
    {
-    "module": "Offers (Top 3 discounts strip)",
-    "errors": 1,
-    "warnings": 0
-   },
-   {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 52
+    "warnings": 49
    }
   ],
   "collector": {
@@ -182,74 +175,30 @@
     "failed_runs": []
    },
    "last7d": {
-    "total": 4,
+    "total": 0,
     "ok": 0,
-    "failed": 4,
+    "failed": 0,
     "cancelled": 0,
     "running": 0,
-    "failed_runs": [
-     {
-      "run": 675,
-      "at": "2026-12-17T20:43:03Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50153158305"
-     },
-     {
-      "run": 674,
-      "at": "2026-12-17T14:37:28Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50077856962"
-     },
-     {
-      "run": 673,
-      "at": "2026-12-17T08:31:40Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50010947067"
-     },
-     {
-      "run": 672,
-      "at": "2026-12-17T06:00:30Z",
-      "event": "repository_dispatch",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/49988253998"
-     }
-    ]
+    "failed_runs": []
    }
   },
   "site_deploys": {
    "today": {
-    "total": 1,
-    "ok": 1,
+    "total": 0,
+    "ok": 0,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 151,
-    "ok": 147,
-    "failed": 3,
-    "cancelled": 1,
+    "total": 6,
+    "ok": 6,
+    "failed": 0,
+    "cancelled": 0,
     "running": 0,
-    "failed_runs": [
-     {
-      "run": 7793,
-      "at": "2026-12-17T13:09:39Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50060428533"
-     },
-     {
-      "run": 7792,
-      "at": "2026-12-17T13:09:22Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50060378535"
-     },
-     {
-      "run": 7696,
-      "at": "2026-12-17T08:33:06Z",
-      "event": "push",
-      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/50011192810"
-     }
-    ]
+    "failed_runs": []
    }
   },
   "recent_problems": [
@@ -276,7 +225,7 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 2 HIGH issue(s): contact_email_placeholder, broken_link"
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
     "module": "ZOESEO",
@@ -661,7 +610,6 @@
   "Google ne 150 me se 149 pages abhi index nahi kiye - search_console.not_indexed me wajah dekho (naya site hai to time lagta hai).",
   "Google reason 'URL is unknown to Google' (149 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
-  "Bot errors (7 din): 1 - recent_problems dekho aur root cause fix karo.",
-  "Collector runs fail hue - GitHub Actions logs check karo."
+  "Bot errors (7 din): 1 - recent_problems dekho aur root cause fix karo."
  ]
 }
