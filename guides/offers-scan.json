@@ -7877,14 +7877,44 @@
   },
   "electronics:e-readers": {
    "label": "E Readers",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B0H8SZ945Y",
+     "name": "XTEINK X4 Classic Pocket eReader",
+     "pct": 27,
+     "rating": 4.0,
+     "t": 1798129672,
+     "img": "https://m.media-amazon.com/images/I/61XA5ESbDrL.jpg",
+     "link": "https://www.amazon.com/dp/B0H8SZ945Y?tag=zoepicks00-20",
+     "now": "57.76",
+     "was": "79.00",
+     "deal": "Limited time deal",
+     "reviews": 453,
+     "_title": "XTEINK X4 Classic Pocket eReader, Ultra-Light 68g & 4.9mm Thin,Reader Gifts | Ultra Thin 0.19\" Design, 4.3\" E Ink Paper-Fe...",
+     "_price": 57.76
+    },
+    {
+     "asin": "B0GSZX5MWR",
+     "name": "XTEINK X3 3.7\" Pocket E-Ink eBook Reader,58g,Magnetic",
+     "pct": 15,
+     "rating": 4.1,
+     "t": 1798129672,
+     "img": "https://m.media-amazon.com/images/I/51MW2I842qL.jpg",
+     "link": "https://www.amazon.com/dp/B0GSZX5MWR?tag=zoepicks00-20",
+     "now": "58.65",
+     "was": "69.00",
+     "deal": "Limited time deal",
+     "reviews": 987,
+     "_title": "XTEINK X3 3.7\" Pocket E-Ink eBook Reader,58g,Magnetic, Mini eReader Devices | Ultra-Thin 0.2\" Design with Magnetic pogo-pi...",
+     "_price": 58.65
+    },
     {
      "asin": "B0FX8C97WL",
      "name": "Musnap Ocean 7\" eBook Reader",
      "pct": 10,
      "rating": 4.3,
-     "t": 1797908030,
+     "t": 1798129672,
      "img": "https://m.media-amazon.com/images/I/71xFtqKO5xL.jpg",
      "link": "https://www.amazon.com/dp/B0FX8C97WL?tag=zoepicks00-20",
      "now": "235.80",
@@ -7893,24 +7923,9 @@
      "reviews": 207,
      "_title": "Musnap Ocean 7\" eBook Reader, Octa-Core E-Ink Tablet Handwriting, 64GB+4GB | Android, 3rd-Party Apps, Adjustable Front Lig...",
      "_price": 235.8
-    },
-    {
-     "asin": "B0FX9BW1WC",
-     "name": "Musnap Ocean C 64GB+4GB 7” Color eBook Reader Supports…",
-     "pct": 10,
-     "rating": 4.3,
-     "t": 1797908030,
-     "img": "https://m.media-amazon.com/images/I/71isqdKKWqL.jpg",
-     "link": "https://www.amazon.com/dp/B0FX9BW1WC?tag=zoepicks00-20",
-     "now": "260.10",
-     "was": "289.00",
-     "deal": "Limited time deal",
-     "reviews": 207,
-     "_title": "Musnap Ocean C 64GB+4GB 7” Color eBook Reader Supports Handwriting, 7” Color E-Ink Paper Tablet with Long Battery Life for...",
-     "_price": 260.1
     }
    ],
-   "scanned": "2026-12-22T02:53:50.308734+00:00"
+   "scanned": "2026-12-24T16:27:52.705164+00:00"
   },
   "electronics:kindle-case": {
    "label": "Kindle Case",
