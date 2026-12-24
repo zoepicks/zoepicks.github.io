@@ -7962,9 +7962,25 @@
   },
   "electronics:noise-reducing-headphones": {
    "label": "Noise Reducing Headphones",
-   "tries": 1,
-   "items": [],
-   "scanned": "2026-12-22T02:56:56.986311+00:00"
+   "tries": 2,
+   "items": [
+    {
+     "asin": "B0HQB554PL",
+     "name": "Bone Conduction Open-Ear Headphones",
+     "pct": 10,
+     "rating": 4.9,
+     "t": 1798129856,
+     "img": "https://m.media-amazon.com/images/I/617V0r6Az9L.jpg",
+     "link": "https://www.amazon.com/dp/B0HQB554PL?tag=zoepicks00-20",
+     "now": "26.09",
+     "was": "28.99",
+     "deal": "Limited time deal",
+     "reviews": 268,
+     "_title": "Bone Conduction Open-Ear Headphones, Bluetooth 6.0, Clear Balanced Audio, Enhanced Bass, Noise-Reducing Mic, 22g Lightweig...",
+     "_price": 26.09
+    }
+   ],
+   "scanned": "2026-12-24T16:30:56.915213+00:00"
   },
   "electronics:printers": {
    "label": "Printers",
