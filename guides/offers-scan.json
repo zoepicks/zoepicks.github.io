@@ -315,25 +315,53 @@
   },
   "beauty_health:makeup-palette": {
    "label": "Makeup Palette",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B0F9QR4JPT",
+     "name": "Urban Decay Naked Shaped Multi-tasking Eyeshadow Palette",
+     "pct": 60,
+     "rating": 4.3,
+     "t": 1798070682,
+     "img": "https://m.media-amazon.com/images/I/71RzxILLJ9L.jpg",
+     "link": "https://www.amazon.com/dp/B0F9QR4JPT?tag=zoepicks00-20",
+     "now": "28.00",
+     "was": "70.00",
+     "deal": "Limited time deal",
+     "reviews": 381,
+     "_title": "Urban Decay Naked Shaped Multi-tasking Eyeshadow Palette for Eyes + Face | All-in-one Makeup Palette for Warm + Cool Tone...",
+     "_price": 28.0
+    },
     {
      "asin": "B0H4WZ7GY5",
      "name": "LAURA GELLER Own Your Age Makeup Set",
-     "pct": 70,
+     "pct": 50,
      "rating": 4.5,
-     "t": 1797881870,
+     "t": 1798070682,
      "img": "https://m.media-amazon.com/images/I/71f8SGjF-bL.jpg",
      "link": "https://www.amazon.com/dp/B0H4WZ7GY5?tag=zoepicks00-20",
      "now": "35.49",
-     "was": "119.00",
-     "deal": "Limited time deal",
-     "reviews": 12342,
+     "was": "70.99",
+     "reviews": 12357,
      "_title": "LAURA GELLER Own Your Age Makeup Set | Amazon Exclusive - All-in-One Face Palette, Hydrating Lip Color Balm and Retractabl...",
      "_price": 35.49
+    },
+    {
+     "asin": "B0H847RN1K",
+     "name": "LAURA GELLER RSVP Ready Royal Invite Full Face All-in-One…",
+     "pct": 22,
+     "rating": 4.6,
+     "t": 1798070682,
+     "img": "https://m.media-amazon.com/images/I/61sVuOXmUBL.jpg",
+     "link": "https://www.amazon.com/dp/B0H847RN1K?tag=zoepicks00-20",
+     "now": "29.50",
+     "was": "38.00",
+     "reviews": 108,
+     "_title": "LAURA GELLER RSVP Ready Royal Invite Full Face All-in-One Makeup Palette | Travel palette: 9 eyeshadows, 3 liners, 2 blush...",
+     "_price": 29.5
     }
    ],
-   "scanned": "2026-12-21T19:37:50.488362+00:00",
+   "scanned": "2026-12-24T00:04:42.372130+00:00",
    "via": "sweep"
   },
   "beauty_health:makeup-primers": {
