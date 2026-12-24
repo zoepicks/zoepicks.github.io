@@ -8417,25 +8417,40 @@
   },
   "fashion:polo-shirt": {
    "label": "Polo Shirt",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B0C5GNM1BK",
+     "name": "BOSS Men's Paddy Pro Polo Shirt",
+     "pct": 36,
+     "rating": 4.7,
+     "t": 1798130849,
+     "img": "https://m.media-amazon.com/images/I/51UVcFcRfEL.jpg",
+     "link": "https://www.amazon.com/dp/B0C5GNM1BK?tag=zoepicks00-20",
+     "now": "74.97",
+     "was": "118.00",
+     "deal": "Limited time deal",
+     "reviews": 439,
+     "_title": "BOSS Men's Paddy Pro Polo Shirt",
+     "_price": 74.97
+    },
     {
      "asin": "B01IXFQBH4",
      "name": "Amazon Essentials Men's Regular-Fit Cotton Pique Polo Shirt",
      "pct": 27,
      "rating": 4.3,
-     "t": 1797910009,
+     "t": 1798130849,
      "img": "https://m.media-amazon.com/images/I/71V4DgP5oqL.jpg",
      "link": "https://www.amazon.com/dp/B01IXFQBH4?tag=zoepicks00-20",
      "now": "10.35",
      "was": "14.20",
      "deal": "Limited time deal",
-     "reviews": 53752,
+     "reviews": 53770,
      "_title": "Amazon Essentials Men's Regular-Fit Cotton Pique Polo Shirt",
      "_price": 10.35
     }
    ],
-   "scanned": "2026-12-22T03:26:49.239616+00:00"
+   "scanned": "2026-12-24T16:47:29.554458+00:00"
   },
   "fashion:rain-jackets": {
    "label": "Rain Jackets",
