@@ -15314,14 +15314,28 @@
   },
   "pets:dog-water-bottle": {
    "label": "Dog Water Bottle",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B08DXSL82H",
+     "name": "Puppy Dog Blue Water Bottle",
+     "pct": 50,
+     "rating": 4.5,
+     "t": 1798242474,
+     "img": "https://m.media-amazon.com/images/I/51oaqRJ94AL.jpg",
+     "link": "https://www.amazon.com/dp/B08DXSL82H?tag=zoepicks00-20",
+     "now": "13.49",
+     "was": "26.99",
+     "reviews": 327,
+     "_title": "Puppy Dog Blue Water Bottle with Straw Lid Kids Insulated Stainless Steel Water Flask Sports, 20 Oz Hot Cold",
+     "_price": 13.49
+    },
     {
      "asin": "B0FQNXF8HQ",
      "name": "Pawccoli 34 oz Dog Water Bottle",
      "pct": 48,
      "rating": 4.8,
-     "t": 1798045005,
+     "t": 1798242474,
      "img": "https://m.media-amazon.com/images/I/61t3q5wS8XL.jpg",
      "link": "https://www.amazon.com/dp/B0FQNXF8HQ?tag=zoepicks00-20",
      "now": "12.49",
@@ -15332,17 +15346,32 @@
      "_price": 12.49
     },
     {
+     "asin": "B0GYZMJTTG",
+     "name": "SANDJEST Dog Mom Stainless Steel Push-Button Water Bottle",
+     "pct": 12,
+     "rating": 4.4,
+     "t": 1798242474,
+     "img": "https://m.media-amazon.com/images/I/410CLg-QdNL.jpg",
+     "link": "https://www.amazon.com/dp/B0GYZMJTTG?tag=zoepicks00-20",
+     "now": "21.99",
+     "was": "24.95",
+     "deal": "Limited time deal",
+     "reviews": 192,
+     "_title": "SANDJEST Dog Mom Stainless Steel Push-Button Water Bottle, 32oz",
+     "_price": 21.99
+    },
+    {
      "asin": "B0G1Z1Q6BB",
      "name": "SANDJEST Dog Stainless Steel Push-button Lid Water Bottle…",
      "pct": 11,
      "rating": 4.6,
-     "t": 1798045005,
+     "t": 1798242474,
      "img": "https://m.media-amazon.com/images/I/514z46XvKwL.jpg",
      "link": "https://www.amazon.com/dp/B0G1Z1Q6BB?tag=zoepicks00-20",
      "now": "24.99",
      "was": "27.99",
      "deal": "Limited time deal",
-     "reviews": 447,
+     "reviews": 448,
      "_title": "SANDJEST Dog Stainless Steel Push-button Lid Water Bottle 32oz for Woman",
      "_price": 24.99
     },
@@ -15351,7 +15380,7 @@
      "name": "lesotc Dog Water Bottle",
      "pct": 10,
      "rating": 4.6,
-     "t": 1798045005,
+     "t": 1798242474,
      "img": "https://m.media-amazon.com/images/I/81X1hghEFlL.jpg",
      "link": "https://www.amazon.com/dp/B07Q56TTD4?tag=zoepicks00-20",
      "now": "15.27",
@@ -15362,7 +15391,7 @@
      "_price": 15.27
     }
    ],
-   "scanned": "2026-12-23T16:56:45.109275+00:00"
+   "scanned": "2026-12-25T23:47:54.503088+00:00"
   },
   "pets:fish-tanks": {
    "label": "Fish Tanks",
