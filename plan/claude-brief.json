@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-25T09:10:34.439305+00:00",
+ "generated_at": "2026-12-25T21:35:07.296188+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 51
+   "low": 49
   },
   "avg_guide_words": 949,
   "todo": [
@@ -51,12 +51,10 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 3,
+    "count": 1,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-security-cameras-2026/",
-     "/g/best-polo-shirt-2026/",
-     "/g/best-camping-tents-2026/four-season/"
+     "/g/best-security-cameras-2026/"
     ],
     "detail": "load 3.3s"
    }
@@ -74,21 +72,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-25T03:06:59.199937+00:00",
+    "t": "2026-12-25T15:14:17.004264+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-25T06:08:43.793483+00:00",
+    "t": "2026-12-25T18:16:04.597354+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-25T09:10:29.297363+00:00",
+    "t": "2026-12-25T21:35:01.851328+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -149,20 +147,20 @@
  },
  "bots": {
   "today": {
-   "info": 2,
-   "warn": 2,
+   "info": 7,
+   "warn": 6,
    "error": 0
   },
   "last7d": {
-   "info": 62,
-   "warn": 49,
+   "info": 67,
+   "warn": 53,
    "error": 0
   },
   "modules_with_errors_7d": [
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 49
+    "warnings": 53
    }
   ],
   "collector": {
@@ -185,16 +183,16 @@
   },
   "site_deploys": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 1,
+    "ok": 1,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 6,
-    "ok": 6,
+    "total": 7,
+    "ok": 7,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
@@ -240,7 +238,7 @@
    {
     "module": "ZOESEO",
     "level": "w",
-    "msg": "SEO: 2 HIGH issue(s): http_error, contact_email_placeholder"
+    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    }
   ]
  },
@@ -254,7 +252,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 86
+   "d30": 76
   },
   "open_topics": []
  },
@@ -414,7 +412,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-24T17:44",
+   "last_submitted": "2026-12-25T18:16",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -427,11 +425,6 @@
    "clicks_28d": 0,
    "impressions_28d": 4,
    "last_days": [
-    {
-     "d": "2026-12-16",
-     "clicks": 0,
-     "impr": 0
-    },
     {
      "d": "2026-12-17",
      "clicks": 0,
@@ -461,6 +454,11 @@
      "d": "2026-12-22",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-12-23",
+     "clicks": 0,
+     "impr": 0
     }
    ],
    "top_pages": [
@@ -478,13 +476,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-12-11",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 3
-   },
    {
     "d": "2026-12-12",
     "indexed": 1,
@@ -575,6 +566,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 4
+   },
+   {
+    "d": "2026-12-25",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 4
    }
   ],
   "sitemap_check": {
@@ -582,7 +580,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-24T17:44",
+    "last_submitted": "2026-12-25T18:16",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
