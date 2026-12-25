@@ -12949,24 +12949,53 @@
   },
   "other:18v-battery": {
    "label": "18v Battery",
-   "tries": 1,
+   "tries": 2,
    "items": [
+    {
+     "asin": "B084Q7RBMK",
+     "name": "BOSCH GBA18V40-2PK 18V CORE18V® Lithium-Ion 4 Ah Advanced…",
+     "pct": 53,
+     "rating": 4.6,
+     "t": 1798215975,
+     "img": "https://m.media-amazon.com/images/I/51mTelo+zUL.jpg",
+     "link": "https://www.amazon.com/dp/B084Q7RBMK?tag=zoepicks00-20",
+     "now": "99.00",
+     "was": "209.00",
+     "deal": "Limited time deal",
+     "reviews": 459,
+     "_title": "BOSCH GBA18V40-2PK 18V CORE18V® Lithium-Ion 4 Ah Advanced Power Battery, 2-Pack",
+     "_price": 99.0
+    },
+    {
+     "asin": "B07S2WNS3H",
+     "name": "Milwaukee 48-11-1880 M18 REDLITHIUM HIGH OUTPUT 18v 8.0 Ah…",
+     "pct": 26,
+     "rating": 4.7,
+     "t": 1798215975,
+     "img": "https://m.media-amazon.com/images/I/6199oLUfHTL.jpg",
+     "link": "https://www.amazon.com/dp/B07S2WNS3H?tag=zoepicks00-20",
+     "now": "147.94",
+     "was": "199.00",
+     "reviews": 4344,
+     "_title": "Milwaukee 48-11-1880 M18 REDLITHIUM HIGH OUTPUT 18v 8.0 Ah Lithium-Ion Battery Pack",
+     "_price": 147.94
+    },
     {
      "asin": "B0B8TDYXBP",
      "name": "Milwaukee 48-11-1850R M18 18V 5Ah XC Extended Capacity…",
      "pct": 6,
      "rating": 4.6,
-     "t": 1797990316,
+     "t": 1798215975,
      "img": "https://m.media-amazon.com/images/I/71kNwjPWwwL.jpg",
      "link": "https://www.amazon.com/dp/B0B8TDYXBP?tag=zoepicks00-20",
      "now": "132.00",
      "was": "139.99",
-     "reviews": 1366,
+     "reviews": 1377,
      "_title": "Milwaukee 48-11-1850R M18 18V 5Ah XC Extended Capacity Resistant Battery 2 Pack, (48-11-1850Rx2)",
      "_price": 132.0
     }
    ],
-   "scanned": "2026-12-23T01:45:16.151268+00:00"
+   "scanned": "2026-12-25T16:26:15.802792+00:00"
   },
   "other:astra-opus-gemini-argon": {
    "label": "Astra Opus Gemini Argon",
