@@ -15197,9 +15197,24 @@
   },
   "pets:dog-harnesses": {
    "label": "Dog Harnesses",
-   "tries": 1,
-   "items": [],
-   "scanned": "2026-12-23T16:55:32.337481+00:00"
+   "tries": 2,
+   "items": [
+    {
+     "asin": "B0CMHM46ZP",
+     "name": "Beebiepet Tactical No Pull Dog Harness",
+     "pct": 15,
+     "rating": 4.6,
+     "t": 1798242410,
+     "img": "https://m.media-amazon.com/images/I/81eme8x97QL.jpg",
+     "link": "https://www.amazon.com/dp/B0CMHM46ZP?tag=zoepicks00-20",
+     "now": "22.09",
+     "was": "25.99",
+     "reviews": 5324,
+     "_title": "Beebiepet Tactical No Pull Dog Harness with Leash, Large, Brown | Heavy-Duty Adjustable Pet Harnesses with Handle, Reflect...",
+     "_price": 22.09
+    }
+   ],
+   "scanned": "2026-12-25T23:46:50.086892+00:00"
   },
   "pets:dog-stroller": {
    "label": "Dog Stroller",
