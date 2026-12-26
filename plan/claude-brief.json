@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-26T09:42:24.461468+00:00",
+ "generated_at": "2026-12-26T22:07:02.637623+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -10,7 +10,7 @@
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 51
+   "low": 49
   },
   "avg_guide_words": 949,
   "todo": [
@@ -51,14 +51,12 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 3,
+    "count": 1,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-watches-under-200-2026/",
-     "/g/best-drone-2026/",
-     "/g/best-facial-skincare-2026/"
+     "/g/best-hiking-backpacks-2026/"
     ],
-    "detail": "load 3.7s"
+    "detail": "load 3.1s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -74,21 +72,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-26T03:38:48.659441+00:00",
+    "t": "2026-12-26T15:46:18.652582+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-26T06:40:35.603568+00:00",
+    "t": "2026-12-26T18:48:00.453020+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-26T09:42:19.053683+00:00",
+    "t": "2026-12-26T22:06:58.040450+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -149,20 +147,20 @@
  },
  "bots": {
   "today": {
-   "info": 2,
-   "warn": 2,
+   "info": 7,
+   "warn": 6,
    "error": 0
   },
   "last7d": {
-   "info": 61,
-   "warn": 49,
+   "info": 66,
+   "warn": 53,
    "error": 0
   },
   "modules_with_errors_7d": [
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 49
+    "warnings": 53
    }
   ],
   "collector": {
@@ -185,16 +183,16 @@
   },
   "site_deploys": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 1,
+    "ok": 1,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 6,
-    "ok": 6,
+    "total": 7,
+    "ok": 7,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
@@ -254,7 +252,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 76
+   "d30": 67
   },
   "open_topics": []
  },
@@ -414,7 +412,7 @@
    "https://zoepicks.github.io/g/best-capture-card-2026/"
   ],
   "sitemap": {
-   "last_submitted": "2026-12-25T18:16",
+   "last_submitted": "2026-12-26T18:48",
    "last_downloaded": "",
    "pending": true,
    "errors": 0,
@@ -425,13 +423,8 @@
   "sitemap_submit": "pending: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check ",
   "perf": {
    "clicks_28d": 0,
-   "impressions_28d": 4,
+   "impressions_28d": 5,
    "last_days": [
-    {
-     "d": "2026-12-17",
-     "clicks": 0,
-     "impr": 0
-    },
     {
      "d": "2026-12-18",
      "clicks": 0,
@@ -461,14 +454,19 @@
      "d": "2026-12-23",
      "clicks": 0,
      "impr": 0
+    },
+    {
+     "d": "2026-12-24",
+     "clicks": 0,
+     "impr": 1
     }
    ],
    "top_pages": [
     {
      "u": "/",
      "clicks": 0,
-     "impr": 4,
-     "pos": 20.5
+     "impr": 5,
+     "pos": 17.8
     }
    ],
    "top_queries": []
@@ -478,13 +476,6 @@
    "near_page1_queries": []
   },
   "history": [
-   {
-    "d": "2026-12-12",
-    "indexed": 1,
-    "of": 150,
-    "clicks": 0,
-    "impr": 4
-   },
    {
     "d": "2026-12-13",
     "indexed": 1,
@@ -575,6 +566,13 @@
     "of": 150,
     "clicks": 0,
     "impr": 4
+   },
+   {
+    "d": "2026-12-26",
+    "indexed": 1,
+    "of": 150,
+    "clicks": 0,
+    "impr": 5
    }
   ],
   "sitemap_check": {
@@ -582,7 +580,7 @@
    "ok": false,
    "summary": "Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai",
    "status": {
-    "last_submitted": "2026-12-25T18:16",
+    "last_submitted": "2026-12-26T18:48",
     "last_downloaded": "",
     "pending": true,
     "errors": 0,
