@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-27T16:18:09.196506+00:00",
+ "updated": "2026-12-27T19:37:17.845925+00:00",
  "boots_total": 65,
  "recent_boots_utc": [
   "2026-11-13T05:00:02",
@@ -14,23 +14,17 @@
   "2026-11-21T11:08:16",
   "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1798388287.7493117,
+ "last_run_ts": 1798400236.3333375,
  "last_report_ts": 1798366480.694973,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
-  "high": 2,
+  "high": 1,
   "med": 0,
   "low": 52
  },
  "recent_runs": [
-  {
-   "t": "2026-12-26T12:44:27",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-26T15:46:18",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-27T19:19:53",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-27T07:12:32",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2026-12-27T10:14:18",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-27T10:14:18",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-27T10:14:40",
    "what": "Report + Claude brief repo me likhe",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-27T16:18:07",
    "what": "SEO check: score 94 (+0), 369 pages, 2 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-27T19:19:57",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-27T19:37:16",
+   "what": "Search Console: 1/150 pages Google me indexed, 28d clicks 0, sitemap pending",
+   "ok": true
+  },
+  {
+   "t": "2026-12-27T19:37:16",
+   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
    "ok": true
   }
  ]
