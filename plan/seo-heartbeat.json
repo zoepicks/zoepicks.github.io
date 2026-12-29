@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2026-12-29T20:41:34.136283+00:00",
+ "updated": "2026-12-29T23:43:39.506427+00:00",
  "boots_total": 65,
  "recent_boots_utc": [
   "2026-11-13T05:00:02",
@@ -14,23 +14,17 @@
   "2026-11-21T11:08:16",
   "2026-12-14T19:47:09"
  ],
- "last_run_ts": 1798576892.8385057,
- "last_report_ts": 1798543140.7007742,
+ "last_run_ts": 1798587794.5466313,
+ "last_report_ts": 1798587818.7037773,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
  "score": 94,
  "issues": {
   "high": 1,
   "med": 0,
-  "low": 49
+  "low": 50
  },
  "recent_runs": [
-  {
-   "t": "2026-12-28T16:50:17",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-28T19:52:04",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-29T23:43:12",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2026-12-29T11:19:00",
-   "what": "Report + Claude brief repo me likhe",
-   "ok": true
-  },
-  {
-   "t": "2026-12-29T14:20:48",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
-  {
-   "t": "2026-12-29T14:20:48",
-   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
-   "ok": true
-  },
   {
    "t": "2026-12-29T17:22:34",
    "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
@@ -125,6 +110,21 @@
   {
    "t": "2026-12-29T20:41:32",
    "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-29T23:43:14",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2026-12-29T23:43:14",
+   "what": "SEO check: score 94 (+0), 369 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2026-12-29T23:43:38",
+   "what": "Report + Claude brief repo me likhe",
    "ok": true
   }
  ]
