@@ -1,83 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-28T23:11:09.025644+00:00",
+ "generated_at": "2026-12-29T11:18:34.543412+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-28T01:41:07.295287+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-28T04:42:51.273965+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-28T07:44:32.701350+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 48
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-28T10:46:19.751005+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-28T13:48:28.934906+00:00",
    "score": 94,
@@ -153,6 +78,82 @@
    "avg_words": 949,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-29T02:13:21.396220+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 53
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex5"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-29T05:15:04.581025+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 49
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex1"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-29T08:16:50.495453+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex3"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-29T11:18:34.543412+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 49
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex1"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -193,14 +194,12 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 5,
+   "count": 1,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-workout-clothes-2026/",
-    "/g/best-rain-jackets-2026/",
-    "/g/best-insulated-water-bottles-2026/"
+    "/g/best-mouse-pad-2026/"
    ],
-   "detail": "load 3.1s"
+   "detail": "load 3.5s"
   }
  ],
  "adsense_checklist": {
@@ -215,21 +214,21 @@
  "issue_counts": {
   "high": 1,
   "med": 0,
-  "low": 53
+  "low": 49
  },
  "avg_guide_words": 949,
  "slowest": [
   {
-   "url": "/g/best-insulated-water-bottles-2026/",
-   "secs": 3.3
+   "url": "/g/best-mouse-pad-2026/",
+   "secs": 3.5
   },
   {
-   "url": "/g/best-exercise-bikes-2026/",
-   "secs": 3.3
+   "url": "/g/best-facial-skincare-2026/",
+   "secs": 2.9
   },
   {
-   "url": "/g/best-adjustable-dumbbells-2026/",
-   "secs": 3.3
+   "url": "/g/best-security-cameras-2026/",
+   "secs": 2.8
   }
  ],
  "broken_links": [],
@@ -1122,7 +1121,7 @@
    "t": 39,
    "d": 66,
    "w": 644,
-   "i": 2,
+   "i": 1,
    "h": "45d91f925f"
   },
   {
@@ -1572,7 +1571,7 @@
    "t": 33,
    "d": 72,
    "w": 754,
-   "i": 0,
+   "i": 1,
    "h": "1464bb0764"
   },
   {
@@ -2481,7 +2480,7 @@
    "t": 49,
    "d": 147,
    "w": 826,
-   "i": 1,
+   "i": 0,
    "h": "1ae188b724"
   },
   {
@@ -2499,7 +2498,7 @@
    "t": 55,
    "d": 146,
    "w": 611,
-   "i": 1,
+   "i": 0,
    "h": "1c69906033"
   },
   {
@@ -2508,7 +2507,7 @@
    "t": 53,
    "d": 155,
    "w": 1427,
-   "i": 1,
+   "i": 0,
    "h": "043d73de67"
   },
   {
@@ -2517,7 +2516,7 @@
    "t": 59,
    "d": 155,
    "w": 575,
-   "i": 1,
+   "i": 0,
    "h": "7de81fa864"
   },
   {
@@ -3558,34 +3557,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-27T19:19:53.702768+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-27T22:38:57.123428+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-28T01:41:07.295287+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-28T04:42:51.273965+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-28T07:44:32.701350+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3622,6 +3593,34 @@
   },
   {
    "t": "2026-12-28T23:11:09.025644+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-29T02:13:21.396220+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-29T05:15:04.581025+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-29T08:16:50.495453+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-29T11:18:34.543412+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
