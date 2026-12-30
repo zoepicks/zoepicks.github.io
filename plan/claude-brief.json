@@ -1,6 +1,6 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2026-12-29T23:43:18.692821+00:00",
+ "generated_at": "2026-12-30T11:50:44.458612+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
@@ -54,10 +54,10 @@
     "count": 2,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-baby-monitors-2026/",
-     "/g/best-street-photography-camera-2026/"
+     "/g/best-nail-polish-2026/",
+     "/g/best-cameras-for-beginners-2026/action/"
     ],
-    "detail": "load 3.9s"
+    "detail": "load 3.1s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -73,21 +73,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-29T17:22:32.607070+00:00",
+    "t": "2026-12-30T05:47:05.144844+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-29T20:24:14.053183+00:00",
+    "t": "2026-12-30T08:48:49.301999+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
     }
    },
    {
-    "t": "2026-12-29T23:43:12.948209+00:00",
+    "t": "2026-12-30T11:50:38.107728+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -98,16 +98,10 @@
  "traffic": {
   "today_visitors": 0,
   "today_views": 0,
-  "total_visitors": 349,
-  "total_views": 1089,
+  "total_visitors": 352,
+  "total_views": 1092,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-12-23",
-    "visitors": 128,
-    "views": 128,
-    "clicks": 0
-   },
    {
     "day": "2026-12-24",
     "visitors": 36,
@@ -140,6 +134,12 @@
    },
    {
     "day": "2026-12-29",
+    "visitors": 3,
+    "views": 3,
+    "clicks": 0
+   },
+   {
+    "day": "2026-12-30",
     "visitors": 0,
     "views": 0,
     "clicks": 0
@@ -148,20 +148,20 @@
  },
  "bots": {
   "today": {
-   "info": 8,
-   "warn": 7,
+   "info": 3,
+   "warn": 3,
    "error": 0
   },
   "last7d": {
-   "info": 67,
-   "warn": 54,
+   "info": 62,
+   "warn": 50,
    "error": 0
   },
   "modules_with_errors_7d": [
    {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 54
+    "warnings": 50
    }
   ],
   "collector": {
@@ -184,16 +184,16 @@
   },
   "site_deploys": {
    "today": {
-    "total": 1,
-    "ok": 1,
+    "total": 0,
+    "ok": 0,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 7,
-    "ok": 7,
+    "total": 6,
+    "ok": 6,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
