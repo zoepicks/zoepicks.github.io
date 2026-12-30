@@ -13463,35 +13463,65 @@
   },
   "other:chocolate-protein-powder": {
    "label": "Chocolate Protein Powder",
-   "tries": 3,
+   "tries": 4,
    "items": [
     {
-     "asin": "B0CH1RQ4R1",
+     "asin": "B016D9IH42",
+     "name": "Vega Protein + Recovery",
+     "pct": 46,
+     "rating": 4.3,
+     "t": 1798596635,
+     "img": "https://m.media-amazon.com/images/I/717-MfJf+IL.jpg",
+     "link": "https://www.amazon.com/dp/B016D9IH42?tag=zoepicks00-20",
+     "now": "23.12",
+     "was": "42.99",
+     "deal": "Limited time deal",
+     "reviews": 7131,
+     "_title": "Vega Protein + Recovery, 30g Vegan Protein Powder, Chocolate, 12 Packets | NSF Certified for Sport, Tart Cherry & Probioti...",
+     "_price": 23.12
+    },
+    {
+     "asin": "B0CH1RQXQ1",
      "name": "Jocko Fuel Whey Protein Powder",
-     "pct": 20,
-     "rating": 4.4,
-     "t": 1798414475,
-     "img": "https://m.media-amazon.com/images/I/7109PwHqRmL.jpg",
-     "link": "https://www.amazon.com/dp/B0CH1RQ4R1?tag=zoepicks00-20",
-     "now": "39.99",
+     "pct": 30,
+     "rating": 4.6,
+     "t": 1798596635,
+     "img": "https://m.media-amazon.com/images/I/71wqb-mdvdL.jpg",
+     "link": "https://www.amazon.com/dp/B0CH1RQXQ1?tag=zoepicks00-20",
+     "now": "34.99",
      "was": "49.99",
      "deal": "Limited time deal",
-     "reviews": 352,
-     "_title": "Jocko Fuel Whey Protein Powder, Mint Chocolate | 26 Servings | 22g Clean, High Protein | Digestive Enzymes & Probiotics Ai...",
-     "_price": 39.99
+     "reviews": 1412,
+     "_title": "Jocko Fuel Whey Protein Powder, Chocolate Milkshake | 26 Servings | 22g Clean, High Protein | Digestive Enzymes & Probioti...",
+     "_price": 34.99
+    },
+    {
+     "asin": "B013ECFFRI",
+     "name": "Vega Premium Protein + Supergreens Protein Powder",
+     "pct": 25,
+     "rating": 4.5,
+     "t": 1798596635,
+     "img": "https://m.media-amazon.com/images/I/617lhkKSV5L.jpg",
+     "link": "https://www.amazon.com/dp/B013ECFFRI?tag=zoepicks00-20",
+     "now": "17.99",
+     "was": "23.99",
+     "deal": "Limited time deal",
+     "reviews": 8884,
+     "_title": "Vega Premium Protein + Supergreens Protein Powder, Chocolate, 16 Servings | Vegan Plant Protein Blended with Four Supergre...",
+     "_price": 17.99
     },
     {
      "asin": "B0CBD38P42",
      "name": "Noble All-in-One Chocolate Protein Powder",
      "pct": 10,
-     "rating": 4.5,
-     "t": 1798414475,
+     "rating": 4.6,
+     "t": 1798596635,
      "img": "https://m.media-amazon.com/images/I/6189LneD1YL.jpg",
      "link": "https://www.amazon.com/dp/B0CBD38P42?tag=zoepicks00-20",
      "now": "71.10",
      "was": "79.00",
      "deal": "Limited time deal",
-     "reviews": 85,
+     "reviews": 88,
      "_title": "Noble All-in-One Chocolate Protein Powder, 21g Grass-Fed Beef Protein & Collagen, Colostrum & Organ Blend, Whey-Free, Seed...",
      "_price": 71.1
     },
@@ -13500,7 +13530,7 @@
      "name": "Sunwarrior Organic Plant Based Protein Powder",
      "pct": 10,
      "rating": 4.5,
-     "t": 1798414475,
+     "t": 1798596635,
      "img": "https://m.media-amazon.com/images/I/71vVhm2Qp8L.jpg",
      "link": "https://www.amazon.com/dp/B0HCRG612Y?tag=zoepicks00-20",
      "now": "26.97",
@@ -13511,7 +13541,7 @@
      "_price": 26.97
     }
    ],
-   "scanned": "2026-12-27T23:34:35.217149+00:00"
+   "scanned": "2026-12-30T02:10:35.593894+00:00"
   },
   "other:collapsible-water-bottle": {
    "label": "Collapsible Water Bottle",
