@@ -8178,9 +8178,55 @@
   },
   "electronics:e-readers": {
    "label": "E Readers",
-   "tries": 4,
-   "items": [],
-   "scanned": "2026-12-29T04:03:22.357158+00:00"
+   "tries": 5,
+   "items": [
+    {
+     "asin": "B0H8SZ945Y",
+     "name": "XTEINK X4 Classic Pocket eReader",
+     "pct": 27,
+     "rating": 4.0,
+     "t": 1798739876,
+     "img": "https://m.media-amazon.com/images/I/61XA5ESbDrL.jpg",
+     "link": "https://www.amazon.com/dp/B0H8SZ945Y?tag=zoepicks00-20",
+     "now": "57.76",
+     "was": "79.00",
+     "deal": "Limited time deal",
+     "reviews": 474,
+     "_title": "XTEINK X4 Classic Pocket eReader, Ultra-Light 68g & 4.9mm Thin,Reader Gifts | Ultra Thin 0.19\" Design, 4.3\" E Ink Paper-Fe...",
+     "_price": 57.76
+    },
+    {
+     "asin": "B0H8T5H5L3",
+     "name": "XTEINK X4 Classic 4.3\" Mini e Reader,68g Lighter,4.9mm…",
+     "pct": 27,
+     "rating": 4.0,
+     "t": 1798739876,
+     "img": "https://m.media-amazon.com/images/I/71eE5-OHVmL.jpg",
+     "link": "https://www.amazon.com/dp/B0H8T5H5L3?tag=zoepicks00-20",
+     "now": "57.76",
+     "was": "79.00",
+     "deal": "Limited time deal",
+     "reviews": 474,
+     "_title": "XTEINK X4 Classic 4.3\" Mini e Reader,68g Lighter,4.9mm Thinner,eBook Reader | Ultra Thin 0.19\" Design, Dual Page Turn Butt...",
+     "_price": 57.76
+    },
+    {
+     "asin": "B0GSZX5MWR",
+     "name": "XTEINK X3 3.7\" Pocket E-Ink eBook Reader,58g,Magnetic",
+     "pct": 15,
+     "rating": 4.1,
+     "t": 1798739876,
+     "img": "https://m.media-amazon.com/images/I/51MW2I842qL.jpg",
+     "link": "https://www.amazon.com/dp/B0GSZX5MWR?tag=zoepicks00-20",
+     "now": "58.65",
+     "was": "69.00",
+     "deal": "Limited time deal",
+     "reviews": 1026,
+     "_title": "XTEINK X3 3.7\" Pocket E-Ink eBook Reader,58g,Magnetic, Mini eReader Devices | Ultra-Thin 0.2\" Design with Magnetic pogo-pi...",
+     "_price": 58.65
+    }
+   ],
+   "scanned": "2026-12-31T17:57:56.161535+00:00"
   },
   "electronics:kindle-case": {
    "label": "Kindle Case",
