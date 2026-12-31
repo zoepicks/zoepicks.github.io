@@ -8388,24 +8388,38 @@
   },
   "electronics:roku-streaming-device": {
    "label": "Roku Streaming Device",
-   "tries": 4,
+   "tries": 5,
    "items": [
     {
      "asin": "B0DF44RTTP",
      "name": "Roku Ultra, Ultimate Streaming Player",
      "pct": 40,
      "rating": 4.4,
-     "t": 1798517247,
+     "t": 1798740113,
      "img": "https://m.media-amazon.com/images/I/71+N77h+qZL.jpg",
      "link": "https://www.amazon.com/dp/B0DF44RTTP?tag=zoepicks00-20",
      "now": "89.99",
      "was": "149.99",
-     "reviews": 9389,
+     "reviews": 9411,
      "_title": "Roku Ultra, Ultimate Streaming Player - 4K Streaming Device for TV | HDR10+, Dolby Vision & Atmos - Bluetooth & Wi-Fi 6 - ...",
      "_price": 89.99
+    },
+    {
+     "asin": "B0DF8SGNWV",
+     "name": "Roku Ultra 2024 | The Ultimate Streaming Player",
+     "pct": 5,
+     "rating": 4.4,
+     "t": 1798740113,
+     "img": "https://m.media-amazon.com/images/I/81wIkL1JLML.jpg",
+     "link": "https://www.amazon.com/dp/B0DF8SGNWV?tag=zoepicks00-20",
+     "now": "130.00",
+     "was": "136.99",
+     "reviews": 544,
+     "_title": "Roku Ultra 2024 | The Ultimate Streaming Player - 4K Streaming Device with HDR10+, Dolby Vision and Atmos - Bluetooth & W...",
+     "_price": 130.0
     }
    ],
-   "scanned": "2026-12-29T04:07:27.380361+00:00"
+   "scanned": "2026-12-31T18:01:53.131101+00:00"
   },
   "electronics:stereo-system": {
    "label": "Stereo System",
