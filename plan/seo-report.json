@@ -1,84 +1,8 @@
 {
  "purpose": "Auto SEO report from Naami zoe_seo bot - read this to plan site changes.",
- "generated_at": "2026-12-30T11:50:38.107728+00:00",
+ "generated_at": "2026-12-31T00:15:11.246352+00:00",
  "score": 94,
  "trend_last_runs": [
-  {
-   "t": "2026-12-29T14:20:47.346480+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 52
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex4"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-29T17:22:32.607070+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 51
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex3"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-29T20:24:14.053183+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 49
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex1"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
-  {
-   "t": "2026-12-29T23:43:12.948209+00:00",
-   "score": 94,
-   "pages": 369,
-   "issues": {
-    "high": 1,
-    "med": 0,
-    "low": 50
-   },
-   "top": [
-    "contact_email_placeholderx1",
-    "desc_lengthx26",
-    "title_lengthx22",
-    "slow_pagex2"
-   ],
-   "avg_words": 949,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2026-12-30T02:45:19.310666+00:00",
    "score": 94,
@@ -154,6 +78,82 @@
    "avg_words": 949,
    "why": "schedule",
    "indexnow": 0
+  },
+  {
+   "t": "2026-12-30T14:52:47.647078+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex3"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-30T17:54:30.704072+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 49
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex1"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-30T20:56:17.900845+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 53
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex5"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
+  },
+  {
+   "t": "2026-12-31T00:15:11.246352+00:00",
+   "score": 94,
+   "pages": 369,
+   "issues": {
+    "high": 1,
+    "med": 0,
+    "low": 51
+   },
+   "top": [
+    "contact_email_placeholderx1",
+    "desc_lengthx26",
+    "title_lengthx22",
+    "slow_pagex3"
+   ],
+   "avg_words": 949,
+   "why": "schedule",
+   "indexnow": 0
   }
  ],
  "todo_by_priority": [
@@ -194,11 +194,12 @@
   {
    "sev": "low",
    "code": "slow_page",
-   "count": 2,
+   "count": 3,
    "fix": "Slow pages ki images/HTML size kam karo.",
    "example": [
-    "/g/best-nail-polish-2026/",
-    "/g/best-cameras-for-beginners-2026/action/"
+    "/g/best-security-cameras-2026/",
+    "/g/best-polo-shirt-2026/",
+    "/g/best-gaming-monitors-2026/"
    ],
    "detail": "load 3.1s"
   }
@@ -215,21 +216,21 @@
  "issue_counts": {
   "high": 1,
   "med": 0,
-  "low": 50
+  "low": 51
  },
  "avg_guide_words": 949,
  "slowest": [
   {
-   "url": "/g/best-nail-polish-2026/",
+   "url": "/g/best-polo-shirt-2026/",
+   "secs": 3.9
+  },
+  {
+   "url": "/g/best-gaming-monitors-2026/",
+   "secs": 3.21
+  },
+  {
+   "url": "/g/best-security-cameras-2026/",
    "secs": 3.1
-  },
-  {
-   "url": "/g/best-cameras-for-beginners-2026/action/",
-   "secs": 3.09
-  },
-  {
-   "url": "/g/best-smart-displays-2026/",
-   "secs": 2.89
   }
  ],
  "broken_links": [],
@@ -1599,7 +1600,7 @@
    "t": 62,
    "d": 77,
    "w": 913,
-   "i": 0,
+   "i": 1,
    "h": "7312f0c7f5"
   },
   {
@@ -1617,7 +1618,7 @@
    "t": 34,
    "d": 80,
    "w": 772,
-   "i": 0,
+   "i": 1,
    "h": "918ee83333"
   },
   {
@@ -1644,7 +1645,7 @@
    "t": 51,
    "d": 155,
    "w": 1038,
-   "i": 0,
+   "i": 1,
    "h": "4ab9056530"
   },
   {
@@ -2121,7 +2122,7 @@
    "t": 35,
    "d": 152,
    "w": 628,
-   "i": 1,
+   "i": 0,
    "h": "f38be8e94c"
   },
   {
@@ -3399,7 +3400,7 @@
    "t": 76,
    "d": 147,
    "w": 721,
-   "i": 2,
+   "i": 1,
    "h": "20ae7e72ac"
   },
   {
@@ -3558,34 +3559,6 @@
  ],
  "actions": [
   {
-   "t": "2026-12-29T08:16:50.495453+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-29T11:18:34.543412+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-29T14:20:47.346480+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
-   "t": "2026-12-29T17:22:32.607070+00:00",
-   "indexnow": {
-    "submitted": 0,
-    "note": "koi page change nahi"
-   }
-  },
-  {
    "t": "2026-12-29T20:24:14.053183+00:00",
    "indexnow": {
     "submitted": 0,
@@ -3622,6 +3595,34 @@
   },
   {
    "t": "2026-12-30T11:50:38.107728+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-30T14:52:47.647078+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-30T17:54:30.704072+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-30T20:56:17.900845+00:00",
+   "indexnow": {
+    "submitted": 0,
+    "note": "koi page change nahi"
+   }
+  },
+  {
+   "t": "2026-12-31T00:15:11.246352+00:00",
    "indexnow": {
     "submitted": 0,
     "note": "koi page change nahi"
