@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-01T18:48:18Z",
+ "updated": "2027-01-01T20:48:27Z",
  "cats": [
   {
    "key": "fashion",
@@ -25,6 +25,30 @@
  ],
  "items": {
   "fashion": [
+   {
+    "asin": "B0FW9T52K7",
+    "name": "adidas Womens Supernova Rise 3 Running Sneakers Shoes",
+    "pct": 57,
+    "rating": 4.6,
+    "t": 1798830245,
+    "img": "https://m.media-amazon.com/images/I/61mRgeKfzbL.jpg",
+    "link": "https://www.amazon.com/dp/B0FW9T52K7?tag=zoepicks00-20",
+    "now": "60.70",
+    "was": "140.00",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0DWPT42DJ",
+    "name": "GAP Women's Logo Hoodie Hooded Full Zip Sweatshirt",
+    "pct": 54,
+    "rating": 4.7,
+    "t": 1798830239,
+    "img": "https://m.media-amazon.com/images/I/51oB4OHlJGL.jpg",
+    "link": "https://www.amazon.com/dp/B0DWPT42DJ?tag=zoepicks00-20",
+    "now": "16.18",
+    "was": "34.99",
+    "cat": "fashion"
+   },
    {
     "asin": "B0H83TMPJ9",
     "name": "Fleece Lined Leggings Women",
@@ -208,6 +232,18 @@
   ],
   "beauty": [
    {
+    "asin": "B0DKJ347ZJ",
+    "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
+    "pct": 51,
+    "rating": 4.4,
+    "t": 1798830246,
+    "img": "https://m.media-amazon.com/images/I/41zYE0+Tq3L.jpg",
+    "link": "https://www.amazon.com/dp/B0DKJ347ZJ?tag=zoepicks00-20",
+    "now": "13.64",
+    "was": "28.00",
+    "cat": "beauty"
+   },
+   {
     "asin": "B0DVBDCW66",
     "name": "Biolage Full Rescue Shampoo",
     "pct": 46,
@@ -244,18 +280,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0D5H9M72G",
-    "name": "Wavytalk Turblow Pro Fast Drying Hair Dryer",
-    "pct": 39,
-    "rating": 4.4,
-    "t": 1798821911,
-    "img": "https://m.media-amazon.com/images/I/61KNQae0h2L.jpg",
-    "link": "https://www.amazon.com/dp/B0D5H9M72G?tag=zoepicks00-20",
-    "now": "61.35",
-    "was": "99.99",
-    "cat": "beauty"
-   },
-   {
     "asin": "B0DKJ3BX2F",
     "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
     "pct": 39,
@@ -268,15 +292,15 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0FXH5LHN8",
-    "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
-    "pct": 36,
-    "rating": 4.6,
+    "asin": "B0D5H9M72G",
+    "name": "Wavytalk Turblow Pro Fast Drying Hair Dryer",
+    "pct": 39,
+    "rating": 4.4,
     "t": 1798821911,
-    "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
-    "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
-    "now": "14.00",
-    "was": "22.00",
+    "img": "https://m.media-amazon.com/images/I/61KNQae0h2L.jpg",
+    "link": "https://www.amazon.com/dp/B0D5H9M72G?tag=zoepicks00-20",
+    "now": "61.35",
+    "was": "99.99",
     "cat": "beauty"
    },
    {
@@ -459,6 +483,18 @@
     "link": "https://www.amazon.com/dp/B0HDNL1RPR?tag=zoepicks00-20",
     "now": "109.99",
     "was": "199.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HFNVJL2V",
+    "name": "FYCTIO Hard Maple Cutting Board",
+    "pct": 56,
+    "rating": 4.0,
+    "t": 1798830238,
+    "img": "https://m.media-amazon.com/images/I/81RX+bbWD5L.jpg",
+    "link": "https://www.amazon.com/dp/B0HFNVJL2V?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "89.99",
     "cat": "home"
    },
    {
@@ -670,7 +706,7 @@
     "name": "DUMOS Portable Space Heater",
     "pct": 38,
     "rating": 4.2,
-    "t": 1798827678,
+    "t": 1798835676,
     "img": "https://m.media-amazon.com/images/I/81K8hGvUksL.jpg",
     "link": "https://www.amazon.com/dp/B0HKCZQKZ8?tag=zoepicks00-20",
     "now": "24.99",
@@ -682,7 +718,7 @@
     "name": "De'Longhi Magnifica Evo Automatic Espresso Machine",
     "pct": 39,
     "rating": 4.0,
-    "t": 1798822766,
+    "t": 1798835683,
     "img": "https://m.media-amazon.com/images/I/71CgIkY3AnL.jpg",
     "link": "https://www.amazon.com/dp/B0B38KRTV6?tag=zoepicks00-20",
     "now": "549.00",
@@ -718,23 +754,12 @@
     "name": "CHEF iQ MiniOven Smart Toaster Oven Air Fryer Combo",
     "pct": 33,
     "rating": 4.6,
-    "t": 1798780840,
+    "t": 1798772042,
     "img": "https://m.media-amazon.com/images/I/81S9f9vkZ9L.jpg",
     "link": "https://www.amazon.com/dp/B0FH5VJ8D2?tag=zoepicks00-20",
     "now": "399.94",
     "was": "599.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0D9PS5DVW",
-    "name": "Everlasting Comfort 2.5L Ultrasonic Humidifier",
-    "pct": 35,
-    "rating": 4.3,
-    "t": 1798827646,
-    "img": "https://m.media-amazon.com/images/I/71BZYYHaEVL.jpg",
-    "link": "https://www.amazon.com/dp/B0D9PS5DVW?tag=zoepicks00-20",
-    "now": "32.27",
-    "was": "49.99",
+    "deal": "Limited time deal",
     "cat": "home"
    }
   ],
