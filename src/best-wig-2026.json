@@ -4,8 +4,8 @@
  "category": "fashion",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were to be based on product mentions in the supplied sources, but none of the excerpts list individual wig models.",
- "assumptions": "No price information was available, so no pricing assumptions were made.",
+ "method": "Products were considered only if they were explicitly named in the provided sources; the only source discussing wigs (beautynexuspro.com) did not list specific wig models.",
+ "assumptions": "No prices or product names were available in the excerpts, so no picks could be made.",
  "products": [],
  "draft": true
 }

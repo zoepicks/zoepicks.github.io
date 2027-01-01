@@ -4,8 +4,12 @@
  "category": "toys_kids",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products were chosen based on mentions in CNET, PCMag, and Tom’s Guide reviews, prioritizing items cited by multiple sources.",
- "assumptions": "Prices are not included because none of the sources provide a price.",
+ "method": "Picks were based on product mentions in CNET (source 0), Tom's Guide (source 2) and PCMag (source 1). Products cited by more than one source were prioritized.",
+ "assumptions": "No price data was included because the sources did not provide prices for Lego Boost.",
  "products": [],
+ "verdict": {
+  "pick": "Lego Boost",
+  "line": "Buy Lego Boost if you want a kid‑friendly robot kit that turns programming into a game. It works with a tablet or phone and uses real Lego bricks. The main catch is you must dismantle one robot before building another."
+ },
  "draft": true
 }

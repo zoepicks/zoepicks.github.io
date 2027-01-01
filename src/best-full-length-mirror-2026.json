@@ -4,8 +4,12 @@
  "category": "furniture_decor",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Selected products were taken from the three sources that reviewed full‑length mirrors (pcmag.com, tomsguide.com, cnet.com). The best pick was chosen based on the number of positive features and unique benefits mentioned.",
- "assumptions": "Prices are only included when a source explicitly states them; otherwise the price field is null.",
+ "method": "Picks were chosen from the five source articles that specifically recommend full‑length mirrors, favoring products mentioned by multiple sources or with distinct strengths.",
+ "assumptions": "No price details were included because only one source gave a discount note without a exact price; all other price information was omitted per guidelines.",
  "products": [],
+ "verdict": {
+  "pick": "Mirror",
+  "line": "Buy this if you want a stylish mirror with adjustable lighting and shatter‑proof glass for everyday use; it offers clear, distortion‑free reflection and a sleek arched frame. The catch is that it requires a Walmart Plus membership for the deep discount."
+ },
  "draft": true
 }

@@ -4,8 +4,8 @@
  "category": "tools_auto",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on product mentions in ktarpvina.com and besttarps.com, favoring items referenced by multiple sources.",
- "assumptions": "No price data was provided, so cost was not considered.",
+ "method": "Picks were made by extracting product recommendations from ktarpvina.com (material criteria) and besttarps.com (specific product details).",
+ "assumptions": "No pricing information was provided in the sources, so price fields are left null.",
  "products": [],
  "draft": true
 }

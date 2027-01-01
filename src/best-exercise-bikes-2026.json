@@ -2,7 +2,7 @@
  "slug": "best-exercise-bikes-2026",
  "title": "Top Exercise Bikes for Home Cardio (2026)",
  "category": "fitness_outdoor",
- "date": "Nov 7, 2026",
+ "date": "Jan 1, 2027",
  "summary": "The top home cardio bikes of 2026 combine smooth magnetic resistance, smart features, and immersive classes, with Peloton Bike+ and Peloton Cross‑Training Bike+ leading the pack, followed by NordicTrack’s S24 and X24, and Yosuda’s budget‑friendly option.",
  "method": "I selected products that appear in at least two of the provided sources (Peloton Bike+, Peloton Cross‑Training Bike+, NordicTrack S24, NordicTrack X24, Yosuda Indoor Cycling Bike).",
  "assumptions": "Prices are only included when a source explicitly states them; otherwise the price field is null.",
@@ -365,6 +365,75 @@
    "amazon_price": "$43.99",
    "amazon_price_asof": "Jan 1, 2027",
    "amazon_listing": "Bike Pedals for Specialized Stumpjumper Gen15 2025–2026 | Aluminum Alloy Bike Pedals, 3 Be"
+  },
+  {
+   "name": "Honda Dio 110cc Scooter",
+   "short": "Honda Dio",
+   "badge": "Best Overall",
+   "why": [
+    "The Dio earned a 4.6/5 rating from 2,179 user reviews, the highest among the three models. It offers 109.51 cc displacement, 48 kmpl fuel efficiency, 7.75 bhp power, and a curb weight of 106 kg.",
+    "It is praised for its comfortable leg space, modern styling, and reliable performance for short‑ and long‑distance rides."
+   ],
+   "desc": "The Honda Dio is a 109.51 cc scooter with 48 kmpl fuel economy, 7.75 bhp output, and weighs 106 kg. It does not include advanced rider aids or off‑road capability.",
+   "benefit": "Picture a young professional riding to work, needing a quick start and low fuel cost. The Dio’s high mileage and strong rating give confidence in daily commuting. It beats the Activa and Zest here with the best user rating and the highest fuel efficiency in this guide. The catch: at 106 kg it is slightly heavier than the Activa, which may affect maneuverability for very small riders.",
+   "specs": [
+    "109.51 cc engine",
+    "48 kmpl fuel economy",
+    "7.75 bhp",
+    "106 kg weight"
+   ],
+   "pros": [
+    "Highest user rating",
+    "Best fuel economy",
+    "Comfortable riding position",
+    "Modern styling"
+   ],
+   "cons": [
+    "Heavier than some rivals",
+    "No advanced electronics"
+   ],
+   "best_for": "Urban commuters who value efficiency and reliability",
+   "skip_if": "You need a bike with off‑road capability",
+   "price": "$75,080 (ex‑showroom) at local dealers",
+   "link": "https://www.amazon.com/s?k=Honda+Dio+110cc+Scooter&tag=zoepicks00-20",
+   "price_asof": "Jan 1, 2027",
+   "tabs": [
+    "110cc"
+   ]
+  },
+  {
+   "name": "Honda Activa 110cc Scooter",
+   "short": "Honda Activa",
+   "badge": "Best Value",
+   "why": [
+    "The Activa received a 4.4/5 rating from 4,417 reviews and is noted for its user‑friendly design and comfortable leg space.",
+    "It features a 109.51 cc engine, 47 kmpl fuel efficiency, 7.71 bhp, and weighs 105 kg, making it a lightweight commuter option."
+   ],
+   "desc": "The Honda Activa is a 109.51 cc scooter delivering 47 kmpl, 7.71 bhp, and a weight of 105 kg. It lacks the higher mileage of the Dio but offers a solid, trusted platform.",
+   "benefit": "Picture a family member buying their first scooter for city trips. The Activa’s reliable engine and light weight give easy handling and low running costs. It matches the Dio in durability but trails in fuel economy, making it the second‑best choice here. The catch: its fuel efficiency is lower than the Dio’s, at 47 kmpl.",
+   "specs": [
+    "109.51 cc engine",
+    "47 kmpl fuel economy",
+    "7.71 bhp",
+    "105 kg weight"
+   ],
+   "pros": [
+    "Trusted brand",
+    "Lightweight",
+    "Comfortable ride"
+   ],
+   "cons": [
+    "Slightly lower fuel economy",
+    "No premium features"
+   ],
+   "best_for": "First‑time riders seeking a dependable city scooter",
+   "skip_if": "You need the highest mileage possible",
+   "price": "$78,947 (ex‑showroom) at local dealers",
+   "link": "https://www.amazon.com/s?k=Honda+Activa+110cc+Scooter&tag=zoepicks00-20",
+   "price_asof": "Jan 1, 2027",
+   "tabs": [
+    "110cc"
+   ]
   }
  ],
  "tabs": [
@@ -379,6 +448,10 @@
   {
    "key": "mountain",
    "label": "Mountain"
+  },
+  {
+   "key": "110cc",
+   "label": "110Cc"
   }
  ]
 }

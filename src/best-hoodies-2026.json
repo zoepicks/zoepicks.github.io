@@ -2,7 +2,7 @@
  "slug": "best-hoodies-2026",
  "title": "Top Hoodies for Cold Days (2026)",
  "category": "fashion",
- "date": "Dec 4, 2026",
+ "date": "Jan 1, 2027",
  "summary": "Gear Patrol and Men's Health both recommend the Flint and Tinder 10-Year Pullover, Champion Reverse Weave, Reigning Champ Midweight Terry and Everlane ReTrack, with Flint and Tinder as Gear Patrol's best overall hoodie.",
  "method": "Only hoodies that both guides recommend made this list. Gear Patrol's men's hoodie guide (published and last updated March 2024) tested dozens of hoodies as base layers, mid-layers and on their own. Men's Health says its style editors have worn over 50 hoodies since 2020 for at least two weeks each. Four hoodies appear in both: Flint and Tinder, Champion, Reigning Champ and Everlane. The Men's Health copy we read has no visible update date.",
  "assumptions": "The Gear Patrol guide is from 2024, so its prices and colors may have changed, and we quote the price each source showed instead of today's price. Some of these brands sell mainly on their own sites, so the Amazon link may open a search that does not list the exact hoodie. Neither source is a lab test of warmth, so for cold days we only repeat what they say about fabric weight and fit.",
@@ -302,7 +302,8 @@
    "skip_if": "You need a standard hoodie",
    "link": "https://www.amazon.com/s?k=Champion+Weighted+Hoodie&tag=zoepicks00-20",
    "tabs": [
-    "bape"
+    "bape",
+    "pumpkin"
    ],
    "fill_tries": 10,
    "fill_last": "Jan 1, 2027",
@@ -645,6 +646,37 @@
    "amazon_rating": "3.5",
    "amazon_reviews": 5,
    "amazon_rating_asof": "Dec 17, 2026"
+  },
+  {
+   "name": "Amazon Comfort Hoodie",
+   "short": "Amazon Hoodie",
+   "badge": "Budget Friendly",
+   "why": [
+    "The hoodie is described as super‑soft, comfortable and warm, and is a best‑selling item on Amazon.",
+    "It is on sale for a low price and comes in many colors, making it a popular everyday choice."
+   ],
+   "desc": "A soft, warm hoodie sold on Amazon, available in 31 colors and promoted as a comfortable everyday layer. No specific material or feature details are given beyond its softness.",
+   "benefit": "Picture a student needing an affordable, cozy hoodie for daily wear. Its softness and warmth make it comfortable, and the wide color range offers personal style. It beats the Cat Pumpkin Hoodie on price and color variety, being the only low‑cost option here. The catch: the source provides no detail on material quality or durability.",
+   "specs": [
+    "Super‑soft fabric",
+    "Warm",
+    "31 color options"
+   ],
+   "pros": [
+    "Very affordable",
+    "Soft and warm",
+    "Many colors"
+   ],
+   "cons": [
+    "Material details not specified",
+    "No special features"
+   ],
+   "best_for": "Budget‑conscious shoppers looking for basic comfort",
+   "skip_if": "You need specialized features like pockets or weighting",
+   "link": "https://www.amazon.com/s?k=Amazon+Comfort+Hoodie&tag=zoepicks00-20",
+   "tabs": [
+    "pumpkin"
+   ]
   }
  ],
  "tips": {
@@ -710,6 +742,10 @@
   {
    "key": "printing",
    "label": "Printing"
+  },
+  {
+   "key": "pumpkin",
+   "label": "Pumpkin"
   }
  ]
 }
