@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2027-01-01T10:44:27Z",
+ "updated": "2027-01-01T12:44:42Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -81,16 +81,16 @@
   ],
   "electronics": [
    {
-    "asin": "B0CFSM7T85",
-    "name": "Duo Energy Toothpaste Tablets",
-    "pct": 50,
-    "rating": 4.1,
-    "t": 1798783456,
-    "img": "https://m.media-amazon.com/images/I/71AOWV+o2wL.jpg",
-    "link": "https://www.amazon.com/dp/B0CFSM7T85?tag=zoepicks00-20",
-    "now": "12.00",
-    "was": "24.00",
-    "reviews": 0,
+    "asin": "B0CHJR142G",
+    "name": "Nelko P21 Label Maker Machine",
+    "pct": 32,
+    "rating": 4.4,
+    "t": 1798734598,
+    "img": "https://m.media-amazon.com/images/I/71cBfxUjyYL.jpg",
+    "link": "https://www.amazon.com/dp/B0CHJR142G?tag=zoepicks00-20",
+    "now": "16.98",
+    "was": "24.99",
+    "reviews": 26192,
     "tier": "budget"
    },
    {
@@ -1424,53 +1424,6 @@
     ]
    },
    {
-    "key": "sunscreen",
-    "label": "Sunscreen",
-    "items": [
-     {
-      "asin": "B0DKJ347ZJ",
-      "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
-      "pct": 51,
-      "rating": 4.4,
-      "t": 1798783462,
-      "img": "https://m.media-amazon.com/images/I/41zYE0+Tq3L.jpg",
-      "link": "https://www.amazon.com/dp/B0DKJ347ZJ?tag=zoepicks00-20",
-      "now": "13.64",
-      "was": "28.00",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FXH5LHN8",
-      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
-      "pct": 36,
-      "rating": 4.6,
-      "t": 1798734429,
-      "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
-      "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
-      "now": "14.00",
-      "was": "22.00",
-      "deal": "Limited time deal",
-      "reviews": 3937,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DKJ3BX2F",
-      "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
-      "pct": 39,
-      "rating": 4.4,
-      "t": 1798734429,
-      "img": "https://m.media-amazon.com/images/I/51q3gtE2ADL.jpg",
-      "link": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=zoepicks00-20",
-      "now": "16.98",
-      "was": "28.00",
-      "deal": "Limited time deal",
-      "reviews": 6891,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "shampoo",
     "label": "Shampoo",
     "items": [
@@ -1830,6 +1783,54 @@
       "was": "99.99",
       "deal": "Limited time deal",
       "reviews": 2091,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "sunscreen",
+    "label": "Sunscreen",
+    "items": [
+     {
+      "asin": "B0FXH5LHN8",
+      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
+      "pct": 36,
+      "rating": 4.6,
+      "t": 1798734429,
+      "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
+      "now": "14.00",
+      "was": "22.00",
+      "deal": "Limited time deal",
+      "reviews": 3937,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0DSHX7242",
+      "name": "mixsoon Bean Sunscreen-Lightweight Airy Texture SPF 50 No…",
+      "pct": 10,
+      "rating": 4.6,
+      "t": 1798734429,
+      "img": "https://m.media-amazon.com/images/I/61vLB3ujMlL.jpg",
+      "link": "https://www.amazon.com/dp/B0DSHX7242?tag=zoepicks00-20",
+      "now": "14.40",
+      "was": "16.00",
+      "deal": "Limited time deal",
+      "reviews": 3791,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0DKJ3BX2F",
+      "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
+      "pct": 39,
+      "rating": 4.4,
+      "t": 1798734429,
+      "img": "https://m.media-amazon.com/images/I/51q3gtE2ADL.jpg",
+      "link": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=zoepicks00-20",
+      "now": "16.98",
+      "was": "28.00",
+      "deal": "Limited time deal",
+      "reviews": 6891,
       "tier": "premium"
      }
     ]
@@ -2477,38 +2478,6 @@
     ]
    },
    {
-    "key": "tablets",
-    "label": "Tablets",
-    "items": [
-     {
-      "asin": "B0CFSM7T85",
-      "name": "Duo Energy Toothpaste Tablets",
-      "pct": 50,
-      "rating": 4.1,
-      "t": 1798783456,
-      "img": "https://m.media-amazon.com/images/I/71AOWV+o2wL.jpg",
-      "link": "https://www.amazon.com/dp/B0CFSM7T85?tag=zoepicks00-20",
-      "now": "12.00",
-      "was": "24.00",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DGVBHL7F",
-      "name": "SANDISK 128GB Phone Drive",
-      "pct": 10,
-      "rating": 4.5,
-      "t": 1798680420,
-      "img": "https://m.media-amazon.com/images/I/61nqDPpFj-L.jpg",
-      "link": "https://www.amazon.com/dp/B0DGVBHL7F?tag=zoepicks00-20",
-      "now": "26.99",
-      "was": "29.99",
-      "deal": "Limited time deal",
-      "reviews": 1060
-     }
-    ]
-   },
-   {
     "key": "roku-streaming-device",
     "label": "Roku Streaming Device",
     "items": [
@@ -2630,7 +2599,8 @@
       "link": "https://www.amazon.com/dp/B0CHJR142G?tag=zoepicks00-20",
       "now": "16.98",
       "was": "24.99",
-      "reviews": 26192
+      "reviews": 26192,
+      "tier": "budget"
      },
      {
       "asin": "B0CHY8L11W",
@@ -2855,6 +2825,25 @@
       "now": "2,229.00",
       "was": "2,499.00",
       "reviews": 37
+     }
+    ]
+   },
+   {
+    "key": "tablets",
+    "label": "Tablets",
+    "items": [
+     {
+      "asin": "B0DGVBHL7F",
+      "name": "SANDISK 128GB Phone Drive",
+      "pct": 10,
+      "rating": 4.5,
+      "t": 1798680420,
+      "img": "https://m.media-amazon.com/images/I/61nqDPpFj-L.jpg",
+      "link": "https://www.amazon.com/dp/B0DGVBHL7F?tag=zoepicks00-20",
+      "now": "26.99",
+      "was": "29.99",
+      "deal": "Limited time deal",
+      "reviews": 1060
      }
     ]
    },
@@ -3761,11 +3750,12 @@
       "name": "pooboo Recumbent Exercise Bike",
       "pct": 37,
       "rating": 4.6,
-      "t": 1798781908,
+      "t": 1798771992,
       "img": "https://m.media-amazon.com/images/I/71Ao43Zjz9L.jpg",
       "link": "https://www.amazon.com/dp/B0F28Y25Y2?tag=zoepicks00-20",
       "now": "313.99",
       "was": "499.99",
+      "deal": "Limited time deal",
       "reviews": 176,
       "tier": "premium"
      }
@@ -4622,53 +4612,6 @@
     ]
    },
    {
-    "key": "cutting-board",
-    "label": "Cutting Board",
-    "items": [
-     {
-      "asin": "B0D7CZ9Y7D",
-      "name": "SNOWCLAD Stainless Steel Cutting Board,Non Toxic chopping",
-      "pct": 33,
-      "rating": 4.4,
-      "t": 1798735216,
-      "img": "https://m.media-amazon.com/images/I/71HUymfqQJL.jpg",
-      "link": "https://www.amazon.com/dp/B0D7CZ9Y7D?tag=zoepicks00-20",
-      "now": "19.97",
-      "was": "29.99",
-      "deal": "Limited time deal",
-      "reviews": 5211,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HFNVJL2V",
-      "name": "FYCTIO Hard Maple Cutting Board",
-      "pct": 56,
-      "rating": 4.0,
-      "t": 1798783455,
-      "img": "https://m.media-amazon.com/images/I/81RX+bbWD5L.jpg",
-      "link": "https://www.amazon.com/dp/B0HFNVJL2V?tag=zoepicks00-20",
-      "now": "39.99",
-      "was": "89.99",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0H8Y2FJTP",
-      "name": "Titanium Cutting Board",
-      "pct": 33,
-      "rating": 4.5,
-      "t": 1798735216,
-      "img": "https://m.media-amazon.com/images/I/71tGkSzvwEL.jpg",
-      "link": "https://www.amazon.com/dp/B0H8Y2FJTP?tag=zoepicks00-20",
-      "now": "59.98",
-      "was": "89.99",
-      "deal": "Limited time deal",
-      "reviews": 679,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "cookware-set",
     "label": "Cookware Set",
     "items": [
@@ -4743,11 +4686,12 @@
       "name": "CHEF iQ MiniOven Smart Toaster Oven Air Fryer Combo",
       "pct": 33,
       "rating": 4.6,
-      "t": 1798780840,
+      "t": 1798772042,
       "img": "https://m.media-amazon.com/images/I/81S9f9vkZ9L.jpg",
       "link": "https://www.amazon.com/dp/B0FH5VJ8D2?tag=zoepicks00-20",
       "now": "399.94",
       "was": "599.99",
+      "deal": "Limited time deal",
       "reviews": 179,
       "tier": "premium"
      }
@@ -5055,6 +4999,38 @@
       "was": "299.99",
       "reviews": 492,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "cutting-board",
+    "label": "Cutting Board",
+    "items": [
+     {
+      "asin": "B0H8Y2FJTP",
+      "name": "Titanium Cutting Board",
+      "pct": 33,
+      "rating": 4.5,
+      "t": 1798735216,
+      "img": "https://m.media-amazon.com/images/I/71tGkSzvwEL.jpg",
+      "link": "https://www.amazon.com/dp/B0H8Y2FJTP?tag=zoepicks00-20",
+      "now": "59.98",
+      "was": "89.99",
+      "deal": "Limited time deal",
+      "reviews": 679
+     },
+     {
+      "asin": "B0D7CZ9Y7D",
+      "name": "SNOWCLAD Stainless Steel Cutting Board,Non Toxic chopping",
+      "pct": 33,
+      "rating": 4.4,
+      "t": 1798735216,
+      "img": "https://m.media-amazon.com/images/I/71HUymfqQJL.jpg",
+      "link": "https://www.amazon.com/dp/B0D7CZ9Y7D?tag=zoepicks00-20",
+      "now": "19.97",
+      "was": "29.99",
+      "deal": "Limited time deal",
+      "reviews": 5211
      }
     ]
    },
