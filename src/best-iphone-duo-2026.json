@@ -2,14 +2,112 @@
  "slug": "best-iphone-duo-2026",
  "title": "Best Iphone Duo (2026)",
  "category": "mobiles",
- "date": "Dec 7, 2026",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Reviewed the three sources that mention the iPhone Duo (PCMag, MensHealth, TheFoxDaily).",
- "assumptions": "No price information was provided in the sources.",
- "products": [],
+ "date": "Jan 1, 2027",
+ "summary": "The guide highlights the iPhone Duo, iPhone 17, and iPhone 18 Pro Max as the top foldable and non‑foldable options for 2026.",
+ "method": "Selections were based on the products mentioned in the three provided sources (Tom’s Guide, TechRadar, PCMag, 9to5Mac).",
+ "assumptions": "Prices are not included because none of the sources provide them.",
+ "products": [
+  {
+   "name": "iPhone 17",
+   "short": "iPhone 17",
+   "badge": "Editors’ Choice",
+   "why": [
+    "The iPhone 17’s robust battery life, fast performance, pro‑level display, and capable cameras make it the best iPhone for the money.",
+    "It is the base model that is more even with the iPhone Pro than ever before."
+   ],
+   "desc": "The iPhone 17 is a non‑foldable iPhone with a pro‑level display, fast performance, and capable cameras. It does not have a telephoto zoom.",
+   "benefit": "Picture a user who wants a balanced phone with strong battery, fast performance, and good cameras. The iPhone 17 delivers those features and is the Editors’ Choice for most buyers. It beats the other picks because it offers the best overall value and performance in this guide. The catch: it lacks a telephoto zoom.",
+   "specs": [
+    "Pro‑level display",
+    "Fast performance",
+    "Robust battery life",
+    "Capable cameras"
+   ],
+   "pros": [
+    "Fast performance",
+    "Robust battery life",
+    "Pro‑level display",
+    "Capable cameras"
+   ],
+   "cons": [
+    "No telephoto zoom"
+   ],
+   "best_for": "General consumers looking for value",
+   "skip_if": "You need a telephoto zoom",
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF17&tag=zoepicks00-20"
+  },
+  {
+   "name": "iPhone 18 Pro Max",
+   "short": "iPhone 18 Pro Max",
+   "badge": "Lab Award",
+   "why": [
+    "The iPhone 18 Pro Max is a Lab Award winner for longest battery life and an Editors’ Choice winner.",
+    "It offers the longest battery life among the tested iPhones."
+   ],
+   "desc": "The iPhone 18 Pro Max is a non‑foldable iPhone with the longest battery life in the guide. It does not have a foldable design.",
+   "benefit": "Picture a user who needs a phone that lasts all day without charging. The iPhone 18 Pro Max provides the longest battery life and strong performance. It outperforms the other picks in endurance. The catch: it is heavier and more expensive.",
+   "specs": [
+    "Longest battery life",
+    "Strong performance",
+    "Pro‑level display"
+   ],
+   "pros": [
+    "Longest battery life",
+    "Strong performance",
+    "Pro‑level display"
+   ],
+   "cons": [
+    "Heavier",
+    "More expensive"
+   ],
+   "best_for": "Users who prioritize battery life",
+   "skip_if": "You want a lightweight phone",
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF18%E2%80%AFPro%E2%80%AFMax&tag=zoepicks00-20"
+  },
+  {
+   "name": "iPhone Duo",
+   "short": "iPhone Duo",
+   "badge": "Best Foldable",
+   "why": [
+    "The iPhone Duo is the best designed foldable phone with a sturdy build and nano‑texture display that hides the crease.",
+    "It offers multiple usage modes and split‑screen multitasking."
+   ],
+   "desc": "The iPhone Duo is a foldable iPhone with a nano‑texture display that hides the crease, multiple modes, and split‑screen multitasking. It does not have a telephoto zoom or Face ID.",
+   "benefit": "Picture a user who wants a foldable phone for frequent use of the larger unfolded screen. The iPhone Duo provides a sturdy build, hidden crease, and multitasking. It wins over other foldables because it has the best design and split‑screen support. The catch: it is heavier and lacks a telephoto zoom.",
+   "specs": [
+    "Nano‑texture display hides the crease",
+    "Multiple usage modes",
+    "Intuitive split‑screen multitasking",
+    "Sturdy build"
+   ],
+   "pros": [
+    "Best foldable design",
+    "Hidden crease",
+    "Split‑screen multitasking",
+    "Sturdy build"
+   ],
+   "cons": [
+    "Heavier",
+    "No telephoto zoom",
+    "No Face ID"
+   ],
+   "best_for": "Users who use the unfolded screen often",
+   "skip_if": "You prefer a lightweight phone",
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AFDuo&tag=zoepicks00-20"
+  }
+ ],
  "verdict": {
-  "pick": "Apple iPhone Duo",
-  "line": "Picture a user who wants a tablet‑size screen in a phone. The Duo offers a crease‑free display, dual screens, and a powerful A20 Pro chip, making it ideal for multitasking. The main catch is its awkward side‑mounted button placement."
- },
- "draft": true
+  "pick": "iPhone 17",
+  "line": "Picture a user who wants a balanced phone with strong battery, fast performance, and good cameras. The iPhone 17 delivers those features and is the Editors’ Choice for most buyers. The catch: it lacks a telephoto zoom.",
+  "also": [
+   [
+    "Longest battery",
+    "iPhone 18 Pro Max"
+   ],
+   [
+    "Best foldable",
+    "iPhone Duo"
+   ]
+  ]
+ }
 }
