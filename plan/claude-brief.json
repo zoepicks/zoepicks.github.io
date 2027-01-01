@@ -1,18 +1,18 @@
 {
  "read_first": "Naami Zoe bot ka auto daily brief. Isse padho, phir 'suggested_focus' aur 'seo.todo' ke hisab se site/bot ke agle changes plan karo. Data bot ne khud likha hai - owner ne kuch paste nahi kiya.",
- "generated_at": "2027-01-01T02:43:15.960004+00:00",
+ "generated_at": "2027-01-01T14:51:27.597170+00:00",
  "site": "https://zoepicks.github.io",
  "seo": {
   "score": 94,
-  "score_24h_ago": 94,
-  "score_change_24h": 0,
-  "pages": 369,
+  "score_24h_ago": 93,
+  "score_change_24h": 1,
+  "pages": 371,
   "issue_counts": {
    "high": 1,
    "med": 0,
-   "low": 68
+   "low": 55
   },
-  "avg_guide_words": 949,
+  "avg_guide_words": 950,
   "todo": [
    {
     "sev": "high",
@@ -51,14 +51,14 @@
    {
     "sev": "low",
     "code": "slow_page",
-    "count": 20,
+    "count": 7,
     "fix": "Slow pages ki images/HTML size kam karo.",
     "example": [
-     "/g/best-flash-drive-2026/",
-     "/g/best-running-shoes-2026/",
-     "/g/best-polo-shirt-2026/"
+     "/g/best-kindle-case-2026/",
+     "/g/best-baby-monitors-2026/",
+     "/g/best-laptop-charger-2026/"
     ],
-    "detail": "load 3.3s"
+    "detail": "load 4.11s"
    }
   ],
   "new_issue_types_since_last_brief": [],
@@ -66,7 +66,7 @@
   "adsense_checklist": {
    "policy_pages_live": true,
    "contact_email_set": false,
-   "guides_live": 363,
+   "guides_live": 365,
    "guides_enough_20plus": true,
    "thin_guides": 0,
    "own_domain": false,
@@ -74,21 +74,21 @@
   },
   "indexnow_recent": [
    {
-    "t": "2026-12-31T18:26:15.089713+00:00",
+    "t": "2027-01-01T08:47:27.056389+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 9,
+     "http": 200
     }
    },
    {
-    "t": "2026-12-31T21:27:59.479532+00:00",
+    "t": "2027-01-01T11:49:24.918264+00:00",
     "indexnow": {
-     "submitted": 0,
-     "note": "koi page change nahi"
+     "submitted": 8,
+     "http": 200
     }
    },
    {
-    "t": "2027-01-01T02:42:59.666528+00:00",
+    "t": "2027-01-01T14:51:22.695615+00:00",
     "indexnow": {
      "submitted": 0,
      "note": "koi page change nahi"
@@ -97,18 +97,12 @@
   ]
  },
  "traffic": {
-  "today_visitors": 0,
-  "today_views": 0,
-  "total_visitors": 352,
-  "total_views": 1092,
+  "today_visitors": 1,
+  "today_views": 1,
+  "total_visitors": 353,
+  "total_views": 1093,
   "since": "2026-10-16",
   "last7": [
-   {
-    "day": "2026-12-25",
-    "visitors": 0,
-    "views": 0,
-    "clicks": 0
-   },
    {
     "day": "2026-12-26",
     "visitors": 0,
@@ -144,59 +138,82 @@
     "visitors": 0,
     "views": 0,
     "clicks": 0
+   },
+   {
+    "day": "2027-01-01",
+    "visitors": 1,
+    "views": 1,
+    "clicks": 0
    }
   ]
  },
  "bots": {
   "today": {
-   "info": 18,
-   "warn": 1,
-   "error": 0
+   "info": 129,
+   "warn": 4,
+   "error": 2
   },
   "last7d": {
-   "info": 77,
-   "warn": 48,
-   "error": 0
+   "info": 214,
+   "warn": 44,
+   "error": 2
   },
   "modules_with_errors_7d": [
    {
+    "module": "Hot feed (home top discount)",
+    "errors": 1,
+    "warnings": 0
+   },
+   {
+    "module": "ZOEINSTA",
+    "errors": 1,
+    "warnings": 0
+   },
+   {
     "module": "SEO bot (3h check + 12h report)",
     "errors": 0,
-    "warnings": 48
+    "warnings": 44
    }
   ],
   "collector": {
    "today": {
-    "total": 0,
-    "ok": 0,
+    "total": 3,
+    "ok": 2,
     "failed": 0,
     "cancelled": 0,
-    "running": 0,
+    "running": 1,
     "failed_runs": []
    },
    "last7d": {
-    "total": 0,
-    "ok": 0,
-    "failed": 0,
+    "total": 4,
+    "ok": 2,
+    "failed": 1,
     "cancelled": 0,
-    "running": 0,
-    "failed_runs": []
+    "running": 1,
+    "failed_runs": [
+     {
+      "run": 676,
+      "at": "2027-01-01T02:43:31Z",
+      "event": "repository_dispatch",
+      "url": "https://github.com/zoepicks/zoepicks.github.io/actions/runs/53077579663"
+     }
+    ]
    }
   },
   "site_deploys": {
    "today": {
-    "total": 1,
-    "ok": 1,
+    "total": 117,
+    "ok": 117,
     "failed": 0,
     "cancelled": 0,
     "running": 0,
     "failed_runs": []
    },
    "last7d": {
-    "total": 7,
-    "ok": 7,
+    "total": 131,
+    "ok": 129,
     "failed": 0,
-    "cancelled": 0,
+    "cancelled": 2,
     "running": 0,
     "failed_runs": []
    }
@@ -208,14 +225,9 @@
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
    },
    {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
-   },
-   {
-    "module": "ZOESEO",
-    "level": "w",
-    "msg": "SEO: 12 HIGH issue(s): fetch_failed, contact_email_placeholder"
+    "module": "ZOEHOT",
+    "level": "e",
+    "msg": "zoe hot tick error: GitHub PUT contents/guides/hot.json -> 409: {\"message\":\"is at 7767167df2d39f1b86c9f4e89c14cac171de40b0 but expected 0f712e0b2cfec21e863a1b70"
    },
    {
     "module": "ZOESEO",
@@ -226,6 +238,11 @@
     "module": "ZOESEO",
     "level": "w",
     "msg": "SEO: 1 HIGH issue(s): contact_email_placeholder"
+   },
+   {
+    "module": "ZOEINSTA",
+    "level": "e",
+    "msg": "zoe insta tick error: GitHub PUT contents/guides/insta.json -> 409: {\"message\":\"is at f133b499a1435b4ad930937a69dbf78a42c332a0 but expected 098a75f6f09058f9b525"
    },
    {
     "module": "ZOESEO",
@@ -245,7 +262,7 @@
   ]
  },
  "content": {
-  "live_guides": 363,
+  "live_guides": 365,
   "missing_topics_by_status": {
    "built": 98,
    "covered": 32,
@@ -254,7 +271,7 @@
   "missing_new": {
    "today": 0,
    "d7": 0,
-   "d30": 22
+   "d30": 21
   },
   "open_topics": []
  },
@@ -599,9 +616,9 @@
    "live": {
     "http": 200,
     "valid_xml": true,
-    "urls": 369,
+    "urls": 371,
     "other_host_urls": 0,
-    "live_pages_crawled": 369
+    "live_pages_crawled": 371
    },
    "permission": "siteOwner",
    "resubmitted": null,
@@ -617,6 +634,8 @@
   "Google reason 'URL is unknown to Google' (147 pages): Sitemap ki dikkat: Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 ghante baad bhi pending rahe to dobara submit karta hai. Internal links badhte rehna chahiye; 'Request indexing' sirf optional speed-up hai (Google ise API se allow nahi karta).",
   "Google reason 'ERROR' (2 pages): Google ka reason dekho: ERROR",
   "Contact email abhi placeholder hai - owner se email lekar contact.html/privacy.html me lagao (AdSense blocker).",
+  "Bot errors (7 din): 2 - recent_problems dekho aur root cause fix karo.",
+  "Collector runs fail hue - GitHub Actions logs check karo.",
   "Traffic bahut kam (7 din me <20 visitors) - indexing/backlinks/social distribution pe kaam karo, AdSense ke liye traffic bhi chahiye."
  ]
 }
