@@ -4,18 +4,8 @@
  "category": "office_books",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by comparing the books mentioned in the provided sources (AbeBooks and Pass Me That Book blog).",
- "assumptions": "No price information was given, so price is omitted.",
+ "method": "Products were chosen from the provided excerpts, favoring items mentioned by more than one source when possible.",
+ "assumptions": "No price information was included because none of the excerpts provided prices.",
  "products": [],
- "verdict": {
-  "pick": "Because of You",
-  "line": "Buy this if you want a bestselling, award‑longlisted novel with humor and heart; it’s praised by critics and book clubs, though the used copy may show minor spine wear.",
-  "also": [
-   [
-    "Highest rating",
-    "Here and Then"
-   ]
-  ]
- },
  "draft": true
 }

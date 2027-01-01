@@ -4,12 +4,8 @@
  "category": "mobiles",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Products were chosen from the five provided source excerpts, prioritizing those mentioned by multiple sites where possible.",
- "assumptions": "No price information was given in the sources, so price fields are left null.",
+ "method": "Picks were made by scanning the provided sources for specific product mentions and selecting those referenced by multiple sites where possible.",
+ "assumptions": "No price information was given in the sources, so price fields are null.",
  "products": [],
- "verdict": {
-  "pick": "Popsockets Thin Grip",
-  "line": "Ideal for anyone who wants the slimmest grip without adding bulk; it snaps onto any case and even includes a hidden trick for extra functionality, but its thin design means it may feel less sturdy than bulkier options."
- },
  "draft": true
 }

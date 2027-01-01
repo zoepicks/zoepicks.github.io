@@ -4,12 +4,12 @@
  "category": "toys_kids",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on products explicitly mentioned in the provided PCMag, CNET, Consumer Reports, and Tom's Guide excerpts.",
- "assumptions": "No price information was added beyond what sources stated; no other products were found in the excerpts.",
+ "method": "Picks were based on products mentioned in pcmag.com (source 0) and cnet.com (source 1).",
+ "assumptions": "No price comparison was made because sources list different prices; price is shown only if explicitly stated.",
  "products": [],
  "verdict": {
   "pick": "Roborock Saros Z70",
-  "line": "Buy it if you want a robot vacuum that can actually move small items like socks and shoes to a basket, as noted by CNET and PCMag. The main catch is its high price."
+  "line": "Buy it if you want a robot that can actually move small items like socks and shoes while cleaning; it’s praised for its arm and never getting stuck, but expect limited suction performance."
  },
  "draft": true
 }

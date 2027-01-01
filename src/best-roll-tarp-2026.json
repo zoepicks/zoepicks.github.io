@@ -4,8 +4,8 @@
  "category": "tools_auto",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were made by extracting product recommendations from ktarpvina.com (material criteria) and besttarps.com (specific product details).",
- "assumptions": "No pricing information was provided in the sources, so price fields are left null.",
+ "method": "Picks were based on product mentions in the supplied sources; only a general article about roll tarps was available, which did not name any products.",
+ "assumptions": "No price information was given, so no pricing details are included.",
  "products": [],
  "draft": true
 }

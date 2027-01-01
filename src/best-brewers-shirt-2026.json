@@ -4,8 +4,8 @@
  "category": "fashion",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on product mentions in reviewingthebrew.com (source 5).",
- "assumptions": "No price data was included because the source only gave starting price ranges, not exact figures for each item.",
+ "method": "Picks were made by extracting product mentions from ReviewingTheBrew (source 5).",
+ "assumptions": "No price comparisons were made because only one source listed prices.",
  "products": [],
  "draft": true
 }
