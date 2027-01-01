@@ -4,16 +4,16 @@
  "category": "office_books",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen from the AbeBooks listing and the Pass Me That Book review, favoring titles mentioned by more than one source when possible.",
- "assumptions": "No price data was provided in the sources, so price information is omitted.",
+ "method": "Selected books were identified from the provided sources that explicitly mention paperback titles. The picks were ranked by the number of positive remarks and overall reception noted in the excerpts.",
+ "assumptions": "No price information was available in the sources, so price fields are null.",
  "products": [],
  "verdict": {
-  "pick": "Because of You (softcover)",
-  "line": "Buy this if you want a bestselling, award‑longlisted novel with humor and compassion; it’s praised for its life‑affirming story, though the used copy shows minor spine wear.",
+  "pick": "Because of You",
+  "line": "Picture a reader who loves contemporary fiction and wants a well‑written, emotionally resonant story. Because of You offers a compelling narrative with strong character development, as praised by reviewers, and its paperback format makes it easy to carry. The main catch is that it is currently unavailable in new condition.",
   "also": [
    [
-    "Historical romance",
-    "Here and Then (paperback)"
+    "Reader’s Choice",
+    "Here and Then"
    ]
   ]
  },

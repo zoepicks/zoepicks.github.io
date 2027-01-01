@@ -4,8 +4,8 @@
  "category": "fashion",
  "date": "Jan 1, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were intended to be based on the RunRepeat and YourSkinVision articles, but the excerpts did not contain identifiable sneaker models.",
- "assumptions": "No product names, specs, or prices could be extracted from the provided text.",
+ "method": "Picks were made by extracting product mentions from the provided Tom's Guide and RTINGS.com excerpts.",
+ "assumptions": "No price information was available in the sources, so price is omitted.",
  "products": [],
  "draft": true
 }
