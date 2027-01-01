@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2027-01-01T14:45:09Z",
+ "updated": "2027-01-01T16:45:28Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -27,17 +27,14 @@
     "tier": "mid"
    },
    {
-    "asin": "B09CHD9TPX",
-    "name": "SteelSeries Aerox 3 Wireless Gaming Mouse",
-    "pct": 40,
-    "rating": 4.3,
-    "t": 1798685608,
-    "img": "https://m.media-amazon.com/images/I/61TFAdtPAbL.jpg",
-    "link": "https://www.amazon.com/dp/B09CHD9TPX?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "99.99",
-    "deal": "Limited time deal",
-    "reviews": 3276,
+    "asin": "B0GDQW8GQX",
+    "name": "SanDisk 256GB Extreme PRO SD UHS-I Card",
+    "pct": 35,
+    "rating": 4.8,
+    "t": 1798783418,
+    "img": "https://m.media-amazon.com/images/I/71FqaSEmhXL.jpg",
+    "link": "https://www.amazon.com/dp/B0GDQW8GQX?tag=zoepicks00-20",
+    "reviews": 0,
     "tier": "premium"
    }
   ],
@@ -690,50 +687,6 @@
  "types": {
   "accessories": [
    {
-    "key": "wireless-mouse",
-    "label": "Wireless Mouse",
-    "items": [
-     {
-      "asin": "B00BIFNTMC",
-      "name": "Anker 2.4G Wireless Ergonomic Mouse",
-      "pct": 33,
-      "rating": 4.2,
-      "t": 1798783419,
-      "img": "https://m.media-amazon.com/images/I/61M0O1FFPtL.jpg",
-      "link": "https://www.amazon.com/dp/B00BIFNTMC?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0FZDMGLXV",
-      "name": "Lenovo Legion M220 RGB Gaming Mouse",
-      "pct": 25,
-      "rating": 4.1,
-      "t": 1798685608,
-      "img": "https://m.media-amazon.com/images/I/51igOl9DZ0L.jpg",
-      "link": "https://www.amazon.com/dp/B0FZDMGLXV?tag=zoepicks00-20",
-      "now": "26.24",
-      "was": "34.99",
-      "reviews": 57,
-      "tier": "mid"
-     },
-     {
-      "asin": "B09CHD9TPX",
-      "name": "SteelSeries Aerox 3 Wireless Gaming Mouse",
-      "pct": 40,
-      "rating": 4.3,
-      "t": 1798685608,
-      "img": "https://m.media-amazon.com/images/I/61TFAdtPAbL.jpg",
-      "link": "https://www.amazon.com/dp/B09CHD9TPX?tag=zoepicks00-20",
-      "now": "59.99",
-      "was": "99.99",
-      "deal": "Limited time deal",
-      "reviews": 3276,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "sd-card",
     "label": "Sd Card",
     "items": [
@@ -779,34 +732,6 @@
     "label": "Webcams",
     "items": [
      {
-      "asin": "B0F5QJZH1Q",
-      "name": "Galyimage 4K Webcam",
-      "pct": 10,
-      "rating": 4.4,
-      "t": 1798685591,
-      "img": "https://m.media-amazon.com/images/I/611baFDbGjL.jpg",
-      "link": "https://www.amazon.com/dp/B0F5QJZH1Q?tag=zoepicks00-20",
-      "now": "35.99",
-      "was": "39.99",
-      "deal": "Limited time deal",
-      "reviews": 314,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0GXT9CXT1",
-      "name": "Acer A640 4K Webcam",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1798685591,
-      "img": "https://m.media-amazon.com/images/I/61uLRnPVjPL.jpg",
-      "link": "https://www.amazon.com/dp/B0GXT9CXT1?tag=zoepicks00-20",
-      "now": "39.98",
-      "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 947,
-      "tier": "mid"
-     },
-     {
       "asin": "B0G6L2WHKG",
       "name": "EMEET S600L 4K Webcam",
       "pct": 34,
@@ -816,7 +741,49 @@
       "link": "https://www.amazon.com/dp/B0G6L2WHKG?tag=zoepicks00-20",
       "now": "53.19",
       "was": "79.99",
-      "reviews": 256,
+      "reviews": 256
+     }
+    ]
+   },
+   {
+    "key": "wireless-mouse",
+    "label": "Wireless Mouse",
+    "items": [
+     {
+      "asin": "B00BIFNTMC",
+      "name": "Anker 2.4G Wireless Ergonomic Mouse",
+      "pct": 33,
+      "rating": 4.2,
+      "t": 1798783419,
+      "img": "https://m.media-amazon.com/images/I/61M0O1FFPtL.jpg",
+      "link": "https://www.amazon.com/dp/B00BIFNTMC?tag=zoepicks00-20",
+      "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FY5M888K",
+      "name": "PHILIPS Ergonomic Wireless Mouse",
+      "pct": 20,
+      "rating": 4.5,
+      "t": 1798776876,
+      "img": "https://m.media-amazon.com/images/I/61j1i5BAGBL.jpg",
+      "link": "https://www.amazon.com/dp/B0FY5M888K?tag=zoepicks00-20",
+      "now": "39.98",
+      "was": "49.99",
+      "reviews": 1200,
+      "tier": "mid"
+     },
+     {
+      "asin": "B09CHD9TPX",
+      "name": "SteelSeries Aerox 3 Wireless Gaming Mouse",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1798800837,
+      "img": "https://m.media-amazon.com/images/I/61TFAdtPAbL.jpg",
+      "link": "https://www.amazon.com/dp/B09CHD9TPX?tag=zoepicks00-20",
+      "now": "59.99",
+      "was": "99.99",
+      "reviews": 3276,
       "tier": "premium"
      }
     ]
@@ -866,36 +833,6 @@
       "now": "67.97",
       "was": "79.97",
       "reviews": 2880
-     }
-    ]
-   },
-   {
-    "key": "phone-gimbal",
-    "label": "Phone Gimbal",
-    "items": [
-     {
-      "asin": "B0GLPQCR51",
-      "name": "DJI Osmo Mobile 8 Standard Combo",
-      "pct": 18,
-      "rating": 4.3,
-      "t": 1798685474,
-      "img": "https://m.media-amazon.com/images/I/61MuXoEM4IL.jpg",
-      "link": "https://www.amazon.com/dp/B0GLPQCR51?tag=zoepicks00-20",
-      "now": "89.00",
-      "was": "109.00",
-      "reviews": 385
-     },
-     {
-      "asin": "B0FJ2L67HJ",
-      "name": "DJI Osmo Mobile 8 Gimbal Stabilizer",
-      "pct": 13,
-      "rating": 4.5,
-      "t": 1798685474,
-      "img": "https://m.media-amazon.com/images/I/612zsTP6aOL.jpg",
-      "link": "https://www.amazon.com/dp/B0FJ2L67HJ?tag=zoepicks00-20",
-      "now": "129.00",
-      "was": "149.00",
-      "reviews": 4122
      }
     ]
    },
@@ -952,32 +889,17 @@
     "label": "Computer Mouse",
     "items": [
      {
-      "asin": "B0GS5ZHY87",
-      "name": "Acer Wireless Mouse",
-      "pct": 13,
-      "rating": 4.4,
-      "t": 1798685608,
-      "img": "https://m.media-amazon.com/images/I/71qS+BipJgL.jpg",
-      "link": "https://www.amazon.com/dp/B0GS5ZHY87?tag=zoepicks00-20",
-      "now": "12.98",
-      "was": "14.99",
-      "deal": "Limited time deal",
-      "reviews": 1326,
-      "tier": "budget"
-     },
-     {
       "asin": "B0CHY8L11W",
       "name": "BENFEI USB 3.0 Switch",
       "pct": 12,
       "rating": 4.2,
-      "t": 1798734342,
+      "t": 1798821833,
       "img": "https://m.media-amazon.com/images/I/61KqtBwdpxL.jpg",
       "link": "https://www.amazon.com/dp/B0CHY8L11W?tag=zoepicks00-20",
       "now": "14.99",
       "was": "16.99",
       "deal": "Limited time deal",
-      "reviews": 4292,
-      "tier": "mid"
+      "reviews": 4298
      },
      {
       "asin": "B0HM33NMNQ",
@@ -990,8 +912,7 @@
       "now": "35.99",
       "was": "39.99",
       "deal": "Limited time deal",
-      "reviews": 27,
-      "tier": "premium"
+      "reviews": 27
      }
     ]
    },
@@ -1053,6 +974,11 @@
    {
     "key": "phone-case",
     "label": "Phone Case",
+    "items": []
+   },
+   {
+    "key": "phone-gimbal",
+    "label": "Phone Gimbal",
     "items": []
    },
    {
@@ -1688,52 +1614,6 @@
     ]
    },
    {
-    "key": "hair-styling-brush",
-    "label": "Hair Styling Brush",
-    "items": [
-     {
-      "asin": "B08SR66ZTP",
-      "name": "Crave Naturals Glide Thru Detangling Brush For Natural",
-      "pct": 10,
-      "rating": 4.4,
-      "t": 1798685785,
-      "img": "https://m.media-amazon.com/images/I/51mxm6HvkUL.jpg",
-      "link": "https://www.amazon.com/dp/B08SR66ZTP?tag=zoepicks00-20",
-      "now": "11.69",
-      "was": "12.99",
-      "deal": "Limited time deal",
-      "reviews": 104184,
-      "tier": "budget"
-     },
-     {
-      "asin": "B09B2Q7KRB",
-      "name": "REVLON One-Step Root Booster Round Brush Hair Dryer and…",
-      "pct": 34,
-      "rating": 4.2,
-      "t": 1798685785,
-      "img": "https://m.media-amazon.com/images/I/61BBeoP1+wL.jpg",
-      "link": "https://www.amazon.com/dp/B09B2Q7KRB?tag=zoepicks00-20",
-      "now": "36.47",
-      "was": "54.99",
-      "reviews": 12682,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0B3G2BY21",
-      "name": "L'ANGE HAIR Le Volume 2-in-1 Titanium Blow Dryer Brush",
-      "pct": 28,
-      "rating": 4.3,
-      "t": 1798685785,
-      "img": "https://m.media-amazon.com/images/I/71Z014JGqAL.jpg",
-      "link": "https://www.amazon.com/dp/B0B3G2BY21?tag=zoepicks00-20",
-      "now": "49.49",
-      "was": "69.00",
-      "reviews": 11579,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "facial-serum",
     "label": "Facial Serum",
     "items": [
@@ -1795,51 +1675,6 @@
       "now": "119.00",
       "was": "170.00",
       "reviews": 721,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "epilators",
-    "label": "Epilators",
-    "items": [
-     {
-      "asin": "B00935AXAU",
-      "name": "Remington Smooth and Silky Facial Epilator",
-      "pct": 29,
-      "rating": 3.8,
-      "t": 1798685676,
-      "img": "https://m.media-amazon.com/images/I/51Q9lFccTsL.jpg",
-      "link": "https://www.amazon.com/dp/B00935AXAU?tag=zoepicks00-20",
-      "now": "14.99",
-      "was": "20.99",
-      "reviews": 5326,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0HQHMVP8L",
-      "name": "UNIMIKO Cordless Epilator",
-      "pct": 22,
-      "rating": 4.4,
-      "t": 1798685676,
-      "img": "https://m.media-amazon.com/images/I/61JPLKsudRL.jpg",
-      "link": "https://www.amazon.com/dp/B0HQHMVP8L?tag=zoepicks00-20",
-      "now": "46.99",
-      "was": "59.99",
-      "reviews": 46,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0CWJF37L8",
-      "name": "Braun Epilator Silk-épil 7",
-      "pct": 18,
-      "rating": 4.2,
-      "t": 1798685676,
-      "img": "https://m.media-amazon.com/images/I/71htaOw83FL.jpg",
-      "link": "https://www.amazon.com/dp/B0CWJF37L8?tag=zoepicks00-20",
-      "now": "81.99",
-      "was": "99.99",
-      "reviews": 1765,
       "tier": "premium"
      }
     ]
@@ -2084,6 +1919,11 @@
     "items": []
    },
    {
+    "key": "hair-styling-brush",
+    "label": "Hair Styling Brush",
+    "items": []
+   },
+   {
     "key": "makeup-vanity-bag",
     "label": "Makeup Vanity Bag",
     "items": []
@@ -2121,6 +1961,11 @@
    {
     "key": "makeup-palette",
     "label": "Makeup Palette",
+    "items": []
+   },
+   {
+    "key": "epilators",
+    "label": "Epilators",
     "items": []
    }
   ],
@@ -2333,14 +2178,13 @@
       "name": "BENFEI USB 3.0 Switch",
       "pct": 12,
       "rating": 4.2,
-      "t": 1798734342,
+      "t": 1798821833,
       "img": "https://m.media-amazon.com/images/I/61KqtBwdpxL.jpg",
       "link": "https://www.amazon.com/dp/B0CHY8L11W?tag=zoepicks00-20",
       "now": "14.99",
       "was": "16.99",
       "deal": "Limited time deal",
-      "reviews": 4292,
-      "tier": "mid"
+      "reviews": 4298
      }
     ]
    },
@@ -5096,16 +4940,17 @@
       "tier": "mid"
      },
      {
-      "asin": "B0GLPQCR51",
-      "name": "DJI Osmo Mobile 8 Standard Combo",
-      "pct": 18,
+      "asin": "B0H8SDLPSY",
+      "name": "Smart Watches for Women",
+      "pct": 25,
       "rating": 4.3,
-      "t": 1798685474,
-      "img": "https://m.media-amazon.com/images/I/61MuXoEM4IL.jpg",
-      "link": "https://www.amazon.com/dp/B0GLPQCR51?tag=zoepicks00-20",
-      "now": "89.00",
-      "was": "109.00",
-      "reviews": 385,
+      "t": 1798735456,
+      "img": "https://m.media-amazon.com/images/I/815ld7LarbL.jpg",
+      "link": "https://www.amazon.com/dp/B0H8SDLPSY?tag=zoepicks00-20",
+      "now": "44.99",
+      "was": "59.99",
+      "deal": "Limited time deal",
+      "reviews": 1948,
       "tier": "premium"
      }
     ]
