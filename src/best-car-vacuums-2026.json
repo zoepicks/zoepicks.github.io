@@ -40,11 +40,11 @@
    "asin": "B0GT28CSYM",
    "image": "https://m.media-amazon.com/images/I/51WShDQ+QIL.jpg",
    "image_asin": "B0GT28CSYM",
-   "amazon_rating": "4.5",
-   "amazon_reviews": 446,
-   "amazon_rating_asof": "Dec 17, 2026",
-   "amazon_price": "$299.95",
-   "amazon_price_asof": "Dec 17, 2026",
+   "amazon_rating": "4.4",
+   "amazon_reviews": 530,
+   "amazon_rating_asof": "Jan 1, 2027",
+   "amazon_price": "$299.99",
+   "amazon_price_asof": "Jan 1, 2027",
    "amazon_listing": "Dyson V8 Cyclone Cordless Vacuum"
   },
   {
@@ -81,11 +81,11 @@
    "image": "https://m.media-amazon.com/images/I/61EKK2IYlcL.jpg",
    "image_asin": "B00IOEFBKS",
    "amazon_price": "$89.00",
-   "amazon_price_asof": "Dec 17, 2026",
+   "amazon_price_asof": "Jan 1, 2027",
    "amazon_listing": "BLACK+DECKER dust buster PIVOT VAC Handheld Vacuum Cordless, Car Vacuum Portable Rechargea",
    "amazon_rating": "4.4",
-   "amazon_reviews": 30698,
-   "amazon_rating_asof": "Dec 17, 2026"
+   "amazon_reviews": 30746,
+   "amazon_rating_asof": "Jan 1, 2027"
   },
   {
    "name": "Black & Decker Max Flex Lithium",
@@ -114,9 +114,15 @@
    "best_for": "Drivers who want a dedicated, efficient car vacuum recommended by automotive specialists.",
    "skip_if": "You prefer a vacuum that is also a full-size home vacuum or need the broadest range of expert reviews.",
    "link": "https://www.amazon.com/s?k=Black+%26+Decker+Max+Flex+Lithium&tag=zoepicks00-20",
-   "fill_tries": 12,
+   "fill_tries": 0,
    "fill_last": "Dec 15, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B0HVBNWVGM",
+   "image": "https://m.media-amazon.com/images/X/dawp/M/vdawpBkl7gsncNH.jpg",
+   "image_asin": "B0HVBNWVGM",
+   "amazon_price": "$197.49",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "BLACK+DECKER(TM) – BLACK+DECKER BDH2020FLFH 20-Volt MAX* Lithium Flex Vacuum with Floor He"
   }
  ]
 }
