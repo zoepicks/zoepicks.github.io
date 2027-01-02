@@ -35,8 +35,11 @@
    "image": "https://m.media-amazon.com/images/I/41jyCJR0oSL.jpg",
    "image_asin": "B0FLD92XLB",
    "amazon_rating": "4.7",
-   "amazon_reviews": 4,
-   "amazon_rating_asof": "Dec 9, 2026"
+   "amazon_reviews": 1097,
+   "amazon_rating_asof": "Jan 1, 2027",
+   "amazon_price": "$24.99",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "Lamicall for MagSafe Tripod Stand Ultra-Compact with 1/4\" Screw, Arca, Hook | Aluminum Mag"
   },
   {
    "name": "Lamicall Foldable Phone Stand",
@@ -63,12 +66,12 @@
    "asin": "B0FPBZ3BBG",
    "image": "https://m.media-amazon.com/images/I/61hj293scDL.jpg",
    "image_asin": "B0FPBZ3BBG",
-   "amazon_price": "$8.98",
-   "amazon_price_asof": "Dec 9, 2026",
+   "amazon_price": "$13.99",
+   "amazon_price_asof": "Jan 1, 2027",
    "amazon_listing": "Lamicall Ultra-Thin Foldable Cell Phone Stand for Desk | 0.59\" Slim Fold, Height Angle Adj",
    "amazon_rating": "4.7",
-   "amazon_reviews": 3357,
-   "amazon_rating_asof": "Dec 9, 2026"
+   "amazon_reviews": 3591,
+   "amazon_rating_asof": "Jan 1, 2027"
   },
   {
    "name": "UGreen Mobile Phone Stand",
@@ -81,8 +84,8 @@
    "best_for": "Users seeking a basic travel stand",
    "skip_if": "You need known stability or height adjustment details",
    "link": "https://www.amazon.com/s?k=UGreen+Mobile+Phone+Stand&tag=zoepicks00-20",
-   "fill_tries": 4,
-   "fill_last": "Dec 11, 2026",
+   "fill_tries": 5,
+   "fill_last": "Jan 1, 2027",
    "fill_failed": true
   },
   {
@@ -112,8 +115,8 @@
    "tabs": [
     "ring-light"
    ],
-   "fill_tries": 4,
-   "fill_last": "Dec 11, 2026",
+   "fill_tries": 5,
+   "fill_last": "Jan 1, 2027",
    "fill_failed": true
   },
   {
@@ -145,8 +148,8 @@
    "tabs": [
     "ring-light"
    ],
-   "fill_tries": 4,
-   "fill_last": "Dec 11, 2026",
+   "fill_tries": 5,
+   "fill_last": "Jan 1, 2027",
    "fill_failed": true
   },
   {
@@ -178,9 +181,15 @@
    "tabs": [
     "ring-light"
    ],
-   "fill_tries": 4,
+   "fill_tries": 0,
    "fill_last": "Dec 15, 2026",
-   "fill_failed": true
+   "fill_failed": false,
+   "asin": "B0HVNYWTK2",
+   "image": "https://m.media-amazon.com/images/X/dawp/M/EdawpRzo8M7QuoJ.png",
+   "image_asin": "B0HVNYWTK2",
+   "amazon_price": "$189.90",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "Westcott Bi-Color LED Ring Light Kit (18\")"
   }
  ],
  "tabs": [
