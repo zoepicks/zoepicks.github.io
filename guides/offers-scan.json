@@ -14135,9 +14135,24 @@
   },
   "other:solar-powered-power-station": {
    "label": "Solar Powered Power Station",
-   "tries": 4,
-   "items": [],
-   "scanned": "2026-12-30T16:53:03.689516+00:00"
+   "tries": 5,
+   "items": [
+    {
+     "asin": "B0GWGSKN54",
+     "name": "Anker SOLIX C1000 Gen 2 Solar Powered Generator",
+     "pct": 14,
+     "rating": 4.7,
+     "t": 1798906138,
+     "img": "https://m.media-amazon.com/images/I/71qPbFHwvIL.jpg",
+     "link": "https://www.amazon.com/dp/B0GWGSKN54?tag=zoepicks00-20",
+     "now": "909.99",
+     "was": "1,059.99",
+     "reviews": 52,
+     "_title": "Anker SOLIX C1000 Gen 2 Solar Powered Generator with 200W Solar Panel | 2,000W Portable Power Station with 1,024Wh LiFePO4...",
+     "_price": 909.99
+    }
+   ],
+   "scanned": "2027-01-02T16:08:58.038021+00:00"
   },
   "other:stuffed-animal": {
    "label": "Stuffed Animal",
