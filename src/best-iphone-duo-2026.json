@@ -34,7 +34,10 @@
    ],
    "best_for": "General consumers looking for value",
    "skip_if": "You need a telephoto zoom",
-   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF17&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF17&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Jan 1, 2027",
+   "fill_failed": false
   },
   {
    "name": "iPhone 18 Pro Max",
@@ -62,7 +65,10 @@
    ],
    "best_for": "Users who prioritize battery life",
    "skip_if": "You want a lightweight phone",
-   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF18%E2%80%AFPro%E2%80%AFMax&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AF18%E2%80%AFPro%E2%80%AFMax&tag=zoepicks00-20",
+   "fill_tries": 1,
+   "fill_last": "Jan 1, 2027",
+   "fill_failed": false
   },
   {
    "name": "iPhone Duo",
@@ -93,7 +99,16 @@
    ],
    "best_for": "Users who use the unfolded screen often",
    "skip_if": "You prefer a lightweight phone",
-   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AFDuo&tag=zoepicks00-20"
+   "link": "https://www.amazon.com/s?k=iPhone%E2%80%AFDuo&tag=zoepicks00-20",
+   "asin": "B0HJHP1JNR",
+   "image": "https://m.media-amazon.com/images/I/71teERqqBFL.jpg",
+   "image_asin": "B0HJHP1JNR",
+   "amazon_price": "$2,399.00",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "Apple iPhone Duo Night Sky 256GB (Unlocked)",
+   "amazon_rating": "4.4",
+   "amazon_reviews": 7,
+   "amazon_rating_asof": "Jan 1, 2027"
   }
  ],
  "verdict": {
