@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T05:00:31Z",
+ "updated": "2027-01-02T06:49:33Z",
  "cats": [
   {
    "key": "fashion",
@@ -26,15 +26,39 @@
  "items": {
   "fashion": [
    {
-    "asin": "B0FW9T52K7",
-    "name": "adidas Womens Supernova Rise 3 Running Sneakers Shoes",
-    "pct": 57,
+    "asin": "B0DWPT42DJ",
+    "name": "GAP Women's Logo Hoodie Hooded Full Zip Sweatshirt",
+    "pct": 54,
+    "rating": 4.7,
+    "t": 1798869952,
+    "img": "https://m.media-amazon.com/images/I/51oB4OHlJGL.jpg",
+    "link": "https://www.amazon.com/dp/B0DWPT42DJ?tag=zoepicks00-20",
+    "now": "16.18",
+    "was": "34.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0H6MMW8FT",
+    "name": "Ecetana Womens Walking Shoes Comfortable Knit Tennis…",
+    "pct": 55,
+    "rating": 4.3,
+    "t": 1798869952,
+    "img": "https://m.media-amazon.com/images/I/81feZJ251KL.jpg",
+    "link": "https://www.amazon.com/dp/B0H6MMW8FT?tag=zoepicks00-20",
+    "now": "12.59",
+    "was": "27.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B08DXN4RR4",
+    "name": "Snug Leaves Women's Fuzzy Scuff Slippers Memory Foam…",
+    "pct": 47,
     "rating": 4.6,
-    "t": 1798830245,
-    "img": "https://m.media-amazon.com/images/I/61mRgeKfzbL.jpg",
-    "link": "https://www.amazon.com/dp/B0FW9T52K7?tag=zoepicks00-20",
-    "now": "60.70",
-    "was": "140.00",
+    "t": 1798822179,
+    "img": "https://m.media-amazon.com/images/I/81Z1oWsl4hL.jpg",
+    "link": "https://www.amazon.com/dp/B08DXN4RR4?tag=zoepicks00-20",
+    "now": "13.29",
+    "was": "24.99",
     "cat": "fashion"
    },
    {
@@ -42,23 +66,11 @@
     "name": "Fleece Lined Leggings Women",
     "pct": 50,
     "rating": 4.3,
-    "t": 1798849461,
+    "t": 1798869952,
     "img": "https://m.media-amazon.com/images/I/71J+ngWueYL.jpg",
     "link": "https://www.amazon.com/dp/B0H83TMPJ9?tag=zoepicks00-20",
     "now": "14.99",
     "was": "29.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0HJ1JQ56W",
-    "name": "Litfun Cozy Memory Foam Slippers",
-    "pct": 50,
-    "rating": 4.2,
-    "t": 1798822179,
-    "img": "https://m.media-amazon.com/images/I/81jZgaFxjsL.jpg",
-    "link": "https://www.amazon.com/dp/B0HJ1JQ56W?tag=zoepicks00-20",
-    "now": "17.98",
-    "was": "35.99",
     "cat": "fashion"
    },
    {
@@ -110,15 +122,15 @@
     "cat": "fashion"
    },
    {
-    "asin": "B08JH262KV",
-    "name": "YALUNDISI Vintage Backpack Travel Laptop Backpack",
+    "asin": "B07S6N6G1G",
+    "name": "SHRRADOO Travel Laptop Backpack",
     "pct": 31,
     "rating": 4.7,
-    "t": 1798787569,
-    "img": "https://m.media-amazon.com/images/I/71nucvZtNBL.jpg",
-    "link": "https://www.amazon.com/dp/B08JH262KV?tag=zoepicks00-20",
-    "now": "24.98",
-    "was": "35.99",
+    "t": 1798822179,
+    "img": "https://m.media-amazon.com/images/I/71E4O25QXKL.jpg",
+    "link": "https://www.amazon.com/dp/B07S6N6G1G?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "28.99",
     "cat": "fashion"
    },
    {
@@ -220,6 +232,18 @@
   ],
   "beauty": [
    {
+    "asin": "B09SZ5JX2Y",
+    "name": "d'alba Piedmont White Truffle Double Serum All-in-one Multi…",
+    "pct": 65,
+    "rating": 4.5,
+    "t": 1798821911,
+    "img": "https://m.media-amazon.com/images/I/51PiPB7KKcL.jpg",
+    "link": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=zoepicks00-20",
+    "now": "14.99",
+    "was": "42.83",
+    "cat": "beauty"
+   },
+   {
     "asin": "B0DVBDCW66",
     "name": "Biolage Full Rescue Shampoo",
     "pct": 46,
@@ -229,18 +253,6 @@
     "link": "https://www.amazon.com/dp/B0DVBDCW66?tag=zoepicks00-20",
     "now": "29.99",
     "was": "56.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0DHGG3ZPV",
-    "name": "Tgideas Rosemary Volumizing Anti-Thinning Hair Shampoo",
-    "pct": 50,
-    "rating": 4.2,
-    "t": 1798821911,
-    "img": "https://m.media-amazon.com/images/I/51QUgMBLc3L.jpg",
-    "link": "https://www.amazon.com/dp/B0DHGG3ZPV?tag=zoepicks00-20",
-    "now": "14.99",
-    "was": "29.99",
     "cat": "beauty"
    },
    {
@@ -280,18 +292,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0D5H9M72G",
-    "name": "Wavytalk Turblow Pro Fast Drying Hair Dryer",
-    "pct": 39,
-    "rating": 4.4,
-    "t": 1798821911,
-    "img": "https://m.media-amazon.com/images/I/61KNQae0h2L.jpg",
-    "link": "https://www.amazon.com/dp/B0D5H9M72G?tag=zoepicks00-20",
-    "now": "61.35",
-    "was": "99.99",
-    "cat": "beauty"
-   },
-   {
     "asin": "B0DKJ3BX2F",
     "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
     "pct": 39,
@@ -304,15 +304,15 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0FXH5LHN8",
-    "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
-    "pct": 36,
-    "rating": 4.6,
+    "asin": "B0D5H9M72G",
+    "name": "Wavytalk Turblow Pro Fast Drying Hair Dryer",
+    "pct": 39,
+    "rating": 4.4,
     "t": 1798821911,
-    "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
-    "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
-    "now": "14.00",
-    "was": "22.00",
+    "img": "https://m.media-amazon.com/images/I/61KNQae0h2L.jpg",
+    "link": "https://www.amazon.com/dp/B0D5H9M72G?tag=zoepicks00-20",
+    "now": "61.35",
+    "was": "99.99",
     "cat": "beauty"
    },
    {
@@ -376,54 +376,6 @@
     "cat": "beauty"
    },
    {
-    "asin": "B0C6XG1JND",
-    "name": "Professional Makeup Brush Set",
-    "pct": 25,
-    "rating": 4.7,
-    "t": 1798736566,
-    "img": "https://m.media-amazon.com/images/I/71fSvzOwVLL.jpg",
-    "link": "https://www.amazon.com/dp/B0C6XG1JND?tag=zoepicks00-20",
-    "now": "14.98",
-    "was": "19.99",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0GVZFM7R5",
-    "name": "So Natural All Day Tight FIXX Long Lasting Makeup Setting…",
-    "pct": 25,
-    "rating": 4.6,
-    "t": 1798736581,
-    "img": "https://m.media-amazon.com/images/I/61ek79-N3HL.jpg",
-    "link": "https://www.amazon.com/dp/B0GVZFM7R5?tag=zoepicks00-20",
-    "now": "17.99",
-    "was": "24.00",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0CN8FQHJG",
-    "name": "TFIT Delicate Silk Veil Art Primer 1.01 Fl Oz",
-    "pct": 25,
-    "rating": 4.3,
-    "t": 1798736697,
-    "img": "https://m.media-amazon.com/images/I/41gIrBdZygL.jpg",
-    "link": "https://www.amazon.com/dp/B0CN8FQHJG?tag=zoepicks00-20",
-    "now": "14.99",
-    "was": "19.99",
-    "cat": "beauty"
-   },
-   {
-    "asin": "B0GHN8QL55",
-    "name": "TFIT Icy Blur Art Primer 1.01 Fl Oz",
-    "pct": 25,
-    "rating": 4.3,
-    "t": 1798736697,
-    "img": "https://m.media-amazon.com/images/I/31XaJ-7v2-L.jpg",
-    "link": "https://www.amazon.com/dp/B0GHN8QL55?tag=zoepicks00-20",
-    "now": "14.99",
-    "was": "19.99",
-    "cat": "beauty"
-   },
-   {
     "asin": "B0BHNXQSCD",
     "name": "Wavytalk 0.3\" Pencil Flat Iron Small Straightener",
     "pct": 21,
@@ -462,18 +414,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0GYQX4891",
-    "name": "MIULEE Olive Green Velvet Curtains 4 Panels Set Back Tab…",
-    "pct": 56,
-    "rating": 4.7,
-    "t": 1798824155,
-    "img": "https://m.media-amazon.com/images/I/71Qjnje+LRL.jpg",
-    "link": "https://www.amazon.com/dp/B0GYQX4891?tag=zoepicks00-20",
-    "now": "47.69",
-    "was": "107.49",
-    "cat": "home"
-   },
-   {
     "asin": "B0FP22KXLV",
     "name": "Patchwork Crib Bedding Set Unicorn Plaid Floral Design 3…",
     "pct": 50,
@@ -483,30 +423,6 @@
     "link": "https://www.amazon.com/dp/B0FP22KXLV?tag=zoepicks00-20",
     "now": "14.99",
     "was": "29.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B08KDP66QY",
-    "name": "AnorTrek Camping Hammock",
-    "pct": 50,
-    "rating": 4.7,
-    "t": 1798839515,
-    "img": "https://m.media-amazon.com/images/I/61F047E1gOL.jpg",
-    "link": "https://www.amazon.com/dp/B08KDP66QY?tag=zoepicks00-20",
-    "now": "13.49",
-    "was": "26.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0CGLPZ2N4",
-    "name": "Bedsure King Size White Comforter Set",
-    "pct": 54,
-    "rating": 4.3,
-    "t": 1798827490,
-    "img": "https://m.media-amazon.com/images/I/71m6QeKR01L.jpg",
-    "link": "https://www.amazon.com/dp/B0CGLPZ2N4?tag=zoepicks00-20",
-    "now": "35.99",
-    "was": "77.99",
     "cat": "home"
    },
    {
@@ -558,18 +474,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0HFNVJL2V",
-    "name": "FYCTIO Hard Maple Cutting Board",
-    "pct": 56,
-    "rating": 4.0,
-    "t": 1798830238,
-    "img": "https://m.media-amazon.com/images/I/81RX+bbWD5L.jpg",
-    "link": "https://www.amazon.com/dp/B0HFNVJL2V?tag=zoepicks00-20",
-    "now": "39.99",
-    "was": "89.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0CNY1F31S",
     "name": "Chefman Air Fryer – 4 QT Compact Airfryer",
     "pct": 48,
@@ -582,18 +486,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0D4KB94MG",
-    "name": "Miztli Camping Hammock Portable Tent-Like Hammock",
-    "pct": 50,
-    "rating": 4.4,
-    "t": 1798839522,
-    "img": "https://m.media-amazon.com/images/I/61ZJLeKz5sL.jpg",
-    "link": "https://www.amazon.com/dp/B0D4KB94MG?tag=zoepicks00-20",
-    "now": "59.99",
-    "was": "119.99",
-    "cat": "home"
-   },
-   {
     "asin": "B07MSFTF15",
     "name": "Steam & Go Housekeeper 10-in-1 Steam Mop",
     "pct": 50,
@@ -603,18 +495,6 @@
     "link": "https://www.amazon.com/dp/B07MSFTF15?tag=zoepicks00-20",
     "now": "64.99",
     "was": "129.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0C4H1RFYJ",
-    "name": "GOCAN Hammock with Bars Large Hammocks bedsize 220x150cm XXL",
-    "pct": 50,
-    "rating": 4.2,
-    "t": 1798837776,
-    "img": "https://m.media-amazon.com/images/I/61RUP-x51kL.jpg",
-    "link": "https://www.amazon.com/dp/B0C4H1RFYJ?tag=zoepicks00-20",
-    "now": "19.49",
-    "was": "38.99",
     "cat": "home"
    },
    {
@@ -639,18 +519,6 @@
     "link": "https://www.amazon.com/dp/B0H6DG13D4?tag=zoepicks00-20",
     "now": "39.98",
     "was": "69.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B01CS31NV6",
-    "name": "NICETOWN Thermal Insulated Grommet Blackout Curtains",
-    "pct": 43,
-    "rating": 4.7,
-    "t": 1798824155,
-    "img": "https://m.media-amazon.com/images/I/61XwmZLvaNL.jpg",
-    "link": "https://www.amazon.com/dp/B01CS31NV6?tag=zoepicks00-20",
-    "now": "13.44",
-    "was": "23.45",
     "cat": "home"
    },
    {
@@ -738,18 +606,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0H4NWZ8GX",
-    "name": "STANLEY ALL Day Lunch Box",
-    "pct": 40,
-    "rating": 4.6,
-    "t": 1798852257,
-    "img": "https://m.media-amazon.com/images/I/61DktkUCtNL.jpg",
-    "link": "https://www.amazon.com/dp/B0H4NWZ8GX?tag=zoepicks00-20",
-    "now": "27.00",
-    "was": "45.00",
-    "cat": "home"
-   },
-   {
     "asin": "B0FJM537XW",
     "name": "CAROTE 21PCS Pots and Pans Set Non Stick",
     "pct": 40,
@@ -759,6 +615,18 @@
     "link": "https://www.amazon.com/dp/B0FJM537XW?tag=zoepicks00-20",
     "now": "59.98",
     "was": "99.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0H4NWZ8GX",
+    "name": "STANLEY ALL Day Lunch Box",
+    "pct": 40,
+    "rating": 4.6,
+    "t": 1798852257,
+    "img": "https://m.media-amazon.com/images/I/61DktkUCtNL.jpg",
+    "link": "https://www.amazon.com/dp/B0H4NWZ8GX?tag=zoepicks00-20",
+    "now": "27.00",
+    "was": "45.00",
     "cat": "home"
    },
    {
@@ -808,55 +676,103 @@
     "now": "89.99",
     "was": "149.99",
     "cat": "home"
+   },
+   {
+    "asin": "B0DBVZMHL7",
+    "name": "Electric Wine Opener Set",
+    "pct": 37,
+    "rating": 4.7,
+    "t": 1798822766,
+    "img": "https://m.media-amazon.com/images/I/713BUDGJHdL.jpg",
+    "link": "https://www.amazon.com/dp/B0DBVZMHL7?tag=zoepicks00-20",
+    "now": "26.99",
+    "was": "42.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HF41L3WK",
+    "name": "BedStory King Mattress 13 Inch",
+    "pct": 34,
+    "rating": 4.9,
+    "t": 1798822367,
+    "img": "https://m.media-amazon.com/images/I/811CD-RuCHL.jpg",
+    "link": "https://www.amazon.com/dp/B0HF41L3WK?tag=zoepicks00-20",
+    "now": "379.98",
+    "was": "579.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0BVR3RKLZ",
+    "name": "QZMDSM Small Computer Desk",
+    "pct": 38,
+    "rating": 4.3,
+    "t": 1798772024,
+    "img": "https://m.media-amazon.com/images/I/71e1OzY0RtL.jpg",
+    "link": "https://www.amazon.com/dp/B0BVR3RKLZ?tag=zoepicks00-20",
+    "now": "49.99",
+    "was": "79.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B000TTV2QS",
+    "name": "Lasko Digital Space Heater",
+    "pct": 37,
+    "rating": 4.4,
+    "t": 1798852182,
+    "img": "https://m.media-amazon.com/images/I/614Yjb2kppL.jpg",
+    "link": "https://www.amazon.com/dp/B000TTV2QS?tag=zoepicks00-20",
+    "now": "47.59",
+    "was": "75.82",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HKFTLCKW",
+    "name": "Tehanld Bottom Loading Water Cooler Dispenser,Deep Black",
+    "pct": 36,
+    "rating": 4.5,
+    "t": 1798771972,
+    "img": "https://m.media-amazon.com/images/I/613Cbp3tLdL.jpg",
+    "link": "https://www.amazon.com/dp/B0HKFTLCKW?tag=zoepicks00-20",
+    "now": "139.98",
+    "was": "219.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HKCZQKZ8",
+    "name": "DUMOS Portable Space Heater",
+    "pct": 38,
+    "rating": 4.2,
+    "t": 1798835676,
+    "img": "https://m.media-amazon.com/images/I/81K8hGvUksL.jpg",
+    "link": "https://www.amazon.com/dp/B0HKCZQKZ8?tag=zoepicks00-20",
+    "now": "24.99",
+    "was": "39.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B073429DV2",
+    "name": "YnM 15lbs Weighted Blanket",
+    "pct": 34,
+    "rating": 4.6,
+    "t": 1798852395,
+    "img": "https://m.media-amazon.com/images/I/81QeulNCBOL.jpg",
+    "link": "https://www.amazon.com/dp/B073429DV2?tag=zoepicks00-20",
+    "now": "23.89",
+    "was": "35.99",
+    "cat": "home"
    }
   ],
   "kids": [
    {
-    "asin": "B09GM8JZM9",
-    "name": "HelloBaby No WiFi Baby Monitor Camera and Audio HB6550",
-    "pct": 40,
-    "rating": 4.5,
-    "t": 1798823909,
-    "img": "https://m.media-amazon.com/images/I/613RCWv-M1L.jpg",
-    "link": "https://www.amazon.com/dp/B09GM8JZM9?tag=zoepicks00-20",
-    "now": "59.98",
-    "was": "99.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0FLB3D1M9",
-    "name": "Amazon Kids Tablet 8",
-    "pct": 43,
-    "rating": 4.0,
-    "t": 1798822093,
-    "img": "https://m.media-amazon.com/images/I/51EjB20KWVL.jpg",
-    "link": "https://www.amazon.com/dp/B0FLB3D1M9?tag=zoepicks00-20",
-    "now": "129.99",
-    "was": "229.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0G1YP1JDT",
-    "name": "Alepo 3 Pack Baby Beanie Hats",
-    "pct": 33,
+    "asin": "B0D6R4MDVD",
+    "name": "Bebila Baby Beanie Toddler Infant Winter Hats Knit Warm Caps",
+    "pct": 41,
     "rating": 4.7,
-    "t": 1798823909,
-    "img": "https://m.media-amazon.com/images/I/81Gjm8Uhf9L.jpg",
-    "link": "https://www.amazon.com/dp/B0G1YP1JDT?tag=zoepicks00-20",
-    "now": "19.99",
-    "was": "29.99",
-    "cat": "kids"
-   },
-   {
-    "asin": "B0DQNPSCD3",
-    "name": "GROWNSY Newborn Baby Carrier",
-    "pct": 31,
-    "rating": 4.5,
-    "t": 1798823909,
-    "img": "https://m.media-amazon.com/images/I/61Q0n5FcFmL.jpg",
-    "link": "https://www.amazon.com/dp/B0DQNPSCD3?tag=zoepicks00-20",
-    "now": "41.39",
-    "was": "59.99",
+    "t": 1798777941,
+    "img": "https://m.media-amazon.com/images/I/91nLGm-aK2L.jpg",
+    "link": "https://www.amazon.com/dp/B0D6R4MDVD?tag=zoepicks00-20",
+    "now": "11.87",
+    "was": "19.99",
     "cat": "kids"
    }
   ]
