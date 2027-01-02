@@ -1,6 +1,6 @@
 {
  "purpose": "Proof that the Zoe SEO bot loop is running. Written after every check.",
- "updated": "2027-01-02T06:20:13.634818+00:00",
+ "updated": "2027-01-02T09:22:13.570159+00:00",
  "boots_total": 66,
  "recent_boots_utc": [
   "2026-11-15T20:08:26",
@@ -14,7 +14,7 @@
   "2026-12-14T19:47:09",
   "2027-01-01T02:40:53"
  ],
- "last_run_ts": 1798870812.2831767,
+ "last_run_ts": 1798881732.0450337,
  "last_report_ts": 1798859885.5491247,
  "check_every_h": 3.0,
  "report_every_h": 12.0,
@@ -22,15 +22,9 @@
  "issues": {
   "high": 1,
   "med": 0,
-  "low": 65
+  "low": 57
  },
  "recent_runs": [
-  {
-   "t": "2027-01-01T02:42:59",
-   "score": 94,
-   "why": "schedule",
-   "indexnow": 0
-  },
   {
    "t": "2027-01-01T05:45:34",
    "score": 94,
@@ -84,24 +78,15 @@
    "score": 94,
    "why": "schedule",
    "indexnow": 5
+  },
+  {
+   "t": "2027-01-02T09:22:09",
+   "score": 94,
+   "why": "schedule",
+   "indexnow": 7
   }
  ],
  "recent_tasks": [
-  {
-   "t": "2027-01-02T00:15:41",
-   "what": "SEO check: score 94 (+0), 372 pages, 1 high issue",
-   "ok": true
-  },
-  {
-   "t": "2027-01-02T00:15:41",
-   "what": "IndexNow: 2 URL Bing ko bheje",
-   "ok": true
-  },
-  {
-   "t": "2027-01-02T03:17:39",
-   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
-   "ok": false
-  },
   {
    "t": "2027-01-02T03:17:39",
    "what": "SEO check: score 94 (+0), 372 pages, 1 high issue",
@@ -125,6 +110,21 @@
   {
    "t": "2027-01-02T06:20:12",
    "what": "IndexNow: 5 URL Bing ko bheje",
+   "ok": true
+  },
+  {
+   "t": "2027-01-02T09:22:12",
+   "what": "Sitemap Google me: pending - Sitemap Google me listed hai par Google ne abhi download nahi ki - bot har 3 ghante check karta hai aur 24 gha",
+   "ok": false
+  },
+  {
+   "t": "2027-01-02T09:22:12",
+   "what": "SEO check: score 94 (+0), 373 pages, 1 high issue",
+   "ok": true
+  },
+  {
+   "t": "2027-01-02T09:22:12",
+   "what": "IndexNow: 7 URL Bing ko bheje",
    "ok": true
   }
  ]
