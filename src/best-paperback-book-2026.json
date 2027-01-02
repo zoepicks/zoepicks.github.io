@@ -4,16 +4,16 @@
  "category": "office_books",
  "date": "Jan 2, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen from the AbeBooks listing (source 5), the Pass Me That Book review (source 6) and the CNET e‑reader review (source 3).",
- "assumptions": "No price information was provided in the sources, so price is omitted.",
+ "method": "Picks were made by selecting titles mentioned in the provided sources that received positive commentary.",
+ "assumptions": "No price information was given, so price fields are null.",
  "products": [],
  "verdict": {
-  "pick": "Because of You (softcover)",
-  "line": "Buy this if you want a recent Sunday Times bestseller from a bestselling author; it offers humor, compassion and strong storytelling, but expect minor spine wear from previous reading.",
+  "pick": "Because of You",
+  "line": "Buy this if you enjoy bestselling contemporary fiction with humor and compassion; it’s praised for its life‑affirming story, though the spine shows minor wear.",
   "also": [
    [
-    "Historical romance",
-    "Here and Then (paperback)"
+    "Highly Rated Romance",
+    "Here and Then"
    ]
   ]
  },

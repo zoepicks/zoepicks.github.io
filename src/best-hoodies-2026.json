@@ -749,6 +749,68 @@
    "fill_tries": 1,
    "fill_last": "Jan 1, 2027",
    "fill_failed": false
+  },
+  {
+   "name": "Amazon Hoodie",
+   "short": "Amazon Hoodie",
+   "badge": "Best Value",
+   "why": [
+    "Tom’s Guide lists it as a best‑selling, comfortable, and warm hoodie available in 31 colors.",
+    "It is noted for its softness and affordability."
+   ],
+   "desc": "The Amazon Hoodie is a soft, warm hoodie available in many colors. It is marketed as a comfortable and affordable option.",
+   "benefit": "Picture a casual wearer who wants a cozy hoodie for everyday use. The hoodie’s softness and warmth make it ideal for lounging or casual outings. Compared to the Scottevest Hoodie, it is more affordable and lighter. The catch: it may not have the same durability or pocket features as higher‑priced options.",
+   "specs": [
+    "Soft fabric",
+    "Warm",
+    "31 colors"
+   ],
+   "pros": [
+    "Soft",
+    "Warm",
+    "Affordable"
+   ],
+   "cons": [
+    "Limited durability",
+    "Few pockets"
+   ],
+   "best_for": "Casual loungers",
+   "skip_if": "Those needing many pockets",
+   "link": "https://www.amazon.com/s?k=Amazon+Hoodie&tag=zoepicks00-20",
+   "tabs": [
+    "custom"
+   ]
+  },
+  {
+   "name": "Giant Hoodie",
+   "short": "Giant Hoodie",
+   "badge": "Best for Oversized",
+   "why": [
+    "Giant Hoodies highlights oversized hoodies for comfort and style.",
+    "It emphasizes softness, oversized fit, and suitability for outdoor wear."
+   ],
+   "desc": "The Giant Hoodie is an oversized hoodie designed for comfort and style. It focuses on softness and an intentionally large fit.",
+   "benefit": "Picture a relaxed individual who prefers a loose fit for comfort. The hoodie’s oversized design offers a hug‑like feel and is suitable for outdoor wear. It outperforms the Yeezy x Gap Hoodie in terms of fit and comfort for those who dislike tight garments. The catch: it may be too large for those who prefer a more fitted look.",
+   "specs": [
+    "Oversized fit",
+    "Softness",
+    "Suitable for outdoor wear"
+   ],
+   "pros": [
+    "Oversized fit",
+    "Soft",
+    "Outdoor friendly"
+   ],
+   "cons": [
+    "Too large for some",
+    "Limited brand variety"
+   ],
+   "best_for": "Those who like loose fit",
+   "skip_if": "Fit‑sensitive shoppers",
+   "link": "https://www.amazon.com/s?k=Giant+Hoodie&tag=zoepicks00-20",
+   "tabs": [
+    "custom"
+   ]
   }
  ],
  "tips": {
@@ -822,6 +884,10 @@
   {
    "key": "clayface",
    "label": "Clayface"
+  },
+  {
+   "key": "custom",
+   "label": "Custom"
   }
  ]
 }

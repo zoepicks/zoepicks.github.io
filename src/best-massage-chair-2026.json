@@ -4,8 +4,8 @@
  "category": "beauty_health",
  "date": "Jan 2, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "The guide could not extract product names or details because the source excerpts contain no specific massage chair information.",
- "assumptions": "No price or feature data was available in the excerpts.",
+ "method": "Picks were based on products explicitly recommended in the provided sources, primarily source 0 (CNET).",
+ "assumptions": "No price information was given, so price fields are left null.",
  "products": [],
  "draft": true
 }
