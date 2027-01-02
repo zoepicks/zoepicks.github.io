@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T16:50:49Z",
+ "updated": "2027-01-02T18:51:00Z",
  "cats": [
   {
    "key": "fashion",
@@ -30,7 +30,7 @@
     "name": "Fitness Tracker, Smart Watches",
     "pct": 60,
     "rating": 4.9,
-    "t": 1798904791,
+    "t": 1798912817,
     "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
     "link": "https://www.amazon.com/dp/B0HWD6V321?tag=zoepicks00-20",
     "now": "39.99",
@@ -59,6 +59,18 @@
     "link": "https://www.amazon.com/dp/B0F12VHD3C?tag=zoepicks00-20",
     "now": "60.20",
     "was": "110.00",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0H3NZ5CKY",
+    "name": "Heat equation Alpaca Compression Socks",
+    "pct": 45,
+    "rating": 4.5,
+    "t": 1798908943,
+    "img": "https://m.media-amazon.com/images/I/81eLzt3X-1L.jpg",
+    "link": "https://www.amazon.com/dp/B0H3NZ5CKY?tag=zoepicks00-20",
+    "now": "27.47",
+    "was": "49.95",
     "cat": "fashion"
    },
    {
@@ -215,18 +227,6 @@
     "link": "https://www.amazon.com/dp/B0F3ZXSZ36?tag=zoepicks00-20",
     "now": "23.99",
     "was": "29.99",
-    "cat": "fashion"
-   },
-   {
-    "asin": "B0BBLWCF9Y",
-    "name": "CHARMKING 3 Pairs Open Toe Compression Socks",
-    "pct": 21,
-    "rating": 4.3,
-    "t": 1798790395,
-    "img": "https://m.media-amazon.com/images/I/71OsKjhRDQL.jpg",
-    "link": "https://www.amazon.com/dp/B0BBLWCF9Y?tag=zoepicks00-20",
-    "now": "11.89",
-    "was": "14.99",
     "cat": "fashion"
    },
    {
@@ -858,6 +858,42 @@
     "link": "https://www.amazon.com/dp/B0CLGCN5ZS?tag=zoepicks00-20",
     "now": "49.99",
     "was": "69.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0DJ19VGDD",
+    "name": "LEGO Botanicals Mini Orchid 10343",
+    "pct": 20,
+    "rating": 4.9,
+    "t": 1798909228,
+    "img": "https://m.media-amazon.com/images/I/71NV9KyLMPL.jpg",
+    "link": "https://www.amazon.com/dp/B0DJ19VGDD?tag=zoepicks00-20",
+    "now": "23.95",
+    "was": "29.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0CDCL6Y5T",
+    "name": "LEGO Icons Tiny Plants 10329",
+    "pct": 20,
+    "rating": 4.9,
+    "t": 1798909228,
+    "img": "https://m.media-amazon.com/images/I/81SEw3QMkkL.jpg",
+    "link": "https://www.amazon.com/dp/B0CDCL6Y5T?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "49.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0CGY3ZB24",
+    "name": "LEGO Star Wars Millennium Falcon 75375",
+    "pct": 20,
+    "rating": 4.9,
+    "t": 1798909228,
+    "img": "https://m.media-amazon.com/images/I/81jbkbN83BL.jpg",
+    "link": "https://www.amazon.com/dp/B0CGY3ZB24?tag=zoepicks00-20",
+    "now": "67.99",
+    "was": "84.99",
     "cat": "kids"
    },
    {
