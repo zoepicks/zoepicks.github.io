@@ -3932,9 +3932,25 @@
   },
   "monitors:monitors-mac": {
    "label": "Monitors Mac",
-   "tries": 9,
-   "items": [],
-   "scanned": "2026-12-30T17:20:41.992234+00:00",
+   "tries": 10,
+   "items": [
+    {
+     "asin": "B0B6PCXZ79",
+     "name": "INNOCN 27\" 4K USB-C Monitor",
+     "pct": 20,
+     "rating": 4.3,
+     "t": 1798908967,
+     "img": "https://m.media-amazon.com/images/I/61g9gaOWDBL.jpg",
+     "link": "https://www.amazon.com/dp/B0B6PCXZ79?tag=zoepicks00-20",
+     "now": "224.99",
+     "was": "279.99",
+     "deal": "Limited time deal",
+     "reviews": 352,
+     "_title": "INNOCN 27\" 4K USB-C Monitor for Laptop MacBook/Mac mini - 16:9 IPS 3840 x 2160 Display, HDR400, DeltaE＜2, DisplayPort, HDM...",
+     "_price": 224.99
+    }
+   ],
+   "scanned": "2027-01-02T16:56:07.736279+00:00",
    "via": "sweep"
   },
   "monitors:portable-monitors": {
