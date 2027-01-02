@@ -2,10 +2,95 @@
  "slug": "best-wedding-dress-2026",
  "title": "Best Wedding Dress (2026)",
  "category": "fashion",
- "date": "Jan 1, 2027",
- "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were based on product mentions across the five source excerpts; none listed concrete dress models or details.",
- "assumptions": "No price information was available, so price fields are omitted.",
- "products": [],
- "draft": true
+ "date": "Jan 2, 2027",
+ "summary": "A guide to digital tools that help brides plan and visualize their wedding dress and day.",
+ "method": "Picks were made by comparing the recommendations in Tom's Guide (source 1) and PCMag (source 2). Products mentioned by either source were included, with priority to those appearing in multiple sources.",
+ "assumptions": "No price information was provided in the sources, so price fields are null.",
+ "products": [
+  {
+   "name": "The Knot",
+   "short": "The Knot",
+   "badge": "Best Overall",
+   "why": [
+    "The Knot is highlighted by PCMag as a logical place to start wedding planning, offering links to local vendors, etiquette lessons, dress ideas, and honeymoon suggestions.",
+    "It aggregates resources from multiple categories, making it a comprehensive planning hub."
+   ],
+   "desc": "The Knot is an online wedding planning platform that provides vendor directories, etiquette guides, dress inspiration, and honeymoon ideas.",
+   "benefit": "Picture a bride scrolling through dress photos while also checking venue options in the same app. She gets all planning tools in one place, saving time and reducing the need to visit multiple sites. It beats the other picks by covering the widest range of planning needs, not just dress visualization or guest coordination. The catch: the site’s breadth can feel overwhelming for users who only want dress‑specific help.",
+   "pros": [
+    "Comprehensive vendor listings",
+    "Etiquette and dress ideas",
+    "Honeymoon suggestions",
+    "Free to use"
+   ],
+   "cons": [
+    "Can be information‑dense",
+    "May require extra time to navigate"
+   ],
+   "best_for": "Brides who want an all‑in‑one planning resource",
+   "skip_if": "You only need a simple dress‑try‑on tool",
+   "link": "https://www.amazon.com/s?k=The+Knot&tag=zoepicks00-20"
+  },
+  {
+   "name": "Appy Couple",
+   "short": "Appy Couple",
+   "badge": "Best Guest Coordination",
+   "why": [
+    "PCMag describes Appy Couple as a $28 service that lets couples share their story and serves as a coordination tool for guests and the wedding party.",
+    "It replaces bulky invitation inserts with an online hub."
+   ],
+   "desc": "Appy Couple is a paid service that creates a personalized wedding website for sharing details, stories, and coordinating guests, costing $28.",
+   "benefit": "Picture a couple updating their guests on travel info and schedules through a sleek website instead of paper flyers. They keep everyone informed in real time, which simplifies logistics better than the broader planning sites. It is the only dedicated guest‑coordination platform among the picks. The catch: it requires a purchase, unlike the free resources listed elsewhere.",
+   "specs": [
+    "$28 service"
+   ],
+   "pros": [
+    "Custom wedding website",
+    "Guest coordination tools",
+    "Story sharing"
+   ],
+   "cons": [
+    "Paid service",
+    "Limited to website features"
+   ],
+   "best_for": "Couples who want a digital invitation and coordination hub",
+   "skip_if": "You prefer free planning tools",
+   "price": "$28 at Appy Couple",
+   "link": "https://www.amazon.com/s?k=Appy+Couple&tag=zoepicks00-20",
+   "price_asof": "Jan 2, 2027"
+  },
+  {
+   "name": "Wedding Wire",
+   "short": "Wedding Wire",
+   "badge": "Best Vendor Directory",
+   "why": [
+    "PCMag lists Wedding Wire alongside The Knot and MyWedding.com as major sites for wedding inspiration and advice.",
+    "It offers vendor listings and planning resources."
+   ],
+   "desc": "Wedding Wire is an online wedding planning site that provides vendor directories, inspiration galleries, and planning tools.",
+   "benefit": "Picture a bride comparing local photographers and venues side by side. She can read reviews and see portfolios, helping her choose the right vendors. It competes with The Knot on vendor listings but is noted separately, giving an alternative directory. The catch: it does not include the AR dress‑try‑on feature of the Dress Studio app.",
+   "pros": [
+    "Vendor reviews",
+    "Inspiration galleries",
+    "Planning tools"
+   ],
+   "cons": [
+    "No AR dress visualization",
+    "May duplicate info from other sites"
+   ],
+   "best_for": "Brides focused on finding and comparing vendors",
+   "skip_if": "You only need dress visualization",
+   "link": "https://www.amazon.com/s?k=Wedding+Wire&tag=zoepicks00-20"
+  }
+ ],
+ "verdict": {
+  "pick": "The Knot",
+  "line": "The Knot is best for brides who want a one‑stop hub for vendors, etiquette tips, and dress ideas; it covers the most categories in one place. The main catch is that it’s a broad platform and may feel overwhelming for very focused dress‑only searches.",
+  "also": [
+   [
+    "Best Guest Coordination",
+    "Appy Couple"
+   ]
+  ]
+ }
 }

@@ -2,10 +2,20 @@
  "slug": "best-paperback-book-2026",
  "title": "Best Paperback Book (2026)",
  "category": "office_books",
- "date": "Jan 1, 2027",
+ "date": "Jan 2, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Products were chosen from the provided excerpts, favoring items mentioned by more than one source when possible.",
- "assumptions": "No price information was included because none of the excerpts provided prices.",
+ "method": "Picks were chosen from the AbeBooks listing and the Pass Me That Book review, selecting titles that appear in more than one source or have notable accolades.",
+ "assumptions": "No price information was provided in the sources, so price fields are left null.",
  "products": [],
+ "verdict": {
+  "pick": "Because of You",
+  "line": "Buy this if you want a recent bestseller praised for its humor and compassion; it’s a Sunday Times bestseller and was a Richard & Judy book‑club pick, though the used copy shows minor spine wear.",
+  "also": [
+   [
+    "Strong Romance",
+    "Here and Then"
+   ]
+  ]
+ },
  "draft": true
 }
