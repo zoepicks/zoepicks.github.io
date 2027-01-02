@@ -1,3 +1,5 @@
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-programmers-2026/index.html
+ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-video-editing-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-for-work-from-home-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-under-1000-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-laptops-under-1000-2026/under-500/index.html
@@ -370,7 +372,7 @@ ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-series-x-
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-xbox-travel-case-2026/index.html
 ok /home/runner/work/zoepicks.github.io/zoepicks.github.io/g/best-yoga-mats-2026/index.html
 [collect] done: best-skateboard-2026 draft
-[collect] progress: guide 49 done (best-skateboard-2026) | tried 49 | tavily keys alive 4/4
+[collect] progress: guide 49 done (best-skateboard-2026) | tried 49 | tavily keys alive 3/4
 [collect] topic: Best Skincare Moisturizer (2026)
 [collect] tavily -> 3 pages
 [collect] fetch fail https://www.consumerreports.org/health/best-moisturizers-a3038321225?EXTKEY=NPS69NSM4 Exceeded 30 redirects.
@@ -380,21 +382,19 @@ Call log:
 
 [collect] 2/3 source pages fetched
 [collect] open web (tavily) -> 15 results
+[collect] http 403 https://bronzebites.com/blogs/the-bronze-blog/best-moisturizers-of-the-year-i-tested-the-top-brands-so-you-don-t-have-to
+[collect] browser fetch 5157 chars: https://bronzebites.com/blogs/the-bronze-blog/best-moisturizers-of-the-year-i-tested-the-top-brands-so-you-don-t-have-to
 [collect] extra sources: +2 readable page(s) -> 4 total (bronzebites.com, us.my-best.com)
 [collect] llm request: 4 sources x 1623 chars, ~2971 in + 4000 out tokens (budget 7000)
-[collect] llm key ...8SBW openai/gpt-oss-120b DAILY limit limit 100 used 100 requested 1 -> skipped for this run
-[collect] llm openai/gpt-oss-20b 400 {"error":{"message":"Failed to generate JSON. Please adjust your prompt. See 'failed_generation' for more details.","type":"invalid_request_error","code":"json_
-[collect] llm qwen/qwen3.6-27b 404 {"error":{"message":"The model `qwen/qwen3.6-27b` does not exist or you do not have access to it.","type":"invalid_request_error","code":"model_not_found"}} 
-[collect] llm key ...8SBW qwen/qwen3.8-27b per-minute limit  -> will wait
+[collect] drop (only 1 sources): Kiehl’s Ultra Facial Cream
 [collect] drop (only 1 sources): The Ordinary Natural Moisturizing Factors Plus HA
 [collect] drop (only 1 sources): SkinMedica HA5 Rejuvenating Skin Hydrator
-[collect] drop (only 1 sources): Kiehl’s Ultra Facial Cream
 [collect] open web (tavily) -> 15 results
 [collect] extra sources: +2 readable page(s) -> 6 total (reviewdermatica.com, clyouththeatre.org)
 [collect] retrying with extra sources before giving up
 [collect] llm request: 6 sources x 1069 chars, ~2964 in + 4000 out tokens (budget 7000)
 [collect] only 1 well-sourced products for tab skincare -> staying todo
-[collect] progress: guide 50 done (best-skincare-moisturizer-2026) | tried 50 | tavily keys alive 4/4
-[collect] llm summary: 5 key(s) | daily-limit: ['8SBW', 'ITNE'] | too-large: none | per-minute: ['8SBW']
-[collect] llm report: {"keys": 5, "models": 4, "daily": {"ITNE|openai/gpt-oss-120b": "limit 100 used 100 requested 1", "8SBW|openai/gpt-oss-120b": "limit 100 used 100 requested 1"}, "toolarge": {}, "minute": {"8SBW|qwen/qwen3.8-27b": ""}, "noaccess": {"8SBW|openai/gpt-oss-20b": "400 (skipped this call) {\"error\":{\"message\":\"Failed to generate JSON. Please adjust your prompt. See 'failed_gener", "8SBW|qwen/qwen3.6-27b": "404 {\"error\":{\"message\":\"The model `qwen/qwen3.6-27b` does not exist or you do not have access"}, "ok": ["4zVi|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-20b", "LQ4f|openai/gpt-oss-120b"]}
+[collect] progress: guide 50 done (best-skincare-moisturizer-2026) | tried 50 | tavily keys alive 3/4
+[collect] llm summary: 5 key(s) | daily-limit: none | too-large: none | per-minute: none
+[collect] llm report: {"keys": 5, "models": 4, "daily": {}, "toolarge": {}, "minute": {}, "noaccess": {}, "ok": ["4zVi|openai/gpt-oss-120b", "5tBZ|openai/gpt-oss-120b", "8SBW|openai/gpt-oss-120b", "ITNE|openai/gpt-oss-120b", "LQ4f|openai/gpt-oss-120b"]}
 [collect] run finished: 50 guide(s) built, 50 topic(s) tried

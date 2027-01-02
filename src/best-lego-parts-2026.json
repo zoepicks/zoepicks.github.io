@@ -4,8 +4,12 @@
  "category": "toys_kids",
  "date": "Jan 2, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Picks were chosen by counting how many of the provided sources recommended each item and by comparing their stated strengths and weaknesses.",
- "assumptions": "No price information was included because the sources did not provide prices for most items.",
+ "method": "Picks were chosen by counting how many sources recommended each item. Sources used: CNET (0), PCMag (1), Tom's Guide (2), BrickArchitect (3), DDBricks (4).",
+ "assumptions": "No price info was added unless a source gave a specific number; all picks are assumed to be available in 2026.",
  "products": [],
+ "verdict": {
+  "pick": "Lego Boost",
+  "line": "Kids who want a fun, programmable robot should get Lego Boost because it turns programming into a game and uses real LEGO bricks. The main catch is it requires a tablet or phone and the app can be confusing."
+ },
  "draft": true
 }
