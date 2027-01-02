@@ -1,20 +1,20 @@
 {
  "v": 3,
- "updated": "2027-01-02T16:49:05Z",
+ "updated": "2027-01-02T18:49:15Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
    {
-    "asin": "B0GWH4ZZ7T",
-    "name": "Anker Nano Laptop Docking Station Dual Monitor,8-in-1 USB C…",
-    "pct": 17,
-    "rating": 4.4,
-    "t": 1798785690,
-    "img": "https://m.media-amazon.com/images/I/711Xz6HjCkL.jpg",
-    "link": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=zoepicks00-20",
-    "now": "29.99",
-    "was": "35.99",
-    "reviews": 671,
+    "asin": "B07K8339X8",
+    "name": "INLAND 16GB SDHC Flash Memory Card Standard Full Size SD…",
+    "pct": 15,
+    "rating": 4.6,
+    "t": 1798797030,
+    "img": "https://m.media-amazon.com/images/I/81zfJouhAlS.jpg",
+    "link": "https://www.amazon.com/dp/B07K8339X8?tag=zoepicks00-20",
+    "now": "21.99",
+    "was": "25.99",
+    "reviews": 3106,
     "tier": "budget"
    },
    {
@@ -139,12 +139,11 @@
     "name": "Fitness Tracker, Smart Watches",
     "pct": 60,
     "rating": 4.9,
-    "t": 1798904791,
+    "t": 1798912817,
     "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
     "link": "https://www.amazon.com/dp/B0HWD6V321?tag=zoepicks00-20",
     "now": "39.99",
     "was": "99.99",
-    "deal": "Limited time deal",
     "reviews": 147,
     "tier": "mid"
    },
@@ -162,6 +161,17 @@
   ],
   "fitness_outdoor": [
    {
+    "asin": "B0GN9CB7GG",
+    "name": "HydroJug Ease2o 32oz Insulated Water Bottle",
+    "pct": 40,
+    "rating": 4.4,
+    "t": 1798869899,
+    "img": "https://m.media-amazon.com/images/I/51h5P7nbZtL.jpg",
+    "link": "https://www.amazon.com/dp/B0GN9CB7GG?tag=zoepicks00-20",
+    "reviews": 0,
+    "tier": "budget"
+   },
+   {
     "asin": "B0H4WRRP5H",
     "name": "HydroJug Sport 32 oz Insulated Stainless Steel Water Bottle",
     "pct": 40,
@@ -170,20 +180,6 @@
     "img": "https://m.media-amazon.com/images/I/617wjG9dR1L.jpg",
     "link": "https://www.amazon.com/dp/B0H4WRRP5H?tag=zoepicks00-20",
     "reviews": 0,
-    "tier": "budget"
-   },
-   {
-    "asin": "B00CRU74MI",
-    "name": "SPRI Hanging Exercise Mats",
-    "pct": 37,
-    "rating": 4.4,
-    "t": 1798824134,
-    "img": "https://m.media-amazon.com/images/I/81Ot266S22L.jpg",
-    "link": "https://www.amazon.com/dp/B00CRU74MI?tag=zoepicks00-20",
-    "now": "34.66",
-    "was": "54.98",
-    "deal": "Limited time deal",
-    "reviews": 563,
     "tier": "mid"
    },
    {
@@ -573,17 +569,17 @@
     "tier": "mid"
    },
    {
-    "asin": "B0HF83NYMV",
-    "name": "Akiyo Aquarium Camera 2K 3MP Pet Camera",
-    "pct": 30,
-    "rating": 4.3,
-    "t": 1798907682,
-    "img": "https://m.media-amazon.com/images/I/81hzqFL0+wL.jpg",
-    "link": "https://www.amazon.com/dp/B0HF83NYMV?tag=zoepicks00-20",
-    "now": "34.98",
-    "was": "49.99",
+    "asin": "B0H3TY65PD",
+    "name": "Non-Stick Entirely Stainless Steel Litter Box Splash-Proof…",
+    "pct": 29,
+    "rating": 4.5,
+    "t": 1798905291,
+    "img": "https://m.media-amazon.com/images/I/71O2wWRXtML.jpg",
+    "link": "https://www.amazon.com/dp/B0H3TY65PD?tag=zoepicks00-20",
+    "now": "56.99",
+    "was": "79.99",
     "deal": "Limited time deal",
-    "reviews": 64,
+    "reviews": 278,
     "tier": "premium"
    }
   ],
@@ -801,25 +797,6 @@
     ]
    },
    {
-    "key": "laptop-docking-station",
-    "label": "Laptop Docking Station",
-    "items": [
-     {
-      "asin": "B0GWH4ZZ7T",
-      "name": "Anker Nano Laptop Docking Station Dual Monitor,8-in-1 USB C…",
-      "pct": 17,
-      "rating": 4.4,
-      "t": 1798785690,
-      "img": "https://m.media-amazon.com/images/I/711Xz6HjCkL.jpg",
-      "link": "https://www.amazon.com/dp/B0GWH4ZZ7T?tag=zoepicks00-20",
-      "now": "29.99",
-      "was": "35.99",
-      "reviews": 671,
-      "tier": "budget"
-     }
-    ]
-   },
-   {
     "key": "flash-drive",
     "label": "Flash Drive",
     "items": [
@@ -896,6 +873,11 @@
    {
     "key": "keyboard-function-keys",
     "label": "Keyboard Function Keys",
+    "items": []
+   },
+   {
+    "key": "laptop-docking-station",
+    "label": "Laptop Docking Station",
     "items": []
    },
    {
@@ -1998,12 +1980,11 @@
       "name": "Fitness Tracker, Smart Watches",
       "pct": 60,
       "rating": 4.9,
-      "t": 1798904791,
+      "t": 1798912817,
       "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
       "link": "https://www.amazon.com/dp/B0HWD6V321?tag=zoepicks00-20",
       "now": "39.99",
       "was": "99.99",
-      "deal": "Limited time deal",
       "reviews": 147,
       "tier": "mid"
      },
@@ -2149,6 +2130,54 @@
       "was": "36.99",
       "deal": "Limited time deal",
       "reviews": 14205,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "compression-socks",
+    "label": "Compression Socks",
+    "items": [
+     {
+      "asin": "B0CDRRBMX7",
+      "name": "Compression Socks for Men & Women",
+      "pct": 28,
+      "rating": 4.4,
+      "t": 1798908943,
+      "img": "https://m.media-amazon.com/images/I/81T9bjuUE5L.jpg",
+      "link": "https://www.amazon.com/dp/B0CDRRBMX7?tag=zoepicks00-20",
+      "now": "10.75",
+      "was": "14.99",
+      "deal": "Limited time deal",
+      "reviews": 8324,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FBW78WB2",
+      "name": "Iambamboo Compression Socks Women & Men 15-20 mmHg",
+      "pct": 32,
+      "rating": 4.4,
+      "t": 1798908943,
+      "img": "https://m.media-amazon.com/images/I/81boJkd65BL.jpg",
+      "link": "https://www.amazon.com/dp/B0FBW78WB2?tag=zoepicks00-20",
+      "now": "16.99",
+      "was": "24.99",
+      "deal": "Limited time deal",
+      "reviews": 2124,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0H3NZ5CKY",
+      "name": "Heat equation Alpaca Compression Socks",
+      "pct": 45,
+      "rating": 4.5,
+      "t": 1798908943,
+      "img": "https://m.media-amazon.com/images/I/81eLzt3X-1L.jpg",
+      "link": "https://www.amazon.com/dp/B0H3NZ5CKY?tag=zoepicks00-20",
+      "now": "27.47",
+      "was": "49.95",
+      "deal": "Limited time deal",
+      "reviews": 209,
       "tier": "premium"
      }
     ]
@@ -2427,24 +2456,6 @@
     ]
    },
    {
-    "key": "compression-socks",
-    "label": "Compression Socks",
-    "items": [
-     {
-      "asin": "B0BBLWCF9Y",
-      "name": "CHARMKING 3 Pairs Open Toe Compression Socks",
-      "pct": 21,
-      "rating": 4.3,
-      "t": 1798790395,
-      "img": "https://m.media-amazon.com/images/I/71OsKjhRDQL.jpg",
-      "link": "https://www.amazon.com/dp/B0BBLWCF9Y?tag=zoepicks00-20",
-      "now": "11.89",
-      "was": "14.99",
-      "reviews": 4391
-     }
-    ]
-   },
-   {
     "key": "walking-shoes",
     "label": "Walking Shoes",
     "items": [
@@ -2497,7 +2508,7 @@
       "name": "Simplee Wedding Guest Halter Womens Dress Summer Beach…",
       "pct": 15,
       "rating": 4.5,
-      "t": 1798905837,
+      "t": 1798912793,
       "img": "https://m.media-amazon.com/images/I/81Y0T0sqNmL.jpg",
       "link": "https://www.amazon.com/dp/B0G48KN898?tag=zoepicks00-20",
       "now": "45.89",
@@ -2673,32 +2684,6 @@
       "img": "https://m.media-amazon.com/images/I/61ZJLeKz5sL.jpg",
       "link": "https://www.amazon.com/dp/B0D4KB94MG?tag=zoepicks00-20",
       "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DHP333DP",
-      "name": "Happy Travel Camping Tent",
-      "pct": 27,
-      "rating": 4.2,
-      "t": 1798781895,
-      "img": "https://m.media-amazon.com/images/I/61CxwxoCwIL.jpg",
-      "link": "https://www.amazon.com/dp/B0DHP333DP?tag=zoepicks00-20",
-      "now": "62.62",
-      "was": "85.79",
-      "reviews": 463,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0BBVQG6ZV",
-      "name": "PORTAL Camping Tent",
-      "pct": 33,
-      "rating": 4.5,
-      "t": 1798781888,
-      "img": "https://m.media-amazon.com/images/I/61SFLH+2YiL.jpg",
-      "link": "https://www.amazon.com/dp/B0BBVQG6ZV?tag=zoepicks00-20",
-      "now": "159.99",
-      "was": "239.99",
-      "reviews": 427,
       "tier": "premium"
      }
     ]
@@ -2813,17 +2798,17 @@
     "label": "Coolers",
     "items": [
      {
-      "asin": "B0FDQB8VNV",
-      "name": "MIYCOO Cooler Backpack",
-      "pct": 26,
-      "rating": 4.5,
-      "t": 1798781901,
-      "img": "https://m.media-amazon.com/images/I/71i-Ufla+wL.jpg",
-      "link": "https://www.amazon.com/dp/B0FDQB8VNV?tag=zoepicks00-20",
-      "now": "19.99",
-      "was": "26.99",
-      "reviews": 2568,
-      "tier": "budget"
+      "asin": "B0HKFTLCKW",
+      "name": "Tehanld Bottom Loading Water Cooler Dispenser,Deep Black",
+      "pct": 36,
+      "rating": 4.4,
+      "t": 1798904553,
+      "img": "https://m.media-amazon.com/images/I/613Cbp3tLdL.jpg",
+      "link": "https://www.amazon.com/dp/B0HKFTLCKW?tag=zoepicks00-20",
+      "now": "139.98",
+      "was": "219.99",
+      "deal": "Limited time deal",
+      "reviews": 40
      },
      {
       "asin": "B0GCZWF75K",
@@ -2836,112 +2821,7 @@
       "now": "62.97",
       "was": "69.99",
       "deal": "Limited time deal",
-      "reviews": 63,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0HKFTLCKW",
-      "name": "Tehanld Bottom Loading Water Cooler Dispenser,Deep Black",
-      "pct": 36,
-      "rating": 4.4,
-      "t": 1798904553,
-      "img": "https://m.media-amazon.com/images/I/613Cbp3tLdL.jpg",
-      "link": "https://www.amazon.com/dp/B0HKFTLCKW?tag=zoepicks00-20",
-      "now": "139.98",
-      "was": "219.99",
-      "deal": "Limited time deal",
-      "reviews": 40,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "hiking-backpacks",
-    "label": "Hiking Backpacks",
-    "items": [
-     {
-      "asin": "B0FBWGRJMZ",
-      "name": "ECOHUB Small Hiking Backpack",
-      "pct": 30,
-      "rating": 4.3,
-      "t": 1798782853,
-      "img": "https://m.media-amazon.com/images/I/71zL6b4mz-L.jpg",
-      "link": "https://www.amazon.com/dp/B0FBWGRJMZ?tag=zoepicks00-20",
-      "now": "14.95",
-      "was": "21.36",
-      "reviews": 84
-     },
-     {
-      "asin": "B0G34V2XFR",
-      "name": "100L Hiking Camping Backpack MOLLE Rucksack Waterproof…",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1798780846,
-      "img": "https://m.media-amazon.com/images/I/81DtOvSFfFL.jpg",
-      "link": "https://www.amazon.com/dp/B0G34V2XFR?tag=zoepicks00-20",
-      "now": "36.79",
-      "was": "45.99",
-      "reviews": 377
-     }
-    ]
-   },
-   {
-    "key": "scooter",
-    "label": "Scooter",
-    "items": [
-     {
-      "asin": "B0DJDP6D1F",
-      "name": "Dribbl 3-Wheel Kids Scooter",
-      "pct": 25,
-      "rating": 4.7,
-      "t": 1798782829,
-      "img": "https://m.media-amazon.com/images/I/61W1cFWL3KL.jpg",
-      "link": "https://www.amazon.com/dp/B0DJDP6D1F?tag=zoepicks00-20",
-      "now": "33.71",
-      "was": "44.99",
-      "reviews": 1277
-     },
-     {
-      "asin": "B0F6GHRDLB",
-      "name": "3 Wheel Scooter for Kids",
-      "pct": 25,
-      "rating": 4.5,
-      "t": 1798782836,
-      "img": "https://m.media-amazon.com/images/I/61SN0e4Ak0L.jpg",
-      "link": "https://www.amazon.com/dp/B0F6GHRDLB?tag=zoepicks00-20",
-      "now": "24.73",
-      "was": "32.99",
-      "reviews": 552
-     }
-    ]
-   },
-   {
-    "key": "hiking-boots",
-    "label": "Hiking Boots",
-    "items": [
-     {
-      "asin": "B07WGFFS5R",
-      "name": "NORTIV 8 Men's Waterproof Lightweight Hiking Boots",
-      "pct": 20,
-      "rating": 4.4,
-      "t": 1798781881,
-      "img": "https://m.media-amazon.com/images/I/81hU0DgMSbL.jpg",
-      "link": "https://www.amazon.com/dp/B07WGFFS5R?tag=zoepicks00-20",
-      "now": "45.40",
-      "was": "56.99",
-      "reviews": 15135
-     },
-     {
-      "asin": "B093W3V5ZW",
-      "name": "NORTIV 8 Women's Waterproof Hiking Boots Trekking",
-      "pct": 17,
-      "rating": 4.5,
-      "t": 1798780854,
-      "img": "https://m.media-amazon.com/images/I/71nfd5AzOxL.jpg",
-      "link": "https://www.amazon.com/dp/B093W3V5ZW?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "59.99",
-      "reviews": 6910
+      "reviews": 63
      }
     ]
    },
@@ -2988,8 +2868,23 @@
     "items": []
    },
    {
+    "key": "hiking-backpacks",
+    "label": "Hiking Backpacks",
+    "items": []
+   },
+   {
+    "key": "hiking-boots",
+    "label": "Hiking Boots",
+    "items": []
+   },
+   {
     "key": "walking-pads",
     "label": "Walking Pads",
+    "items": []
+   },
+   {
+    "key": "scooter",
+    "label": "Scooter",
     "items": []
    }
   ],
@@ -4390,12 +4285,11 @@
       "name": "Sweetcrispy 24\" Space Heaters",
       "pct": 21,
       "rating": 4.5,
-      "t": 1798852182,
+      "t": 1798911831,
       "img": "https://m.media-amazon.com/images/I/61FpgPZeKeL.jpg",
       "link": "https://www.amazon.com/dp/B0HGF35N9B?tag=zoepicks00-20",
       "now": "37.93",
       "was": "47.99",
-      "deal": "Limited time deal",
       "reviews": 177,
       "tier": "mid"
      },
@@ -4478,8 +4372,7 @@
       "now": "139.98",
       "was": "219.99",
       "deal": "Limited time deal",
-      "reviews": 40,
-      "tier": "premium"
+      "reviews": 40
      }
     ]
    },
@@ -4527,36 +4420,6 @@
       "was": "229.00",
       "reviews": 339,
       "tier": "premium"
-     }
-    ]
-   },
-   {
-    "key": "toaster-ovens",
-    "label": "Toaster Ovens",
-    "items": [
-     {
-      "asin": "B0FNRT23L4",
-      "name": "Gourmia Toaster Oven",
-      "pct": 34,
-      "rating": 4.1,
-      "t": 1798780833,
-      "img": "https://m.media-amazon.com/images/I/81MkwZDl5BL.jpg",
-      "link": "https://www.amazon.com/dp/B0FNRT23L4?tag=zoepicks00-20",
-      "now": "132.04",
-      "was": "199.99",
-      "reviews": 810
-     },
-     {
-      "asin": "B0FMYGX797",
-      "name": "Typhur Sync Oven, 12-in-1 Air Fryer Toaster Oven",
-      "pct": 27,
-      "rating": 4.7,
-      "t": 1798780828,
-      "img": "https://m.media-amazon.com/images/I/81uj+Di8s7L.jpg",
-      "link": "https://www.amazon.com/dp/B0FMYGX797?tag=zoepicks00-20",
-      "now": "219.99",
-      "was": "299.99",
-      "reviews": 492
      }
     ]
    },
@@ -4869,6 +4732,11 @@
    {
     "key": "stand-mixers",
     "label": "Stand Mixers",
+    "items": []
+   },
+   {
+    "key": "toaster-ovens",
+    "label": "Toaster Ovens",
     "items": []
    },
    {
@@ -5188,16 +5056,17 @@
       "tier": "budget"
      },
      {
-      "asin": "B0HMC97RNL",
-      "name": "16\" Portable Monitor FHD 1200P HDMI/USB-C Plug Travel…",
-      "pct": 21,
-      "rating": 4.5,
-      "t": 1798793993,
-      "img": "https://m.media-amazon.com/images/I/71H-a81OrEL.jpg",
-      "link": "https://www.amazon.com/dp/B0HMC97RNL?tag=zoepicks00-20",
-      "now": "59.99",
-      "was": "75.99",
-      "reviews": 331,
+      "asin": "B0FL28SP4Q",
+      "name": "Laptop Screen Extender",
+      "pct": 29,
+      "rating": 4.1,
+      "t": 1798904946,
+      "img": "https://m.media-amazon.com/images/I/710ngES7uaL.jpg",
+      "link": "https://www.amazon.com/dp/B0FL28SP4Q?tag=zoepicks00-20",
+      "now": "197.99",
+      "was": "279.99",
+      "deal": "Limited time deal",
+      "reviews": 544,
       "tier": "mid"
      },
      {
@@ -5221,16 +5090,17 @@
     "label": "USB C Monitors",
     "items": [
      {
-      "asin": "B0DW85W3FV",
-      "name": "Acer USB-C Docking Station Dual Monitor",
-      "pct": 21,
-      "rating": 4.1,
-      "t": 1798796078,
-      "img": "https://m.media-amazon.com/images/I/71JAtc2LSoL.jpg",
-      "link": "https://www.amazon.com/dp/B0DW85W3FV?tag=zoepicks00-20",
-      "now": "34.96",
-      "was": "43.99",
-      "reviews": 2682,
+      "asin": "B0DSN2JT8F",
+      "name": "ALOLG 15.6\" Portable Monitor",
+      "pct": 26,
+      "rating": 4.2,
+      "t": 1798904946,
+      "img": "https://m.media-amazon.com/images/I/71nmMJYWbML.jpg",
+      "link": "https://www.amazon.com/dp/B0DSN2JT8F?tag=zoepicks00-20",
+      "now": "52.07",
+      "was": "69.99",
+      "deal": "Limited time deal",
+      "reviews": 232,
       "tier": "budget"
      },
      {
@@ -5268,17 +5138,16 @@
     "label": "Gaming Monitors",
     "items": [
      {
-      "asin": "B0HB3QVZ9P",
-      "name": "KBEAR K01 PRO Wired Gaming Earbuds",
-      "pct": 10,
+      "asin": "B0D547L48X",
+      "name": "KOORUI 27 Inch Curved Gaming Monitor 180Hz FHD 1080P",
+      "pct": 32,
       "rating": 4.5,
-      "t": 1798824257,
-      "img": "https://m.media-amazon.com/images/I/61j-XLxWM5L.jpg",
-      "link": "https://www.amazon.com/dp/B0HB3QVZ9P?tag=zoepicks00-20",
-      "now": "10.79",
-      "was": "11.99",
-      "deal": "Limited time deal",
-      "reviews": 1291,
+      "t": 1798786519,
+      "img": "https://m.media-amazon.com/images/I/71dU03MBsKL.jpg",
+      "link": "https://www.amazon.com/dp/B0D547L48X?tag=zoepicks00-20",
+      "now": "115.99",
+      "was": "169.99",
+      "reviews": 3024,
       "tier": "budget"
      },
      {
@@ -5297,12 +5166,13 @@
       "name": "SANSUI 34 Inch Curved Monitor 240Hz UWQHD 3440×1440 Gaming…",
       "pct": 28,
       "rating": 4.4,
-      "t": 1798779345,
+      "t": 1798904946,
       "img": "https://m.media-amazon.com/images/I/71wAWT6gugL.jpg",
       "link": "https://www.amazon.com/dp/B0F2TB1KNV?tag=zoepicks00-20",
       "now": "237.49",
       "was": "329.99",
-      "reviews": 4409,
+      "deal": "Limited time deal",
+      "reviews": 4422,
       "tier": "premium"
      }
     ]
@@ -5312,20 +5182,6 @@
     "label": "4K Monitors",
     "items": [
      {
-      "asin": "B0HP97VCTJ",
-      "name": "Greathek HDMI Dual Monitors KVM Switch For 2 Computers 2…",
-      "pct": 17,
-      "rating": 4.9,
-      "t": 1798904946,
-      "img": "https://m.media-amazon.com/images/I/71ceAeil1yL.jpg",
-      "link": "https://www.amazon.com/dp/B0HP97VCTJ?tag=zoepicks00-20",
-      "now": "49.99",
-      "was": "59.99",
-      "deal": "Limited time deal",
-      "reviews": 69,
-      "tier": "budget"
-     },
-     {
       "asin": "B0H8NP4BC8",
       "name": "USB C Docking Station Dual Monitor Triple Display 4K Hdmi…",
       "pct": 33,
@@ -5334,6 +5190,20 @@
       "img": "https://m.media-amazon.com/images/I/61m2hmBqhWL.jpg",
       "link": "https://www.amazon.com/dp/B0H8NP4BC8?tag=zoepicks00-20",
       "reviews": 0,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0H85TLJML",
+      "name": "Samsung 32\" ViewFinity S7",
+      "pct": 31,
+      "rating": 4.4,
+      "t": 1798904946,
+      "img": "https://m.media-amazon.com/images/I/71pdw79S1XL.jpg",
+      "link": "https://www.amazon.com/dp/B0H85TLJML?tag=zoepicks00-20",
+      "now": "199.99",
+      "was": "289.99",
+      "deal": "Limited time deal",
+      "reviews": 221,
       "tier": "mid"
      },
      {
@@ -5418,13 +5288,27 @@
     ]
    },
    {
-    "key": "monitors-home-office",
-    "label": "Monitors Home Office",
-    "items": []
-   },
-   {
     "key": "monitors-mac",
     "label": "Monitors Mac",
+    "items": [
+     {
+      "asin": "B0B6PCXZ79",
+      "name": "INNOCN 27\" 4K USB-C Monitor",
+      "pct": 20,
+      "rating": 4.3,
+      "t": 1798908967,
+      "img": "https://m.media-amazon.com/images/I/61g9gaOWDBL.jpg",
+      "link": "https://www.amazon.com/dp/B0B6PCXZ79?tag=zoepicks00-20",
+      "now": "224.99",
+      "was": "279.99",
+      "deal": "Limited time deal",
+      "reviews": 352
+     }
+    ]
+   },
+   {
+    "key": "monitors-home-office",
+    "label": "Monitors Home Office",
     "items": []
    }
   ],
@@ -5920,12 +5804,11 @@
       "name": "SparkPod Rain Shower Head",
       "pct": 25,
       "rating": 4.6,
-      "t": 1798906075,
+      "t": 1798911806,
       "img": "https://m.media-amazon.com/images/I/91Ame2oVkGL.jpg",
       "link": "https://www.amazon.com/dp/B0B8S17VMB?tag=zoepicks00-20",
       "now": "39.99",
       "was": "52.99",
-      "deal": "Limited time deal",
       "reviews": 61972,
       "tier": "mid"
      },
@@ -6634,49 +6517,20 @@
     ]
    },
    {
-    "key": "fish-tanks",
-    "label": "Fish Tanks",
+    "key": "pet-cameras",
+    "label": "Pet Cameras",
     "items": [
-     {
-      "asin": "B0B1T4XZRJ",
-      "name": "Fish Tank Rocks,Virekm River Rocks",
-      "pct": 20,
-      "rating": 4.5,
-      "t": 1798784720,
-      "img": "https://m.media-amazon.com/images/I/71vq1OmjRfL.jpg",
-      "link": "https://www.amazon.com/dp/B0B1T4XZRJ?tag=zoepicks00-20",
-      "now": "20.69",
-      "was": "25.92",
-      "reviews": 2390,
-      "tier": "budget"
-     },
      {
       "asin": "B0HF83NYMV",
       "name": "Akiyo Aquarium Camera 2K 3MP Pet Camera",
       "pct": 30,
       "rating": 4.3,
-      "t": 1798907682,
+      "t": 1798912806,
       "img": "https://m.media-amazon.com/images/I/81hzqFL0+wL.jpg",
       "link": "https://www.amazon.com/dp/B0HF83NYMV?tag=zoepicks00-20",
       "now": "34.98",
       "was": "49.99",
-      "deal": "Limited time deal",
-      "reviews": 64,
-      "tier": "mid"
-     },
-     {
-      "asin": "B07SHR6HW1",
-      "name": "VIPARSPECTRA 165W LED Aquarium Light Dimmable Full Spectrum…",
-      "pct": 17,
-      "rating": 4.5,
-      "t": 1798907682,
-      "img": "https://m.media-amazon.com/images/I/610GOswaMqL.jpg",
-      "link": "https://www.amazon.com/dp/B07SHR6HW1?tag=zoepicks00-20",
-      "now": "124.97",
-      "was": "149.99",
-      "deal": "Limited time deal",
-      "reviews": 1188,
-      "tier": "premium"
+      "reviews": 64
      }
     ]
    },
@@ -6789,6 +6643,54 @@
     ]
    },
    {
+    "key": "fish-tanks",
+    "label": "Fish Tanks",
+    "items": [
+     {
+      "asin": "B0H2XY3QXL",
+      "name": "3 Gallon Nano Glass Fish Tank",
+      "pct": 13,
+      "rating": 4.4,
+      "t": 1798907682,
+      "img": "https://m.media-amazon.com/images/I/71F0PR5WqvL.jpg",
+      "link": "https://www.amazon.com/dp/B0H2XY3QXL?tag=zoepicks00-20",
+      "now": "31.39",
+      "was": "35.99",
+      "deal": "Limited time deal",
+      "reviews": 76,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0F6LTXFVX",
+      "name": "40lbs 2-3 Inch River Rocks",
+      "pct": 20,
+      "rating": 4.2,
+      "t": 1798907682,
+      "img": "https://m.media-amazon.com/images/I/61+aCczVVHL.jpg",
+      "link": "https://www.amazon.com/dp/B0F6LTXFVX?tag=zoepicks00-20",
+      "now": "63.99",
+      "was": "79.99",
+      "deal": "Limited time deal",
+      "reviews": 49,
+      "tier": "mid"
+     },
+     {
+      "asin": "B07SHR6HW1",
+      "name": "VIPARSPECTRA 165W LED Aquarium Light Dimmable Full Spectrum…",
+      "pct": 17,
+      "rating": 4.5,
+      "t": 1798907682,
+      "img": "https://m.media-amazon.com/images/I/610GOswaMqL.jpg",
+      "link": "https://www.amazon.com/dp/B07SHR6HW1?tag=zoepicks00-20",
+      "now": "124.97",
+      "was": "149.99",
+      "deal": "Limited time deal",
+      "reviews": 1188,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "pet-water-fountains",
     "label": "Pet Water Fountains",
     "items": [
@@ -6815,11 +6717,6 @@
    {
     "key": "dog-harnesses",
     "label": "Dog Harnesses",
-    "items": []
-   },
-   {
-    "key": "pet-cameras",
-    "label": "Pet Cameras",
     "items": []
    }
   ],
@@ -6906,12 +6803,11 @@
       "name": "Projector with WiFi and Bluetooth",
       "pct": 33,
       "rating": 4.8,
-      "t": 1798905361,
+      "t": 1798910877,
       "img": "https://m.media-amazon.com/images/I/717e2S-1HGL.jpg",
       "link": "https://www.amazon.com/dp/B0HD7W9LJN?tag=zoepicks00-20",
       "now": "199.99",
       "was": "299.99",
-      "deal": "Limited time deal",
       "reviews": 236,
       "tier": "premium"
      }
@@ -6998,17 +6894,17 @@
     "label": "Smart Thermostats",
     "items": [
      {
-      "asin": "B0FJF485S4",
-      "name": "NonProgrammable Thermostat",
-      "pct": 15,
-      "rating": 4.4,
+      "asin": "B0FCY3Z1S5",
+      "name": "meross Matter Smart Thermostat",
+      "pct": 18,
+      "rating": 4.3,
       "t": 1798907777,
-      "img": "https://m.media-amazon.com/images/I/51qk4e31c0L.jpg",
-      "link": "https://www.amazon.com/dp/B0FJF485S4?tag=zoepicks00-20",
-      "now": "23.99",
-      "was": "28.20",
+      "img": "https://m.media-amazon.com/images/I/61FIjGGrtxL.jpg",
+      "link": "https://www.amazon.com/dp/B0FCY3Z1S5?tag=zoepicks00-20",
+      "now": "65.99",
+      "was": "79.99",
       "deal": "Limited time deal",
-      "reviews": 111,
+      "reviews": 167,
       "tier": "budget"
      },
      {
@@ -7186,12 +7082,11 @@
       "name": "AVID POWER 12V Cordless Pink Drill Set",
       "pct": 25,
       "rating": 4.5,
-      "t": 1798907789,
+      "t": 1798910864,
       "img": "https://m.media-amazon.com/images/I/71FU11LxpOL.jpg",
       "link": "https://www.amazon.com/dp/B0GQ95BH1H?tag=zoepicks00-20",
       "now": "26.98",
       "was": "35.99",
-      "deal": "Limited time deal",
       "reviews": 3947,
       "tier": "budget"
      },
@@ -7214,12 +7109,11 @@
       "name": "DCK Brushless Cordless Hammer Drill 20V Max",
       "pct": 15,
       "rating": 4.5,
-      "t": 1798907789,
+      "t": 1798910589,
       "img": "https://m.media-amazon.com/images/I/81sK4KAcc7L.jpg",
       "link": "https://www.amazon.com/dp/B09ZYHHTMK?tag=zoepicks00-20",
       "now": "67.99",
       "was": "79.99",
-      "deal": "Limited time deal",
       "reviews": 858,
       "tier": "premium"
      }
@@ -7268,36 +7162,57 @@
     ]
    },
    {
-    "key": "car-vacuums",
-    "label": "Car Vacuums",
+    "key": "lawn-mowers",
+    "label": "Lawn Mowers",
     "items": [
      {
-      "asin": "B0HDNZWJRV",
-      "name": "FAOGO Car Vacuum Portable Cordless",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1798905873,
-      "img": "https://m.media-amazon.com/images/I/81SH6ZNzRCL.jpg",
-      "link": "https://www.amazon.com/dp/B0HDNZWJRV?tag=zoepicks00-20",
-      "now": "69.98",
-      "was": "99.98",
+      "asin": "B092CMM5XM",
+      "name": "LawnMaster MEB1114K Electric Corded Lawn Mower 15-Inch 11AMP",
+      "pct": 17,
+      "rating": 4.0,
+      "t": 1798909033,
+      "img": "https://m.media-amazon.com/images/I/714XbpfF2bL.jpg",
+      "link": "https://www.amazon.com/dp/B092CMM5XM?tag=zoepicks00-20",
+      "now": "107.99",
+      "was": "129.99",
       "deal": "Limited time deal",
-      "reviews": 743,
+      "reviews": 3646,
       "tier": "budget"
      },
      {
-      "asin": "B0GV1LH78Y",
-      "name": "Shark UltraCyclone Pet Pro Plus Cordless Handheld Vacuum",
-      "pct": 20,
+      "asin": "B0H2B46VXV",
+      "name": "Litheli Cordless Lawn Mower 14 Inch",
+      "pct": 10,
       "rating": 4.1,
-      "t": 1798905873,
-      "img": "https://m.media-amazon.com/images/I/714Ry+ofSrL.jpg",
-      "link": "https://www.amazon.com/dp/B0GV1LH78Y?tag=zoepicks00-20",
-      "now": "79.99",
-      "was": "99.99",
-      "reviews": 21696,
+      "t": 1798909033,
+      "img": "https://m.media-amazon.com/images/I/81yOEPT8O2L.jpg",
+      "link": "https://www.amazon.com/dp/B0H2B46VXV?tag=zoepicks00-20",
+      "now": "123.52",
+      "was": "137.25",
+      "deal": "Limited time deal",
+      "reviews": 32,
       "tier": "mid"
      },
+     {
+      "asin": "B0GWQVJCN7",
+      "name": "Litheli 40V 16 Inch Cordless Lawn Mower",
+      "pct": 34,
+      "rating": 4.1,
+      "t": 1798909033,
+      "img": "https://m.media-amazon.com/images/I/71l2ZGx6fML.jpg",
+      "link": "https://www.amazon.com/dp/B0GWQVJCN7?tag=zoepicks00-20",
+      "now": "125.98",
+      "was": "189.99",
+      "deal": "Limited time deal",
+      "reviews": 40,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "car-vacuums",
+    "label": "Car Vacuums",
+    "items": [
      {
       "asin": "B0H46RJF2P",
       "name": "Shark WANDVAC Cordless Handheld Vacuum",
@@ -7308,7 +7223,66 @@
       "link": "https://www.amazon.com/dp/B0H46RJF2P?tag=zoepicks00-20",
       "now": "89.99",
       "was": "129.99",
-      "reviews": 21402,
+      "reviews": 21402
+     },
+     {
+      "asin": "B0HDNZWJRV",
+      "name": "FAOGO Car Vacuum Portable Cordless",
+      "pct": 30,
+      "rating": 4.6,
+      "t": 1798910584,
+      "img": "https://m.media-amazon.com/images/I/81SH6ZNzRCL.jpg",
+      "link": "https://www.amazon.com/dp/B0HDNZWJRV?tag=zoepicks00-20",
+      "now": "69.98",
+      "was": "99.98",
+      "reviews": 743
+     }
+    ]
+   },
+   {
+    "key": "impact-drivers",
+    "label": "Impact Drivers",
+    "items": [
+     {
+      "asin": "B0F1ZWXLXM",
+      "name": "63-Piece Metric 1/4\" Drive Socket Set & Nut Driver Set",
+      "pct": 13,
+      "rating": 4.8,
+      "t": 1798909011,
+      "img": "https://m.media-amazon.com/images/I/71bTJAhJlyL.jpg",
+      "link": "https://www.amazon.com/dp/B0F1ZWXLXM?tag=zoepicks00-20",
+      "now": "28.79",
+      "was": "32.99",
+      "deal": "Limited time deal",
+      "reviews": 191,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0GGNQ8DVF",
+      "name": "22-Piece Magnetic Extra Long Nut Driver Set",
+      "pct": 15,
+      "rating": 4.3,
+      "t": 1798909011,
+      "img": "https://m.media-amazon.com/images/I/81UltzrNuHL.jpg",
+      "link": "https://www.amazon.com/dp/B0GGNQ8DVF?tag=zoepicks00-20",
+      "now": "29.69",
+      "was": "34.99",
+      "deal": "Limited time deal",
+      "reviews": 33,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0HK81DB83",
+      "name": "SEYVUM Cordless Impact Wrench",
+      "pct": 31,
+      "rating": 4.4,
+      "t": 1798909011,
+      "img": "https://m.media-amazon.com/images/I/711KZS-XNNL.jpg",
+      "link": "https://www.amazon.com/dp/B0HK81DB83?tag=zoepicks00-20",
+      "now": "89.99",
+      "was": "129.99",
+      "deal": "Limited time deal",
+      "reviews": 172,
       "tier": "premium"
      }
     ]
@@ -7317,6 +7291,34 @@
     "key": "pressure-washers",
     "label": "Pressure Washers",
     "items": [
+     {
+      "asin": "B0G47FC98B",
+      "name": "Imdot Electric Pressure Washer 5000PSI Max 4.0GPM Portable…",
+      "pct": 15,
+      "rating": 4.2,
+      "t": 1798909044,
+      "img": "https://m.media-amazon.com/images/I/71+zOGTfn0L.jpg",
+      "link": "https://www.amazon.com/dp/B0G47FC98B?tag=zoepicks00-20",
+      "now": "135.99",
+      "was": "159.99",
+      "deal": "Limited time deal",
+      "reviews": 156,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0GZZXSN2S",
+      "name": "Ezasin Gas Pressure Washer",
+      "pct": 16,
+      "rating": 4.2,
+      "t": 1798909044,
+      "img": "https://m.media-amazon.com/images/I/71n8Mx1tNiL.jpg",
+      "link": "https://www.amazon.com/dp/B0GZZXSN2S?tag=zoepicks00-20",
+      "now": "259.96",
+      "was": "309.99",
+      "deal": "Limited time deal",
+      "reviews": 51,
+      "tier": "mid"
+     },
      {
       "asin": "B0H1BV2WCV",
       "name": "Ezasin Gas Pressure Washer 3800 PSI",
@@ -7368,16 +7370,6 @@
    {
     "key": "steering-wheel-cover",
     "label": "Steering Wheel Cover",
-    "items": []
-   },
-   {
-    "key": "impact-drivers",
-    "label": "Impact Drivers",
-    "items": []
-   },
-   {
-    "key": "lawn-mowers",
-    "label": "Lawn Mowers",
     "items": []
    }
   ],
@@ -7521,6 +7513,51 @@
     ]
    },
    {
+    "key": "lego-sets-adults",
+    "label": "Lego Sets Adults",
+    "items": [
+     {
+      "asin": "B0DJ19VGDD",
+      "name": "LEGO Botanicals Mini Orchid 10343",
+      "pct": 20,
+      "rating": 4.9,
+      "t": 1798909228,
+      "img": "https://m.media-amazon.com/images/I/71NV9KyLMPL.jpg",
+      "link": "https://www.amazon.com/dp/B0DJ19VGDD?tag=zoepicks00-20",
+      "now": "23.95",
+      "was": "29.99",
+      "reviews": 6214,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0CDCL6Y5T",
+      "name": "LEGO Icons Tiny Plants 10329",
+      "pct": 20,
+      "rating": 4.9,
+      "t": 1798909228,
+      "img": "https://m.media-amazon.com/images/I/81SEw3QMkkL.jpg",
+      "link": "https://www.amazon.com/dp/B0CDCL6Y5T?tag=zoepicks00-20",
+      "now": "39.99",
+      "was": "49.99",
+      "reviews": 6571,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0CGY3ZB24",
+      "name": "LEGO Star Wars Millennium Falcon 75375",
+      "pct": 20,
+      "rating": 4.9,
+      "t": 1798909228,
+      "img": "https://m.media-amazon.com/images/I/81jbkbN83BL.jpg",
+      "link": "https://www.amazon.com/dp/B0CGY3ZB24?tag=zoepicks00-20",
+      "now": "67.99",
+      "was": "84.99",
+      "reviews": 3673,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
     "key": "strollers",
     "label": "Strollers",
     "items": [
@@ -7569,23 +7606,45 @@
     ]
    },
    {
+    "key": "lego-advent-calendar",
+    "label": "Lego Advent Calendar",
+    "items": [
+     {
+      "asin": "B0G5QHSJBB",
+      "name": "LEGO Disney Princess Advent Calendar 2026 43298",
+      "pct": 13,
+      "rating": 4.6,
+      "t": 1798909185,
+      "img": "https://m.media-amazon.com/images/I/81kedRkq0EL.jpg",
+      "link": "https://www.amazon.com/dp/B0G5QHSJBB?tag=zoepicks00-20",
+      "now": "39.24",
+      "was": "44.99",
+      "reviews": 183
+     }
+    ]
+   },
+   {
     "key": "board-games-families",
     "label": "Board Games Families",
-    "items": []
+    "items": [
+     {
+      "asin": "B0DZCSZWRF",
+      "name": "Word Game,Family Board Games",
+      "pct": 10,
+      "rating": 4.4,
+      "t": 1798909097,
+      "img": "https://m.media-amazon.com/images/I/81BXtX9Bt0L.jpg",
+      "link": "https://www.amazon.com/dp/B0DZCSZWRF?tag=zoepicks00-20",
+      "now": "13.40",
+      "was": "14.89",
+      "deal": "Limited time deal",
+      "reviews": 1386
+     }
+    ]
    },
    {
     "key": "chewable-fidget-toy",
     "label": "Chewable Fidget Toy",
-    "items": []
-   },
-   {
-    "key": "lego-advent-calendar",
-    "label": "Lego Advent Calendar",
-    "items": []
-   },
-   {
-    "key": "lego-sets-adults",
-    "label": "Lego Sets Adults",
     "items": []
    },
    {
