@@ -1,6 +1,6 @@
 {
  "v": 3,
- "updated": "2027-01-01T22:46:27Z",
+ "updated": "2027-01-02T00:46:39Z",
  "fresh_h": 36,
  "cats": {
   "accessories": [
@@ -78,17 +78,16 @@
   ],
   "electronics": [
    {
-    "asin": "B09LYF2ST7",
-    "name": "BERIBES Bluetooth Headphones Over Ear Wireless HiFi Stereo…",
-    "pct": 31,
-    "rating": 4.5,
-    "t": 1798822093,
-    "img": "https://m.media-amazon.com/images/I/71F2ccIPPLL.jpg",
-    "link": "https://www.amazon.com/dp/B09LYF2ST7?tag=zoepicks00-20",
-    "now": "19.94",
-    "was": "28.99",
-    "deal": "Limited time deal",
-    "reviews": 50648,
+    "asin": "B0CFSM7T85",
+    "name": "Duo Energy Toothpaste Tablets",
+    "pct": 50,
+    "rating": 4.1,
+    "t": 1798849462,
+    "img": "https://m.media-amazon.com/images/I/71AOWV+o2wL.jpg",
+    "link": "https://www.amazon.com/dp/B0CFSM7T85?tag=zoepicks00-20",
+    "now": "12.00",
+    "was": "24.00",
+    "reviews": 0,
     "tier": "budget"
    },
    {
@@ -1112,53 +1111,6 @@
     ]
    },
    {
-    "key": "sunscreen",
-    "label": "Sunscreen",
-    "items": [
-     {
-      "asin": "B0G4J6DH4W",
-      "name": "Anua Zero-Cast Moisturizing Sunscreen SPF 50",
-      "pct": 30,
-      "rating": 4.6,
-      "t": 1798821911,
-      "img": "https://m.media-amazon.com/images/I/61Q5eqTwzPL.jpg",
-      "link": "https://www.amazon.com/dp/B0G4J6DH4W?tag=zoepicks00-20",
-      "now": "12.60",
-      "was": "18.00",
-      "deal": "Limited time deal",
-      "reviews": 4502,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DKJ347ZJ",
-      "name": "d'alba Piedmont White Truffle Waterfull Essence Sunscreen",
-      "pct": 51,
-      "rating": 4.4,
-      "t": 1798830246,
-      "img": "https://m.media-amazon.com/images/I/41zYE0+Tq3L.jpg",
-      "link": "https://www.amazon.com/dp/B0DKJ347ZJ?tag=zoepicks00-20",
-      "now": "13.64",
-      "was": "28.00",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B0DKJ3BX2F",
-      "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
-      "pct": 39,
-      "rating": 4.4,
-      "t": 1798821911,
-      "img": "https://m.media-amazon.com/images/I/51q3gtE2ADL.jpg",
-      "link": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=zoepicks00-20",
-      "now": "16.98",
-      "was": "28.00",
-      "deal": "Limited time deal",
-      "reviews": 6908,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "shampoo",
     "label": "Shampoo",
     "items": [
@@ -1376,6 +1328,54 @@
       "was": "99.99",
       "deal": "Limited time deal",
       "reviews": 2126,
+      "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "sunscreen",
+    "label": "Sunscreen",
+    "items": [
+     {
+      "asin": "B0G4J6DH4W",
+      "name": "Anua Zero-Cast Moisturizing Sunscreen SPF 50",
+      "pct": 30,
+      "rating": 4.6,
+      "t": 1798821911,
+      "img": "https://m.media-amazon.com/images/I/61Q5eqTwzPL.jpg",
+      "link": "https://www.amazon.com/dp/B0G4J6DH4W?tag=zoepicks00-20",
+      "now": "12.60",
+      "was": "18.00",
+      "deal": "Limited time deal",
+      "reviews": 4502,
+      "tier": "budget"
+     },
+     {
+      "asin": "B0FXH5LHN8",
+      "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
+      "pct": 36,
+      "rating": 4.6,
+      "t": 1798821911,
+      "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
+      "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
+      "now": "14.00",
+      "was": "22.00",
+      "deal": "Limited time deal",
+      "reviews": 3984,
+      "tier": "mid"
+     },
+     {
+      "asin": "B0DKJ3BX2F",
+      "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
+      "pct": 39,
+      "rating": 4.4,
+      "t": 1798821911,
+      "img": "https://m.media-amazon.com/images/I/51q3gtE2ADL.jpg",
+      "link": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=zoepicks00-20",
+      "now": "16.98",
+      "was": "28.00",
+      "deal": "Limited time deal",
+      "reviews": 6908,
       "tier": "premium"
      }
     ]
@@ -1987,17 +1987,16 @@
     "label": "Tablets",
     "items": [
      {
-      "asin": "B0FLB3D1M9",
-      "name": "Amazon Kids Tablet 8",
-      "pct": 43,
-      "rating": 4.0,
-      "t": 1798822093,
-      "img": "https://m.media-amazon.com/images/I/51EjB20KWVL.jpg",
-      "link": "https://www.amazon.com/dp/B0FLB3D1M9?tag=zoepicks00-20",
-      "now": "129.99",
-      "was": "229.99",
-      "deal": "Limited time deal",
-      "reviews": 251,
+      "asin": "B0CFSM7T85",
+      "name": "Duo Energy Toothpaste Tablets",
+      "pct": 50,
+      "rating": 4.1,
+      "t": 1798849462,
+      "img": "https://m.media-amazon.com/images/I/71AOWV+o2wL.jpg",
+      "link": "https://www.amazon.com/dp/B0CFSM7T85?tag=zoepicks00-20",
+      "now": "12.00",
+      "was": "24.00",
+      "reviews": 0,
       "tier": "budget"
      },
      {
@@ -2542,47 +2541,6 @@
     ]
    },
    {
-    "key": "hoodies",
-    "label": "Hoodies",
-    "items": [
-     {
-      "asin": "B08HVH8ZW7",
-      "name": "DUOFIER Hoodies for Men Pullover Hooded Sweatshirt",
-      "pct": 47,
-      "rating": 4.4,
-      "t": 1798783408,
-      "img": "https://m.media-amazon.com/images/I/71Wk+fdPzbL.jpg",
-      "link": "https://www.amazon.com/dp/B08HVH8ZW7?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "budget"
-     },
-     {
-      "asin": "B0DWPT42DJ",
-      "name": "GAP Women's Logo Hoodie Hooded Full Zip Sweatshirt",
-      "pct": 54,
-      "rating": 4.7,
-      "t": 1798830239,
-      "img": "https://m.media-amazon.com/images/I/51oB4OHlJGL.jpg",
-      "link": "https://www.amazon.com/dp/B0DWPT42DJ?tag=zoepicks00-20",
-      "now": "16.18",
-      "was": "34.99",
-      "reviews": 0,
-      "tier": "mid"
-     },
-     {
-      "asin": "B098WXWJ8Y",
-      "name": "Venustas Unisex Pullover Heated Hoodie",
-      "pct": 40,
-      "rating": 4.5,
-      "t": 1798783413,
-      "img": "https://m.media-amazon.com/images/I/71lP8Y5hUvL.jpg",
-      "link": "https://www.amazon.com/dp/B098WXWJ8Y?tag=zoepicks00-20",
-      "reviews": 0,
-      "tier": "premium"
-     }
-    ]
-   },
-   {
     "key": "leggings",
     "label": "Leggings",
     "items": [
@@ -2591,7 +2549,7 @@
       "name": "Fleece Lined Leggings Women",
       "pct": 50,
       "rating": 4.3,
-      "t": 1798792276,
+      "t": 1798849461,
       "img": "https://m.media-amazon.com/images/I/71J+ngWueYL.jpg",
       "link": "https://www.amazon.com/dp/B0H83TMPJ9?tag=zoepicks00-20",
       "now": "14.99",
@@ -2625,6 +2583,32 @@
       "deal": "Limited time deal",
       "reviews": 14195,
       "tier": "premium"
+     }
+    ]
+   },
+   {
+    "key": "hoodies",
+    "label": "Hoodies",
+    "items": [
+     {
+      "asin": "B08HVH8ZW7",
+      "name": "DUOFIER Hoodies for Men Pullover Hooded Sweatshirt",
+      "pct": 47,
+      "rating": 4.4,
+      "t": 1798783408,
+      "img": "https://m.media-amazon.com/images/I/71Wk+fdPzbL.jpg",
+      "link": "https://www.amazon.com/dp/B08HVH8ZW7?tag=zoepicks00-20",
+      "reviews": 0
+     },
+     {
+      "asin": "B098WXWJ8Y",
+      "name": "Venustas Unisex Pullover Heated Hoodie",
+      "pct": 40,
+      "rating": 4.5,
+      "t": 1798783413,
+      "img": "https://m.media-amazon.com/images/I/71lP8Y5hUvL.jpg",
+      "link": "https://www.amazon.com/dp/B098WXWJ8Y?tag=zoepicks00-20",
+      "reviews": 0
      }
     ]
    },
@@ -6786,7 +6770,7 @@
       "was": "229.99",
       "deal": "Limited time deal",
       "reviews": 251,
-      "tier": "budget"
+      "tier": "premium"
      }
     ]
    },
