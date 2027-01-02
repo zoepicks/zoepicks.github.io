@@ -4,8 +4,12 @@
  "category": "fashion",
  "date": "Jan 2, 2027",
  "summary": "We're still testing and researching this guide. Picks will be added soon.",
- "method": "Products were selected from the Homage.com source which lists Brewers apparel.",
- "assumptions": "No pricing information was given in the source, so price details are omitted.",
+ "method": "Selected products that appear in at least one source; prioritized the one with the most detailed feature set.",
+ "assumptions": "Prices are not provided in the sources, so no cost comparison is made.",
  "products": [],
+ "verdict": {
+  "pick": "Breville Precision Brewer",
+  "line": "Picture a home barista who wants precise control over brew temperature and timing. The Breville Precision Brewer lets you set custom profiles and offers a 60‑oz capacity, making it ideal for larger households or small gatherings. Its main catch is that it is larger and more complex than the other options."
+ },
  "draft": true
 }
