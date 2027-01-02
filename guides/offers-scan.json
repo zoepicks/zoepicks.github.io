@@ -11923,9 +11923,24 @@
   },
   "home_kitchen:stove-pressure-cooker": {
    "label": "Stove Pressure Cooker",
-   "tries": 4,
-   "items": [],
-   "scanned": "2026-12-30T01:20:01.755769+00:00"
+   "tries": 5,
+   "items": [
+    {
+     "asin": "B0FX4C2BXT",
+     "name": "KOCH SYSTEME CS Stainless Steel Pressure Cooker 10.5 Quart",
+     "pct": 14,
+     "rating": 4.6,
+     "t": 1798852324,
+     "img": "https://m.media-amazon.com/images/I/718b3MBWUaL.jpg",
+     "link": "https://www.amazon.com/dp/B0FX4C2BXT?tag=zoepicks00-20",
+     "now": "119.99",
+     "was": "139.99",
+     "reviews": 110,
+     "_title": "KOCH SYSTEME CS Stainless Steel Pressure Cooker 10.5 Quart, 3-in-1 Olla de Presion, One-Hand Locking, 3 PSI Settings Stove...",
+     "_price": 119.99
+    }
+   ],
+   "scanned": "2027-01-02T01:12:04.705959+00:00"
   },
   "home_kitchen:waffle-maker": {
    "label": "Waffle Maker",
