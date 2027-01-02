@@ -677,8 +677,8 @@
    "tabs": [
     "pumpkin"
    ],
-   "fill_tries": 1,
-   "fill_last": "Jan 1, 2027",
+   "fill_tries": 2,
+   "fill_last": "Jan 2, 2027",
    "fill_failed": false
   },
   {
@@ -712,8 +712,8 @@
    "tabs": [
     "clayface"
    ],
-   "fill_tries": 1,
-   "fill_last": "Jan 1, 2027",
+   "fill_tries": 2,
+   "fill_last": "Jan 2, 2027",
    "fill_failed": false
   },
   {
@@ -746,8 +746,8 @@
    "tabs": [
     "clayface"
    ],
-   "fill_tries": 1,
-   "fill_last": "Jan 1, 2027",
+   "fill_tries": 2,
+   "fill_last": "Jan 2, 2027",
    "fill_failed": false
   },
   {
@@ -779,7 +779,13 @@
    "link": "https://www.amazon.com/s?k=Amazon+Hoodie&tag=zoepicks00-20",
    "tabs": [
     "custom"
-   ]
+   ],
+   "asin": "B075JV7RX2",
+   "image": "https://m.media-amazon.com/images/I/81+LiXlB++L.jpg",
+   "image_asin": "B075JV7RX2",
+   "amazon_price": "$16.50",
+   "amazon_price_asof": "Jan 2, 2027",
+   "amazon_listing": "Amazon Essentials mens Full-Zip Fleece Hoodie (Available in Big & Tall)"
   },
   {
    "name": "Giant Hoodie",
@@ -810,7 +816,13 @@
    "link": "https://www.amazon.com/s?k=Giant+Hoodie&tag=zoepicks00-20",
    "tabs": [
     "custom"
-   ]
+   ],
+   "asin": "B07Z5LGZJM",
+   "image": "https://m.media-amazon.com/images/I/611DCpUuhfL.jpg",
+   "image_asin": "B07Z5LGZJM",
+   "amazon_price": "$29.99",
+   "amazon_price_asof": "Jan 2, 2027",
+   "amazon_listing": "Waitu Wearable Blanket Sweatshirt Gifts for Women and Men, Warm and Cozy Giant Blanket Hoo"
   }
  ],
  "tips": {
