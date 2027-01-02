@@ -260,9 +260,9 @@
    "asin": "B0HM78C1Q5",
    "image": "https://m.media-amazon.com/images/X/dawp/M/sdawpx1OabzLwQP.jpg",
    "image_asin": "B0HM78C1Q5",
-   "amazon_price": "$57.99",
-   "amazon_price_asof": "Dec 13, 2026",
-   "amazon_listing": "Aventon Rear Rack Set - Soltera 2.5"
+   "amazon_price": "$1,199.00",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "eBike Aventon Soltera 2.5 - Baja - In a Box"
   },
   {
    "name": "Santa Cruz Hightower",
@@ -399,7 +399,13 @@
    "price_asof": "Jan 1, 2027",
    "tabs": [
     "110cc"
-   ]
+   ],
+   "asin": "B0HSQ765T4",
+   "image": "https://m.media-amazon.com/images/I/51PvQLhGheL.jpg",
+   "image_asin": "B0HSQ765T4",
+   "amazon_price": "$42.13",
+   "amazon_price_asof": "Jan 1, 2027",
+   "amazon_listing": "Scooter Variator Kit 13g Roller Compatible With Honda 110cc | Fits Lead, Nhx, Spacy, Visio"
   },
   {
    "name": "Honda Activa 110cc Scooter",
@@ -433,7 +439,10 @@
    "price_asof": "Jan 1, 2027",
    "tabs": [
     "110cc"
-   ]
+   ],
+   "fill_tries": 1,
+   "fill_last": "Jan 1, 2027",
+   "fill_failed": false
   }
  ],
  "tabs": [
