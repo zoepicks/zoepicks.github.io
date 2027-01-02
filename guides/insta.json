@@ -1,6 +1,6 @@
 {
  "v": 1,
- "updated": "2027-01-02T14:50:28Z",
+ "updated": "2027-01-02T16:50:49Z",
  "cats": [
   {
    "key": "fashion",
@@ -25,6 +25,18 @@
  ],
  "items": {
   "fashion": [
+   {
+    "asin": "B0HWD6V321",
+    "name": "Fitness Tracker, Smart Watches",
+    "pct": 60,
+    "rating": 4.9,
+    "t": 1798904791,
+    "img": "https://m.media-amazon.com/images/I/710096DvMsL.jpg",
+    "link": "https://www.amazon.com/dp/B0HWD6V321?tag=zoepicks00-20",
+    "now": "39.99",
+    "was": "99.99",
+    "cat": "fashion"
+   },
    {
     "asin": "B0H83TMPJ9",
     "name": "Fleece Lined Leggings Women",
@@ -90,7 +102,7 @@
     "name": "AUTOMET Women's Oversized Faux Leather Jacket",
     "pct": 34,
     "rating": 4.3,
-    "t": 1798822179,
+    "t": 1798903994,
     "img": "https://m.media-amazon.com/images/I/61ycnrgdT0L.jpg",
     "link": "https://www.amazon.com/dp/B0C9GRK8R4?tag=zoepicks00-20",
     "now": "32.99",
@@ -102,7 +114,7 @@
     "name": "SHRRADOO Travel Laptop Backpack",
     "pct": 31,
     "rating": 4.7,
-    "t": 1798822179,
+    "t": 1798903994,
     "img": "https://m.media-amazon.com/images/I/71E4O25QXKL.jpg",
     "link": "https://www.amazon.com/dp/B07S6N6G1G?tag=zoepicks00-20",
     "now": "19.99",
@@ -110,11 +122,23 @@
     "cat": "fashion"
    },
    {
+    "asin": "B08JH262KV",
+    "name": "YALUNDISI Vintage Backpack Travel Laptop Backpack",
+    "pct": 31,
+    "rating": 4.7,
+    "t": 1798787569,
+    "img": "https://m.media-amazon.com/images/I/71nucvZtNBL.jpg",
+    "link": "https://www.amazon.com/dp/B08JH262KV?tag=zoepicks00-20",
+    "now": "24.98",
+    "was": "35.99",
+    "cat": "fashion"
+   },
+   {
     "asin": "B09M3Y8QZY",
     "name": "RUNBOX Slim Wallet",
     "pct": 33,
     "rating": 4.4,
-    "t": 1798822179,
+    "t": 1798903994,
     "img": "https://m.media-amazon.com/images/I/816Id2H8RPL.jpg",
     "link": "https://www.amazon.com/dp/B09M3Y8QZY?tag=zoepicks00-20",
     "now": "11.99",
@@ -138,7 +162,7 @@
     "name": "WenVen Women's Winter Thickened Long Puffer Coat Warm Parka…",
     "pct": 28,
     "rating": 4.4,
-    "t": 1798822179,
+    "t": 1798903994,
     "img": "https://m.media-amazon.com/images/I/71Kmz8dXHLL.jpg",
     "link": "https://www.amazon.com/dp/B01548G3GM?tag=zoepicks00-20",
     "now": "59.98",
@@ -150,7 +174,7 @@
     "name": "IUGA Compression Leggings",
     "pct": 27,
     "rating": 4.4,
-    "t": 1798822179,
+    "t": 1798903994,
     "img": "https://m.media-amazon.com/images/I/61zE+aYVWyL.jpg",
     "link": "https://www.amazon.com/dp/B0DBHGRDCH?tag=zoepicks00-20",
     "now": "26.99",
@@ -167,6 +191,18 @@
     "link": "https://www.amazon.com/dp/B0F9WHV1VK?tag=zoepicks00-20",
     "now": "22.49",
     "was": "28.99",
+    "cat": "fashion"
+   },
+   {
+    "asin": "B0G658R8WS",
+    "name": "PRETTYGARDEN Womens Sleeveless Maxi Dress Bodycon Wedding…",
+    "pct": 20,
+    "rating": 4.8,
+    "t": 1798905837,
+    "img": "https://m.media-amazon.com/images/I/61MAbLBECXL.jpg",
+    "link": "https://www.amazon.com/dp/B0G658R8WS?tag=zoepicks00-20",
+    "now": "47.99",
+    "was": "59.99",
     "cat": "fashion"
    },
    {
@@ -216,6 +252,18 @@
     "now": "45.58",
     "was": "56.98",
     "cat": "fashion"
+   },
+   {
+    "asin": "B0HML5LVFD",
+    "name": "ZESICA Women's Satin Cocktail Wedding Guest Midi Dress",
+    "pct": 20,
+    "rating": 4.2,
+    "t": 1798905837,
+    "img": "https://m.media-amazon.com/images/I/61htXUBUqVL.jpg",
+    "link": "https://www.amazon.com/dp/B0HML5LVFD?tag=zoepicks00-20",
+    "now": "43.99",
+    "was": "54.99",
+    "cat": "fashion"
    }
   ],
   "beauty": [
@@ -224,7 +272,7 @@
     "name": "d'alba Piedmont White Truffle Double Serum All-in-one Multi…",
     "pct": 65,
     "rating": 4.5,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/51PiPB7KKcL.jpg",
     "link": "https://www.amazon.com/dp/B09SZ5JX2Y?tag=zoepicks00-20",
     "now": "14.99",
@@ -232,11 +280,23 @@
     "cat": "beauty"
    },
    {
+    "asin": "B0HFM14G89",
+    "name": "Maydear Black Waterproof Mascara",
+    "pct": 68,
+    "rating": 4.1,
+    "t": 1798907803,
+    "img": "https://m.media-amazon.com/images/I/61knxgOA2EL.jpg",
+    "link": "https://www.amazon.com/dp/B0HFM14G89?tag=zoepicks00-20",
+    "now": "11.03",
+    "was": "34.47",
+    "cat": "beauty"
+   },
+   {
     "asin": "B0DVBDCW66",
     "name": "Biolage Full Rescue Shampoo",
     "pct": 46,
     "rating": 4.6,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/51PQzXlX6xL.jpg",
     "link": "https://www.amazon.com/dp/B0DVBDCW66?tag=zoepicks00-20",
     "now": "29.99",
@@ -284,7 +344,7 @@
     "name": "Wavytalk Turblow Pro Fast Drying Hair Dryer",
     "pct": 39,
     "rating": 4.4,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/61KNQae0h2L.jpg",
     "link": "https://www.amazon.com/dp/B0D5H9M72G?tag=zoepicks00-20",
     "now": "61.35",
@@ -296,7 +356,7 @@
     "name": "d'alba Piedmont Waterfull Tone-Up Sunscreen Serum",
     "pct": 39,
     "rating": 4.4,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/51q3gtE2ADL.jpg",
     "link": "https://www.amazon.com/dp/B0DKJ3BX2F?tag=zoepicks00-20",
     "now": "16.98",
@@ -308,7 +368,7 @@
     "name": "SKIN1004 Hyalu-Cica Water-Fit Sun Serum UV",
     "pct": 36,
     "rating": 4.6,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/615uRMMos1L.jpg",
     "link": "https://www.amazon.com/dp/B0FXH5LHN8?tag=zoepicks00-20",
     "now": "14.00",
@@ -320,7 +380,7 @@
     "name": "Biolage Ultra Hydra Source Shampoo",
     "pct": 33,
     "rating": 4.7,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/61p56ogTudL.jpg",
     "link": "https://www.amazon.com/dp/B00JWSNNRI?tag=zoepicks00-20",
     "now": "29.99",
@@ -332,7 +392,7 @@
     "name": "Wavytalk Blown Away Ionic Hair Dryer",
     "pct": 34,
     "rating": 4.3,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/61SQTwMX9UL.jpg",
     "link": "https://www.amazon.com/dp/B0C5R836QJ?tag=zoepicks00-20",
     "now": "33.20",
@@ -344,11 +404,23 @@
     "name": "Anua Zero-Cast Moisturizing Sunscreen SPF 50",
     "pct": 30,
     "rating": 4.6,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/61Q5eqTwzPL.jpg",
     "link": "https://www.amazon.com/dp/B0G4J6DH4W?tag=zoepicks00-20",
     "now": "12.60",
     "was": "18.00",
+    "cat": "beauty"
+   },
+   {
+    "asin": "B09V4JNL7R",
+    "name": "Maydear Waterproof Colored Mascara Set",
+    "pct": 33,
+    "rating": 4.1,
+    "t": 1798907803,
+    "img": "https://m.media-amazon.com/images/I/71+nnex9okL.jpg",
+    "link": "https://www.amazon.com/dp/B09V4JNL7R?tag=zoepicks00-20",
+    "now": "19.99",
+    "was": "29.99",
     "cat": "beauty"
    },
    {
@@ -368,7 +440,7 @@
     "name": "TYMO 4.0 Hair Blow Dryer Brush",
     "pct": 30,
     "rating": 4.1,
-    "t": 1798821911,
+    "t": 1798903771,
     "img": "https://m.media-amazon.com/images/I/711ztcX+TJL.jpg",
     "link": "https://www.amazon.com/dp/B0HF7XMX3T?tag=zoepicks00-20",
     "now": "69.99",
@@ -406,7 +478,7 @@
     "name": "Aeitto 3-in-1 Juicer Machines",
     "pct": 63,
     "rating": 4.7,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/710xv66-OCL.jpg",
     "link": "https://www.amazon.com/dp/B0HPJQ39J5?tag=zoepicks00-20",
     "now": "129.99",
@@ -478,7 +550,7 @@
     "name": "Chefman Air Fryer – 4 QT Compact Airfryer",
     "pct": 48,
     "rating": 4.6,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/71Ld+1SBc5L.jpg",
     "link": "https://www.amazon.com/dp/B0CNY1F31S?tag=zoepicks00-20",
     "now": "51.98",
@@ -537,8 +609,8 @@
     "asin": "B0FR3QM75P",
     "name": "Plateful VacuFresh Vacuum Sealer",
     "pct": 43,
-    "rating": 4.5,
-    "t": 1798822766,
+    "rating": 4.6,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/71xtuDcKKjL.jpg",
     "link": "https://www.amazon.com/dp/B0FR3QM75P?tag=zoepicks00-20",
     "now": "39.98",
@@ -586,7 +658,7 @@
     "name": "Nespresso Vertuo Pop+ Deluxe Coffee & Espresso Maker by…",
     "pct": 44,
     "rating": 4.2,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/61eOwCeEEKL.jpg",
     "link": "https://www.amazon.com/dp/B0H9DC6DD8?tag=zoepicks00-20",
     "now": "88.95",
@@ -634,7 +706,7 @@
     "name": "Food Processor with 2 Bowls",
     "pct": 40,
     "rating": 4.5,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/81mMwh2ijuL.jpg",
     "link": "https://www.amazon.com/dp/B0H6ZSMYS7?tag=zoepicks00-20",
     "now": "29.98",
@@ -646,7 +718,7 @@
     "name": "TMIGIA Immersion Blender Corded Stick Mixer 2 Speed",
     "pct": 39,
     "rating": 4.6,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/61Cc7CVdwiL.jpg",
     "link": "https://www.amazon.com/dp/B0HHT6M5NL?tag=zoepicks00-20",
     "now": "16.99",
@@ -678,39 +750,27 @@
     "cat": "home"
    },
    {
+    "asin": "B0H1DBTXFP",
+    "name": "98kPa Smart Vacuum Sealer",
+    "pct": 39,
+    "rating": 4.5,
+    "t": 1798904553,
+    "img": "https://m.media-amazon.com/images/I/7102mbNt7mL.jpg",
+    "link": "https://www.amazon.com/dp/B0H1DBTXFP?tag=zoepicks00-20",
+    "now": "139.99",
+    "was": "229.99",
+    "cat": "home"
+   },
+   {
     "asin": "B0DBVZMHL7",
     "name": "Electric Wine Opener Set",
     "pct": 37,
     "rating": 4.7,
-    "t": 1798822766,
+    "t": 1798904553,
     "img": "https://m.media-amazon.com/images/I/713BUDGJHdL.jpg",
     "link": "https://www.amazon.com/dp/B0DBVZMHL7?tag=zoepicks00-20",
     "now": "26.99",
     "was": "42.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0HF41L3WK",
-    "name": "BedStory King Mattress 13 Inch",
-    "pct": 34,
-    "rating": 4.9,
-    "t": 1798822367,
-    "img": "https://m.media-amazon.com/images/I/811CD-RuCHL.jpg",
-    "link": "https://www.amazon.com/dp/B0HF41L3WK?tag=zoepicks00-20",
-    "now": "379.98",
-    "was": "579.99",
-    "cat": "home"
-   },
-   {
-    "asin": "B0BVR3RKLZ",
-    "name": "QZMDSM Small Computer Desk",
-    "pct": 38,
-    "rating": 4.3,
-    "t": 1798772024,
-    "img": "https://m.media-amazon.com/images/I/71e1OzY0RtL.jpg",
-    "link": "https://www.amazon.com/dp/B0BVR3RKLZ?tag=zoepicks00-20",
-    "now": "49.99",
-    "was": "79.99",
     "cat": "home"
    },
    {
@@ -726,18 +786,6 @@
     "cat": "home"
    },
    {
-    "asin": "B0HKFTLCKW",
-    "name": "Tehanld Bottom Loading Water Cooler Dispenser,Deep Black",
-    "pct": 36,
-    "rating": 4.5,
-    "t": 1798771972,
-    "img": "https://m.media-amazon.com/images/I/613Cbp3tLdL.jpg",
-    "link": "https://www.amazon.com/dp/B0HKFTLCKW?tag=zoepicks00-20",
-    "now": "139.98",
-    "was": "219.99",
-    "cat": "home"
-   },
-   {
     "asin": "B0HKCZQKZ8",
     "name": "DUMOS Portable Space Heater",
     "pct": 38,
@@ -747,6 +795,18 @@
     "link": "https://www.amazon.com/dp/B0HKCZQKZ8?tag=zoepicks00-20",
     "now": "24.99",
     "was": "39.99",
+    "cat": "home"
+   },
+   {
+    "asin": "B0HKFTLCKW",
+    "name": "Tehanld Bottom Loading Water Cooler Dispenser,Deep Black",
+    "pct": 36,
+    "rating": 4.4,
+    "t": 1798904553,
+    "img": "https://m.media-amazon.com/images/I/613Cbp3tLdL.jpg",
+    "link": "https://www.amazon.com/dp/B0HKFTLCKW?tag=zoepicks00-20",
+    "now": "139.98",
+    "was": "219.99",
     "cat": "home"
    },
    {
@@ -760,6 +820,19 @@
     "now": "23.89",
     "was": "35.99",
     "cat": "home"
+   },
+   {
+    "asin": "B0B38KRTV6",
+    "name": "De'Longhi Magnifica Evo Automatic Espresso Machine",
+    "pct": 39,
+    "rating": 4.0,
+    "t": 1798822766,
+    "img": "https://m.media-amazon.com/images/I/71CgIkY3AnL.jpg",
+    "link": "https://www.amazon.com/dp/B0B38KRTV6?tag=zoepicks00-20",
+    "now": "549.00",
+    "was": "899.95",
+    "deal": "Limited time deal",
+    "cat": "home"
    }
   ],
   "kids": [
@@ -768,11 +841,35 @@
     "name": "Bebila Baby Beanie Toddler Infant Winter Hats Knit Warm Caps",
     "pct": 41,
     "rating": 4.7,
-    "t": 1798777941,
+    "t": 1798905683,
     "img": "https://m.media-amazon.com/images/I/91nLGm-aK2L.jpg",
     "link": "https://www.amazon.com/dp/B0D6R4MDVD?tag=zoepicks00-20",
     "now": "11.87",
     "was": "19.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0CLGCN5ZS",
+    "name": "Momcozy PureHug Baby Carrier",
+    "pct": 29,
+    "rating": 4.6,
+    "t": 1798905683,
+    "img": "https://m.media-amazon.com/images/I/61-9LgtO5YL.jpg",
+    "link": "https://www.amazon.com/dp/B0CLGCN5ZS?tag=zoepicks00-20",
+    "now": "49.99",
+    "was": "69.99",
+    "cat": "kids"
+   },
+   {
+    "asin": "B0FB9L9796",
+    "name": "Mobile Acrylic Dog Playpen",
+    "pct": 20,
+    "rating": 4.6,
+    "t": 1798907623,
+    "img": "https://m.media-amazon.com/images/I/61K0oidhDOL.jpg",
+    "link": "https://www.amazon.com/dp/B0FB9L9796?tag=zoepicks00-20",
+    "now": "183.99",
+    "was": "229.99",
     "cat": "kids"
    }
   ]
